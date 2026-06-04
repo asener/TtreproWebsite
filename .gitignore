@@ -1,0 +1,17 @@
+# Görüntü dosyaları
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+
+# Belge dosyaları
+*.pdf
+
+# Metin dosyaları (isteğe bağlı - eğer txt'leri de atlamak istiyorsanız)
+*.txt
+
+# İsterseniz klasör bazlı da engelleyebilirsiniz
+# uploads/*.jpg
+# images/*.png
