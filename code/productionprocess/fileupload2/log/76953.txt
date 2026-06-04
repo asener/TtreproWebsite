@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76953","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89c3a3a0-4a7b-4739-af3d-0919f23d52ea\/file\/76953-ttrepro-5888-89c3a3a0-4a7b-4739-af3d-0919f23d52ea_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89c3a3a0-4a7b-4739-af3d-0919f23d52ea\/thumbnail\/76953-ttrepro-5888-89c3a3a0-4a7b-4739-af3d-0919f23d52ea_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fotobanner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.22MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

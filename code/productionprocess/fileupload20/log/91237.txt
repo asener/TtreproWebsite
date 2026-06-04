@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91237","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91237\/85dcde8c-1999-40bc-ba7d-157390facd21.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/85dcde8c-1999-40bc-ba7d-157390facd21.jpg\",\"size\":\"8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Lady S solas cover IMO.png<\/a>\",\"li_size\":\"<a>Size : 7.58MB<\/a>\",\"li_width\":\"<a>Width : 103cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

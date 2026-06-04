@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36020","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d6a88a5f-2027-49d5-b908-bf38c6bef81b\/file\/36020-snellermedia-3540-d6a88a5f-2027-49d5-b908-bf38c6bef81b.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d6a88a5f-2027-49d5-b908-bf38c6bef81b\/thumbnail\/36020-snellermedia-3540-d6a88a5f-2027-49d5-b908-bf38c6bef81b.jpg\",\"size\":\"85.8 KB\",\"qty\":\"2\",\"pms_textarea\":\"logo en uste gelecek \\n\\nzemin logonun yesilinden biraz acik yapilacak ve \\n\\nwww.studijobos.com   yazisi gelecek asyadan yukariya\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SBlogo.png<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 18.14<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

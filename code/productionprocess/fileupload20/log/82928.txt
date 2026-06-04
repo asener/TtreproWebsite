@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82928","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5683\/82928\/8ebbfe83-fc01-4a16-9a2b-c42377747fb8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ebbfe83-fc01-4a16-9a2b-c42377747fb8\/8ebbfe83-fc01-4a16-9a2b-c42377747fb8.jpg\",\"size\":\"2.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kampioensvlag 2024 150x100.pdf<\/a>\",\"li_size\":\"<a>Size : 2.48MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

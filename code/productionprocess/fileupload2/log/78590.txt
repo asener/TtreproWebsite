@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78590","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89e77ee6-6270-4cd1-8b81-4f71f438db34\/file\/78590-ttrepro-5597-89e77ee6-6270-4cd1-8b81-4f71f438db34_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89e77ee6-6270-4cd1-8b81-4f71f438db34\/thumbnail\/78590-ttrepro-5597-89e77ee6-6270-4cd1-8b81-4f71f438db34_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Entree banner 500x70cm .pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 35cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

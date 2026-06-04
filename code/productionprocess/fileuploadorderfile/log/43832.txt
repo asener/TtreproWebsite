@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43832","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43832\/bf03933d-6ae7-46cc-912d-bf9d52d93fea.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bf03933d-6ae7-46cc-912d-bf9d52d93fea\/bf03933d-6ae7-46cc-912d-bf9d52d93fea.jpg\",\"size\":\"76.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF_DistrictAPosterRolupBanner-85x200.pdf<\/a>\",\"li_size\":\"<a>Size : 73.29MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfc7570a-065a-4407-8b12-a347a094f80a\/file\/77108-ttrepro-5846-bfc7570a-065a-4407-8b12-a347a094f80a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfc7570a-065a-4407-8b12-a347a094f80a\/thumbnail\/77108-ttrepro-5846-bfc7570a-065a-4407-8b12-a347a094f80a_0.jpg\",\"size\":\"7.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2302658 1x baniervlag 100x300cm HR -gespiegeld.pdf<\/a>\",\"li_size\":\"<a>Size : 6.9MB<\/a>\",\"li_width\":\"<a>Width : 101.99cm<\/a>\",\"li_height\":\"<a>Height : 302.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78434","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/acf9ac89-d47b-47af-bd1b-579af6e578fd\/file\/78434-ttrepro-5701-acf9ac89-d47b-47af-bd1b-579af6e578fd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/acf9ac89-d47b-47af-bd1b-579af6e578fd\/thumbnail\/78434-ttrepro-5701-acf9ac89-d47b-47af-bd1b-579af6e578fd_0.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Textiel_5000x2700mm_Geel.pdf<\/a>\",\"li_size\":\"<a>Size : 707.02MB<\/a>\",\"li_width\":\"<a>Width : 502cm<\/a>\",\"li_height\":\"<a>Height : 271.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

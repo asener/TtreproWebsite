@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/38880\/442a1c5d-58b8-45c6-b95d-6d32058517b9.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/442a1c5d-58b8-45c6-b95d-6d32058517b9.jpg\",\"size\":\"59.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Back-to-the-Future-2-700x461 ball CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 57.1MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/38880\/442a1c5d-58b8-45c6-b95d-6d32058517b9.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/442a1c5d-58b8-45c6-b95d-6d32058517b9.jpg\",\"size\":\"62.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Back-to-the-Future-2-700x461 ball CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 57.1MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

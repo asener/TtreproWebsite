@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79023","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/e628ea70-2c5f-4cba-922f-8c59c18082a3\/file\/e628ea70-2c5f-4cba-922f-8c59c18082a3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/e628ea70-2c5f-4cba-922f-8c59c18082a3\/thumbnail\/e628ea70-2c5f-4cba-922f-8c59c18082a3_0.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Geveldoek_BOVEN_10% ZITMEUBELS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 256.58<\/a>\",\"li_height\":\"<a>Height : 122.59<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

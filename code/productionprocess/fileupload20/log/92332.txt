@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92332","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/92332\/b8112ba3-2e11-4b03-b479-83943b2e2c94.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b8112ba3-2e11-4b03-b479-83943b2e2c94\/b8112ba3-2e11-4b03-b479-83943b2e2c94.jpg\",\"size\":\"9.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x SIDEBANNER 570x155cm.pdf<\/a>\",\"li_size\":\"<a>Size : 9.02MB<\/a>\",\"li_width\":\"<a>Width : 570cm<\/a>\",\"li_height\":\"<a>Height : 155cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

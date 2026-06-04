@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88082","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/88082\/6d6c90cd-b61e-469c-86ed-ea0bd6f8a215.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d6c90cd-b61e-469c-86ed-ea0bd6f8a215\/6d6c90cd-b61e-469c-86ed-ea0bd6f8a215.jpg\",\"size\":\"6.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : carnaval25 HR<\/a>\",\"li_size\":\"<a>Size : 5.89MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

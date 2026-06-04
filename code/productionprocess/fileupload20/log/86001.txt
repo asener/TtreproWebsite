@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/86001\/e128abd9-45e3-4c85-be91-e9a095a34838.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e128abd9-45e3-4c85-be91-e9a095a34838\/e128abd9-45e3-4c85-be91-e9a095a34838.jpg\",\"size\":\"19.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek_338x174cm Cuijk 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 18.47MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

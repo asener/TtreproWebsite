@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77040","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cac77954-7a63-4b8c-96fe-209b5670822a\/file\/77040-ttrepro-6028-cac77954-7a63-4b8c-96fe-209b5670822a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cac77954-7a63-4b8c-96fe-209b5670822a\/thumbnail\/77040-ttrepro-6028-cac77954-7a63-4b8c-96fe-209b5670822a_0.jpg\",\"size\":\"4.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER - 38cmB x174cmH Artwork DV2 - 2x.pdf<\/a>\",\"li_size\":\"<a>Size : 3.4MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34657","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e911017f-d4c3-4016-bc51-ce5f86ab68b3\/file\/34657-snellermedia-0-e911017f-d4c3-4016-bc51-ce5f86ab68b3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e911017f-d4c3-4016-bc51-ce5f86ab68b3\/thumbnail\/34657-snellermedia-0-e911017f-d4c3-4016-bc51-ce5f86ab68b3_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek voortuin.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 3.39cm<\/a>\",\"li_height\":\"<a>Height : 2.54cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79043","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/1c40bae1-4c72-4c10-87b9-5a1d686b75ae\/file\/1c40bae1-4c72-4c10-87b9-5a1d686b75ae_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/1c40bae1-4c72-4c10-87b9-5a1d686b75ae\/thumbnail\/1c40bae1-4c72-4c10-87b9-5a1d686b75ae_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_baniervlag_100x300cmFCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 102.06cm<\/a>\",\"li_height\":\"<a>Height : 302.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

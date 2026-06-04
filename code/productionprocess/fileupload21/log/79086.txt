@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79086","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/464897d8-3f84-45e0-aae8-3cdf23d3df1e\/file\/464897d8-3f84-45e0-aae8-3cdf23d3df1e.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/464897d8-3f84-45e0-aae8-3cdf23d3df1e\/thumbnail\/464897d8-3f84-45e0-aae8-3cdf23d3df1e.jpg\",\"size\":\"28.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sabic - Falckerview.jpg<\/a>\",\"li_size\":\"<a>Size : 26.84MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 247.5<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

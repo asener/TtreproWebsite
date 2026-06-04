@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8923\/83621\/99c87013-a895-4fdb-9457-ac7252bae1cc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/99c87013-a895-4fdb-9457-ac7252bae1cc\/99c87013-a895-4fdb-9457-ac7252bae1cc.jpg\",\"size\":\"31.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dhoortje meshdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 30.15MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

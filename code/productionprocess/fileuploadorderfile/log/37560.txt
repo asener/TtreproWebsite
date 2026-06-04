@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37560","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/aae64120-3bf2-4a16-8301-e625a96cc763\/file\/37560-snellermedia-5923-aae64120-3bf2-4a16-8301-e625a96cc763_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/aae64120-3bf2-4a16-8301-e625a96cc763\/thumbnail\/37560-snellermedia-5923-aae64120-3bf2-4a16-8301-e625a96cc763_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Chimney_spandoek .pdf<\/a>\",\"li_size\":\"<a>Size : 124.86MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

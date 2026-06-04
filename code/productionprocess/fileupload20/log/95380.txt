@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95380","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/95380\/3431142e-f747-474f-a1c5-aef16c7e4922.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3431142e-f747-474f-a1c5-aef16c7e4922\/3431142e-f747-474f-a1c5-aef16c7e4922.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Giant.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 616cm<\/a>\",\"li_height\":\"<a>Height : 15cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

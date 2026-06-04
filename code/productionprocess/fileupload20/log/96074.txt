@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96074","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/96074\/e8eac9db-489e-45f0-808c-d2537cdd01f8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e8eac9db-489e-45f0-808c-d2537cdd01f8\/e8eac9db-489e-45f0-808c-d2537cdd01f8.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2017-0622 Lucas Autobedrijf frame 245 cm x 160 cm 4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 245cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

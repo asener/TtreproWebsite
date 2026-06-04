@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12527\/45379\/2854c499-15a8-4cd5-80c9-79e9a831d2c1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2854c499-15a8-4cd5-80c9-79e9a831d2c1\/2854c499-15a8-4cd5-80c9-79e9a831d2c1.jpg\",\"size\":\"6.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SWEET CANDYZ STAND BANNER_compressed (1).pdf<\/a>\",\"li_size\":\"<a>Size : 5.95MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

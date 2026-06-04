@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96103","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/96103\/b0f232a8-6c91-4564-a624-3d5c46e4dd6b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b0f232a8-6c91-4564-a624-3d5c46e4dd6b\/b0f232a8-6c91-4564-a624-3d5c46e4dd6b.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TZB SPANDOEK GROEN verduurzaam 3 x 2 tt .pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

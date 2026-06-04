@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96733","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/96733\/11d99a23-18e5-415e-8c43-b5e8ef30a560.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/11d99a23-18e5-415e-8c43-b5e8ef30a560\/11d99a23-18e5-415e-8c43-b5e8ef30a560.jpg\",\"size\":\"20.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner papierindustrie FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 19.64MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

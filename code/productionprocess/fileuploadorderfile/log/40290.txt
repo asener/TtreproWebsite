@@ -1,0 +1,10 @@
+-----------------
+{"qid":"40290","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40290\/2975ab42-a791-40f3-baff-b847c06e5b05.zip\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 42ste Lustrum Minerva banners 2.0.zip<\/a>\",\"li_size\":\"<a>Size : 1.26MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40290","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40290\/cc39c47c-4d7a-4e93-a4ef-e3f0d8654aad.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/cc39c47c-4d7a-4e93-a4ef-e3f0d8654aad.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 42ste Lustrum Minerva 1.jpg<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40290\/f78a9dea-204e-4594-884b-e965bad957c7.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f78a9dea-204e-4594-884b-e965bad957c7.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 42ste Lustrum Minerva 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.82MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

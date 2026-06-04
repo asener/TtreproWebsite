@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77867","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f4ae28c2-f9ae-40e8-bcc6-362cef26a548\/file\/77867-ttrepro-5202-f4ae28c2-f9ae-40e8-bcc6-362cef26a548_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f4ae28c2-f9ae-40e8-bcc6-362cef26a548\/thumbnail\/77867-ttrepro-5202-f4ae28c2-f9ae-40e8-bcc6-362cef26a548_0.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup_200x200.pdf<\/a>\",\"li_size\":\"<a>Size : 1.58MB<\/a>\",\"li_width\":\"<a>Width : 200.59cm<\/a>\",\"li_height\":\"<a>Height : 210.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

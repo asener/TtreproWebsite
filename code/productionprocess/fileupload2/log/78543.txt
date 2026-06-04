@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78543","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7869ba47-03b8-4629-8a1a-97278343b866\/file\/78543-ttrepro-6193-7869ba47-03b8-4629-8a1a-97278343b866_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7869ba47-03b8-4629-8a1a-97278343b866\/thumbnail\/78543-ttrepro-6193-7869ba47-03b8-4629-8a1a-97278343b866_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tabela Tasarim spandoek links rechts 3 ring.pdf<\/a>\",\"li_size\":\"<a>Size : 187.81MB<\/a>\",\"li_width\":\"<a>Width : 400.09cm<\/a>\",\"li_height\":\"<a>Height : 60.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

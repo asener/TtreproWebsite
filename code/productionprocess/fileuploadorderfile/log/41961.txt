@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41961","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41961\/db280ddc-2f11-4516-890e-b5fc0362ef89.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/db280ddc-2f11-4516-890e-b5fc0362ef89\/db280ddc-2f11-4516-890e-b5fc0362ef89.jpg\",\"size\":\"12.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CircularRubber_50cm_100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 11.63MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

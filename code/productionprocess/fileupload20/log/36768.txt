@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36768","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c52103d2-2699-4033-8f51-71336180d96d\/file\/36768-snellermedia-0-c52103d2-2699-4033-8f51-71336180d96d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c52103d2-2699-4033-8f51-71336180d96d\/thumbnail\/36768-snellermedia-0-c52103d2-2699-4033-8f51-71336180d96d_0.jpg\",\"size\":\"59.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisdoek voor OT Stennis.pdf<\/a>\",\"li_size\":\"<a>Size : 54.21MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83131","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5945\/83131\/c502a6fc-146f-4e43-9a94-6b9dabea24a8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c502a6fc-146f-4e43-9a94-6b9dabea24a8\/c502a6fc-146f-4e43-9a94-6b9dabea24a8.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bannier vlag 80x300 ISDI.pdf<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

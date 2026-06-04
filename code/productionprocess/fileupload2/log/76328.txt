@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76328","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a128776f-7d54-4ef6-92ec-e8bd1328daca\/file\/76328-ttrepro-8803-a128776f-7d54-4ef6-92ec-e8bd1328daca_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a128776f-7d54-4ef6-92ec-e8bd1328daca\/thumbnail\/76328-ttrepro-8803-a128776f-7d54-4ef6-92ec-e8bd1328daca_0.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag_DDB_DRUCK_NEU.pdf<\/a>\",\"li_size\":\"<a>Size : 3.18MB<\/a>\",\"li_width\":\"<a>Width : 63.99cm<\/a>\",\"li_height\":\"<a>Height : 201.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78028","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2351367-273d-4be7-9e95-d50328bbda00\/file\/78028-ttrepro-6073-c2351367-273d-4be7-9e95-d50328bbda00_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2351367-273d-4be7-9e95-d50328bbda00\/thumbnail\/78028-ttrepro-6073-c2351367-273d-4be7-9e95-d50328bbda00_0.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranghek banner_2150x730mm_v1_2023_House-Techno 1x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.89MB<\/a>\",\"li_width\":\"<a>Width : 216.99cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

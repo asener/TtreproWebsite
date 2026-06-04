@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/84207\/bfeeb7fe-f68d-4d2e-b08d-dd33453f6e1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bfeeb7fe-f68d-4d2e-b08d-dd33453f6e1d\/bfeeb7fe-f68d-4d2e-b08d-dd33453f6e1d.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : North Sea Jazz24-1.pdf<\/a>\",\"li_size\":\"<a>Size : 7.24MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 56cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87103","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/87103\/54f50c9f-64e2-4c36-9ea5-d096b48453c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/54f50c9f-64e2-4c36-9ea5-d096b48453c6\/54f50c9f-64e2-4c36-9ea5-d096b48453c6.jpg\",\"size\":\"13.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 300x250 (druk).pdf<\/a>\",\"li_size\":\"<a>Size : 12.61MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/1871c37a-4e1b-40b3-ba00-7a17cbfc0bb6\/1871c37a-4e1b-40b3-ba00-7a17cbfc0bb6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1871c37a-4e1b-40b3-ba00-7a17cbfc0bb6\/1871c37a-4e1b-40b3-ba00-7a17cbfc0bb6_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4781 I Wittenberg INSTER peesdoek 10x6m 10pct 750dpi c.pdf<\/a>\",\"li_size\":\"<a>Size : 100.84MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

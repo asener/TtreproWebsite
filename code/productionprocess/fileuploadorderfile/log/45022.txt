@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45022","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12345\/45022\/0910dc00-08b2-461f-bd9a-8bcb9022cd02.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0910dc00-08b2-461f-bd9a-8bcb9022cd02\/0910dc00-08b2-461f-bd9a-8bcb9022cd02.jpg\",\"size\":\"15.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek_2x1m_10mmafloop.pdf<\/a>\",\"li_size\":\"<a>Size : 15.17MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

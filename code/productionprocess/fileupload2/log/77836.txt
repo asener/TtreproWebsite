@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77836","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5bfec6c0-332b-4a7c-a80c-b65e32856909\/file\/77836-ttrepro-5860-5bfec6c0-332b-4a7c-a80c-b65e32856909_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5bfec6c0-332b-4a7c-a80c-b65e32856909\/thumbnail\/77836-ttrepro-5860-5bfec6c0-332b-4a7c-a80c-b65e32856909_0.jpg\",\"size\":\"6.9 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hedera Helix 3350x1750 1.pdf<\/a>\",\"li_size\":\"<a>Size : 6.44MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

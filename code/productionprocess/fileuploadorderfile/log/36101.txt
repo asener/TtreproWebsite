@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36101","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c018632c-5ed1-43e3-8fae-c2ac3463ce76\/file\/36101-snellermedia-0-c018632c-5ed1-43e3-8fae-c2ac3463ce76.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c018632c-5ed1-43e3-8fae-c2ac3463ce76\/thumbnail\/36101-snellermedia-0-c018632c-5ed1-43e3-8fae-c2ac3463ce76.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner-for-chatbot.jpg<\/a>\",\"li_size\":\"<a>Size : 2.36MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 215.15<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

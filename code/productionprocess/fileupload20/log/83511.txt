@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83511","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/83511\/416de442-d3f8-4647-9a2f-a11ce354ae0a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/416de442-d3f8-4647-9a2f-a11ce354ae0a\/416de442-d3f8-4647-9a2f-a11ce354ae0a.jpg\",\"size\":\"16 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_GoedGeregeld_500x120.pdf<\/a>\",\"li_size\":\"<a>Size : 15.24MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

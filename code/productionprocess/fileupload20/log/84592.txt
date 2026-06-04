@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84592","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84592\/964a7a21-c85e-47a8-97ea-39c7fb9e9b63.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/964a7a21-c85e-47a8-97ea-39c7fb9e9b63\/964a7a21-c85e-47a8-97ea-39c7fb9e9b63.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x omgezoomd met ringen om de 50 cm - Sponsordoek Geeren padel logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.72MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

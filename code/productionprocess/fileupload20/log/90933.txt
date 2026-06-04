@@ -1,0 +1,15 @@
+-----------------
+{"qid":"90933","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/90933\/89894593-9c0e-4899-9a56-a5fbc70bb285.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89894593-9c0e-4899-9a56-a5fbc70bb285\/89894593-9c0e-4899-9a56-a5fbc70bb285.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bayrak AE.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"90933","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/90933\/89894593-9c0e-4899-9a56-a5fbc70bb285.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89894593-9c0e-4899-9a56-a5fbc70bb285\/89894593-9c0e-4899-9a56-a5fbc70bb285.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bayrak AE.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"90933","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/90933\/89894593-9c0e-4899-9a56-a5fbc70bb285.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89894593-9c0e-4899-9a56-a5fbc70bb285\/89894593-9c0e-4899-9a56-a5fbc70bb285.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bayrak AE.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

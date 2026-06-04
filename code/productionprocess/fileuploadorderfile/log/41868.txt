@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41868","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9256\/41868\/02a25e07-b5c4-4106-bf05-f330445c325e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/02a25e07-b5c4-4106-bf05-f330445c325e\/02a25e07-b5c4-4106-bf05-f330445c325e.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rollup-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 188.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"98338","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/98338\/307fcffe-6f01-4481-82a4-cfb657984fb1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/307fcffe-6f01-4481-82a4-cfb657984fb1\/307fcffe-6f01-4481-82a4-cfb657984fb1.jpg\",\"size\":\"17.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges 4xALG Bouwdoek 2 - 400x100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 17.07MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"98338","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/98338\/307fcffe-6f01-4481-82a4-cfb657984fb1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/307fcffe-6f01-4481-82a4-cfb657984fb1\/307fcffe-6f01-4481-82a4-cfb657984fb1.jpg\",\"size\":\"17.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges 4xALG Bouwdoek 2 - 400x100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 17.07MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

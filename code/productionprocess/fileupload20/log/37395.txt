@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37395","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b28726a3-e457-4832-8eae-ca5113e8c194\/file\/37395-snellermedia-3540-b28726a3-e457-4832-8eae-ca5113e8c194.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b28726a3-e457-4832-8eae-ca5113e8c194\/thumbnail\/37395-snellermedia-3540-b28726a3-e457-4832-8eae-ca5113e8c194.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : palestine-flag.eps<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

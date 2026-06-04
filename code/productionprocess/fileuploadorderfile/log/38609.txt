@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38609","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3\/file\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3\/thumbnail\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3_0.jpg\",\"size\":\"33.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LEXIE_SMETS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38609","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3\/file\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3\/thumbnail\/32f17a22-f3fe-40e2-8aa8-d01802b4daf3_0.jpg\",\"size\":\"34.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LEXIE_SMETS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

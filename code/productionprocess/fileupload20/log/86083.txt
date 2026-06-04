@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86083","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/86083\/ab3906a8-1502-4a9d-9a92-d93e43c6be96.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ab3906a8-1502-4a9d-9a92-d93e43c6be96\/ab3906a8-1502-4a9d-9a92-d93e43c6be96.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bo Infra_300x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

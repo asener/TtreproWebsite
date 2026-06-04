@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98062","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/98062\/808cd824-13e9-4778-9beb-7d2d757beabe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/808cd824-13e9-4778-9beb-7d2d757beabe\/808cd824-13e9-4778-9beb-7d2d757beabe.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : gevelbanner_160x78cm (Banners (Liggend)) (4).pdf<\/a>\",\"li_size\":\"<a>Size : 449.8MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 78cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

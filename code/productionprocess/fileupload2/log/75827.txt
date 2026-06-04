@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75827","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4b8d5129-5779-4f65-a102-421754bcced5\/file\/75827-ttrepro-6178-4b8d5129-5779-4f65-a102-421754bcced5.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4b8d5129-5779-4f65-a102-421754bcced5\/thumbnail\/75827-ttrepro-6178-4b8d5129-5779-4f65-a102-421754bcced5.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rood denhaag 1100x410cm.ai<\/a>\",\"li_size\":\"<a>Size : 1.2MB<\/a>\",\"li_width\":\"<a>Width : 508cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

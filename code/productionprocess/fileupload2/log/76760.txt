@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76760","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d01a7867-34af-40cf-9549-9e77cda472ca\/file\/76760-ttrepro-6306-d01a7867-34af-40cf-9549-9e77cda472ca_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d01a7867-34af-40cf-9549-9e77cda472ca\/thumbnail\/76760-ttrepro-6306-d01a7867-34af-40cf-9549-9e77cda472ca_0.jpg\",\"size\":\"8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : S0051489_Mesh_550x400_10%_2x.pdf<\/a>\",\"li_size\":\"<a>Size : 7.68MB<\/a>\",\"li_width\":\"<a>Width : 55cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40692\/bb35bd55-5ec7-4ed8-be3f-f0040595172e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bb35bd55-5ec7-4ed8-be3f-f0040595172e\/bb35bd55-5ec7-4ed8-be3f-f0040595172e.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dinand.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

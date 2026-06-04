@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac46efce-bf52-4c78-b18e-d06aaf221bcb\/file\/34818-snellermedia-0-ac46efce-bf52-4c78-b18e-d06aaf221bcb.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac46efce-bf52-4c78-b18e-d06aaf221bcb\/thumbnail\/34818-snellermedia-0-ac46efce-bf52-4c78-b18e-d06aaf221bcb.jpg\",\"size\":\"3.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Joyce Russel headshots 3 60 x 40.jpg<\/a>\",\"li_size\":\"<a>Size : 3.48MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 33.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 257.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac46efce-bf52-4c78-b18e-d06aaf221bcb\/file\/34818-snellermedia-0-ac46efce-bf52-4c78-b18e-d06aaf221bcb.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac46efce-bf52-4c78-b18e-d06aaf221bcb\/thumbnail\/34818-snellermedia-0-ac46efce-bf52-4c78-b18e-d06aaf221bcb.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Joyce Russel headshots 3 60 x 40.jpg<\/a>\",\"li_size\":\"<a>Size : 3.48MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 33.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 257.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

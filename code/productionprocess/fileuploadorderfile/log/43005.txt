@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43005","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43005\/e7fccf8b-b437-45a7-b153-1fda25b54985.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e7fccf8b-b437-45a7-b153-1fda25b54985\/e7fccf8b-b437-45a7-b153-1fda25b54985.jpg\",\"size\":\"56.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GG-ECO-CAMP-BANNER-0424_2.pdf<\/a>\",\"li_size\":\"<a>Size : 53.91MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

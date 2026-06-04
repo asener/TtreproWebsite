@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76968","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/07cf091e-6e06-4540-883a-936235b66c50\/file\/76968-ttrepro-6315-07cf091e-6e06-4540-883a-936235b66c50_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/07cf091e-6e06-4540-883a-936235b66c50\/thumbnail\/76968-ttrepro-6315-07cf091e-6e06-4540-883a-936235b66c50_0.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag 200 x 300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.89MB<\/a>\",\"li_width\":\"<a>Width : 302.01cm<\/a>\",\"li_height\":\"<a>Height : 202cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

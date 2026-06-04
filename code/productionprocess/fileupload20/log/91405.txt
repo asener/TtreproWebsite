@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91405","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/91405\/728ecab0-4f12-46c0-b2d8-8763dca3fdbc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/728ecab0-4f12-46c0-b2d8-8763dca3fdbc\/728ecab0-4f12-46c0-b2d8-8763dca3fdbc.jpg\",\"size\":\"6.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HARD-OUTDOOR_3600X1800MM_10.pdf<\/a>\",\"li_size\":\"<a>Size : 6.56MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

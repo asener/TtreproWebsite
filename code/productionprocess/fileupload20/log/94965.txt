@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94965","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/94965\/8f326737-cc1a-4032-b72a-9c4718157ceb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f326737-cc1a-4032-b72a-9c4718157ceb\/8f326737-cc1a-4032-b72a-9c4718157ceb.jpg\",\"size\":\"1.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2255322_IP_Bouwhekbanners_3350x1750mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.83MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

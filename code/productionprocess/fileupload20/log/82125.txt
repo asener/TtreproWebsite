@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82125","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82125\/c25bec10-e031-465f-ba47-5d282a8136ec.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c25bec10-e031-465f-ba47-5d282a8136ec\/c25bec10-e031-465f-ba47-5d282a8136ec.jpg\",\"size\":\"26.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DU vlag strand roodgroen 2024_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

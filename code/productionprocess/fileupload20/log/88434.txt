@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88434","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6172\/88434\/719529e8-198b-475c-94f2-ad47e036764b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/719529e8-198b-475c-94f2-ad47e036764b\/719529e8-198b-475c-94f2-ad47e036764b.jpg\",\"size\":\"84.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KERN-0010_Bouwhekdoek_Kleine_Vliegenier_3400x1760mm rondom_09_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 80.53MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35821","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a4a3abe6-821c-4bd1-8e73-b87f1827cbae\/file\/35821-snellermedia-0-a4a3abe6-821c-4bd1-8e73-b87f1827cbae.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a4a3abe6-821c-4bd1-8e73-b87f1827cbae\/thumbnail\/35821-snellermedia-0-a4a3abe6-821c-4bd1-8e73-b87f1827cbae.jpg\",\"size\":\"11.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek-200x100(KLAAR).jpg<\/a>\",\"li_size\":\"<a>Size : 11.25MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

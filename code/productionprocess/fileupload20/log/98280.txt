@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98280","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9124\/98280\/ad25166c-5ebd-4bb8-996b-39c684857363.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ad25166c-5ebd-4bb8-996b-39c684857363.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisregel Banner.png<\/a>\",\"li_size\":\"<a>Size : 0.92MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

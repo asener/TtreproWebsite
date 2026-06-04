@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37776","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/111cc23d-fb8a-4cc0-875c-5a168c584dc3\/file\/37776-snellermedia-6103-111cc23d-fb8a-4cc0-875c-5a168c584dc3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/111cc23d-fb8a-4cc0-875c-5a168c584dc3\/thumbnail\/37776-snellermedia-6103-111cc23d-fb8a-4cc0-875c-5a168c584dc3_0.jpg\",\"size\":\"17.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mec.pdf<\/a>\",\"li_size\":\"<a>Size : 16.88MB<\/a>\",\"li_width\":\"<a>Width : 250.08cm<\/a>\",\"li_height\":\"<a>Height : 190.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

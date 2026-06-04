@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43047","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2227\/43047\/dea96f5c-26a6-4b01-bdca-290385b14ec6.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/dea96f5c-26a6-4b01-bdca-290385b14ec6\/dea96f5c-26a6-4b01-bdca-290385b14ec6.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dranghekken 233x76 dd 11-4-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 1.02MB<\/a>\",\"li_width\":\"<a>Width : 233cm<\/a>\",\"li_height\":\"<a>Height : 76cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

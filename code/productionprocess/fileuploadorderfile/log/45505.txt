@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45505","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12523\/45505\/781647c0-846b-48b8-8345-e2a024738dd8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/781647c0-846b-48b8-8345-e2a024738dd8\/781647c0-846b-48b8-8345-e2a024738dd8.jpg\",\"size\":\"6.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Thermo Fisher Scientific-1 (2).pdf<\/a>\",\"li_size\":\"<a>Size : 6.54MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 600cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

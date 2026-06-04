@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84757","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8949\/84757\/d5d12fde-fd5c-4eb1-b932-b65e78580cf7.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d5d12fde-fd5c-4eb1-b932-b65e78580cf7.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FootballAmbitions_Poster2 (1).eps<\/a>\",\"li_size\":\"<a>Size : 252.82MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

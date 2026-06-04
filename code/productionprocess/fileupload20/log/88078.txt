@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88078","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/88078\/8e246ab5-6c20-4655-952d-3cfffa87436e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8e246ab5-6c20-4655-952d-3cfffa87436e\/8e246ab5-6c20-4655-952d-3cfffa87436e.jpg\",\"size\":\"15.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner  Haorsteegse DorpsKwis 2022 (169 x 87 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 14.8MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

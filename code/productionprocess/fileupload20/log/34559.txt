@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34559","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/837b92ef-bd6c-46dc-94b5-50f6d1fd3de9\/file\/34559-snellermedia-4201-837b92ef-bd6c-46dc-94b5-50f6d1fd3de9.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/837b92ef-bd6c-46dc-94b5-50f6d1fd3de9\/thumbnail\/34559-snellermedia-4201-837b92ef-bd6c-46dc-94b5-50f6d1fd3de9.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2023-07-14 at 15.47.56 (1).jpeg<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 380.95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 21.34<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

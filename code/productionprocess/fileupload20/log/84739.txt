@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84739","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8801\/84739\/854757e5-0035-4c92-8ba3-1e6147f17e3f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/854757e5-0035-4c92-8ba3-1e6147f17e3f\/854757e5-0035-4c92-8ba3-1e6147f17e3f.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ballandstairs2.pdf<\/a>\",\"li_size\":\"<a>Size : 299.14MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

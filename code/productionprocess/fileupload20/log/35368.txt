@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35368","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7d161fca-1ddd-41c4-9c06-fd54c1a23585\/file\/35368-snellermedia-4598-7d161fca-1ddd-41c4-9c06-fd54c1a23585.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7d161fca-1ddd-41c4-9c06-fd54c1a23585\/thumbnail\/35368-snellermedia-4598-7d161fca-1ddd-41c4-9c06-fd54c1a23585.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aalsmeer_Vlag_1.jpg<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 84.38cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.54<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

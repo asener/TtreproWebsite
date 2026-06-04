@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75670","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/140c24b5-d37a-4607-8125-14ccfe9694d9\/file\/75670-ttrepro-5821-140c24b5-d37a-4607-8125-14ccfe9694d9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/140c24b5-d37a-4607-8125-14ccfe9694d9\/thumbnail\/75670-ttrepro-5821-140c24b5-d37a-4607-8125-14ccfe9694d9_0.jpg\",\"size\":\"95.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Heren groot NW 5350x2550.pdf<\/a>\",\"li_size\":\"<a>Size : 90.95MB<\/a>\",\"li_width\":\"<a>Width : 267.51cm<\/a>\",\"li_height\":\"<a>Height : 127.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

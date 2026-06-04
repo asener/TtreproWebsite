@@ -1,0 +1,20 @@
+-----------------
+{"qid":"40179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40179\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"size\":\"93 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bordlogo wegreclame.jpg<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40179\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"size\":\"93 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bordlogo wegreclame.jpg<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40179\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"size\":\"95.2 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bordlogo wegreclame.jpg<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40179\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/87c4b6b0-5e7b-4788-abd1-9ea4bf964331.jpg\",\"size\":\"97.5 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bordlogo wegreclame.jpg<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

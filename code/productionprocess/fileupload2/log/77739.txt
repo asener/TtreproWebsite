@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77739","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/33f8ff24-7121-4887-aeee-78e135edd6ef\/file\/77739-ttrepro-5776-33f8ff24-7121-4887-aeee-78e135edd6ef_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/33f8ff24-7121-4887-aeee-78e135edd6ef\/thumbnail\/77739-ttrepro-5776-33f8ff24-7121-4887-aeee-78e135edd6ef_0.jpg\",\"size\":\"11 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Winterlandschap 3x3m, 5cm aflopend, voorzien van ringen om 30cm, oplage1x.pdf<\/a>\",\"li_size\":\"<a>Size : 10.44MB<\/a>\",\"li_width\":\"<a>Width : 309.99cm<\/a>\",\"li_height\":\"<a>Height : 309.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

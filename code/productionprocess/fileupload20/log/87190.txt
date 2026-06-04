@@ -1,0 +1,10 @@
+-----------------
+{"qid":"87190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/87190\/92dc6c49-4154-4be0-abe1-4e528d2c7285.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/92dc6c49-4154-4be0-abe1-4e528d2c7285\/92dc6c49-4154-4be0-abe1-4e528d2c7285.jpg\",\"size\":\"27.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bord Foodstand 95x28cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"87190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/87190\/92dc6c49-4154-4be0-abe1-4e528d2c7285.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/92dc6c49-4154-4be0-abe1-4e528d2c7285\/92dc6c49-4154-4be0-abe1-4e528d2c7285.jpg\",\"size\":\"28.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bord Foodstand 95x28cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75719","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/75f208e2-1a2d-413c-9997-9c3c2a49e4a7\/file\/75719-ttrepro-5192-75f208e2-1a2d-413c-9997-9c3c2a49e4a7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/75f208e2-1a2d-413c-9997-9c3c2a49e4a7\/thumbnail\/75719-ttrepro-5192-75f208e2-1a2d-413c-9997-9c3c2a49e4a7_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek 215x73.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 214.98cm<\/a>\",\"li_height\":\"<a>Height : 72.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

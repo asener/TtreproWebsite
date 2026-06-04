@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98422","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6637\/98422\/7551fa73-3328-45dc-ae09-44419a8968f4.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/7551fa73-3328-45dc-ae09-44419a8968f4.jpg\",\"size\":\"3.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baniervlag_1Vision365_Aanleveren.ai<\/a>\",\"li_size\":\"<a>Size : 3.53MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

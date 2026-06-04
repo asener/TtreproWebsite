@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82005","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/82005\/c2afc5a9-7e51-487e-9f53-62970ba4c287.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c2afc5a9-7e51-487e-9f53-62970ba4c287\/c2afc5a9-7e51-487e-9f53-62970ba4c287.jpg\",\"size\":\"61.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kassamiep 40.pdf<\/a>\",\"li_size\":\"<a>Size : 58.41MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

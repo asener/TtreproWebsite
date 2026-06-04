@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88558","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/88558\/7eba3150-d66c-4d46-a2f6-2cd8c54e6cce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7eba3150-d66c-4d46-a2f6-2cd8c54e6cce\/7eba3150-d66c-4d46-a2f6-2cd8c54e6cce.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CONC-2025 banner pand logo HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 243cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

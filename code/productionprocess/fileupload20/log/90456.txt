@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90456","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/90456\/ab74d0e7-4a91-4432-94a8-c5372c31bf49.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ab74d0e7-4a91-4432-94a8-c5372c31bf49\/ab74d0e7-4a91-4432-94a8-c5372c31bf49.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Os van Oss 300x400 cm kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 8.8MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

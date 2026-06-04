@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81611\/3fbdf9df-9a20-4390-ab56-4755059302db.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3fbdf9df-9a20-4390-ab56-4755059302db\/3fbdf9df-9a20-4390-ab56-4755059302db.jpg\",\"size\":\"53.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : H.B.PA.RL2 - 1950X10160.pdf<\/a>\",\"li_size\":\"<a>Size : 50.88MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 1016cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

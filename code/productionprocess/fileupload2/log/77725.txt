@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77725","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a5b913d-35c4-4761-901a-ac9adcf1695e\/file\/77725-ttrepro-6056-6a5b913d-35c4-4761-901a-ac9adcf1695e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a5b913d-35c4-4761-901a-ac9adcf1695e\/thumbnail\/77725-ttrepro-6056-6a5b913d-35c4-4761-901a-ac9adcf1695e_0.jpg\",\"size\":\"6.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KH-Doek-nas-297x100-DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 6.34MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 9.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

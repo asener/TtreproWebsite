@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42057","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42057\/d724c4af-bb8d-48f9-8277-8d348ab0d031.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d724c4af-bb8d-48f9-8277-8d348ab0d031\/d724c4af-bb8d-48f9-8277-8d348ab0d031.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : poster-schisis.pdf<\/a>\",\"li_size\":\"<a>Size : 1.14MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

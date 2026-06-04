@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81083","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6637\/81083\/4d768112-6d34-4c91-bfdb-7ca2b0170467.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4d768112-6d34-4c91-bfdb-7ca2b0170467\/4d768112-6d34-4c91-bfdb-7ca2b0170467.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : reclamebord trapop gitarist-1.pdf<\/a>\",\"li_size\":\"<a>Size : 3.46MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 76cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

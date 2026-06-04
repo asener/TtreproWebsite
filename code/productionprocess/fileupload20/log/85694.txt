@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85694","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8923\/85694\/7d8d4fbe-bd29-44d7-b78d-59cb934f7308.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7d8d4fbe-bd29-44d7-b78d-59cb934f7308\/7d8d4fbe-bd29-44d7-b78d-59cb934f7308.jpg\",\"size\":\"3.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KIFA-Moments_bord_3350x1750mm_v01_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 3.75MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

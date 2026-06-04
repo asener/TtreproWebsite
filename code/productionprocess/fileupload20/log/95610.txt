@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/95610\/86e3993b-9aed-416d-aab4-d63e3ed5fa2c.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/86e3993b-9aed-416d-aab4-d63e3ed5fa2c.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Brinkman_Frontlit_900x5000mm_TTrepro.ai<\/a>\",\"li_size\":\"<a>Size : 1.75MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

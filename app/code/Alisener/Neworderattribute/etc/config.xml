@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+	
+        <softwarepms_customfee>
+            <softwarepms_customfee>
+                <softwarepms_status>1</softwarepms_status>
+            </softwarepms_customfee>
+        </softwarepms_customfee>
+        <softwarepms_customfee>
+            <softwarepms_customfee>
+                <softwarepms_name>Digitale PMS controle</softwarepms_name>
+            </softwarepms_customfee>
+        </softwarepms_customfee>
+        <softwarepms_customfee>
+            <softwarepms_customfee>
+                <softwarepms_customfeeamount>0.01</softwarepms_customfeeamount>
+            </softwarepms_customfee>
+        </softwarepms_customfee>
+        <softwarepms_customfee>
+            <softwarepms_customfee>
+                <softwarepms_minimumorderamount>0.01</softwarepms_minimumorderamount>
+            </softwarepms_customfee>
+        </softwarepms_customfee>
+	
+        <hardwarepms_customfee>
+            <hardwarepms_customfee>
+                <hardwarepms_status>1</hardwarepms_status>
+            </hardwarepms_customfee>
+        </hardwarepms_customfee>
+        <hardwarepms_customfee>
+            <hardwarepms_customfee>
+                <hardwarepms_name>Geprint PMS controle</hardwarepms_name>
+            </hardwarepms_customfee>
+        </hardwarepms_customfee>
+        <hardwarepms_customfee>
+            <hardwarepms_customfee>
+                <hardwarepms_customfeeamount>0.01</hardwarepms_customfeeamount>
+            </hardwarepms_customfee>
+        </hardwarepms_customfee>
+        <hardwarepms_customfee>
+            <hardwarepms_customfee>
+                <hardwarepms_minimumorderamount>0.01</hardwarepms_minimumorderamount>
+            </hardwarepms_customfee>
+        </hardwarepms_customfee>
+	
+        <extrafee_customfee>
+            <extrafee_customfee>
+                <extrafee_status>1</extrafee_status>
+            </extrafee_customfee>
+        </extrafee_customfee>
+        <extrafee_customfee>
+            <extrafee_customfee>
+                <extrafee_name>Verpakkingkosten</extrafee_name>
+            </extrafee_customfee>
+        </extrafee_customfee>
+        <extrafee_customfee>
+            <extrafee_customfee>
+                <extrafee_customfeeamount>0.01</extrafee_customfeeamount>
+            </extrafee_customfee>
+        </extrafee_customfee>
+        <extrafee_customfee>
+            <extrafee_customfee>
+                <extrafee_minimumorderamount>0.01</extrafee_minimumorderamount>
+            </extrafee_customfee>
+        </extrafee_customfee>
+	
+    </default>
+</config>
+			

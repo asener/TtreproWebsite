@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43634","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43634\/7c04a402-6c1f-45da-b3a7-5247ecd85905.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/7c04a402-6c1f-45da-b3a7-5247ecd85905.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Charel 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.46MB<\/a>\",\"li_width\":\"<a>Width : 175cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

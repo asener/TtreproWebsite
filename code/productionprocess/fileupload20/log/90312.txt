@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90312","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/90312\/accceead-e3d3-481c-9d1d-29568dba1334.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/accceead-e3d3-481c-9d1d-29568dba1334\/accceead-e3d3-481c-9d1d-29568dba1334.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachclub Stroombroek bannier 1500x3000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.41MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

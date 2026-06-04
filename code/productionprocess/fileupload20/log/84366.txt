@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84366","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/84366\/622cc9e2-61bb-481b-9456-48eacefb8d89.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/622cc9e2-61bb-481b-9456-48eacefb8d89\/622cc9e2-61bb-481b-9456-48eacefb8d89.jpg\",\"size\":\"0.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen logo 2024 1000x3000 meter.pdf<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

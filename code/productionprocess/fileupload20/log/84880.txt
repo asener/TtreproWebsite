@@ -1,0 +1,15 @@
+-----------------
+{"qid":"84880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/84880\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89.jpg\",\"size\":\"37.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 2-1.pdf<\/a>\",\"li_size\":\"<a>Size : 35.68MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/84880\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89\/58c1d701-1c86-4e46-8a6d-bb12e4d4db89.jpg\",\"size\":\"37.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 2-1.pdf<\/a>\",\"li_size\":\"<a>Size : 35.68MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/84880\/88dd15ec-772e-4dc0-84d7-c3086cbb066a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/88dd15ec-772e-4dc0-84d7-c3086cbb066a\/88dd15ec-772e-4dc0-84d7-c3086cbb066a.jpg\",\"size\":\"31.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 1-1.pdf<\/a>\",\"li_size\":\"<a>Size : 29.69MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

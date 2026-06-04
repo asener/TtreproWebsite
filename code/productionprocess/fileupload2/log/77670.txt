@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77670","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/702ed95e-43f3-416d-bba5-58b1533d962e\/file\/77670-ttrepro-5190-702ed95e-43f3-416d-bba5-58b1533d962e.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/702ed95e-43f3-416d-bba5-58b1533d962e\/thumbnail\/77670-ttrepro-5190-702ed95e-43f3-416d-bba5-58b1533d962e.jpg\",\"size\":\"1.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : geveke_.jpg<\/a>\",\"li_size\":\"<a>Size : 1.17MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 89.83cm<\/a>\",\"li_dpi\":\"<a>Dpi : 75.03<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

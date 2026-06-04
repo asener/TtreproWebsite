@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95652","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/95652\/fb775641-cc38-4137-9c6e-e0626074a40b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb775641-cc38-4137-9c6e-e0626074a40b\/fb775641-cc38-4137-9c6e-e0626074a40b.jpg\",\"size\":\"0.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 39384 vlag LDFE handelsweg 2a 100x300cm CMYK LC.pdf<\/a>\",\"li_size\":\"<a>Size : 0.76MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

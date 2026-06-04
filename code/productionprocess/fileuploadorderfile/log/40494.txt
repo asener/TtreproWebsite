@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7933\/40494\/c80b5df7-4d8c-4858-a9fb-bf326084ac83.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/c80b5df7-4d8c-4858-a9fb-bf326084ac83.jpg\",\"size\":\"17.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GLOBUS-LOGO-WHITE-PRINT.png<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 356cm<\/a>\",\"li_height\":\"<a>Height : 168cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

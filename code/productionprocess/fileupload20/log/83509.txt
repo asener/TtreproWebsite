@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/83509\/c5772b49-08b2-4850-b039-3a52e89d9e6b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c5772b49-08b2-4850-b039-3a52e89d9e6b\/c5772b49-08b2-4850-b039-3a52e89d9e6b.jpg\",\"size\":\"38.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BJK-flag.pdf<\/a>\",\"li_size\":\"<a>Size : 36.53MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

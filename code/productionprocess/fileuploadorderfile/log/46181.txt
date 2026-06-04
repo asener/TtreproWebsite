@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46181","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/4923\/46181\/e32aecc5-8ba8-4e67-a21f-0773c31a61a0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e32aecc5-8ba8-4e67-a21f-0773c31a61a0\/e32aecc5-8ba8-4e67-a21f-0773c31a61a0.jpg\",\"size\":\"25.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ZP_stand_zeilen.pdf<\/a>\",\"li_size\":\"<a>Size : 23.95MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

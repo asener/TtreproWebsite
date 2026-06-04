@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41203","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8606\/41203\/ecda6213-91a2-4ad9-9ff6-bb24a16b856b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ecda6213-91a2-4ad9-9ff6-bb24a16b856b\/ecda6213-91a2-4ad9-9ff6-bb24a16b856b.jpg\",\"size\":\"5.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : JTF banner-DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 4.91MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

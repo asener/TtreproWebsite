@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35607","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/365d3b42-f5ea-4ea7-863b-8dc7b7df2388\/file\/35607-snellermedia-2712-365d3b42-f5ea-4ea7-863b-8dc7b7df2388.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/365d3b42-f5ea-4ea7-863b-8dc7b7df2388\/thumbnail\/35607-snellermedia-2712-365d3b42-f5ea-4ea7-863b-8dc7b7df2388.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SunsetPpl_Straightflag_90x430cm_LinksDEF.jpg<\/a>\",\"li_size\":\"<a>Size : 1.89MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 1777.11cm<\/a>\",\"li_dpi\":\"<a>Dpi : 102.42<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

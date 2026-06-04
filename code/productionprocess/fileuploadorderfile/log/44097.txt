@@ -1,0 +1,10 @@
+-----------------
+{"qid":"44097","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44097\/16c64bba-b77f-4cf2-8ad5-c9f33f4ccf40.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/16c64bba-b77f-4cf2-8ad5-c9f33f4ccf40.jpg\",\"size\":\"7.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name :  FAW Flag Amsterdam.ai<\/a>\",\"li_size\":\"<a>Size : 7.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44097","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44097\/16c64bba-b77f-4cf2-8ad5-c9f33f4ccf40.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/16c64bba-b77f-4cf2-8ad5-c9f33f4ccf40.jpg\",\"size\":\"8.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name :  FAW Flag Amsterdam.ai<\/a>\",\"li_size\":\"<a>Size : 7.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

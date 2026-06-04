@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37417","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/978c8598-ad1e-4239-a9a5-7961438947c8\/file\/37417-snellermedia-5399-978c8598-ad1e-4239-a9a5-7961438947c8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/978c8598-ad1e-4239-a9a5-7961438947c8\/thumbnail\/37417-snellermedia-5399-978c8598-ad1e-4239-a9a5-7961438947c8_0.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rainbow.pdf<\/a>\",\"li_size\":\"<a>Size : 7.48MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

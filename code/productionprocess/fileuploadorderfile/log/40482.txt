@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/40482\/097dd8fb-ef02-4f30-a54b-8c2f2502b5f4.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/097dd8fb-ef02-4f30-a54b-8c2f2502b5f4\/097dd8fb-ef02-4f30-a54b-8c2f2502b5f4.jpg\",\"size\":\"53.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1791_2022_02_21_16_00_20_spandoek150300_groot_logo_pdf_pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 50.82MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"42819","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42819\/c77ec71b-d683-4486-99cb-4f5e8d7ca222.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c77ec71b-d683-4486-99cb-4f5e8d7ca222\/c77ec71b-d683-4486-99cb-4f5e8d7ca222.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek-JenJServive-DRUK (2).pdf<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42819","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42819\/c77ec71b-d683-4486-99cb-4f5e8d7ca222.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c77ec71b-d683-4486-99cb-4f5e8d7ca222\/c77ec71b-d683-4486-99cb-4f5e8d7ca222.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek-JenJServive-DRUK (2).pdf<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86484","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/86484\/d402fddb-5cbf-4c6d-812c-f5272d29b04e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d402fddb-5cbf-4c6d-812c-f5272d29b04e\/d402fddb-5cbf-4c6d-812c-f5272d29b04e.jpg\",\"size\":\"17.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek welkom.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

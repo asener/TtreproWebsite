@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75926","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/35b62b42-0379-4771-b008-61f68530b41e\/file\/75926-ttrepro-5721-35b62b42-0379-4771-b008-61f68530b41e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/35b62b42-0379-4771-b008-61f68530b41e\/thumbnail\/75926-ttrepro-5721-35b62b42-0379-4771-b008-61f68530b41e_0.jpg\",\"size\":\"12.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner ENSCHEDE 29 en 30 JULI 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 11.34MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 120.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

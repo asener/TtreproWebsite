@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77496","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/602bbb0e-5668-488e-86e4-5ad74bc52cf5\/file\/77496-ttrepro-6023-602bbb0e-5668-488e-86e4-5ad74bc52cf5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/602bbb0e-5668-488e-86e4-5ad74bc52cf5\/thumbnail\/77496-ttrepro-6023-602bbb0e-5668-488e-86e4-5ad74bc52cf5_0.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14146_Collage_Luchtfoto_Kemp_2200x1200_Decodoek.pdf<\/a>\",\"li_size\":\"<a>Size : 7.18MB<\/a>\",\"li_width\":\"<a>Width : 224.01cm<\/a>\",\"li_height\":\"<a>Height : 124cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

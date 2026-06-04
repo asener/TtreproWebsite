@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76357","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5a099ccb-131e-45cc-977c-0ae717245398\/file\/76357-ttrepro-5711-5a099ccb-131e-45cc-977c-0ae717245398_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5a099ccb-131e-45cc-977c-0ae717245398\/thumbnail\/76357-ttrepro-5711-5a099ccb-131e-45cc-977c-0ae717245398_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AOD_EHBO-Banner_1000x1000mm_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 103.01cm<\/a>\",\"li_height\":\"<a>Height : 103.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

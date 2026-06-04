@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/84394\/d6e5cda5-0b8c-4a1d-9b54-cdcd8d53d946.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d6e5cda5-0b8c-4a1d-9b54-cdcd8d53d946.jpg\",\"size\":\"74.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NSL EL CID banner 2024 200x600cm.jpg<\/a>\",\"li_size\":\"<a>Size : 70.83MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 600cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

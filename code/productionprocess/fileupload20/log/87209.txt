@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87209","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6006\/87209\/d82c34ea-efa8-4fc8-8262-cef868b78693.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d82c34ea-efa8-4fc8-8262-cef868b78693\/d82c34ea-efa8-4fc8-8262-cef868b78693.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Ingang 418 x 95 cm 1 stuk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

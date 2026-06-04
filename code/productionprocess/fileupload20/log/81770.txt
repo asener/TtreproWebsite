@@ -1,0 +1,10 @@
+-----------------
+{"qid":"81770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/81770\/7df33485-8d44-4585-aecb-93bc813f514a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7df33485-8d44-4585-aecb-93bc813f514a\/7df33485-8d44-4585-aecb-93bc813f514a.jpg\",\"size\":\"2.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"4 tane logo yan yana olacak\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 30 x 20 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.76MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"81770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/81770\/1bc5d33f-25f9-4c7b-ad8e-986964bf125d.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1bc5d33f-25f9-4c7b-ad8e-986964bf125d.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"4 tane tolpam olacak 1m2 icine\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo OSO wit.png<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

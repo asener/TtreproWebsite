@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79412","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/79412\/575f0125-c670-4f16-9ba0-790741e8b763.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/575f0125-c670-4f16-9ba0-790741e8b763\/575f0125-c670-4f16-9ba0-790741e8b763.jpg\",\"size\":\"13.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_Krabberklets_Spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 12.48MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

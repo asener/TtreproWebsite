@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82172","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/82172\/a22856b0-4baf-4bee-bb77-08c8608aa0b4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a22856b0-4baf-4bee-bb77-08c8608aa0b4\/a22856b0-4baf-4bee-bb77-08c8608aa0b4.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De Boer - NWZ - afd 0030 PET scan - 778x194cm.pdf<\/a>\",\"li_size\":\"<a>Size : 540.25MB<\/a>\",\"li_width\":\"<a>Width : 778cm<\/a>\",\"li_height\":\"<a>Height : 194cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

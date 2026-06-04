@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40896","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7252\/40896\/137e2cb5-2e16-4284-81e9-1c43f90221cb.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/137e2cb5-2e16-4284-81e9-1c43f90221cb.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Meters def.jpg<\/a>\",\"li_size\":\"<a>Size : 3.58MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

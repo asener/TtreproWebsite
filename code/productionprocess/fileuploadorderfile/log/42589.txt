@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42589","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42589\/c59ec266-443b-41fb-b11e-5322cb667e18.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c59ec266-443b-41fb-b11e-5322cb667e18\/c59ec266-443b-41fb-b11e-5322cb667e18.jpg\",\"size\":\"1.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HELLINGA_banier_100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.1MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

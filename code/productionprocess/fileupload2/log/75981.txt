@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75981","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7695367c-f69c-4fb2-aaba-a4e1e6d54561\/file\/75981-ttrepro-5943-7695367c-f69c-4fb2-aaba-a4e1e6d54561_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7695367c-f69c-4fb2-aaba-a4e1e6d54561\/thumbnail\/75981-ttrepro-5943-7695367c-f69c-4fb2-aaba-a4e1e6d54561_0.jpg\",\"size\":\"2.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20227210_Hockeybrouwerij_doek160x240_HHC__01 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 2.77MB<\/a>\",\"li_width\":\"<a>Width : 239.99cm<\/a>\",\"li_height\":\"<a>Height : 159.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

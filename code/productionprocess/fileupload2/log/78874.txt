@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78874","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fb523ac5-a432-4b1b-b444-9f14f1c34ece\/file\/78874-ttrepro-6363-fb523ac5-a432-4b1b-b444-9f14f1c34ece.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fb523ac5-a432-4b1b-b444-9f14f1c34ece\/thumbnail\/78874-ttrepro-6363-fb523ac5-a432-4b1b-b444-9f14f1c34ece.jpg\",\"size\":\"67.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 61812P_1230x80cm.jpg<\/a>\",\"li_size\":\"<a>Size : 64.53MB<\/a>\",\"li_width\":\"<a>Width : 1230cm<\/a>\",\"li_height\":\"<a>Height : 5.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 90<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84643\/4cd25632-983d-405d-a905-0d89ac6939ef.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4cd25632-983d-405d-a905-0d89ac6939ef\/4cd25632-983d-405d-a905-0d89ac6939ef.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EK softball Veld 2 (1325x85) - Doek links deel 1 van 59.pdf<\/a>\",\"li_size\":\"<a>Size : 3.66MB<\/a>\",\"li_width\":\"<a>Width : 1325cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

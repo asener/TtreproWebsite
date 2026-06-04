@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75575","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a93fe4d-7ca3-43ef-a0d5-ef1b7e4804fd\/file\/75575-ttrepro-6306-4a93fe4d-7ca3-43ef-a0d5-ef1b7e4804fd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a93fe4d-7ca3-43ef-a0d5-ef1b7e4804fd\/thumbnail\/75575-ttrepro-6306-4a93fe4d-7ca3-43ef-a0d5-ef1b7e4804fd_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : S0051141_Frontlit_125x84_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 1.38MB<\/a>\",\"li_width\":\"<a>Width : 124.99cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

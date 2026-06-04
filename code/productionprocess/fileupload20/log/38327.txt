@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38327","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deb71d16-f915-4370-81fb-edada99ea70e\/file\/38327-snellermedia-6483-deb71d16-f915-4370-81fb-edada99ea70e.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deb71d16-f915-4370-81fb-edada99ea70e\/thumbnail\/38327-snellermedia-6483-deb71d16-f915-4370-81fb-edada99ea70e.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Henk_vlag-Links.jpg<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 455.15cm<\/a>\",\"li_dpi\":\"<a>Dpi : 32.95<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88617","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/88617\/6440bb9c-5867-4b0c-a805-780da73d4373.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6440bb9c-5867-4b0c-a805-780da73d4373\/6440bb9c-5867-4b0c-a805-780da73d4373.jpg\",\"size\":\"5.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges 3xbouwhekdoek_serie2_ doek 1.pdf<\/a>\",\"li_size\":\"<a>Size : 4.84MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88617","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/88617\/6440bb9c-5867-4b0c-a805-780da73d4373.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6440bb9c-5867-4b0c-a805-780da73d4373\/6440bb9c-5867-4b0c-a805-780da73d4373.jpg\",\"size\":\"5.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges 3xbouwhekdoek_serie2_ doek 1.pdf<\/a>\",\"li_size\":\"<a>Size : 4.84MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

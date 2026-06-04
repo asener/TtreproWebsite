@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88109","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/88109\/45365e4e-3ad9-4061-bd1f-93a249e7224d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/45365e4e-3ad9-4061-bd1f-93a249e7224d.jpg\",\"size\":\"23.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : airdexdoek contoursnijden 424cmx364cm.jpg<\/a>\",\"li_size\":\"<a>Size : 22.37MB<\/a>\",\"li_width\":\"<a>Width : 424cm<\/a>\",\"li_height\":\"<a>Height : 364cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

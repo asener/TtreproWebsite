@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/041574a4-a416-445b-8bc4-d68a7f9da943\/file\/38333-snellermedia-0-041574a4-a416-445b-8bc4-d68a7f9da943_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/041574a4-a416-445b-8bc4-d68a7f9da943\/thumbnail\/38333-snellermedia-0-041574a4-a416-445b-8bc4-d68a7f9da943_0.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Finalised infographic.pdf<\/a>\",\"li_size\":\"<a>Size : 0.68MB<\/a>\",\"li_width\":\"<a>Width : 21.17cm<\/a>\",\"li_height\":\"<a>Height : 52.92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

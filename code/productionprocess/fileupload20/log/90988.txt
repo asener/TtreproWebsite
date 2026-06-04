@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90988","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/90988\/846a77f2-a1b0-4736-b00a-d0ab54fc2983.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/846a77f2-a1b0-4736-b00a-d0ab54fc2983\/846a77f2-a1b0-4736-b00a-d0ab54fc2983.jpg\",\"size\":\"17.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-510x70-Patat<\/a>\",\"li_size\":\"<a>Size : 16.49MB<\/a>\",\"li_width\":\"<a>Width : 540cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

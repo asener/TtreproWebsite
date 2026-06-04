@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91099","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/91099\/56258dcd-a137-48d3-aabd-c84cb7cbd706.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/56258dcd-a137-48d3-aabd-c84cb7cbd706\/56258dcd-a137-48d3-aabd-c84cb7cbd706.jpg\",\"size\":\"10.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BILLBOARD_VECTOR IRF Zomer.pdf<\/a>\",\"li_size\":\"<a>Size : 10.37MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

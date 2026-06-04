@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37357","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a\/file\/37357-snellermedia-5399-6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a\/thumbnail\/37357-snellermedia-5399-6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Israel GW 45_.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37357","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a\/file\/37357-snellermedia-5399-6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a\/thumbnail\/37357-snellermedia-5399-6b178be0-5eb5-49f5-94a8-efe1fcd8ab0a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Israel GW 45_.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

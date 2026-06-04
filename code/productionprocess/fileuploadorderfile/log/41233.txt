@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41233\/da8c8bdc-6363-4446-bd60-85e5e75e5066.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/da8c8bdc-6363-4446-bd60-85e5e75e5066.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : logo-text-zwart.jpg<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 125cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

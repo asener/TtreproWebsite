@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b5e9e2c8-973c-4337-b638-a7e7928779ee\/file\/37552-snellermedia-5916-b5e9e2c8-973c-4337-b638-a7e7928779ee.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b5e9e2c8-973c-4337-b638-a7e7928779ee\/thumbnail\/37552-snellermedia-5916-b5e9e2c8-973c-4337-b638-a7e7928779ee.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BACKDROP1ROSAKATER1.ai<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 375.99cm<\/a>\",\"li_height\":\"<a>Height : 649.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86372","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/86372\/b6401b8a-8b20-4c9a-99b8-c84917d0a910.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b6401b8a-8b20-4c9a-99b8-c84917d0a910\/b6401b8a-8b20-4c9a-99b8-c84917d0a910.jpg\",\"size\":\"90.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cirwinn opzet doek 2200x8700mm v1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

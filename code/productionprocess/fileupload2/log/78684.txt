@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78684","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/07f8cc7f-ea00-45d3-bc98-1bcdc6660b93\/file\/78684-ttrepro-5701-07f8cc7f-ea00-45d3-bc98-1bcdc6660b93_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/07f8cc7f-ea00-45d3-bc98-1bcdc6660b93\/thumbnail\/78684-ttrepro-5701-07f8cc7f-ea00-45d3-bc98-1bcdc6660b93_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Geveldoek_BOVEN_NIEUWE SHOWROOM.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 256.58cm<\/a>\",\"li_height\":\"<a>Height : 122.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

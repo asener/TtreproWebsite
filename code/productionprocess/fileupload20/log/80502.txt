@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80502","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5714\/80502\/35756812-e243-482b-9b21-b6b7d5c26f19.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/35756812-e243-482b-9b21-b6b7d5c26f19\/35756812-e243-482b-9b21-b6b7d5c26f19.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2020-08 Print hoezen Dressuur-outline.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

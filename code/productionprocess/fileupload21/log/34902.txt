@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/555044fc-0ff5-43b8-9360-99ca3beddf18\/file\/34902-snellermedia-0-555044fc-0ff5-43b8-9360-99ca3beddf18_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/555044fc-0ff5-43b8-9360-99ca3beddf18\/thumbnail\/34902-snellermedia-0-555044fc-0ff5-43b8-9360-99ca3beddf18_0.jpg\",\"size\":\"31.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 200x125 v2023.pdf<\/a>\",\"li_size\":\"<a>Size : 30.35MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 124.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/555044fc-0ff5-43b8-9360-99ca3beddf18\/file\/34902-snellermedia-0-555044fc-0ff5-43b8-9360-99ca3beddf18_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/555044fc-0ff5-43b8-9360-99ca3beddf18\/thumbnail\/34902-snellermedia-0-555044fc-0ff5-43b8-9360-99ca3beddf18_0.jpg\",\"size\":\"31.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 200x125 v2023.pdf<\/a>\",\"li_size\":\"<a>Size : 30.35MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 124.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

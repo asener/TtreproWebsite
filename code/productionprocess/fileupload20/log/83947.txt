@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83947","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/83947\/4451f541-4b75-47bb-87f9-f4b6e759d117.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4451f541-4b75-47bb-87f9-f4b6e759d117\/4451f541-4b75-47bb-87f9-f4b6e759d117.jpg\",\"size\":\"2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Minerva Scholarship fun banner 300 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.93MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83947","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/83947\/abe7e594-c50c-4453-a5fd-a71afb21c0a7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/abe7e594-c50c-4453-a5fd-a71afb21c0a7\/abe7e594-c50c-4453-a5fd-a71afb21c0a7.jpg\",\"size\":\"2.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Minerva Scholarship fun banner 300 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.96MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

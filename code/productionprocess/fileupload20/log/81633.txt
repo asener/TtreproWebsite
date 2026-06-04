@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81633","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81633\/37acef4b-3cfe-4668-bbf8-b46cf63cb47d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/37acef4b-3cfe-4668-bbf8-b46cf63cb47d\/37acef4b-3cfe-4668-bbf8-b46cf63cb47d.jpg\",\"size\":\"10.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : T.B.C4 916X8380 .pdf<\/a>\",\"li_size\":\"<a>Size : 9.83MB<\/a>\",\"li_width\":\"<a>Width : 91.6cm<\/a>\",\"li_height\":\"<a>Height : 838cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

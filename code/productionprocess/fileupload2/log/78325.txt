@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78325","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4794fcf2-1826-47da-82ff-95873ae48c4e\/file\/78325-ttrepro-5962-4794fcf2-1826-47da-82ff-95873ae48c4e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4794fcf2-1826-47da-82ff-95873ae48c4e\/thumbnail\/78325-ttrepro-5962-4794fcf2-1826-47da-82ff-95873ae48c4e_0.jpg\",\"size\":\"71.8 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CON23-28343 merkcampagne_LED banner_1000x2000_v3_Cert.pdf<\/a>\",\"li_size\":\"<a>Size : 32.89MB<\/a>\",\"li_width\":\"<a>Width : 106.05cm<\/a>\",\"li_height\":\"<a>Height : 206.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92076","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/92076\/ff6631fb-3b97-4d15-9ac2-9ef62a14907c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ff6631fb-3b97-4d15-9ac2-9ef62a14907c\/ff6631fb-3b97-4d15-9ac2-9ef62a14907c.jpg\",\"size\":\"51.3 KB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Flag 100x400 cm blue.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

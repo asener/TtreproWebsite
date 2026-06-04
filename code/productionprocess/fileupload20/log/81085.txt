@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/81085\/e7d731ad-813e-4f40-b237-b3f3ae1739b2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e7d731ad-813e-4f40-b237-b3f3ae1739b2\/e7d731ad-813e-4f40-b237-b3f3ae1739b2.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Polymount def 820x147cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 820cm<\/a>\",\"li_height\":\"<a>Height : 147cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

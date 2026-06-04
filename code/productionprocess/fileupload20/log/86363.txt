@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86363","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/86363\/8703db96-9cb5-45ba-88e4-67c866c3d224.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8703db96-9cb5-45ba-88e4-67c866c3d224\/8703db96-9cb5-45ba-88e4-67c866c3d224.jpg\",\"size\":\"36.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RSM_spandoek2024_200x282-PRESS   TAXEER <\/a>\",\"li_size\":\"<a>Size : 34.58MB<\/a>\",\"li_width\":\"<a>Width : 282cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

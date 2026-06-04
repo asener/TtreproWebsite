@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/92155\/0e431264-8d7d-4f67-94a5-fa47a22d6ee4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0e431264-8d7d-4f67-94a5-fa47a22d6ee4\/0e431264-8d7d-4f67-94a5-fa47a22d6ee4.jpg\",\"size\":\"33.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Asserboys VLAG.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

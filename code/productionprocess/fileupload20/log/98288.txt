@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98288","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/98288\/186ae2e8-805b-4402-b7e7-0c83a0adc1e6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/186ae2e8-805b-4402-b7e7-0c83a0adc1e6\/186ae2e8-805b-4402-b7e7-0c83a0adc1e6.jpg\",\"size\":\"79.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frontlit tbv foodtruck.pdf<\/a>\",\"li_size\":\"<a>Size : 75.39MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 214cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

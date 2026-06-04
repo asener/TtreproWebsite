@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35047","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7721d935-754c-489b-bbbd-96b0b7d79f4f\/file\/35047-snellermedia-0-7721d935-754c-489b-bbbd-96b0b7d79f4f.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7721d935-754c-489b-bbbd-96b0b7d79f4f\/thumbnail\/35047-snellermedia-0-7721d935-754c-489b-bbbd-96b0b7d79f4f.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Neutral Colors Baby Shop Business Card.png<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 57.14cm<\/a>\",\"li_dpi\":\"<a>Dpi : 14.82<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

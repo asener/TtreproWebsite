@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/85379\/5b19c145-b8df-4b63-8c65-d5d6b181182a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b19c145-b8df-4b63-8c65-d5d6b181182a\/5b19c145-b8df-4b63-8c65-d5d6b181182a.jpg\",\"size\":\"23.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LED panel Conclusion Intelligence 3cm.pdf<\/a>\",\"li_size\":\"<a>Size : 22.47MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

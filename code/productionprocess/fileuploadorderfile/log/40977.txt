@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40977","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5882\/40977\/2cb473f8-9195-42b2-bf93-facd265ed806.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2cb473f8-9195-42b2-bf93-facd265ed806\/2cb473f8-9195-42b2-bf93-facd265ed806.jpg\",\"size\":\"34.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROY2.pdf<\/a>\",\"li_size\":\"<a>Size : 33.23MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

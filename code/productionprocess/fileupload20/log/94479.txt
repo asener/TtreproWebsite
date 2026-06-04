@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8910\/94479\/963beaa7-32b6-4fbd-8a79-5cac4ee25249.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/963beaa7-32b6-4fbd-8a79-5cac4ee25249\/963beaa7-32b6-4fbd-8a79-5cac4ee25249.jpg\",\"size\":\"8.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pvdv halloween poster.pdf<\/a>\",\"li_size\":\"<a>Size : 8.4MB<\/a>\",\"li_width\":\"<a>Width : 61cm<\/a>\",\"li_height\":\"<a>Height : 86cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

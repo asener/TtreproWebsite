@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77583","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b15eb426-22fa-4c83-a196-ad4dae67a844\/file\/77583-ttrepro-6315-b15eb426-22fa-4c83-a196-ad4dae67a844_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b15eb426-22fa-4c83-a196-ad4dae67a844\/thumbnail\/77583-ttrepro-6315-b15eb426-22fa-4c83-a196-ad4dae67a844_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AMRAcars_Straightflag_80x315cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 324.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

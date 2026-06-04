@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78780","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/67597ca5-d4fe-4794-8a29-d8c01d41b5e5\/file\/78780-ttrepro-6304-67597ca5-d4fe-4794-8a29-d8c01d41b5e5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/67597ca5-d4fe-4794-8a29-d8c01d41b5e5\/thumbnail\/78780-ttrepro-6304-67597ca5-d4fe-4794-8a29-d8c01d41b5e5_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : schoen banier zaak tt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

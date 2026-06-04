@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86135","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/86135\/8bbde36d-b566-4464-a9e9-4e9b7d614601.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8bbde36d-b566-4464-a9e9-4e9b7d614601\/8bbde36d-b566-4464-a9e9-4e9b7d614601.jpg\",\"size\":\"3.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KSG-TRIO-vlaggen-2024-150x100cm-v01.pdf<\/a>\",\"li_size\":\"<a>Size : 3.18MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

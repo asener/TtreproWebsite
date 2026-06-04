@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84746","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/84746\/0f507be3-5a97-4690-9af1-4acc5656fce1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f507be3-5a97-4690-9af1-4acc5656fce1\/0f507be3-5a97-4690-9af1-4acc5656fce1.jpg\",\"size\":\"83 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek  ( 237cm lang x 285 cm hoog.pdf<\/a>\",\"li_size\":\"<a>Size : 79.13MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

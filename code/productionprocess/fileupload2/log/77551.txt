@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77551","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/666055fe-91f0-49c7-8c56-b166a753caa6\/file\/77551-ttrepro-5833-666055fe-91f0-49c7-8c56-b166a753caa6.psd\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/666055fe-91f0-49c7-8c56-b166a753caa6\/thumbnail\/77551-ttrepro-5833-666055fe-91f0-49c7-8c56-b166a753caa6.jpg\",\"size\":\"79.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ipa-spandoek-entree.psd<\/a>\",\"li_size\":\"<a>Size : 76.12MB<\/a>\",\"li_width\":\"<a>Width : 71.26cm<\/a>\",\"li_height\":\"<a>Height : 3.72cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

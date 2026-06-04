@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45252","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45252\/32814d71-92cd-4ef6-8cca-709da0cae29e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/32814d71-92cd-4ef6-8cca-709da0cae29e\/32814d71-92cd-4ef6-8cca-709da0cae29e.jpg\",\"size\":\"41.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20240754 - Beachflags festival_Straightflag_80x315cm_Links (1).pdf<\/a>\",\"li_size\":\"<a>Size : 39.62MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45252","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45252\/32814d71-92cd-4ef6-8cca-709da0cae29e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/32814d71-92cd-4ef6-8cca-709da0cae29e\/32814d71-92cd-4ef6-8cca-709da0cae29e.jpg\",\"size\":\"41.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20240754 - Beachflags festival_Straightflag_80x315cm_Links (1).pdf<\/a>\",\"li_size\":\"<a>Size : 39.62MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

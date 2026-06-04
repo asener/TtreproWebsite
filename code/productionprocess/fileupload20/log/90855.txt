@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90855","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/90855\/edcfc7e9-1d95-48ff-9068-7d2ee5c8f8f9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/edcfc7e9-1d95-48ff-9068-7d2ee5c8f8f9\/edcfc7e9-1d95-48ff-9068-7d2ee5c8f8f9.jpg\",\"size\":\"28.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : u14 tournament spandoekjes.pdf<\/a>\",\"li_size\":\"<a>Size : 26.75MB<\/a>\",\"li_width\":\"<a>Width : 137cm<\/a>\",\"li_height\":\"<a>Height : 97cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

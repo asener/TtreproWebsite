@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96135","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6701\/96135\/a833d63b-53e6-4b13-8d88-10adbe248709.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a833d63b-53e6-4b13-8d88-10adbe248709\/a833d63b-53e6-4b13-8d88-10adbe248709.jpg\",\"size\":\"46.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Selcan Alpaslan - Doek.pdf<\/a>\",\"li_size\":\"<a>Size : 44.17MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

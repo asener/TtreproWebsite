@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36242","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7c66e2e5-7a36-40b0-8a39-8658de75b2d1\/file\/36242-snellermedia-0-7c66e2e5-7a36-40b0-8a39-8658de75b2d1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7c66e2e5-7a36-40b0-8a39-8658de75b2d1\/thumbnail\/36242-snellermedia-0-7c66e2e5-7a36-40b0-8a39-8658de75b2d1_0.jpg\",\"size\":\"46.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Golfvlag Golfbaan Bentwoud 440 x 345 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 43.99cm<\/a>\",\"li_height\":\"<a>Height : 34.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

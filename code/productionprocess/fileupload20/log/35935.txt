@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35935","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c879e10-3a1f-45b6-bebd-3270bd311bc9\/file\/35935-snellermedia-0-1c879e10-3a1f-45b6-bebd-3270bd311bc9.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c879e10-3a1f-45b6-bebd-3270bd311bc9\/thumbnail\/35935-snellermedia-0-1c879e10-3a1f-45b6-bebd-3270bd311bc9.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : laserstralen_banner_169.png<\/a>\",\"li_size\":\"<a>Size : 1.5MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 22.51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.52<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

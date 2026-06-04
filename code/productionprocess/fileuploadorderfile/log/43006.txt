@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43006","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43006\/bd300622-acaf-4efe-84fb-d2386db05fe3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bd300622-acaf-4efe-84fb-d2386db05fe3\/bd300622-acaf-4efe-84fb-d2386db05fe3.jpg\",\"size\":\"29.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GG-GENERIC-BANNER-0424.pdf<\/a>\",\"li_size\":\"<a>Size : 28.41MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

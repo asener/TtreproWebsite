@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38814","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/bc546d49-4c88-4630-b085-7ea17e06621d\/file\/bc546d49-4c88-4630-b085-7ea17e06621d.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/bc546d49-4c88-4630-b085-7ea17e06621d\/thumbnail\/bc546d49-4c88-4630-b085-7ea17e06621d.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tierlantijn_wonen.ai<\/a>\",\"li_size\":\"<a>Size : 1.71MB<\/a>\",\"li_width\":\"<a>Width : 20cm<\/a>\",\"li_height\":\"<a>Height : 20cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

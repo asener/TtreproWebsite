@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34433","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8df3b584-92fd-495e-a50e-1fe0c202302f\/file\/34433-snellermedia-0-8df3b584-92fd-495e-a50e-1fe0c202302f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8df3b584-92fd-495e-a50e-1fe0c202302f\/thumbnail\/34433-snellermedia-0-8df3b584-92fd-495e-a50e-1fe0c202302f.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Marc Abraham Proficiat.jpg<\/a>\",\"li_size\":\"<a>Size : 2.32MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 253.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 48.26<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

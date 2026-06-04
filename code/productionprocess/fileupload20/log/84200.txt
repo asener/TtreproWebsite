@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84200","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/84200\/1e71a574-31b8-4c2f-a1e8-221cf9844eae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e71a574-31b8-4c2f-a1e8-221cf9844eae\/1e71a574-31b8-4c2f-a1e8-221cf9844eae.jpg\",\"size\":\"0.1 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 201802.Groeneveldt grijpers, jgs Banier DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

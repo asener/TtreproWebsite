@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87843","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/87843\/6291a99e-918f-45cb-8366-660db937763f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6291a99e-918f-45cb-8366-660db937763f\/6291a99e-918f-45cb-8366-660db937763f.jpg\",\"size\":\"0.3 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2X Spandoek 300x80cm -150dpi DHV(1laag).pdf<\/a>\",\"li_size\":\"<a>Size : 295.85MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

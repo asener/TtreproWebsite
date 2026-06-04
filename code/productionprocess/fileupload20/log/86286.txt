@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86286","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/86286\/fe3234fb-631d-4b53-9210-546cd5c5dedb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fe3234fb-631d-4b53-9210-546cd5c5dedb\/fe3234fb-631d-4b53-9210-546cd5c5dedb.jpg\",\"size\":\"86.8 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2 tane ayni tasarim 380 x 280 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 280cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

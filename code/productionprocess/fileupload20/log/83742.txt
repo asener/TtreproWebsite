@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83742","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/83742\/4fdf39a7-c9ef-41fa-b431-3a320b31630d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4fdf39a7-c9ef-41fa-b431-3a320b31630d\/4fdf39a7-c9ef-41fa-b431-3a320b31630d.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF_Banner-Pand_Outdoor_RTR_2024-07-20.pdf<\/a>\",\"li_size\":\"<a>Size : 298.39MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84462","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/84462\/2a60f574-7a1c-4f7d-94a7-6ad1e98c0228.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2a60f574-7a1c-4f7d-94a7-6ad1e98c0228.jpg\",\"size\":\"1.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sponsor Kosc banieren.ai<\/a>\",\"li_size\":\"<a>Size : 1.41MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

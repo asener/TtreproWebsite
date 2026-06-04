@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42103","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9506\/42103\/401dd786-e3c8-4652-9d62-ad6740a397d2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/401dd786-e3c8-4652-9d62-ad6740a397d2\/401dd786-e3c8-4652-9d62-ad6740a397d2.jpg\",\"size\":\"8.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Buitenbord Dibond - 10 stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 8.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

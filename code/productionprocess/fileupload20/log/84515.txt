@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84515","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/84515\/f5739487-e11f-42fe-850f-f7836f92db0a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f5739487-e11f-42fe-850f-f7836f92db0a\/f5739487-e11f-42fe-850f-f7836f92db0a.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DB24_foodlijsten_Campstore.pdf<\/a>\",\"li_size\":\"<a>Size : 0.43MB<\/a>\",\"li_width\":\"<a>Width : 387cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

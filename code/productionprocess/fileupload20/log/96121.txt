@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96121","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/96121\/f2439972-3d76-4b67-9a4b-c774cf05b974.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f2439972-3d76-4b67-9a4b-c774cf05b974\/f2439972-3d76-4b67-9a4b-c774cf05b974.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TRESPA-280CMx155CM.pdf<\/a>\",\"li_size\":\"<a>Size : 1.06MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 55cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

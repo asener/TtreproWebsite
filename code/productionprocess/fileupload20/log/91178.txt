@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91178","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/91178\/899a41a5-c5e5-4903-be66-d26f4e003f71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/899a41a5-c5e5-4903-be66-d26f4e003f71\/899a41a5-c5e5-4903-be66-d26f4e003f71.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : erdal showroom  (870 cm X305 cm )pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 528.11MB<\/a>\",\"li_width\":\"<a>Width : 870cm<\/a>\",\"li_height\":\"<a>Height : 305cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

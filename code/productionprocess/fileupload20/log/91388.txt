@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91388\/67065ba0-4e3a-4a42-bcff-b520b6185071.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/67065ba0-4e3a-4a42-bcff-b520b6185071.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Solas cover GT.png<\/a>\",\"li_size\":\"<a>Size : 2.57MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

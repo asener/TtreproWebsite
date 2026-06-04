@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46467","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5777\/46467\/9fb03851-d286-4192-978d-d9ba259b7c9b.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9fb03851-d286-4192-978d-d9ba259b7c9b.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo su on top.jpg<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

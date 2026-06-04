@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41398","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41398\/05cca507-983c-435b-ba0c-fcce0bb7a4a0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/05cca507-983c-435b-ba0c-fcce0bb7a4a0\/05cca507-983c-435b-ba0c-fcce0bb7a4a0.jpg\",\"size\":\"51.9 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van LOGO NETBANNERS (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

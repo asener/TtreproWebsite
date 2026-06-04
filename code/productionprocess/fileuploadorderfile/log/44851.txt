@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44851","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44851\/bdf04e90-0df7-4313-81ba-ba28d7dff11f.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/bdf04e90-0df7-4313-81ba-ba28d7dff11f.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gray Illutrative We Are Hiring Banner.png<\/a>\",\"li_size\":\"<a>Size : 7.51MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

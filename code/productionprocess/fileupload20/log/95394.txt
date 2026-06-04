@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95394\/6ef5de6e-406a-400c-8bf4-c87c8941c61f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6ef5de6e-406a-400c-8bf4-c87c8941c61f\/6ef5de6e-406a-400c-8bf4-c87c8941c61f.jpg\",\"size\":\"56.2 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Printbestand.Hekwerkbanner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

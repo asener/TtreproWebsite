@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/90758\/449deb17-1290-4856-9399-b56da048e057.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/449deb17-1290-4856-9399-b56da048e057\/449deb17-1290-4856-9399-b56da048e057.jpg\",\"size\":\"13.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-GH.pdf<\/a>\",\"li_size\":\"<a>Size : 12.54MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

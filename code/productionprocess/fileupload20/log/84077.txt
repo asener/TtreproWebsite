@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84077","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/84077\/7f1bb2bf-3a1e-47e3-b219-bae288cc6660.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7f1bb2bf-3a1e-47e3-b219-bae288cc6660\/7f1bb2bf-3a1e-47e3-b219-bae288cc6660.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek bootjekaas DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.4MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

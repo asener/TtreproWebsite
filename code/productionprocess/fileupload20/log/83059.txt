@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83059","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/83059\/842a56ce-edd1-4e40-b718-52c831454442.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/842a56ce-edd1-4e40-b718-52c831454442\/842a56ce-edd1-4e40-b718-52c831454442.jpg\",\"size\":\"0.1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HoffmanDME bouwhekbanner-stekker_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 97.86MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

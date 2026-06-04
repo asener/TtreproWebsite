@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/90406\/47f16dd6-ab00-45f8-b94e-c850c3118e4a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/47f16dd6-ab00-45f8-b94e-c850c3118e4a\/47f16dd6-ab00-45f8-b94e-c850c3118e4a.jpg\",\"size\":\"0.3 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cynergize_Hekwerk.338 x 176 cmpdf.pdf<\/a>\",\"li_size\":\"<a>Size : 257.26MB<\/a>\",\"li_width\":\"<a>Width : 176cm<\/a>\",\"li_height\":\"<a>Height : 339cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

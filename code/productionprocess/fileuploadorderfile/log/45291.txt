@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45291","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45291\/a9f5aad9-49bf-48d5-9f8b-c9b364fd930a.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/a9f5aad9-49bf-48d5-9f8b-c9b364fd930a.jpg\",\"size\":\"88.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot_20240522_142803_WhatsApp.jpg<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

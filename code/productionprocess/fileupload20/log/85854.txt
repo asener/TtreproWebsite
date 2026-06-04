@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85854","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/85854\/77c8b7bf-231a-42e1-b53a-a8ad469c219b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/77c8b7bf-231a-42e1-b53a-a8ad469c219b\/77c8b7bf-231a-42e1-b53a-a8ad469c219b.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KCN doek I 10750x4250 10%.pdf<\/a>\",\"li_size\":\"<a>Size : 0.8MB<\/a>\",\"li_width\":\"<a>Width : 1075cm<\/a>\",\"li_height\":\"<a>Height : 425cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78655","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6299e22d-883b-4a53-b4bc-7be8f1415914\/file\/78655-ttrepro-6336-6299e22d-883b-4a53-b4bc-7be8f1415914_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6299e22d-883b-4a53-b4bc-7be8f1415914\/thumbnail\/78655-ttrepro-6336-6299e22d-883b-4a53-b4bc-7be8f1415914_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20180924_TTRepro_Berkglas_Bannervlag_120x300 cm_1op1_2 stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 300.11cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

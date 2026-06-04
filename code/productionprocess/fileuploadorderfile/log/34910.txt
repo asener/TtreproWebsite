@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34910","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6c647bfd-12c9-42ad-9ac0-5dcc67501d5a\/file\/34910-snellermedia-4598-6c647bfd-12c9-42ad-9ac0-5dcc67501d5a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6c647bfd-12c9-42ad-9ac0-5dcc67501d5a\/thumbnail\/34910-snellermedia-4598-6c647bfd-12c9-42ad-9ac0-5dcc67501d5a_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : develon_200x140.pdf<\/a>\",\"li_size\":\"<a>Size : 0.57MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 140.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

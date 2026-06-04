@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79049","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/6925b615-bb82-42ae-9f76-4c135987bc1c\/file\/6925b615-bb82-42ae-9f76-4c135987bc1c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/6925b615-bb82-42ae-9f76-4c135987bc1c\/thumbnail\/6925b615-bb82-42ae-9f76-4c135987bc1c_0.jpg\",\"size\":\"72.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Geveldoek 50 procent opmaak. 540x200 apk en onderhoud.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 270.02cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

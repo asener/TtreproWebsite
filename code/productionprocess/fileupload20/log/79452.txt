@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79452","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/79452\/4de931aa-3afc-4063-b43b-f2fcca69a7a7.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4de931aa-3afc-4063-b43b-f2fcca69a7a7.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afium wrap  poster 40x60 cm.jpg<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8829\/84141\/df659cf9-22c7-4f34-916b-ccf7f0a7a5ce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/df659cf9-22c7-4f34-916b-ccf7f0a7a5ce\/df659cf9-22c7-4f34-916b-ccf7f0a7a5ce.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Van Ekris 73x300cm CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

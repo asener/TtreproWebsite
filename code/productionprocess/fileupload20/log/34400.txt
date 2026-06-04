@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34400","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6f5e2064-df3a-4992-9def-a2b25a6d128d\/file\/34400-snellermedia-3540-6f5e2064-df3a-4992-9def-a2b25a6d128d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6f5e2064-df3a-4992-9def-a2b25a6d128d\/thumbnail\/34400-snellermedia-3540-6f5e2064-df3a-4992-9def-a2b25a6d128d_0.jpg\",\"size\":\"77.3 KB\",\"qty\":\"2\",\"pms_textarea\":\"Oranje 1665 C en de blauwe 289 C\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BN-belettering_2023-VLAG#BN_vector.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

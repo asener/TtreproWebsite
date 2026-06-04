@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0d6fda51-1ef5-4b52-8411-46585a4981b0\/file\/37179-snellermedia-0-0d6fda51-1ef5-4b52-8411-46585a4981b0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0d6fda51-1ef5-4b52-8411-46585a4981b0\/thumbnail\/37179-snellermedia-0-0d6fda51-1ef5-4b52-8411-46585a4981b0_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp beachflag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 41.98cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0d6fda51-1ef5-4b52-8411-46585a4981b0\/file\/37179-snellermedia-0-0d6fda51-1ef5-4b52-8411-46585a4981b0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0d6fda51-1ef5-4b52-8411-46585a4981b0\/thumbnail\/37179-snellermedia-0-0d6fda51-1ef5-4b52-8411-46585a4981b0_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp beachflag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 41.98cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

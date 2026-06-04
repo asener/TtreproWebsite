@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12535\/45394\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056.jpg\",\"size\":\"12.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-def-goede formaat! 2 Domijn.pdf<\/a>\",\"li_size\":\"<a>Size : 12.27MB<\/a>\",\"li_width\":\"<a>Width : 418cm<\/a>\",\"li_height\":\"<a>Height : 472cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12535\/45394\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056\/4f541dc2-baf4-4eb1-9bd3-a71cf44dd056.jpg\",\"size\":\"13.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-def-goede formaat! 2 Domijn.pdf<\/a>\",\"li_size\":\"<a>Size : 12.27MB<\/a>\",\"li_width\":\"<a>Width : 418cm<\/a>\",\"li_height\":\"<a>Height : 472cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

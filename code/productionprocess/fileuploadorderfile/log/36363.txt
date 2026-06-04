@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36363","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b7f3094-ddd1-4881-8f53-6ed56613f45f\/file\/36363-snellermedia-3862-8b7f3094-ddd1-4881-8f53-6ed56613f45f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b7f3094-ddd1-4881-8f53-6ed56613f45f\/thumbnail\/36363-snellermedia-3862-8b7f3094-ddd1-4881-8f53-6ed56613f45f.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : expo-roll-up-banner.jpg<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 122cm<\/a>\",\"li_height\":\"<a>Height : 74.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 20.82<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

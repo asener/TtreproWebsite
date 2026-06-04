@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Title of the document</title>
+</head>
+
+<body>
+
+  <button onclick="PrintAll()">
+    Yazdır
+  </button>
+  
+  
+  <script>
+      function PrintAll() {
+        var pages = ["../media/pdf/invoice_2001900601.pdf", "../media/pdf/invoice_2001900603.pdf", "../media/pdf/invoice_2001900606.pdf"];
+        for (var i = 0; i < pages.length; i++) {
+            var oWindow = window.open(pages[i], "print");
+            oWindow.print();
+            oWindow.close();
+        }
+    }
+    
+  
+  </script>
+</body>
+
+</html>

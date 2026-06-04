@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85602","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/85602\/872a0ffc-d45d-403c-8e74-3a5b1b286073.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/872a0ffc-d45d-403c-8e74-3a5b1b286073\/872a0ffc-d45d-403c-8e74-3a5b1b286073.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2244516 Peesdoek beurs CNC030 4.10.pdf<\/a>\",\"li_size\":\"<a>Size : 1.84MB<\/a>\",\"li_width\":\"<a>Width : 292cm<\/a>\",\"li_height\":\"<a>Height : 242cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

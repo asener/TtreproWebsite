@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92285","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/92285\/f8e6a935-c47c-4622-bd1c-3db65dece339.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f8e6a935-c47c-4622-bd1c-3db65dece339\/f8e6a935-c47c-4622-bd1c-3db65dece339.jpg\",\"size\":\"0.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print_doeken.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 475cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

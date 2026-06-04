@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76014","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3e59702f-7506-41b8-9d39-385da436bb82\/file\/76014-ttrepro-5701-3e59702f-7506-41b8-9d39-385da436bb82_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3e59702f-7506-41b8-9d39-385da436bb82\/thumbnail\/76014-ttrepro-5701-3e59702f-7506-41b8-9d39-385da436bb82_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MEES_2302_Baniervlag_4x1_Geel.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

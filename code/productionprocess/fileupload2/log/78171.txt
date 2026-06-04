@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78171","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9943a1ad-345d-47ad-aba5-ce6279748876\/file\/78171-ttrepro-6315-9943a1ad-345d-47ad-aba5-ce6279748876_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9943a1ad-345d-47ad-aba5-ce6279748876\/thumbnail\/78171-ttrepro-6315-9943a1ad-345d-47ad-aba5-ce6279748876_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VZM_Straightflag_80x315cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 324.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78503","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7c1220c-b2f2-4e86-8e20-12919c68e0ea\/file\/78503-ttrepro-5701-a7c1220c-b2f2-4e86-8e20-12919c68e0ea_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7c1220c-b2f2-4e86-8e20-12919c68e0ea\/thumbnail\/78503-ttrepro-5701-a7c1220c-b2f2-4e86-8e20-12919c68e0ea_0.jpg\",\"size\":\"23.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NM231012_BB steigerdoek_Expositie Wol_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 20.45MB<\/a>\",\"li_width\":\"<a>Width : 385.06cm<\/a>\",\"li_height\":\"<a>Height : 285.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40452","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40452\/c0eac737-6d0d-46f1-b1cd-c309c76b4051.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c0eac737-6d0d-46f1-b1cd-c309c76b4051\/c0eac737-6d0d-46f1-b1cd-c309c76b4051.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner-eieren2.pdf<\/a>\",\"li_size\":\"<a>Size : 2.89MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

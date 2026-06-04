@@ -1,0 +1,15 @@
+-----------------
+{"qid":"42717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10190\/42717\/95665b58-3c24-4c46-b583-894fdb67c9b8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/95665b58-3c24-4c46-b583-894fdb67c9b8\/95665b58-3c24-4c46-b583-894fdb67c9b8.jpg\",\"size\":\"56.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner YHD ZIE Final.pdf<\/a>\",\"li_size\":\"<a>Size : 53.56MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10190\/42717\/95665b58-3c24-4c46-b583-894fdb67c9b8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/95665b58-3c24-4c46-b583-894fdb67c9b8\/95665b58-3c24-4c46-b583-894fdb67c9b8.jpg\",\"size\":\"56.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner YHD ZIE Final.pdf<\/a>\",\"li_size\":\"<a>Size : 53.56MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10190\/42717\/95665b58-3c24-4c46-b583-894fdb67c9b8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/95665b58-3c24-4c46-b583-894fdb67c9b8\/95665b58-3c24-4c46-b583-894fdb67c9b8.jpg\",\"size\":\"56.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner YHD ZIE Final.pdf<\/a>\",\"li_size\":\"<a>Size : 53.56MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

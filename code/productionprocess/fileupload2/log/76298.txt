@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76298","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a80c840c-38a0-48cd-bb77-718dfa8ea9d3\/file\/76298-ttrepro-8801-a80c840c-38a0-48cd-bb77-718dfa8ea9d3.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a80c840c-38a0-48cd-bb77-718dfa8ea9d3\/thumbnail\/76298-ttrepro-8801-a80c840c-38a0-48cd-bb77-718dfa8ea9d3.jpg\",\"size\":\"0.2 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blockflag-EG2(2).ai<\/a>\",\"li_size\":\"<a>Size : 193.7MB<\/a>\",\"li_width\":\"<a>Width : 69.99cm<\/a>\",\"li_height\":\"<a>Height : 297cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

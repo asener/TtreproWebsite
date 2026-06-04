@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37847","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fdc000a5-e6ff-4ad5-9a4d-5265178ed8b3\/file\/37847-snellermedia-5088-fdc000a5-e6ff-4ad5-9a4d-5265178ed8b3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fdc000a5-e6ff-4ad5-9a4d-5265178ed8b3\/thumbnail\/37847-snellermedia-5088-fdc000a5-e6ff-4ad5-9a4d-5265178ed8b3_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pizza's (100 x 50 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 1.98MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 50.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

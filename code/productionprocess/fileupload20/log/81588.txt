@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81588","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81588\/77c731b4-b8dd-4f46-85f7-d2530a7523e4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/77c731b4-b8dd-4f46-85f7-d2530a7523e4\/77c731b4-b8dd-4f46-85f7-d2530a7523e4.jpg\",\"size\":\"45.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : H.B.C.1 - 2120X8150.pdf<\/a>\",\"li_size\":\"<a>Size : 43.4MB<\/a>\",\"li_width\":\"<a>Width : 212cm<\/a>\",\"li_height\":\"<a>Height : 815cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

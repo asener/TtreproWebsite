@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40758\/a6d50f8d-02fc-444c-a580-fc3c9024336c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/a6d50f8d-02fc-444c-a580-fc3c9024336c\/a6d50f8d-02fc-444c-a580-fc3c9024336c.jpg\",\"size\":\"20.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Fiona.pdf<\/a>\",\"li_size\":\"<a>Size : 19.39MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

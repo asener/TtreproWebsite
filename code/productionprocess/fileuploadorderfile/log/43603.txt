@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43603","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43603\/1c68a869-ec79-4d21-af3f-fb576133e59f.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/1c68a869-ec79-4d21-af3f-fb576133e59f.jpg\",\"size\":\"28.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kenia Scholings Project Banner - 24-04-2024.png<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

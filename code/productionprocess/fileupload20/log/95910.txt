@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95910","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/95910\/a3c486ba-36b0-4530-aa2e-b4cb68966d25.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a3c486ba-36b0-4530-aa2e-b4cb68966d25\/a3c486ba-36b0-4530-aa2e-b4cb68966d25.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : deltasports-veld-1-25850x65.pdf<\/a>\",\"li_size\":\"<a>Size : 4.12MB<\/a>\",\"li_width\":\"<a>Width : 2585cm<\/a>\",\"li_height\":\"<a>Height : 65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

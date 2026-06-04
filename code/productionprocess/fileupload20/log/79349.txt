@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79349","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/79349\/c10a7110-dd77-4beb-848b-758a4c764934.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/c10a7110-dd77-4beb-848b-758a4c764934.jpg\",\"size\":\"57.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frontlit banner 335 x 200 cm.jpg<\/a>\",\"li_size\":\"<a>Size : 54.92MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

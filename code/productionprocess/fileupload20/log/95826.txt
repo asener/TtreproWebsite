@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95826","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/95826\/c0b68802-effa-4d72-9f89-a3fb0a845337.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c0b68802-effa-4d72-9f89-a3fb0a845337\/c0b68802-effa-4d72-9f89-a3fb0a845337.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_17128_Sponsoring_RNSYC_DBK_Meshdoek_5000x700.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

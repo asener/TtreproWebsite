@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80881","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/80881\/68732429-a972-407a-b5cd-22acb8b8f1af.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/68732429-a972-407a-b5cd-22acb8b8f1af\/68732429-a972-407a-b5cd-22acb8b8f1af.jpg\",\"size\":\"13.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1769_Borst_Bouwbord.pdf<\/a>\",\"li_size\":\"<a>Size : 12.96MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

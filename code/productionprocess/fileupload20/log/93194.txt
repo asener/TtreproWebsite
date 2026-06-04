@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93194","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/93194\/413ae82c-2591-4de6-a66e-c9832a767e58.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/413ae82c-2591-4de6-a66e-c9832a767e58\/413ae82c-2591-4de6-a66e-c9832a767e58.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : discobingo_logo_vol.pdf<\/a>\",\"li_size\":\"<a>Size : 0.72MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

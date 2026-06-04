@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76684","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/03746c90-b72d-44d6-bb15-7f78b0b7bd50\/file\/76684-ttrepro-6239-03746c90-b72d-44d6-bb15-7f78b0b7bd50.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/03746c90-b72d-44d6-bb15-7f78b0b7bd50\/thumbnail\/76684-ttrepro-6239-03746c90-b72d-44d6-bb15-7f78b0b7bd50.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afbeelding van WhatsApp op 2023-08-17 om 13.41.26.jpg<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 29.72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

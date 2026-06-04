@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82617","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82617\/b4a6851b-c72a-46f6-819c-b065bc5c8344.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4a6851b-c72a-46f6-819c-b065bc5c8344\/b4a6851b-c72a-46f6-819c-b065bc5c8344.jpg\",\"size\":\"78.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x frontlit_fr2024_338x174hekwerkbanner_floorplan vrijdag.pdf<\/a>\",\"li_size\":\"<a>Size : 74.52MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86528","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/86528\/fb4b3544-ff9d-42a6-95ae-cb4877707f4b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb4b3544-ff9d-42a6-95ae-cb4877707f4b\/fb4b3544-ff9d-42a6-95ae-cb4877707f4b.jpg\",\"size\":\"0.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Red hat_Banner_130x40cm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

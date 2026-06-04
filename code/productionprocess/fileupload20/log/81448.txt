@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81448","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/81448\/31d1ced5-9b0a-479a-9829-eb882df78e69.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/31d1ced5-9b0a-479a-9829-eb882df78e69\/31d1ced5-9b0a-479a-9829-eb882df78e69.jpg\",\"size\":\"1.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : collage v2.pdf<\/a>\",\"li_size\":\"<a>Size : 1132.41MB<\/a>\",\"li_width\":\"<a>Width : 525cm<\/a>\",\"li_height\":\"<a>Height : 420cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

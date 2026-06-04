@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83496","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/83496\/deefb5ba-6645-4b5d-924c-9091f25945bb.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/deefb5ba-6645-4b5d-924c-9091f25945bb.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 110x40-foodvillage.ai<\/a>\",\"li_size\":\"<a>Size : 9.65MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

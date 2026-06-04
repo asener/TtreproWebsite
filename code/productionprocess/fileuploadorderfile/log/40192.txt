@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40192","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5088\/40192\/57d7726d-2a65-4ee3-ac52-09d84aa82946.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/57d7726d-2a65-4ee3-ac52-09d84aa82946\/57d7726d-2a65-4ee3-ac52-09d84aa82946.jpg\",\"size\":\"6.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Samsung Tosca Doek Boven.pdf<\/a>\",\"li_size\":\"<a>Size : 6.18MB<\/a>\",\"li_width\":\"<a>Width : 138cm<\/a>\",\"li_height\":\"<a>Height : 37cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

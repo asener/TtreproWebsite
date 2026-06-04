@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48042789-d55b-4b66-9700-ab3f2219e2a9\/file\/77556-ttrepro-8830-48042789-d55b-4b66-9700-ab3f2219e2a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48042789-d55b-4b66-9700-ab3f2219e2a9\/thumbnail\/77556-ttrepro-8830-48042789-d55b-4b66-9700-ab3f2219e2a9_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Werken Bij-Jakko-drukklaar-NIEUW.pdf<\/a>\",\"li_size\":\"<a>Size : 4.44MB<\/a>\",\"li_width\":\"<a>Width : 337.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48042789-d55b-4b66-9700-ab3f2219e2a9\/file\/77556-ttrepro-8830-48042789-d55b-4b66-9700-ab3f2219e2a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48042789-d55b-4b66-9700-ab3f2219e2a9\/thumbnail\/77556-ttrepro-8830-48042789-d55b-4b66-9700-ab3f2219e2a9_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Werken Bij-Jakko-drukklaar-NIEUW.pdf<\/a>\",\"li_size\":\"<a>Size : 4.44MB<\/a>\",\"li_width\":\"<a>Width : 337.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

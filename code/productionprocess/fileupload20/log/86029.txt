@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86029","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/86029\/1548c4bb-a5e3-413e-91d4-34495104ab01.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1548c4bb-a5e3-413e-91d4-34495104ab01.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huiting - Doek kerstbomen - 2500x750mm - V1.ai<\/a>\",\"li_size\":\"<a>Size : 1.36MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

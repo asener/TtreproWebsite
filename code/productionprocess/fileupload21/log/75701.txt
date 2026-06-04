@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75701","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/151ce22f-abd2-47df-bbfa-6b5e8e1ea648\/file\/75701-ttrepro-5943-151ce22f-abd2-47df-bbfa-6b5e8e1ea648_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/151ce22f-abd2-47df-bbfa-6b5e8e1ea648\/thumbnail\/75701-ttrepro-5943-151ce22f-abd2-47df-bbfa-6b5e8e1ea648_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Booth_Front 965x2105mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 96.48cm<\/a>\",\"li_height\":\"<a>Height : 210.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

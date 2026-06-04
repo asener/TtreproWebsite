@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89961","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/89961\/aee8b0ff-5adc-470b-91ff-9b40f5f8b413.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aee8b0ff-5adc-470b-91ff-9b40f5f8b413\/aee8b0ff-5adc-470b-91ff-9b40f5f8b413.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2500717 Suncare banieren 2x 10%.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

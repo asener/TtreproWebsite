@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98888","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6108\/98888\/a7bd246b-b33c-463b-b0ba-dc7ae2ae5da3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a7bd246b-b33c-463b-b0ba-dc7ae2ae5da3\/a7bd246b-b33c-463b-b0ba-dc7ae2ae5da3.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beachvlag Straightflag M model - osama binladen.pdf<\/a>\",\"li_size\":\"<a>Size : 1.37MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

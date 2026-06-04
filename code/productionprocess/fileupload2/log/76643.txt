@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d2fa56c0-f17f-4baf-86ab-a9f23d833099\/file\/76643-ttrepro-8806-d2fa56c0-f17f-4baf-86ab-a9f23d833099_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d2fa56c0-f17f-4baf-86ab-a9f23d833099\/thumbnail\/76643-ttrepro-8806-d2fa56c0-f17f-4baf-86ab-a9f23d833099_0.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag banner - kcnederland.pdf<\/a>\",\"li_size\":\"<a>Size : 0.87MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

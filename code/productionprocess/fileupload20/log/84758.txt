@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84758\/fc2d797d-7140-4287-85b2-def57495d438.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc2d797d-7140-4287-85b2-def57495d438\/fc2d797d-7140-4287-85b2-def57495d438.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sponsor doek 1 EK softbal 250x200.pdf<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

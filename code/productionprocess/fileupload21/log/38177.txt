@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/85c928f0-1457-4285-b4cd-59f9b1dc7025\/file\/38177-snellermedia-0-85c928f0-1457-4285-b4cd-59f9b1dc7025_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/85c928f0-1457-4285-b4cd-59f9b1dc7025\/thumbnail\/38177-snellermedia-0-85c928f0-1457-4285-b4cd-59f9b1dc7025_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 4.33MB<\/a>\",\"li_width\":\"<a>Width : 400.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

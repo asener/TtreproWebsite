@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95732","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8850\/95732\/76518cd0-08f0-486b-b682-8973eb2fe84a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/76518cd0-08f0-486b-b682-8973eb2fe84a\/76518cd0-08f0-486b-b682-8973eb2fe84a.jpg\",\"size\":\"9.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DTP_banner 3 m x 70 cm_MP 2026_def HR.pdf<\/a>\",\"li_size\":\"<a>Size : 8.74MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

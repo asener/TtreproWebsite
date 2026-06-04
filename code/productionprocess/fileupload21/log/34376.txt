@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34376","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e7635afa-e61c-4d5f-98a0-6e6250c10a10\/file\/34376-snellermedia-3862-e7635afa-e61c-4d5f-98a0-6e6250c10a10.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e7635afa-e61c-4d5f-98a0-6e6250c10a10\/thumbnail\/34376-snellermedia-3862-e7635afa-e61c-4d5f-98a0-6e6250c10a10.jpg\",\"size\":\"30.5 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : zuid_hollandse_vlag_1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 166.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 15.24<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

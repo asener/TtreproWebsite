@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92647","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5595\/92647\/8882a502-c159-423b-a939-88e6731a4933.psd\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/8882a502-c159-423b-a939-88e6731a4933.jpg\",\"size\":\"34.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : the kiddos.psd<\/a>\",\"li_size\":\"<a>Size : 32.61MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

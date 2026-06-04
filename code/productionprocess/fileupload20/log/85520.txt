@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85520","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/85520\/dc5e17f4-302c-40ed-87c9-8ebad1eb8442.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dc5e17f4-302c-40ed-87c9-8ebad1eb8442\/dc5e17f4-302c-40ed-87c9-8ebad1eb8442.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foodville roll-up banner.pdf<\/a>\",\"li_size\":\"<a>Size : 2.89MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

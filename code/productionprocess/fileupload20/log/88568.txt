@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88568","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/88568\/79ebcb43-cf72-496a-92ca-f5ceee88e437.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/79ebcb43-cf72-496a-92ca-f5ceee88e437.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ATLJ_Jacobs_Kantoor_3150x2200.jpg<\/a>\",\"li_size\":\"<a>Size : 249.42MB<\/a>\",\"li_width\":\"<a>Width : 315cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

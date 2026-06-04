@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88330","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6701\/88330\/ee940e1f-e803-49fe-851f-a513fe1fe695.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ee940e1f-e803-49fe-851f-a513fe1fe695\/ee940e1f-e803-49fe-851f-a513fe1fe695.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bam - Spandoek.pdf (drukbestand).pdf<\/a>\",\"li_size\":\"<a>Size : 7.51MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

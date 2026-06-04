@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90846","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/90846\/3e50238f-ab67-4ef2-83ab-58de01494c4f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e50238f-ab67-4ef2-83ab-58de01494c4f\/3e50238f-ab67-4ef2-83ab-58de01494c4f.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 11 x 2,45 Meter_Bommetje.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 245cm<\/a>\",\"li_height\":\"<a>Height : 1100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

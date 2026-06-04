@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44497","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10603\/44497\/162e7086-c4dd-44d7-b80a-c980e7a0a8b3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/162e7086-c4dd-44d7-b80a-c980e7a0a8b3\/162e7086-c4dd-44d7-b80a-c980e7a0a8b3.jpg\",\"size\":\"5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Laurien Spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 4.77MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

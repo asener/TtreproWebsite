@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81104","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6161\/81104\/4dc81482-124c-400f-89c6-3be736968379.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4dc81482-124c-400f-89c6-3be736968379\/4dc81482-124c-400f-89c6-3be736968379.jpg\",\"size\":\"20.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2XSpandoek335x189cm-Omzoomd-GatenElke30cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.23MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 189cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

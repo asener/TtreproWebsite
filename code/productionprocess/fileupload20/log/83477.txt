@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83477","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/83477\/6982db2b-1e75-4127-91d5-5034dbc0b5fe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6982db2b-1e75-4127-91d5-5034dbc0b5fe\/6982db2b-1e75-4127-91d5-5034dbc0b5fe.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14812_Buitenbord_Oukoop46_135x50cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92166","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/92166\/902d303d-8d12-401c-bb71-85dabb50843b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/902d303d-8d12-401c-bb71-85dabb50843b\/902d303d-8d12-401c-bb71-85dabb50843b.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gevel banner_280 x 180 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

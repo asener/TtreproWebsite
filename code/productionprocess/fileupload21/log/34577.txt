@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/90563b00-733e-44e7-9579-2f6a38bb6a8c\/file\/34577-snellermedia-5502-90563b00-733e-44e7-9579-2f6a38bb6a8c.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/90563b00-733e-44e7-9579-2f6a38bb6a8c\/thumbnail\/34577-snellermedia-5502-90563b00-733e-44e7-9579-2f6a38bb6a8c.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : activiteitenprogramma.jpg<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 50.63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 20.32<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

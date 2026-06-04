@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42640","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42640\/ea76c83e-5064-49f9-8942-b5add05b4fe9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ea76c83e-5064-49f9-8942-b5add05b4fe9\/ea76c83e-5064-49f9-8942-b5add05b4fe9.jpg\",\"size\":\"5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Voorplaat DEF kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 4.8MB<\/a>\",\"li_width\":\"<a>Width : 237cm<\/a>\",\"li_height\":\"<a>Height : 112cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

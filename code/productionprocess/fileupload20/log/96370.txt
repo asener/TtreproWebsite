@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96370","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/96370\/8ff3fe80-3220-4e64-8cee-cf07e3610467.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ff3fe80-3220-4e64-8cee-cf07e3610467\/8ff3fe80-3220-4e64-8cee-cf07e3610467.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YAN DUVAR 260 CM x265CM.pdf<\/a>\",\"li_size\":\"<a>Size : 122.63MB<\/a>\",\"li_width\":\"<a>Width : 260cm<\/a>\",\"li_height\":\"<a>Height : 265cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79026","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/da08f3e7-5e5f-423b-845c-758c23fe7c66\/file\/da08f3e7-5e5f-423b-845c-758c23fe7c66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/da08f3e7-5e5f-423b-845c-758c23fe7c66\/thumbnail\/da08f3e7-5e5f-423b-845c-758c23fe7c66_0.jpg\",\"size\":\"10.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex 20230564 440x230cm.pdf<\/a>\",\"li_size\":\"<a>Size : 9.44MB<\/a>\",\"li_width\":\"<a>Width : 439.98cm<\/a>\",\"li_height\":\"<a>Height : 230.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86039","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/86039\/916421e7-3a5a-45bc-817a-d3c6e6f678aa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/916421e7-3a5a-45bc-817a-d3c6e6f678aa\/916421e7-3a5a-45bc-817a-d3c6e6f678aa.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek SVH-FCU  600x160cm 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

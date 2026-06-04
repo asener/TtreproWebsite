@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35634","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f1e05512-ca69-4ea5-ae36-1ed1c251ba7f\/file\/35634-snellermedia-0-f1e05512-ca69-4ea5-ae36-1ed1c251ba7f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f1e05512-ca69-4ea5-ae36-1ed1c251ba7f\/thumbnail\/35634-snellermedia-0-f1e05512-ca69-4ea5-ae36-1ed1c251ba7f.jpg\",\"size\":\"35.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner mermaid.jpg<\/a>\",\"li_size\":\"<a>Size : 33.5MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 15.63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

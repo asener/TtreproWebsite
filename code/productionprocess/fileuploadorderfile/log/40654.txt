@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40654","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5019\/40654\/77147343-ed79-4012-85c8-510a41b36246.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/77147343-ed79-4012-85c8-510a41b36246\/77147343-ed79-4012-85c8-510a41b36246.jpg\",\"size\":\"94.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : gevelbanner 2024 programma carnaval.pdf<\/a>\",\"li_size\":\"<a>Size : 90.51MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

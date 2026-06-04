@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/cf206461-9459-4d39-b157-d617d3a02ad2\/cf206461-9459-4d39-b157-d617d3a02ad2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cf206461-9459-4d39-b157-d617d3a02ad2\/cf206461-9459-4d39-b157-d617d3a02ad2.jpg\",\"size\":\"47.6 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231018 VWT Spandoeken 300x100 HR WTF Pro Edition.pdf<\/a>\",\"li_size\":\"<a>Size : 45.43MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

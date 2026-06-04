@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38783","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/2e4613f5-2162-48cf-944a-61f983d1096c\/file\/2e4613f5-2162-48cf-944a-61f983d1096c.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/2e4613f5-2162-48cf-944a-61f983d1096c\/thumbnail\/2e4613f5-2162-48cf-944a-61f983d1096c.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ziekenhuis groot huis (lokaal c_d).png<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d5521047-e140-463c-90bc-c7d793f4881a\/file\/34621-snellermedia-4598-d5521047-e140-463c-90bc-c7d793f4881a.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d5521047-e140-463c-90bc-c7d793f4881a\/thumbnail\/34621-snellermedia-4598-d5521047-e140-463c-90bc-c7d793f4881a.jpg\",\"size\":\"22.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2stuksnooduit1.jpg<\/a>\",\"li_size\":\"<a>Size : 21.3MB<\/a>\",\"li_width\":\"<a>Width : 20cm<\/a>\",\"li_height\":\"<a>Height : 25.81cm<\/a>\",\"li_dpi\":\"<a>Dpi : 2021.97<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

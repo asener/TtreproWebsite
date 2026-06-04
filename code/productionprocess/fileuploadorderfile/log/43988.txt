@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43988","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/43988\/81ee0de3-9242-41c6-bf8c-0a281dc2afc0.eps\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/81ee0de3-9242-41c6-bf8c-0a281dc2afc0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo - Cacti Youngplants.eps<\/a>\",\"li_size\":\"<a>Size : 4.47MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

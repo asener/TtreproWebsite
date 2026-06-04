@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95845","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/95845\/893a48e7-68a4-4536-8ba9-429d131436e5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/893a48e7-68a4-4536-8ba9-429d131436e5\/893a48e7-68a4-4536-8ba9-429d131436e5.jpg\",\"size\":\"6.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek-HRFST26.pdf<\/a>\",\"li_size\":\"<a>Size : 6.24MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

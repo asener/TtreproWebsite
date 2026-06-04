@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79911","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/79911\/a8de2b8a-9411-4af0-a7dd-8c6b2ba68f5c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a8de2b8a-9411-4af0-a7dd-8c6b2ba68f5c\/a8de2b8a-9411-4af0-a7dd-8c6b2ba68f5c.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beursdoek Race Expo (39 x 22 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 7.12MB<\/a>\",\"li_width\":\"<a>Width : 390cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

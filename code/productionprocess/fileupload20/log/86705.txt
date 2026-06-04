@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86705","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/86705\/7666c58c-d41d-4ce1-98a9-5477be9a195b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7666c58c-d41d-4ce1-98a9-5477be9a195b\/7666c58c-d41d-4ce1-98a9-5477be9a195b.jpg\",\"size\":\"15.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FP Heerhugo Doek DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 14.7MB<\/a>\",\"li_width\":\"<a>Width : 1050cm<\/a>\",\"li_height\":\"<a>Height : 248cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

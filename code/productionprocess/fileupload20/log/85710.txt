@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85710","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8850\/85710\/f8427981-5790-4df3-ab31-841b1bb79e81.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f8427981-5790-4df3-ab31-841b1bb79e81\/f8427981-5790-4df3-ab31-841b1bb79e81.jpg\",\"size\":\"35.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier 2024 def 400x100cm Messiah H\u00e4ndel 10\ufffd zonder QR.pdf<\/a>\",\"li_size\":\"<a>Size : 34.06MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

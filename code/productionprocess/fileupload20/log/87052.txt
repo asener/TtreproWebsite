@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87052","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/87052\/540f9a65-9d73-473a-a953-f9a6a6fb7668.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/540f9a65-9d73-473a-a953-f9a6a6fb7668\/540f9a65-9d73-473a-a953-f9a6a6fb7668.jpg\",\"size\":\"79.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex B 315x250.pdf<\/a>\",\"li_size\":\"<a>Size : 76.2MB<\/a>\",\"li_width\":\"<a>Width : 315cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

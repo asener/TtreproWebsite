@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95383","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/95383\/8fbcb40d-df30-445e-a66d-60bc094fe402.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8fbcb40d-df30-445e-a66d-60bc094fe402\/8fbcb40d-df30-445e-a66d-60bc094fe402.jpg\",\"size\":\"5.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VEX 259 - LAY.pdf<\/a>\",\"li_size\":\"<a>Size : 5.26MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 385cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

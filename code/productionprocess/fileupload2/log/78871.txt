@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78871","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d1d7dd4e-5930-4716-a337-5dbfade53eb0\/file\/78871-ttrepro-5967-d1d7dd4e-5930-4716-a337-5dbfade53eb0.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d1d7dd4e-5930-4716-a337-5dbfade53eb0\/thumbnail\/78871-ttrepro-5967-d1d7dd4e-5930-4716-a337-5dbfade53eb0.jpg\",\"size\":\"64 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OC - Doek 3700x4200mm - v2.ai<\/a>\",\"li_size\":\"<a>Size : 61.02MB<\/a>\",\"li_width\":\"<a>Width : 42.02cm<\/a>\",\"li_height\":\"<a>Height : 37.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

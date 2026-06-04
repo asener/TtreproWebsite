@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94433","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/94433\/7e604cd7-d92c-4b97-876a-65056387f5e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7e604cd7-d92c-4b97-876a-65056387f5e2\/7e604cd7-d92c-4b97-876a-65056387f5e2.jpg\",\"size\":\"17.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AAM BV ROLL UP.pdf<\/a>\",\"li_size\":\"<a>Size : 16.38MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

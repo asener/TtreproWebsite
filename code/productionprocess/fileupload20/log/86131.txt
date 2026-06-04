@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86131","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/86131\/29574e80-066c-4c18-be65-75a70815f202.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/29574e80-066c-4c18-be65-75a70815f202\/29574e80-066c-4c18-be65-75a70815f202.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK 3X1 MTR MGCC-_regio_midden-Nederland_ HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.85MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

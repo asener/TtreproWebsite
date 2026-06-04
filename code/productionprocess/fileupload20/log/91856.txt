@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91856","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6308\/91856\/55e90ffa-5aa2-4459-b2e0-f1c6d0fb19dd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/55e90ffa-5aa2-4459-b2e0-f1c6d0fb19dd\/55e90ffa-5aa2-4459-b2e0-f1c6d0fb19dd.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 91,39 x 190 cm-2x nodig 2x gespiegeld.pdf<\/a>\",\"li_size\":\"<a>Size : 1.25MB<\/a>\",\"li_width\":\"<a>Width : 92cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

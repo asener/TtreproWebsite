@@ -1,0 +1,10 @@
+-----------------
+{"qid":"91935","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/91935\/1d54e65a-7f9f-471a-8a9e-93cd35321088.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d54e65a-7f9f-471a-8a9e-93cd35321088\/1d54e65a-7f9f-471a-8a9e-93cd35321088.jpg\",\"size\":\"11.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek 6 - 335x175 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 10.77MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"91935","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/91935\/1d54e65a-7f9f-471a-8a9e-93cd35321088.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d54e65a-7f9f-471a-8a9e-93cd35321088\/1d54e65a-7f9f-471a-8a9e-93cd35321088.jpg\",\"size\":\"11.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek 6 - 335x175 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 10.77MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

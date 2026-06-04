@@ -1,0 +1,10 @@
+-----------------
+{"qid":"85267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/85267\/01dfd516-91fe-4836-beab-736de6e2e58c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/01dfd516-91fe-4836-beab-736de6e2e58c\/01dfd516-91fe-4836-beab-736de6e2e58c.jpg\",\"size\":\"1.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel2-2 Print hoezen Cijfers 15 cm kleine finish   okser Nedlandic.pdf<\/a>\",\"li_size\":\"<a>Size : 1.51MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/85267\/01dfd516-91fe-4836-beab-736de6e2e58c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/01dfd516-91fe-4836-beab-736de6e2e58c\/01dfd516-91fe-4836-beab-736de6e2e58c.jpg\",\"size\":\"1.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel2-2 Print hoezen Cijfers 15 cm kleine finish   okser Nedlandic.pdf<\/a>\",\"li_size\":\"<a>Size : 1.51MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

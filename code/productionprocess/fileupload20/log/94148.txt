@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94148","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/94148\/c3752cbc-60fe-4cb4-a0fa-3c01aad1de47.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c3752cbc-60fe-4cb4-a0fa-3c01aad1de47\/c3752cbc-60fe-4cb4-a0fa-3c01aad1de47.jpg\",\"size\":\"0.2 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16898_Beachflag_BOMAG kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

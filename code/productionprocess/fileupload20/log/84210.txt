@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84210","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/84210\/7fdb7b0e-909a-4d4c-a32e-d6a635df73fe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7fdb7b0e-909a-4d4c-a32e-d6a635df73fe\/7fdb7b0e-909a-4d4c-a32e-d6a635df73fe.jpg\",\"size\":\"83 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024 PlantCollect banier 400 x 100 cm   Plantstein.pdf<\/a>\",\"li_size\":\"<a>Size : 79.15MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

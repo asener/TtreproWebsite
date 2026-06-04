@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80036","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/80036\/e5ca949c-9ed3-4d0f-bf71-be56887155fe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e5ca949c-9ed3-4d0f-bf71-be56887155fe\/e5ca949c-9ed3-4d0f-bf71-be56887155fe.jpg\",\"size\":\"51.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VRIJ_PAD_A0_DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 49.2MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

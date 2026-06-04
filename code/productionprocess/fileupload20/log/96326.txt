@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96326","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/96326\/f61e2aac-4f6b-4825-ac76-c864b47075f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f61e2aac-4f6b-4825-ac76-c864b47075f5\/f61e2aac-4f6b-4825-ac76-c864b47075f5.jpg\",\"size\":\"1.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 43069_Roll-Up_Banner_Dental_expo_850x2000.pdf<\/a>\",\"li_size\":\"<a>Size : 1.1MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

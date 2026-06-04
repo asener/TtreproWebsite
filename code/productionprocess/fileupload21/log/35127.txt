@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35127","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2302b365-b732-4c5f-bf25-b32da7140eed\/file\/35127-snellermedia-0-2302b365-b732-4c5f-bf25-b32da7140eed_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2302b365-b732-4c5f-bf25-b32da7140eed\/thumbnail\/35127-snellermedia-0-2302b365-b732-4c5f-bf25-b32da7140eed_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEMANNUH_VLAG.pdf<\/a>\",\"li_size\":\"<a>Size : 4.38MB<\/a>\",\"li_width\":\"<a>Width : 27.94cm<\/a>\",\"li_height\":\"<a>Height : 21.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

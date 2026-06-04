@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80592","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/80592\/52706a93-b9ce-4138-ac86-3d2ee5c64ebc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/52706a93-b9ce-4138-ac86-3d2ee5c64ebc\/52706a93-b9ce-4138-ac86-3d2ee5c64ebc.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 7.  VW_Veiligheidsactie_Bouwhekdoek_338x174cm_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.41MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

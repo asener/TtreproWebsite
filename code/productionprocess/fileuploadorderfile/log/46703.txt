@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46703","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46703\/6ba97cfb-8ec0-42dc-9eba-2b31abd94d8f.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/6ba97cfb-8ec0-42dc-9eba-2b31abd94d8f.jpg\",\"size\":\"25.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AF BF (1).png<\/a>\",\"li_size\":\"<a>Size : 24.44MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

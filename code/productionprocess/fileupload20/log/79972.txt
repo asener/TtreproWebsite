@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79972","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/79972\/18eefcae-ef86-417c-bc19-e6fb7d78e6a1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/18eefcae-ef86-417c-bc19-e6fb7d78e6a1\/18eefcae-ef86-417c-bc19-e6fb7d78e6a1.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ReclameXperts.pdf<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

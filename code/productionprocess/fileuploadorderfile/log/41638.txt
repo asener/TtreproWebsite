@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41638\/0f3cfd83-fb0d-4f36-9834-76f67b0e365c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0f3cfd83-fb0d-4f36-9834-76f67b0e365c\/0f3cfd83-fb0d-4f36-9834-76f67b0e365c.jpg\",\"size\":\"67.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BP 40 vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

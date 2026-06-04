@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82985","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8916\/82985\/d1be6e2b-7fe2-4f05-b389-a0c1b54d69cd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d1be6e2b-7fe2-4f05-b389-a0c1b54d69cd\/d1be6e2b-7fe2-4f05-b389-a0c1b54d69cd.jpg\",\"size\":\"7.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LaCopa_DEF_V2.pdf<\/a>\",\"li_size\":\"<a>Size : 7.3MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

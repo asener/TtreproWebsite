@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87667","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/27dd8f07-eaf9-4432-911e-b78fa751c156\/27dd8f07-eaf9-4432-911e-b78fa751c156_1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/27dd8f07-eaf9-4432-911e-b78fa751c156\/27dd8f07-eaf9-4432-911e-b78fa751c156_1.jpg\",\"size\":\"0 b\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 3380x1740 V1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 338<\/a>\",\"li_height\":\"<a>Height : 174<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94101","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/94101\/5953d824-faf4-4e0d-9106-e2f44ef8cd92.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5953d824-faf4-4e0d-9106-e2f44ef8cd92\/5953d824-faf4-4e0d-9106-e2f44ef8cd92.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Billboard NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : 1000cm<\/a>\",\"li_height\":\"<a>Height : 600cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

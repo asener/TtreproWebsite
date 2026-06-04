@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86059","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/86059\/d2c63d05-b003-4927-a74f-4cc9ac8f2a96.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d2c63d05-b003-4927-a74f-4cc9ac8f2a96\/d2c63d05-b003-4927-a74f-4cc9ac8f2a96.jpg\",\"size\":\"8.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NEON GAAT ROLL UP.pdf<\/a>\",\"li_size\":\"<a>Size : 8.5MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

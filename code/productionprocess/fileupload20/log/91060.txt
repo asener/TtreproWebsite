@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91060","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8975\/91060\/cf1ae2ee-10ed-4ec8-a46c-2fc3292cad1f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cf1ae2ee-10ed-4ec8-a46c-2fc3292cad1f\/cf1ae2ee-10ed-4ec8-a46c-2fc3292cad1f.jpg\",\"size\":\"2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x VIANEN SCHOON BANNER 120x60CM.pdf<\/a>\",\"li_size\":\"<a>Size : 1.91MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86090","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/86090\/0fd3cb99-ae49-4424-b430-e2d16d8fe96a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0fd3cb99-ae49-4424-b430-e2d16d8fe96a\/0fd3cb99-ae49-4424-b430-e2d16d8fe96a.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex Zuidlarenstraat_wand_50procent.pdf<\/a>\",\"li_size\":\"<a>Size : 0.55MB<\/a>\",\"li_width\":\"<a>Width : 573cm<\/a>\",\"li_height\":\"<a>Height : 296cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

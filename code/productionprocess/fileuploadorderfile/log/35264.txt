@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35264","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cdfd9b5f-7e2f-47a7-ad31-75d3c8a46960\/file\/35264-snellermedia-0-cdfd9b5f-7e2f-47a7-ad31-75d3c8a46960.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cdfd9b5f-7e2f-47a7-ad31-75d3c8a46960\/thumbnail\/35264-snellermedia-0-cdfd9b5f-7e2f-47a7-ad31-75d3c8a46960.jpg\",\"size\":\"25.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poster kermis 2023 200x200.jpg<\/a>\",\"li_size\":\"<a>Size : 24.17MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 199.3cm<\/a>\",\"li_dpi\":\"<a>Dpi : 126.23<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

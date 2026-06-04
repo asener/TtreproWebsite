@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75954","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/257071c6-31d3-46db-8ed4-67159aaefa65\/file\/75954-ttrepro-5967-257071c6-31d3-46db-8ed4-67159aaefa65.PDF\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/257071c6-31d3-46db-8ed4-67159aaefa65\/thumbnail\/75954-ttrepro-5967-257071c6-31d3-46db-8ed4-67159aaefa65.jpg\",\"size\":\"9.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rewinn frontlit doek 1740x3380mm v1.PDF<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 114.3cm<\/a>\",\"li_height\":\"<a>Height : 58.77cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

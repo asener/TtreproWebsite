@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40061","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40061\/e7d86a8e-14e8-4837-9459-31986a035359.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e7d86a8e-14e8-4837-9459-31986a035359\/e7d86a8e-14e8-4837-9459-31986a035359.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.65MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

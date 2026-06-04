@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77794","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85578fc0-7772-469c-802a-bfae816ec534\/file\/77794-ttrepro-5701-85578fc0-7772-469c-802a-bfae816ec534_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85578fc0-7772-469c-802a-bfae816ec534\/thumbnail\/77794-ttrepro-5701-85578fc0-7772-469c-802a-bfae816ec534_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : baniervlag 100x300 met tunnelzoom.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 100.4cm<\/a>\",\"li_height\":\"<a>Height : 300.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

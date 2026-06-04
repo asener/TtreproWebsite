@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94105","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94105\/6adde74c-8a2a-4b16-8c65-d6d93c18ac71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6adde74c-8a2a-4b16-8c65-d6d93c18ac71\/6adde74c-8a2a-4b16-8c65-d6d93c18ac71.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_338x174_Broeders.pdf<\/a>\",\"li_size\":\"<a>Size : 0.55MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

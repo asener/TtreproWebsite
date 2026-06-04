@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90160","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/90160\/e0ada5a1-1fe1-4557-9667-b4b148fce32d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e0ada5a1-1fe1-4557-9667-b4b148fce32d\/e0ada5a1-1fe1-4557-9667-b4b148fce32d.jpg\",\"size\":\"9.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak sponsorbord 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 8.89MB<\/a>\",\"li_width\":\"<a>Width : 647cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

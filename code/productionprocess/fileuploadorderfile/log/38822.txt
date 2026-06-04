@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38822","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/e7e2e964-2cc4-411e-a3b3-3a29c49fb275\/file\/e7e2e964-2cc4-411e-a3b3-3a29c49fb275_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/e7e2e964-2cc4-411e-a3b3-3a29c49fb275\/thumbnail\/e7e2e964-2cc4-411e-a3b3-3a29c49fb275_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK 130B X 110H.pdf<\/a>\",\"li_size\":\"<a>Size : 2.29MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

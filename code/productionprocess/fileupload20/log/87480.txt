@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87480","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/87480\/27e2c283-6f40-4f8e-9ddd-b01306371c43.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/27e2c283-6f40-4f8e-9ddd-b01306371c43\/27e2c283-6f40-4f8e-9ddd-b01306371c43.jpg\",\"size\":\"0.4 MB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF_HY-MH-00051 - Merchandise_Service bays banners_1000x3000_AW_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

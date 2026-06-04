@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77513","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fb9dc675-7cc9-4096-9a60-f4ee3bdf7a77\/file\/77513-ttrepro-6203-fb9dc675-7cc9-4096-9a60-f4ee3bdf7a77_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fb9dc675-7cc9-4096-9a60-f4ee3bdf7a77\/thumbnail\/77513-ttrepro-6203-fb9dc675-7cc9-4096-9a60-f4ee3bdf7a77_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amersfoort  Boya_kampanya130_250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 210.81MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

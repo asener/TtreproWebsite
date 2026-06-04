@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79151","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/18189c81-3dfc-4ec2-83ea-d2a2c63afd5a\/18189c81-3dfc-4ec2-83ea-d2a2c63afd5a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/18189c81-3dfc-4ec2-83ea-d2a2c63afd5a\/18189c81-3dfc-4ec2-83ea-d2a2c63afd5a.jpg\",\"size\":\"0.3 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-12 deel1-2 Print hoezen Cijfers 15 cm kleine finish   okser IVC.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 159cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

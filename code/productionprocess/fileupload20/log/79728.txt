@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79728","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8835\/79728\/de5fd205-f90a-4cca-beb3-e0618929498a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/de5fd205-f90a-4cca-beb3-e0618929498a\/de5fd205-f90a-4cca-beb3-e0618929498a.jpg\",\"size\":\"37.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : biltec-banner-150x400mm[1].pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

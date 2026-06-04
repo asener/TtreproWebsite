@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94666","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6239\/94666\/0e763e32-1a6a-452d-92d0-d130c9b51ccc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0e763e32-1a6a-452d-92d0-d130c9b51ccc\/0e763e32-1a6a-452d-92d0-d130c9b51ccc.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Untitled design.pdf<\/a>\",\"li_size\":\"<a>Size : 3.21MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

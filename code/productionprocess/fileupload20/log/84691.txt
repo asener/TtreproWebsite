@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84691","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5869\/84691\/78cf346e-f901-421e-ba24-cace8a69085d.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/78cf346e-f901-421e-ba24-cace8a69085d.jpg\",\"size\":\"5.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1801_2021_10_27_20_15_29_marettibanier_120300mm_eps_eps.eps<\/a>\",\"li_size\":\"<a>Size : 4.99MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

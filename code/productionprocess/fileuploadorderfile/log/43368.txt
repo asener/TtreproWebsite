@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43368","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/43368\/ff5e8186-b5c0-4e8f-b692-9e3bca5f0529.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/ff5e8186-b5c0-4e8f-b692-9e3bca5f0529.jpg\",\"size\":\"75.9 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Schermafbeelding 2020-04-14 om 13.50.13.png<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

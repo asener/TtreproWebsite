@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93341","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6240\/93341\/2c25a155-4754-4c88-9ab2-a3f9266e06b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2c25a155-4754-4c88-9ab2-a3f9266e06b1\/2c25a155-4754-4c88-9ab2-a3f9266e06b1.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bannier_ 350 x 245.pdf<\/a>\",\"li_size\":\"<a>Size : 6.93MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

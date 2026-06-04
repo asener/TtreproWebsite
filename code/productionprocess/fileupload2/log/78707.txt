@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78707","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/28a84722-71e0-4e16-802a-d6dd1d41783f\/file\/78707-ttrepro-6315-28a84722-71e0-4e16-802a-d6dd1d41783f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/28a84722-71e0-4e16-802a-d6dd1d41783f\/thumbnail\/78707-ttrepro-6315-28a84722-71e0-4e16-802a-d6dd1d41783f_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lagerweij_VLAG_900x2500-1op1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 89.99cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84080","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/84080\/20f6e46c-4d06-4061-a749-1ca870bf8cb4.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/20f6e46c-4d06-4061-a749-1ca870bf8cb4.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : van Elburg hoveniers - Bouwhekdoek 1750x3350mm - v4.ai<\/a>\",\"li_size\":\"<a>Size : 1.39MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

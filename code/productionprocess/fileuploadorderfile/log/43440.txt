@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43440","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43440\/5029f0dd-b70f-46e3-9179-c9f9997f3756.svg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/5029f0dd-b70f-46e3-9179-c9f9997f3756.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo LoT Vector bestand zonder slogan.svg<\/a>\",\"li_size\":\"<a>Size : 0.81MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

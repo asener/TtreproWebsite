@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77884","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f29c331e-02e9-445c-bd68-1cf9237aa905\/file\/77884-ttrepro-8830-f29c331e-02e9-445c-bd68-1cf9237aa905_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f29c331e-02e9-445c-bd68-1cf9237aa905\/thumbnail\/77884-ttrepro-8830-f29c331e-02e9-445c-bd68-1cf9237aa905_0.jpg\",\"size\":\"7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Logodoek_Algemeen.pdf<\/a>\",\"li_size\":\"<a>Size : 6.62MB<\/a>\",\"li_width\":\"<a>Width : 337.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

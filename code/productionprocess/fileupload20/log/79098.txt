@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79098","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/a35662e1-6117-4266-94d2-efd7cde551f9\/file\/a35662e1-6117-4266-94d2-efd7cde551f9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/a35662e1-6117-4266-94d2-efd7cde551f9\/thumbnail\/a35662e1-6117-4266-94d2-efd7cde551f9_0.jpg\",\"size\":\"32.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT Custom Doek Venray HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 404.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

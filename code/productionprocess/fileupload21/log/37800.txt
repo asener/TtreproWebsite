@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37800","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/994ba914-fc7a-4af1-8455-d6fcb61d0129\/file\/37800-snellermedia-5019-994ba914-fc7a-4af1-8455-d6fcb61d0129_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/994ba914-fc7a-4af1-8455-d6fcb61d0129\/thumbnail\/37800-snellermedia-5019-994ba914-fc7a-4af1-8455-d6fcb61d0129_0.jpg\",\"size\":\"29.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : carnaval2024voorprogramma.pdf<\/a>\",\"li_size\":\"<a>Size : 28.24MB<\/a>\",\"li_width\":\"<a>Width : 156cm<\/a>\",\"li_height\":\"<a>Height : 225.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

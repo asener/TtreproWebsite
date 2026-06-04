@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44921","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12285\/44921\/f0fd325a-70d8-4212-9c25-ee7d98135a1c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f0fd325a-70d8-4212-9c25-ee7d98135a1c\/f0fd325a-70d8-4212-9c25-ee7d98135a1c.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : visional_projects_banner_veenschewoondagen.pdf<\/a>\",\"li_size\":\"<a>Size : 9.61MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

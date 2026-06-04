@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79835","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/79835\/450a1470-7b5a-4bc3-8d40-372361bfdee8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/450a1470-7b5a-4bc3-8d40-372361bfdee8\/450a1470-7b5a-4bc3-8d40-372361bfdee8.jpg\",\"size\":\"3.8 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KDW_merk_kl_diap_blauw_rechthoek.pdf<\/a>\",\"li_size\":\"<a>Size : 3.61MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

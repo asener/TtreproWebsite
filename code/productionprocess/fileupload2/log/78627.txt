@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/29ff9b6e-de2a-455e-ba77-3080d2680ca3\/file\/78627-ttrepro-6299-29ff9b6e-de2a-455e-ba77-3080d2680ca3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/29ff9b6e-de2a-455e-ba77-3080d2680ca3\/thumbnail\/78627-ttrepro-6299-29ff9b6e-de2a-455e-ba77-3080d2680ca3_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EFDN_10_YEARS_Banner_4x2.pdf<\/a>\",\"li_size\":\"<a>Size : 195.7MB<\/a>\",\"li_width\":\"<a>Width : 157.49cm<\/a>\",\"li_height\":\"<a>Height : 78.74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95597","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8807\/95597\/c56818b6-7915-4ddf-87fc-c951d04cc2c1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c56818b6-7915-4ddf-87fc-c951d04cc2c1\/c56818b6-7915-4ddf-87fc-c951d04cc2c1.jpg\",\"size\":\"31.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Fitzone Siem-nanda.pdf<\/a>\",\"li_size\":\"<a>Size : 30.32MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

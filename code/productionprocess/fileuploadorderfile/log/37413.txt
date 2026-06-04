@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37413","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2d48a104-715c-4903-aa32-a42029c865af\/file\/37413-snellermedia-0-2d48a104-715c-4903-aa32-a42029c865af_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2d48a104-715c-4903-aa32-a42029c865af\/thumbnail\/37413-snellermedia-0-2d48a104-715c-4903-aa32-a42029c865af_0.jpg\",\"size\":\"69 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak_logo_PNP_Kirsten[1].pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 44.1cm<\/a>\",\"li_height\":\"<a>Height : 44.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

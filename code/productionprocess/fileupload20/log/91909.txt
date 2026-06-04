@@ -1,0 +1,10 @@
+-----------------
+{"qid":"91909","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/91909\/aaddd163-fb24-4cee-8972-bd7eb9ad313e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aaddd163-fb24-4cee-8972-bd7eb9ad313e\/aaddd163-fb24-4cee-8972-bd7eb9ad313e.jpg\",\"size\":\"82.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OOE-Banner funding <\/a>\",\"li_size\":\"<a>Size : 78.45MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"91909","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/91909\/aaddd163-fb24-4cee-8972-bd7eb9ad313e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aaddd163-fb24-4cee-8972-bd7eb9ad313e\/aaddd163-fb24-4cee-8972-bd7eb9ad313e.jpg\",\"size\":\"86.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OOE-Banner funding <\/a>\",\"li_size\":\"<a>Size : 78.45MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

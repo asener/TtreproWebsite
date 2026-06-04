@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83713","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/83713\/5961fe58-b1b6-4774-bdb8-78c952b84473.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5961fe58-b1b6-4774-bdb8-78c952b84473\/5961fe58-b1b6-4774-bdb8-78c952b84473.jpg\",\"size\":\"0.6 MB\",\"qty\":\"05\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Giethoorn vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.56MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

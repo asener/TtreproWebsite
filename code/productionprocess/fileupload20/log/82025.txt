@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82025","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/82025\/da97b816-00d8-4cd0-9c07-2a8d57d70959.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/da97b816-00d8-4cd0-9c07-2a8d57d70959.jpg\",\"size\":\"65.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fulco.jpg<\/a>\",\"li_size\":\"<a>Size : 62.35MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86263","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6065\/86263\/be010a3a-0a31-4aed-b624-f3418eed02f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/be010a3a-0a31-4aed-b624-f3418eed02f6\/be010a3a-0a31-4aed-b624-f3418eed02f6.jpg\",\"size\":\"97.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sagsol2.pdf<\/a>\",\"li_size\":\"<a>Size : 93.35MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

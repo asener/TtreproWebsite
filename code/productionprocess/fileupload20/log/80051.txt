@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80051","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/80051\/e27a55bb-ea85-4cea-b79b-61e4fa2f6c06.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e27a55bb-ea85-4cea-b79b-61e4fa2f6c06\/e27a55bb-ea85-4cea-b79b-61e4fa2f6c06.jpg\",\"size\":\"43.1 KB\",\"qty\":\"14\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek_truss_300x120cm versie 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

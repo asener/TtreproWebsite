@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92518","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9028\/92518\/6ebb6ed0-231c-4f41-a0c6-2e51ed581ede.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6ebb6ed0-231c-4f41-a0c6-2e51ed581ede\/6ebb6ed0-231c-4f41-a0c6-2e51ed581ede.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BigFrontBanner_SCALE_1-2 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 2.25MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

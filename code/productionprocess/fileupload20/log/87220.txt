@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87220","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/87220\/f41328aa-1bd2-4076-8281-fb069e3c930a.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f41328aa-1bd2-4076-8281-fb069e3c930a.jpg\",\"size\":\"9.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : JOE BANNER.png<\/a>\",\"li_size\":\"<a>Size : 9.18MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77952","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/231ae60b-c5d8-4b78-b183-eefc4c750686\/file\/77952-ttrepro-6315-231ae60b-c5d8-4b78-b183-eefc4c750686_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/231ae60b-c5d8-4b78-b183-eefc4c750686\/thumbnail\/77952-ttrepro-6315-231ae60b-c5d8-4b78-b183-eefc4c750686_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Siemens_LogoBanner3000x800_1op1_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.73MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77952","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/231ae60b-c5d8-4b78-b183-eefc4c750686\/file\/77952-ttrepro-6315-231ae60b-c5d8-4b78-b183-eefc4c750686_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/231ae60b-c5d8-4b78-b183-eefc4c750686\/thumbnail\/77952-ttrepro-6315-231ae60b-c5d8-4b78-b183-eefc4c750686_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Siemens_LogoBanner3000x800_1op1_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.73MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

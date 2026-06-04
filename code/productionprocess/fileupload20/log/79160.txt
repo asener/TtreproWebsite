@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79160","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/79160\/643bd7a5-690e-4a85-9dbf-472e18eb0977.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/643bd7a5-690e-4a85-9dbf-472e18eb0977\/643bd7a5-690e-4a85-9dbf-472e18eb0977.jpg\",\"size\":\"55.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TURAN DONER-2-2.pdf<\/a>\",\"li_size\":\"<a>Size : 53.17MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

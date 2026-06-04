@@ -1,0 +1,3931 @@
+
+<input type="hidden" id="inp_jsonstring" />
+
+
+
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$product = $objectManager->get('Magento\Framework\Registry')->registry('current_product');
+$_product_id = $product->getId();
+$_product_name = $product->getName();
+
+$producttype =   $product->getResource()->getAttribute("producttype")->getFrontend()->getValue($product);
+$product_description = $product->getDescription();
+$product_aanleveren = $product->getAanleveren();
+$product_maximaleformaten = $product->getMaximaleFormaten();
+
+echo '<input type="hidden" id="inp_description" value="'.$product_description.'" />';
+echo '<input type="hidden" id="inp_aanleveren" value="'.$product_aanleveren.'" />';
+echo '<input type="hidden" id="inp_maximale_formaten" value="'.$product_maximaleformaten.'" />';
+
+echo '<input type="hidden" id="inp_pname2" value="'.$_product_name.'" />';
+echo '<input type="hidden" id="inp_pname" value="'.$producttype.'" />';
+echo '<input type="hidden" id="inp_pid" value="'.$_product_id.'" />';
+$om = \Magento\Framework\App\ObjectManager::getInstance();
+
+$customer_email = "";
+$customer_id    = "";
+
+$customerSession = $om->create('Magento\Customer\Model\Session');
+if($customerSession->isLoggedIn()) {
+   $customer_id     = $customerSession->getCustomer()->getId();
+    $customerSession->getCustomer()->getName(); 
+   $customer_email  = $customerSession->getCustomer()->getEmail();
+    $customerSession->getCustomer()->getGroupId(); // get Customer Group Id
+}
+
+echo '<input type="hidden" id="inp_customerid" value="'.$customer_id.'" />';
+echo '<input type="hidden" id="inp_customeremail" value="'.$customer_email.'" />';
+
+?>
+<input type="hidden" id="inp_tax" value="0.21" />
+<input type="hidden" id="inp_calculate" value="" />
+<input type="hidden" id="inp_day" value="" />
+<input type="hidden" id="inp_qty" value="" />
+<input type="hidden" id="inp_permeter" value="" />
+<input type="hidden" id="inp_perstuk" value="" />
+<input type="hidden" id="inp_leverdatum" value="" />
+
+<meta http-equiv="Content-Security-Policy" content="default-src *; style-src 'self' http://* 'unsafe-inline'; script-src 'self' http://* 'unsafe-inline' 'unsafe-eval'" />
+<div class="container">
+
+
+</div>
+<style>
+.block-compare
+{
+    display:none !important;
+}
+.message.info.empty
+{
+    display:none !important;
+}
+.item_0
+{
+    text-align:center;
+    cursor:pointer;
+}
+.item_1
+{
+    text-align:center;
+    cursor:pointer;
+}
+.item_2
+{
+    text-align:center;
+    cursor:pointer;
+}
+.accordion-style
+{
+    display :none !important;
+}
+.card 
+{ 
+    height:207px !important;
+}
+.date_square_diff
+{
+  margin-top: 10px;
+    display: block;
+    font-size: 12px;
+}
+.date_square
+{
+
+    width: 40px;
+    height: 40px;
+    background-color: aqua;
+    padding: 1px;
+    border-radius: 5px;
+    float: left;
+
+}
+.date_square2
+{
+    float: right;
+    position: absolute;
+    margin-left: 50px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.date_square_a
+{
+
+    font-size: 18px;
+    color: blue;
+    font-weight: bold;
+
+}
+.date_square_a2
+{
+  position: absolute;
+  margin-top: 20px;
+  margin-left: -20px;
+}
+
+.input-group-text
+{
+    padding:5px !important;
+}
+@media screen and (min-width:1200px)
+{
+    .checkmark
+    {
+        margin-left:120px !important;
+    }
+
+} 
+.col-lg-4
+{
+    max-width:calc(33.333333% - 10px);
+}
+.card
+{
+    overflow:hidden;
+    margin-right:5px;
+    border-radius:15px;
+    padding:10px;
+}
+.card:hover
+{
+    border:1px solid blue;
+}
+.media
+{
+    width:100% !important;
+}
+.product-info-main
+{
+    display:none !important;
+}
+.badge
+{
+    background-color: rgb(255, 85, 0) !important;
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 30px;
+    color: #fff;
+}
+
+  .sidebar
+  {
+    z-index: 999;
+    background: #fff;
+  }
+  .right_contact_cta_item {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    border-top: 1px solid #E4E4E4;
+    -ms-flex-align: center;
+    align-items: center;
+    width: 100%;
+    padding: 5px 0;
+}
+  .right_contact_cta_icon
+  {
+    margin-right:20px !important;
+  }
+  #right_contact_in
+  {
+    border:1px solid rgb(235, 235, 235);
+    padding:25px ;
+  } 
+  .right_contact_cta_icon img {
+    width: 24px;
+    height: 24px;
+}
+  .right_contact_header_title {
+    font-size: 18px;
+    line-height: 21px;
+    text-align: center;
+    text-transform: none;
+    color: #333;
+}
+  #div_right_bar_0 dt {
+    float: left;
+    clear: both;
+    width: auto;
+    margin-bottom: 5px;
+    padding-top: 5px;
+    font-size: 11px;
+}
+  
+  #div_right_bar_0 dd {
+    float: right;
+    clear: right;
+    width: auto;
+    text-align: right;
+    margin-bottom: 5px;
+    padding-top: 5px;
+    font-size: 11px;
+}
+#div_right_bar_1 dt {
+    float: left;
+    clear: both;
+    width: auto;
+    margin-bottom: 5px;
+    padding-top: 5px;
+    font-size: 13px;
+}
+  #div_right_bar_1 dd {
+    float: right;
+    clear: right;
+    width: auto;
+    text-align: right;
+    margin-bottom: 5px;
+    padding-top: 5px;
+    font-size: 13px;
+    max-height: 180px;
+}
+  .selected_cell {
+    background-color: #FF7600 !important;
+    color: #fff;
+}
+  #div_right_bar_1 dl
+  {
+    width:100% !important;
+  }
+  #div_right_bar_1
+  {
+  
+    border: 1px solid rgb(235, 235, 235);
+    display:flex !important;
+    padding:10px;
+  }  
+  #div_right_bar_title
+  
+  {
+     border: 1px solid rgb(235, 235, 235);
+  }
+  .clear_contact
+  {
+    clear:both;
+  }
+  .div_1, .span_1 {
+    display: none;
+}
+  .DeliveryDay {
+    font-size: 19px;
+    font-weight: 700;
+    color: #000;
+}
+  
+  .Label--DeliveryNextDay {
+    border-color: #66ad00;
+    background: #66ad00;
+    color: #fff;
+    width: 80px;
+    padding: 5px;
+    border-radius: 3px;
+    margin-left: auto;
+    margin-right: auto;
+}
+  .Island {
+    display: block;
+    margin-bottom: 10px;
+}
+ .Label--Delivery {
+    border-width: 1px;
+    border-style: solid;
+    font-size: 13px;
+}
+  .Label--DeliveryExpress {
+    border-color: #66ad00;
+    background: #fff;
+    color: #66ad00;
+    width: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 5px;
+    border-radius: 3px;
+}
+.Label--DeliveryStandard {
+    border-color: #d7d7d7;
+    background: #f1f1f1;
+    color: #292929;
+    width: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 3px;
+    padding: 5px;
+} 
+
+
+.Label--Budget {
+    border-color: #d7d7d7;
+    background: #f60;
+    color: #fff;
+    width: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 3px;
+    padding: 5px;
+}  
+  #price_table
+  {
+    border:1px solid #dee2e6 !important;
+  }
+  #price_table th,td
+  {
+     border:1px solid #dee2e6 !important;
+    text-align:center;
+  }
+.input-group
+{
+	padding-top:10px;
+}
+.selected{border:2px
+solid #0090E3 !important}
+.inp_tun{width:50px !important;;float:left;text-align:center}
+.card-title{font-weight:bold;font-size:12px !important}
+.selected
+.checkmark{display:block !important}
+.checkmark{width:40px;position:absolute;margin-left:140px;margin-top:10px;display:none}
+</style>
+
+<!-- matrix product begin -->
+<script>
+
+  
+  function show_dv_right2(number)
+{
+
+      var forbidden_place_holder = ["Aantal orgineel","Productiedagen","leverdatum","Options","Kniestuk","Leuningdrager","Koppelmof","Stormfix Spanner","Spanner met Spinhaak","Lengte"];
+
+
+
+
+  var html = "";
+  var div_element = document.getElementById("dv_left");
+    if (div_element){
+      
+              var dd_s = div_element.getElementsByTagName("dd");
+              var moved = false;
+
+
+              var son_dd;
+                for (var j = dd_s.length - 1; j > 0;j--){
+                var dd_style = dd_s[j].style.display;
+                if (dd_style !== 'none'){
+                  var input_length   = dd_s[j].getElementsByTagName("input").length;
+                  var textarea_length = dd_s[j].getElementsByTagName("textarea").length;
+                  var select_length  = dd_s[j].getElementsByTagName("select").length;
+                  var dd_id = dd_s[j].id;
+                  var dd_id2 = dd_s[j].id;
+
+                 var dd_9999_element =  document.getElementById("dd_9999");
+                  if (dd_9999_element){
+                                if (document.getElementById("dd_9999").style.display === 'none'){
+                                    son_dd = dd_id;
+                                  }
+                                  else {
+                                    son_dd = "dd_9999";
+                                  }
+                      }
+
+
+                  dd_id2 = dd_id2.replace("dd_","select_");
+
+                  var sel_el_value = "";
+
+
+                        var sel_el = document.getElementById(dd_id2);
+                       if (sel_el){
+                          if (sel_el.outerHTML.indexOf("<select") !== -1){
+                              sel_el_value = sel_el.options[sel_el.selectedIndex].text; 
+                          }
+                       } 
+
+
+
+
+                  if (sel_el_value == 'Calculate'){
+
+
+                      son_dd = "div_product_quantity2";
+                  }
+
+                  break;
+                }
+                }
+
+             var forbidden_dt = ["Options","Aantal orgineel","Productiedagen","Verwachte leverdatum","leverdatum","Kniestuk","Leuningdrager","Koppelmof","Stormfix Spanner","Spanner met Spinhaak","Lengte"];
+
+              for (var i = 0; i < dd_s.length;i++){
+                var dd_style = dd_s[i].style.display;
+                if (dd_style !== 'none'){
+                  var input_length   = dd_s[i].getElementsByTagName("input").length;
+                  var textarea_length = dd_s[i].getElementsByTagName("textarea").length;
+                  var select_length  = dd_s[i].getElementsByTagName("select").length;
+                  var dd_id = dd_s[i].id;
+
+
+                  dd_id = dd_id.replace("dd_","");
+
+
+
+                  if (select_length > 0){
+                    var selTag = dd_s[i].getElementsByTagName("select").item(0);
+                    var selText =   selTag.options[selTag.selectedIndex].text;
+
+
+                    if ((selText.indexOf("-- Selecteer a.u.b. --") == -1) && (selText.indexOf("Go On") == -1)){
+                                if (document.getElementById("title_" + dd_id)){
+                        var sel_value = document.getElementById("title_" + dd_id).innerHTML;
+                        sel_value = sel_value.replace("Kies ","");
+                        var dt_title = "";
+                        if (forbidden_dt.indexOf(sel_value) == -1){
+                          dt_title = sel_value;
+                            if (sel_value !== "uit standaard formaten of voer zelf je formaat in (B x H cm)"){
+
+                                html += "<dt id='dtt_" + dd_id +  "'>" + sel_value + "</dt>";
+                            }
+
+
+
+                        }
+
+
+
+                        var sel_element = document.getElementById("title_" + dd_id);
+
+
+
+
+                                  if (moved === false){
+                                   //   var hFix = jQuery(".dv_right").offset().top;
+                                    son_dd = son_dd.replace("dd_","");
+                                    var topVal;
+
+                                    if (son_dd ==  'div_product_quantity2'){
+                                        topVal =    jQuery("#div_product_quantity2").offset().top;
+                                     //   jQuery(".dv_right").animate({"top": topVal - 230}, 500);
+                                        //window.scroll(0, topVal - 230)
+                                    }
+                                    else{
+                                      var knm = "";
+                                      if (jQuery('#title_' + son_dd).length > 0){
+                                         knm = '#title_' + son_dd;
+                                      }
+                                      else
+                                      {
+                                            knm = '#dd_' + son_dd
+                                      }
+
+                                    }
+
+
+
+
+
+
+
+                                          moved = true;
+
+
+
+                                  }
+
+
+
+                    }
+
+              if (selText !== 'Calculate' && dt_title !== 'uit standaard formaten of voer zelf je formaat in (B x H cm)'){
+                if (selText.length > 0){
+                   html += "<dd id='ddd_" + dd_id + "'>" + selText + "</dd>";
+                }
+
+
+
+
+              }
+
+
+
+                    }
+                  }   
+
+                  if (input_length == 1){
+                       var input_val =  dd_s[i].getElementsByTagName("input").item(0).value;
+                       var input_val_id = dd_s[i].getElementsByTagName("input").item(0).id;
+
+
+                       input_val_id = input_val_id.replace("options_","");
+                       input_val_id = input_val_id.replace("_text","");
+
+
+                       var placeholder = dd_s[i].getElementsByTagName("input").item(0).placeholder;
+                       placeholder = placeholder.replace("Kies ","");
+
+
+
+                       if (placeholder == undefined || placeholder == '' || placeholder.length == 0){
+                          var placeholder = dd_s[i].getElementsByTagName("input").item(0).getAttribute("placeholderr");
+                          placeholder = placeholder.replace("Kies ","");
+                       } 
+
+
+
+                       if (input_val.length > 0 && placeholder.length > 0){
+                            if ( forbidden_place_holder.indexOf(placeholder) == -1 ){
+                               if (html.indexOf("Geen") !== -1){
+                                 if (placeholder !== 'Aangegeven in bestand' && placeholder !== 'Boorgat rond (mm)' && placeholder !== 'Hartmaat (mm)')
+                                 {
+                                    html += "<dt id='dtinp_" + input_val_id +  "'>" + placeholder + "</dt>";
+                                    html += "<dd id='ddinp_" + input_val_id  + "'>" + input_val + "</dd>";
+                                 } 
+
+
+
+                               }
+                               else{
+                                  html += "<dt id='dtinp_" + input_val_id +  "'>" + placeholder + "</dt>";
+                                  html += "<dd id='ddinp_" + input_val_id  + "'>" + input_val + "</dd>";
+                               } 
+
+
+
+
+
+
+                            }
+                       }    
+                  }
+
+
+
+                  if (input_length == 3){
+
+                    var placeholder = dd_s[i].getElementsByTagName("input").item(1).getAttribute("placeholderr");
+                    if (placeholder !== null){
+
+                      var input_val_id = dd_s[i].getElementsByTagName("input").item(1).id;
+                      input_val_id = input_val_id.replace("options_","");
+                      input_val_id = input_val_id.replace("_text","");
+
+                      placeholder = placeholder.replace("Kies ","");
+                      input_val = dd_s[i].getElementsByTagName("input").item(1).value;
+
+                      if (input_val.length > 0 && placeholder.length > 0){
+                             var dd_lower = lower_title(placeholder);
+
+                             if (placeholder !== 'Options'){
+
+
+
+                             if (html.indexOf("Geen") !== -1){
+                                 if (placeholder !== 'Aangegeven in bestand' && placeholder !== 'Boorgat rond (mm)' && placeholder !== 'Hartmaat (mm)')
+                                 {
+                                    html += "<dt id='dtinp_" + input_val_id +  "'>" + placeholder + "</dt>";
+                                    html += "<dd id='ddinp_" + input_val_id  + "'>" + input_val + "</dd>";
+                                 } 
+
+
+
+                               }
+                               else{
+                                  html += "<dt id='dtinp_" + input_val_id +  "'>" + placeholder + "</dt>";
+                                  html += "<dd id='ddinp_" + input_val_id  + "'>" + input_val + "</dd>";
+                               }
+                             }
+
+                      } 
+                    }
+               }
+                  if (textarea_length == 1){
+                       var input_val =  dd_s[i].getElementsByTagName("textarea").item(0).value;
+                       var input_val_id = dd_s[i].getElementsByTagName("textarea").item(0).id;
+                       input_val_id = input_val_id.replace("options_","");
+                       input_val_id = input_val_id.replace("_text","");
+
+
+                       var placeholder = dd_s[i].getElementsByTagName("textarea").item(0).placeholder;
+                       placeholder = placeholder.replace("Kies ","");
+
+                       input_val_arr  = input_val.split('\n');
+                       var input_val_str = "";
+
+                       for (var k = 0;k < input_val_arr.length;k++){
+                           input_val_str += input_val_arr[k] + "<br>";
+                       } 
+
+                       input_val_str = input_val_str + "|";
+                       input_val_str = input_val_str.replace("<br>|","");
+
+
+                       if (input_val_str.length > 0 && placeholder.length > 0){
+                            if ( forbidden_place_holder.indexOf(placeholder) == -1 ){
+                                html += "<dt id='dtinp_" + input_val_id +  "'>" + placeholder + "</dt>";
+                                html += "<dd id='ddinp_" + input_val_id +  "'>" + input_val_str + "</dd>";
+                            }
+                       }    
+                  }
+                }
+                }
+
+              var first_four = html.substring(0,4);
+              if (first_four == '<dd>')
+              {
+
+                  //html = "<dt>&nbsp;</dt>" + html;
+
+                  var dd_knm = html.indexOf("</dd>");
+                  html = html.substring(dd_knm,html.length);
+
+
+              } 
+
+
+
+              if (html.length > 0){
+
+                console.log(html);
+
+                clear_aantal();
+                  if ( screen.width < 992){
+                      document.getElementById("div_free_bar_title").style.display = "block";
+                      document.getElementById("div_free_bar_0").innerHTML =   html;
+                      document.getElementById("div_free_bar_0").style.display = "block";
+                      document.getElementById("div_free_bar").style.display = "block";
+
+                  }
+                else{
+                  document.getElementById("div_right_bar_title").style.display = "block";
+                  document.getElementById("div_right_bar_0").innerHTML =   html;
+                }
+
+
+              } 
+  
+}
+  
+}
+  function show_dv_right(){
+
+ var forbidden_place_holder = ["Aantal orgineel","Productiedagen","leverdatum","Options","Kniestuk","Leuningdrager","Koppelmof","Stormfix Spanner","Spanner met Spinhaak","Lengte"];
+
+	var html = "";
+	var dd_s = document.getElementsByTagName("dd");
+  var moved = false;
+  var screen_width = screen.width;
+  
+  if (screen_width >= 1280){
+      document.getElementById("dv_right").style.marginLeft = "900px";
+  }
+  var son_dd;
+  	for (var j = dd_s.length - 1; j > 0;j--){
+		var dd_style = dd_s[j].style.display;
+		if (dd_style !== 'none'){
+			var input_length   = dd_s[j].getElementsByTagName("input").length;
+			var select_length  = dd_s[j].getElementsByTagName("select").length;
+			var dd_id = dd_s[j].id;
+      var dd_id2 = dd_s[j].id;
+      
+      if (document.getElementById("dd_9999").style.display === 'none'){
+        son_dd = dd_id;
+      }
+      else {
+        son_dd = "dd_9999";
+      }
+      
+      dd_id2 = dd_id2.replace("dd_","select_");
+
+      var sel_el_value = "";
+      
+      
+            var sel_el = document.getElementById(dd_id2);
+           if (sel_el){
+              if (sel_el.outerHTML.indexOf("<select") !== -1){
+                  sel_el_value = sel_el.options[sel_el.selectedIndex].text; 
+              }
+           } 
+
+
+      
+      
+      if (sel_el_value == 'Calculate'){
+        
+        
+          son_dd = "div_product_quantity2";
+      }
+      
+
+      
+       
+      
+      if (document.getElementById("div_product_quantity2").innerHTML.indexOf("<table") !== -1)
+      {
+         var product_type = document.getElementById("product_type").value;
+        
+              if (product_type !== 'spandoekframe')
+              {
+                  document.getElementById("div_product_quantity2").innerHTML = "";
+                  document.getElementById("div_other_prices").innerHTML = "";
+                  document.getElementById("div_panel").innerHTML = "";
+
+              }
+              
+      
+             
+      }
+      
+      break;
+    }
+    }
+      
+ var forbidden_dt = ["Options","Aantal orgineel","Productiedagen","leverdatum","Kniestuk","Leuningdrager","Koppelmof","Stormfix Spanner","Spanner met Spinhaak","Lengte"];
+      
+	for (var i = 0; i < dd_s.length;i++){
+		var dd_style = dd_s[i].style.display;
+		if (dd_style !== 'none'){
+			var input_length   = dd_s[i].getElementsByTagName("input").length;
+      var textarea_length = dd_s[i].getElementsByTagName("textarea").length;
+			var select_length  = dd_s[i].getElementsByTagName("select").length;
+			var dd_id = dd_s[i].id;
+      
+      
+			dd_id = dd_id.replace("dd_","");
+			
+
+			
+			if (select_length > 0){
+				var selTag = dd_s[i].getElementsByTagName("select").item(0);
+				var selText = 	selTag.options[selTag.selectedIndex].text;
+				
+				
+				if ((selText.indexOf("-- Selecteer a.u.b. --") == -1) && (selText.indexOf("Go On") == -1)){
+										if (document.getElementById("title_" + dd_id)){
+						var sel_value = document.getElementById("title_" + dd_id).innerHTML;
+            sel_value = sel_value.replace("Kies ","");
+
+            var dt_title = "";
+              
+            if (forbidden_dt.indexOf(sel_value) == -1){
+                dt_title = sel_value;
+
+                if (sel_value !== 'uit standaard formaten of voer zelf je formaat in (B x H cm)'){
+                    html += "<dt id='dtt_" + dd_id + "'>" + sel_value + "</dt>";
+                }
+
+                
+            
+
+            }
+
+						
+											
+						var sel_element = document.getElementById("title_" + dd_id);
+
+           
+
+                      
+                      if (moved === false){
+                       //   var hFix = jQuery(".dv_right").offset().top;
+                        son_dd = son_dd.replace("dd_","");
+                        var topVal;
+                        
+                        if (son_dd ==  'div_product_quantity2'){
+                            topVal =    jQuery("#div_product_quantity2").offset().top;
+                         //   jQuery(".dv_right").animate({"top": topVal - 230}, 500);
+                            window.scroll(0, topVal - 230)
+                        }
+                        else{
+                          var knm = "";
+                          if (jQuery('#title_' + son_dd).length > 0){
+                             knm = '#title_' + son_dd;
+                          }
+                          else
+                          {
+                                knm = '#dd_' + son_dd
+                          }
+
+                        if (knm !== '#dd_'){
+                        	
+
+                          if (jQuery(knm).offset()){
+                            
+                            var inp_start_value = document.getElementById("inp_start").value;
+                            if (inp_start_value !== "0"){
+                                topVal =    jQuery(knm).offset().top;
+                          
+                              
+                            
+                                  var dv_left_element = document.getElementById("dv_left");
+                                if (screen.width >= 320 && screen.width < 360){
+                                   const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                                if (screen.width >= 360 && screen.width < 375){
+                                    const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                                if (screen.width >= 375 && screen.width <= 414){
+                                    const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                                if (screen.width > 414 && screen.width <= 480){
+                                    const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                                if (screen.width > 480 && screen.width <= 600){
+                                    const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                                if (screen.width > 600 && screen.width <= 768){
+                                    const anchor = document.createElement('a');
+                                    anchor.href = knm;
+                                    dv_left_element.appendChild(anchor);
+                                    anchor.click();
+                                    dv_left_element.removeChild(anchor);
+                                }
+                              
+                              
+                              
+                                if (screen.width >= 1280){
+                                    window.scroll(0, topVal - 230)
+                                }
+                             
+                                  
+                                if (screen.width >= 1176 && screen.width < 1280){
+                                    window.scroll(0, topVal - 230)
+                                }
+                                
+                               if (screen.width >= 1152 && screen.width < 1176){
+                                    window.scroll(0, topVal - 210)
+                                }
+                               if (screen.width >= 1024 && screen.width < 1152){
+                                    window.scroll(0, topVal - 210)
+                               }
+                            
+                            
+                            }
+                            
+         
+                          }
+
+
+                        }  
+
+                          
+                          
+                        }
+                        
+
+                        
+                        
+                        
+                        
+ 
+                              moved = true;
+                        
+
+                        
+                      }
+                      
+                      
+
+				}
+	if (selText !== 'Calculate' && dt_title !== 'uit standaard formaten of voer zelf je formaat in (B x H cm)'){
+    if (selText.length > 0){
+       html += "<dd id='ddd_" + dd_id + "'>" + selText + "</dd>";
+    }
+   
+  
+
+
+  }
+          
+				
+				
+        }
+			}		
+			 
+			if (input_length == 1){
+           var input_val =  dd_s[i].getElementsByTagName("input").item(0).value;
+          
+				   var placeholder = dd_s[i].getElementsByTagName("input").item(0).placeholder;
+
+          
+           if (placeholder == undefined || placeholder.length == 0){
+            placeholder = dd_s[i].getElementsByTagName("input").item(0).getAttribute("placeholderr");
+           }
+           var input_val_id = dd_s[i].getElementsByTagName("input").item(0).id;
+           input_val_id = input_val_id.replace("options_","");
+           input_val_id = input_val_id.replace("_text","");
+
+				   placeholder = placeholder.replace("Kies ","");
+
+
+           if (input_val.length > 0 && placeholder.length > 0){
+                  var dd_lower = lower_title(placeholder);
+                  
+                  if (placeholder !== 'Options' && forbidden_dt.indexOf(placeholder) == -1 ){
+                      html += "<dt id='dtinp_" + input_val_id + "'>" + placeholder + "</dt>";
+                      html += "<dd id='ddinp_" +    input_val_id  + "'>" + input_val + "</dd>";
+                  }
+
+           
+
+
+           }    
+
+      }
+      if (input_length == 3){
+        var placeholder = dd_s[i].getElementsByTagName("input").item(1).getAttribute("placeholderr");
+        if (placeholder !== null){
+          var input_val_id = dd_s[i].getElementsByTagName("input").item(1).id;
+          input_val_id = input_val_id.replace("options_","");
+          input_val_id = input_val_id.replace("_text","");
+  
+          placeholder = placeholder.replace("Kies ","");
+          input_val = dd_s[i].getElementsByTagName("input").item(1).value;
+  
+          if (input_val.length > 0 && placeholder.length > 0){
+                 var dd_lower = lower_title(placeholder);
+                 
+                 if (placeholder !== 'Options'){
+                     console.log("aaa1");
+                    console.log(html);
+                    console.log(placeholder);
+                   console.log(input_val);
+                    console.log("bbb1");
+                   if (html.indexOf("Geen") !== -1){
+                      if (placeholder.indexOf("Aangegeven in bestand") !== -1 && placeholder.indexOf("Boorgat rond (mm)") !== -1 && placeholder.indexOf("Hartmaat (mm)" !== -1))
+                       {  
+                            html += "<dt id='dtinp_" + input_val_id + "'>" + placeholder + "</dt>";
+                            html += "<dd id='ddinp_" +    input_val_id  + "'>" + input_val + "</dd>";
+                       }
+                   }
+                   else
+                   {
+                     
+                      
+                            html += "<dt id='dtinp_" + input_val_id + "'>" + placeholder + "</dt>";
+                            html += "<dd id='ddinp_" +    input_val_id  + "'>" + input_val + "</dd>";
+                     
+                     
+                     
+                        
+                   }
+                   
+                   
+                    
+                   
+                   
+                 }
+  
+          } 
+        }
+   }
+
+
+      if (textarea_length == 1){
+           var input_val =  dd_s[i].getElementsByTagName("textarea").item(0).value;
+           var input_val_id = dd_s[i].getElementsByTagName("textarea").item(0).id;
+           input_val_id = input_val_id.replace("options_","");
+           input_val_id = input_val_id.replace("_text","");
+
+
+
+           var placeholder = dd_s[i].getElementsByTagName("textarea").item(0).placeholder;
+           placeholder = placeholder.replace("Kies ","");
+
+           input_val_arr  = input_val.split('\n');
+           var input_val_str = "";
+
+           for (var k = 0;k < input_val_arr.length;k++){
+               input_val_str += input_val_arr[k] + "<br>";
+           } 
+           input_val_str = input_val_str + "|";
+           input_val_str = input_val_str.replace("<br>|","");
+
+
+           if (input_val_str.length > 0 && placeholder.length > 0){
+                if ( forbidden_place_holder.indexOf(placeholder) == -1 ){
+                    console.log("aaa");
+                    console.log(input_val_str);
+                    console.log("bbb");
+                  
+                    html += "<dt id='dtinp_" + input_val_id + "'>" + placeholder + "</dt>";
+                    html += "<dd id='ddinp_" + input_val_id + "'>" + input_val_str + "</dd>";
+                  
+                    alert(html);
+                }
+           }    
+      }
+
+
+
+
+		}
+		}
+  
+ 
+  
+  var first_four = html.substring(0,4);
+  if (first_four == '<dd>')
+  {
+
+      //html = "<dt>&nbsp;</dt>" + html;
+  
+      var dd_knm = html.indexOf("</dd>");
+      html = html.substring(dd_knm,html.length);
+
+
+  } 
+
+
+   var html2 = "<dt></dt><dd></dd>" + html;
+
+  
+   
+
+  if (html.length > 0){
+    
+      if (screen.width > 992){
+          document.getElementById("div_right_bar_1").style.display = "none";
+          document.getElementById("div_right_bar_2").style.display = "none";
+          document.getElementById("div_right_bar_title").style.display = "block";
+          document.getElementById("div_right_bar_0").innerHTML =   html;
+          
+          
+        
+        
+        
+      }
+    else{
+          document.getElementById("div_free_bar_1").style.display = "none";
+          document.getElementById("div_free_bar_2").style.display = "none";
+          document.getElementById("div_free_bar_title").style.display = "block";
+          document.getElementById("div_free_bar_0").innerHTML =   html;
+       document.getElementById("div_free_bar_0").style.display = "block";
+      document.getElementById("div_free_bar").style.display = "block";
+    }
+    
+
+    
+    
+    
+    
+    
+      set_acs_values();
+
+  } 
+
+hide_option_for_spandoekframe();
+  
+
+
+
+  //document.getElementById("pHCont_a").innerHTML = html;
+
+}
+  
+  
+  
+     function get_selected_data()
+   {
+	    var arr = "";
+        var pname = document.getElementById("inp_pname").value;
+		
+		arr += "pname=" + pname;
+        for (var i = 0;i < 50;i++)
+        {
+            var content_id = "div_content_" + i;
+				if (document.getElementById(content_id))
+				{	
+					var cards = document.getElementById(content_id).getElementsByClassName("card");
+					if (cards.length == 0)
+					{
+						if (document.getElementById("inp_width"))
+						{
+							var width = document.getElementById("inp_width").value;
+
+							
+							arr += "&width=" + width;
+					
+							
+						}
+            if (document.getElementById("inp_height"))
+						{
+			
+							var height = document.getElementById("inp_height").value;
+	
+							
+				
+							arr += "&height=" + height;
+			
+							
+						}
+            if (document.getElementById("inp_amount"))
+						{
+					
+							var amount = document.getElementById("inp_amount").value;
+							
+
+							arr += "&amount=" + amount;
+							
+						}
+            
+            
+            
+					}
+					else
+					{
+						var selected_item = document.getElementById(content_id).getElementsByClassName("selected").item(0); 
+						var button_count = selected_item.getElementsByTagName("button").length;
+						if (button_count == 0)
+						{
+							var onclick_str = selected_item.getAttribute("onclick");
+							var splitt = onclick_str.split(",");
+							var selected_id = splitt[2];
+							arr += "&" + selected_id + "=";
+						}
+						else
+						{
+							var button_ = selected_item.getElementsByTagName("button").item(0);
+							var onclick_str = button_.getAttribute("onclick");
+							var splitt = onclick_str.split(",");
+							var selected_id = splitt[3];
+							
+							var val  = selected_item.getElementsByTagName("input").item(0).value.trim();
+							arr += "&" + selected_id + "=" + val;
+						}
+						
+						
+						
+						
+						
+						
+					}
+				}
+        }
+     
+    var accessories_element = document.getElementById("div_product_accessories");
+    if (accessories_element.innerHTML.length > 0)
+    {
+        var selected_items = accessories_element.getElementsByClassName("selected");
+        if (selected_items.length > 0)
+        {
+            for (var i = 0;i < selected_items.length;i++)
+            {
+                var selected_item = selected_items.item(i);
+                var input_item = selected_item.getElementsByTagName("input");
+                if (input_item.length >  0)
+                {
+                    var input_value = input_item.item(0).value.trim();
+                    var onclick_str = selected_item.getAttribute("onclick");
+                  
+                    var splitt = onclick_str.split(",");
+							      var selected_id = splitt[2];
+                  
+                    arr += "&" + selected_id + "=" + input_value;
+                    
+                }
+                else
+                {
+                    
+                }
+            }
+        }
+    } 
+     
+     
+     
+		var qty = document.getElementById("qty").value;
+		arr += "&qty=" + qty;
+		var day = document.getElementById("inp_day").value;
+		arr += "&day=" + day;
+		
+     	arr += "&leverdatum=" + document.getElementById("inp_leverdatum").value;
+     
+		return arr;
+   } 
+  
+  
+  
+    function size_control(optionsarray,id1,id2,last)
+    {
+        var width = document.getElementById("inp_width");
+        var height = document.getElementById("inp_height");
+        var amount = document.getElementById("inp_amount");
+        
+ 		var text = "";
+        var err = 0;
+		if (width)
+		{
+			var width_value = width.value.trim();
+			if (width_value.length == 0)
+			{
+				err += 1;
+				alert("You must enter width");	
+			}
+            else
+            {
+                text += width_value + "cm ";
+            }
+		}
+		if (height)
+		{
+			var height_value = height.value.trim();
+			if (height_value.length == 0)
+			{
+				err += 1;
+				alert("You must enter height");	
+			}
+            else
+            {
+                text += " X " + height_value + "cm ";
+                
+            }
+		}
+        if (amount)
+		{
+            var amount_value = amount.value.trim();
+			if (amount_value.length > 0)
+			{
+			    text += " Aantal : " + amount_value ;
+                
+            }
+        }
+        
+		if (err == 0)
+        {
+            
+            document.getElementById("a_text_0").innerText = text;
+            
+            get_opt(optionsarray,id1,id2,last,'',0);
+            show_down(0);
+        }
+        
+    }
+function remove_label(ddd_id){
+ 
+    
+      var element1 = document.getElementById("ddinp_" + ddd_id);
+      if (element1)
+      {
+       
+        element1.outerHTML = "";
+           // element1.remove;
+      }
+      var element2 = document.getElementById("dtinp_" + ddd_id);
+      if (element2){
+        element2.outerHTML = "";
+            //element2.remove;
+      }
+  }</script>
+<script>var optionsarray = [];
+
+
+window.addEventListener("load", function() {
+    get_opt(optionsarray,0,0,0,0,0);
+}, false); 
+function remove_divs(id)
+{
+    id = parseInt(id);
+    var divs = document.getElementById("div_product_options").getElementsByTagName("div");
+    
+    
+    for (var i = id;i < 50;i++)
+    {
+        var label_id = "div_label_" + i;
+        var content_id = "div_content_" + i;
+        
+        if (document.getElementById(label_id))
+        {
+            jQuery("#"  + label_id).remove();
+        }
+        if (document.getElementById(content_id))
+        {
+            jQuery("#"  + content_id).remove();
+        }
+    
+    }
+    
+}
+function get_other_prices2(qty,price)
+{
+    console.log(received_data2);
+    var prices = received_data2.prices;
+    var day_definition = received_data2.day_definition;
+    
+    var output = [];
+    for (var i = 0;i < prices.length;i++)
+    {
+        var adet = prices[i].adet;
+        if (adet == qty)
+        {
+            console.log(prices[i]);
+            var num = 0;
+            var keys = Object.keys(prices[i]);
+            console.log(keys);
+            
+            for (var j=0;j < keys.length;j++)
+            {
+                var key = keys[j];
+                if (key.indexOf("price") !== -1)
+                {
+                    var selected_day = parseInt(key.replace("price_",""));
+                    var new_price = prices[i][key];
+                    var diff = new_price - price;
+                    
+                    for (k = 0;k < day_definition.length;k++)
+                    {
+                        var which_day = parseInt(day_definition[k].which_day);
+                        
+                        
+                        if (which_day == selected_day)
+                        {
+                            console.log("selected:" + selected_day);
+                        console.log("which:" + which_day);
+                            console.log(day_definition[k]);
+                            
+                            var i_day       = day_definition[k].day;
+                            var i_monthname = day_definition[k].month_name;
+                            var i_dayname   = day_definition[k].day_name;
+                            
+                            var new_array = [];
+                            new_array["day"] = i_day;
+                            new_array["month_name"] = i_monthname;
+                            new_array["day_name"] = i_dayname;
+                            new_array["diff"] = diff;
+                            output.push(new_array);
+                            
+                        }
+                    }
+                    
+                    
+                    
+                }    
+                
+            
+            }
+            
+            
+        }
+    }
+   
+    
+    var html = "<h3>Afhaal - en bezorgdatums</h3>";
+    html += "<table class = 'table'><thead><th><a>Datum</a></th><th><a>Toeslag</a></th></thead>";
+    html += "<tbody>";
+    
+    for (var l = 0;l < output.length;l++)
+    {
+        var out = output[l];
+        var o_day           = out.day;
+        var o_month_name    = out.month_name;
+        var o_day_name      = out.day_name;
+        var diff            = out.diff;
+        diff = parseFloat(diff).toFixed(2);
+        
+        if (o_month_name == "oktober")
+        {
+          o_month_name = "okt";
+        }
+
+        if (o_month_name == "januari")
+        {
+          o_month_name = "jan";
+        }
+
+        if (o_month_name == "februari")
+        {
+          o_month_name = "febr";
+        }
+
+        if (o_month_name == "maart")
+        {
+          o_month_name = "mrt";
+        }
+
+        if (o_month_name == "april")
+        {
+          o_month_name = "apr";
+        }
+
+        if (o_month_name == "mei")
+        {
+          o_month_name = "mei";
+        }
+
+        if (o_month_name == "juni")
+        {
+          o_month_name = "juni";
+        }
+
+        if (o_month_name == "juli")
+        {
+          o_month_name = "juli";
+        }
+  
+        if (o_month_name == "augustus")
+        {
+          o_month_name = "aug";
+        }
+       
+        if (o_month_name == "september")
+        {
+          o_month_name = "sep";
+        }
+
+        if (o_month_name == "november")
+        {
+          o_month_name = "nov";
+        }
+
+        if (o_month_name == "december")
+        {
+          o_month_name = "dec";
+        }
+
+
+
+
+
+        if (diff > 0)
+        {
+               html += "<tr><td><div><div  class='date_square'><a class='date_square_a'>"  + o_day +  "</a><a class='date_square_a2'>" + o_month_name + "</a></div><div class='date_square2'><a>" + o_day_name + "</a></div></td><td style='width:100px'><a class='date_square_diff'>€ " + diff + "</a></td></tr>";
+     
+        }
+        else
+        {
+                html += "<tr><td><div><div  class='date_square'><a class='date_square_a'>"  + o_day +  "</a><a class='date_square_a2'>" + o_month_name + "</a></div><div class='date_square2'><a>" + o_day_name + "</a></div></td><td style='width:100px'><a class='date_square_diff'>Geen Toeslag</a></td></tr>";
+    
+        }
+    }
+    
+    
+    
+    
+    html += "</tbody></table>"; 
+    
+    html += "<a>Kies de gewenste bezorgdag tijdens het afronden van de bestelling. Door producten te combineren bespaar je op verzendkosten en bij hogere afname kom je in aanmerking voor staffelkorting. Deze kortingen worden verrekend in je winkelwagen.</a>";
+
+    html += "</div>";
+
+    document.getElementById("div_other_prices").innerHTML = html; 
+    
+    var html3 = "<table>";
+    html3 += "<tbody>";
+    
+    var afmeting = 0;
+
+    var width_element = document.getElementById("inp_width");
+    if (width_element)
+    {
+        var width_value = width_element.value.trim();
+        if (width_value.length > 0)
+        {
+          afmeting = 1;
+            html3 += "<tr><td class='table_left' style='border:none !important;'><a>Breedte</a></td><td class='table_left' style='border:none !important;'><a>" +  width_value + "cm</a></td></tr>";
+        } 
+    }
+    var height_element = document.getElementById("inp_height");
+    if (height_element)
+    {
+        var height_value = height_element.value.trim();
+        if (height_value.length > 0)
+        {
+          afmeting = 1;
+            html3 += "<tr><td class='table_left'  style='border:none !important;'><a>Hoogte</a></td><td class='table_left' style='border:none !important;'><a>" +  height_value + "cm</a></td></tr>";
+            
+        } 
+    }
+    if (afmeting > 0)
+    {
+        for (var j = 1;j < 40;j++)
+        {
+            var title_element = document.getElementById("a_text2_" + j);
+            if (title_element)
+            {
+                var title_element_value = title_element.innerText;
+                var value_element = document.getElementById("a_text_" + j);
+                var value_element_value = value_element.innerText;
+
+                html3 += "<tr><td class='table_left'  style='border:none !important;'><a>" + title_element_value + "</a></td><td class='table_left' style='border:none !important;'><a>" +  value_element_value + "</a></td></tr>";
+            }
+
+        }
+    }
+
+
+    
+    html3 += "</tbody>";
+    html3 += "</table>";
+
+
+    
+
+    var html2 = "<div class=''>";
+    html2 += "<table class='table'>";
+    html2 += "<thead><th><span>Product</span></th><th></th><th><span>Aantal</span></th></thead>";
+    html2 += "<tbody>";
+    html2 += "<tr>";
+    var product_img_src = "";
+    var product_img = document.getElementsByClassName("fotorama__img");
+    if (product_img)
+    {
+        product_img_src = product_img.item(0).src;
+    }
+    html2 += "<td class='last_img_div' style='border:none !important;'><div><img src='" + product_img_src + "' class='last_img' /></div></td>";
+
+    
+    
+    
+   
+
+    
+
+    html2 += "<td style='border:none !important'>" +  html3 + "</td>";
+     var selected_qty = document.getElementById("qty").value.trim();
+
+    html2 += "<td class='last_img_div2' style='border:none !important'><span>" + selected_qty +"</span</td>";
+    html2 += "</tr>";
+
+    var selected_total = document.getElementsByClassName("selected_cell").item(0);
+    selected_total = selected_total.getAttribute("total");
+
+    html2 += "<tr><td colspan='2' style='text-align: left;font-weight: bold;font-size: 18px;'><a>Totaal excl. btw</a></td><td style='text-align: right;font-weight: bold;font-size: 18px;'><a>€ " + selected_total + "</a</td></tr>";
+    html2 += "<tr><td colspan='2'  style='text-align: left;font-weight: bold;font-size: 15px;'><a>Verzendkosten (vanaf)</a></td><td style='text-align: right;font-weight: bold;font-size: 15px;'><a id='a_shipping_fee'><img style='width:30px' src='https://<?=  $_SERVER["SERVER_NAME"] ?>/pub/media/materialprice/media/pattern/loading.gif' /></a></td></tr>";
+
+
+    html2 += "</tbody>";
+    html2 += "</table>";
+    html2 += "</div>";
+
+    html2 += `<button onclick="add_to_cart()" class="button btn-info btn-lg btn-block button--fw _has-icon" style='width:100%'>
+                <div id="btn_click_div1" style="display:block"><i class="icon icon--cart-white"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+        <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+        </svg></i>
+                <span>Toevoegen aan winkelwagen</span></div>
+                <div  id="btn_click_div2" style="display:none"><img style="width:30px" src="https://<?=  $_SERVER['SERVER_NAME'] ?>/pub/media/materialprice/media/pattern/loading.gif" /></div>
+            </button>`;
+    
+    
+    document.getElementById("div_panel").innerHTML = html2; 
+    
+}
+
+function add_to_cart()
+{
+    document.getElementById('product-addtocart-button').click();
+    document.getElementById("btn_click_div1").style.display = "none";
+    document.getElementById("btn_click_div2").style.display = "block";
+    
+}
+function get_other_prices(qty,price)
+{
+    console.log(received_data);
+    var prices = received_data.prices;
+    var day_definition = received_data.day_definition;
+    
+    var output = [];
+    for (var i = 0;i < prices.length;i++)
+    {
+        var adet = prices[i].adet;
+        if (adet == qty)
+        {
+            console.log(prices[i]);
+            var num = 0;
+            var keys = Object.keys(prices[i]);
+            console.log(keys);
+            
+            for (var j=0;j < keys.length;j++)
+            {
+                var key = keys[j];
+                if (key.indexOf("price") !== -1)
+                {
+                    var selected_day = parseInt(key.replace("price_",""));
+                    var new_price = prices[i][key];
+                    var diff = new_price - price;
+                    
+                    for (k = 0;k < day_definition.length;k++)
+                    {
+                        var which_day = parseInt(day_definition[k].which_day);
+                        
+                        
+                        if (which_day == selected_day)
+                        {
+                            console.log("selected:" + selected_day);
+                        console.log("which:" + which_day);
+                            console.log(day_definition[k]);
+                            
+                            var i_day       = day_definition[k].day;
+                            var i_monthname = day_definition[k].month_name;
+                            var i_dayname   = day_definition[k].day_name;
+                            
+                            var new_array = [];
+                            new_array["day"] = i_day;
+                            new_array["month_name"] = i_monthname;
+                            new_array["day_name"] = i_dayname;
+                            new_array["diff"] = diff;
+                            output.push(new_array);
+                            
+                        }
+                    }
+                    
+                    
+                    
+                }    
+                
+            
+            }
+            
+            
+        }
+    }
+   
+    
+    var html = "<h3>Afhaal - en bezorgdatums</h3>";
+    html += "<table class = 'table'><thead><th><a>Datum</a></th><th><a>Toeslag</a></th></thead>";
+    html += "<tbody>";
+    
+    for (var l = 0;l < output.length;l++)
+    {
+        var out = output[l];
+        var o_day           = out.day;
+        var o_month_name    = out.month_name;
+        var o_day_name      = out.day_name;
+        var diff            = out.diff;
+        diff = parseFloat(diff).toFixed(2);
+        
+        if (o_month_name == "oktober")
+        {
+          o_month_name = "okt";
+        }
+
+        if (o_month_name == "januari")
+        {
+          o_month_name = "jan";
+        }
+
+        if (o_month_name == "februari")
+        {
+          o_month_name = "febr";
+        }
+
+        if (o_month_name == "maart")
+        {
+          o_month_name = "mrt";
+        }
+
+        if (o_month_name == "april")
+        {
+          o_month_name = "apr";
+        }
+
+        if (o_month_name == "mei")
+        {
+          o_month_name = "mei";
+        }
+
+        if (o_month_name == "juni")
+        {
+          o_month_name = "juni";
+        }
+
+        if (o_month_name == "juli")
+        {
+          o_month_name = "juli";
+        }
+  
+        if (o_month_name == "augustus")
+        {
+          o_month_name = "aug";
+        }
+       
+        if (o_month_name == "september")
+        {
+          o_month_name = "sep";
+        }
+
+        if (o_month_name == "november")
+        {
+          o_month_name = "nov";
+        }
+
+        if (o_month_name == "december")
+        {
+          o_month_name = "dec";
+        }
+
+
+
+
+
+        if (diff > 0)
+        {
+               html += "<tr><td><div><div  class='date_square'><a class='date_square_a'>"  + o_day +  "</a><a class='date_square_a2'>" + o_month_name + "</a></div><div class='date_square2'><a>" + o_day_name + "</a></div></td><td style='width:100px'><a class='date_square_diff'>€ " + diff + "</a></td></tr>";
+     
+        }
+        else
+        {
+                html += "<tr><td><div><div  class='date_square'><a class='date_square_a'>"  + o_day +  "</a><a class='date_square_a2'>" + o_month_name + "</a></div><div class='date_square2'><a>" + o_day_name + "</a></div></td><td style='width:100px'><a class='date_square_diff'>Geen Toeslag</a></td></tr>";
+    
+        }
+    }
+    
+    
+    
+    
+    html += "</tbody></table>"; 
+    
+    html += "<a>Kies de gewenste bezorgdag tijdens het afronden van de bestelling. Door producten te combineren bespaar je op verzendkosten en bij hogere afname kom je in aanmerking voor staffelkorting. Deze kortingen worden verrekend in je winkelwagen.</a>";
+
+    html += "</div>";
+
+    document.getElementById("div_other_prices").innerHTML = html; 
+    
+    var html3 = "<table>";
+    html3 += "<tbody>";
+    
+    var afmeting = 0;
+
+    var width_element = document.getElementById("inp_width");
+    if (width_element)
+    {
+        var width_value = width_element.value.trim();
+        if (width_value.length > 0)
+        {
+          afmeting = 1;
+            html3 += "<tr><td class='table_left' style='border:none !important;'><a>Breedte</a></td><td class='table_left' style='border:none !important;'><a>" +  width_value + "cm</a></td></tr>";
+        } 
+    }
+    var height_element = document.getElementById("inp_height");
+    if (height_element)
+    {
+        var height_value = height_element.value.trim();
+        if (height_value.length > 0)
+        {
+          afmeting = 1;
+            html3 += "<tr><td class='table_left'  style='border:none !important;'><a>Hoogte</a></td><td class='table_left' style='border:none !important;'><a>" +  height_value + "cm</a></td></tr>";
+            
+        } 
+    }
+    if (afmeting > 0)
+    {
+        for (var j = 1;j < 40;j++)
+        {
+            var title_element = document.getElementById("a_text2_" + j);
+            if (title_element)
+            {
+                var title_element_value = title_element.innerText;
+                var value_element = document.getElementById("a_text_" + j);
+                var value_element_value = value_element.innerText;
+
+                html3 += "<tr><td class='table_left'  style='border:none !important;'><a>" + title_element_value + "</a></td><td class='table_left' style='border:none !important;'><a>" +  value_element_value + "</a></td></tr>";
+            }
+
+        }
+    }
+
+
+    
+    html3 += "</tbody>";
+    html3 += "</table>";
+
+
+    
+
+    var html2 = "<div class=''>";
+    html2 += "<table class='table'>";
+    html2 += "<thead><th><span>Product</span></th><th></th><th><span>Aantal</span></th></thead>";
+    html2 += "<tbody>";
+    html2 += "<tr>";
+    html2 += "<td class='last_img_div' style='border:none !important;'><div><img src='https://www.probo.nl/media/catalog/product/cache/d66483f129923ee619bf42d27c66b316/1/7/1784_932adaf5eef00a3d_1.jpg' class='last_img' /></div></td>";
+
+    
+    
+    
+   
+
+    
+
+    html2 += "<td style='border:none !important'>" +  html3 + "</td>";
+     var selected_qty = document.getElementById("qty").value.trim();
+
+    html2 += "<td class='last_img_div2' style='border:none !important'><span>" + selected_qty +"</span</td>";
+    html2 += "</tr>";
+
+    var selected_total = document.getElementsByClassName("selected_cell").item(0);
+    selected_total = selected_total.getAttribute("total");
+
+    html2 += "<tr><td colspan='2' style='text-align: left;font-weight: bold;font-size: 18px;'><a>Totaal excl. btw</a></td><td style='text-align: right;font-weight: bold;font-size: 18px;'><a>€ " + selected_total + "</a</td></tr>";
+    html2 += "<tr><td colspan='2'  style='text-align: left;font-weight: bold;font-size: 15px;'><a>Verzendkosten (vanaf)</a></td><td style='text-align: right;font-weight: bold;font-size: 15px;'><a id='a_shipping_fee'><img style='width:30px' src='https://<?=  $_SERVER['SERVER_NAME'] ?>/pub/media/materialprice/media/pattern/loading.gif' /></a</td></tr>";
+
+
+    html2 += "</tbody>";
+    html2 += "</table>";
+    html2 += "</div>";
+
+    html2 += `<button onclick="add_to_cart()" class="button btn-info btn-lg btn-block button--fw _has-icon" style='width:100%'>
+                <div id="btn_click_div1" style="display:block"><i class="icon icon--cart-white"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart" viewBox="0 0 16 16">
+        <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5zM3.102 4l1.313 7h8.17l1.313-7H3.102zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+        </svg></i>
+                <span>Toevoegen aan winkelwagen</span></div>
+                    <div  id="btn_click_div2" style="display:none"><img style="width:30px" src="https://<?=  $_SERVER['SERVER_NAME'] ?>/pub/media/materialprice/media/pattern/loading.gif" /></div>
+                </button>`;
+    
+    document.getElementById("div_panel").innerHTML = html2; 
+    
+}
+  function arrayMin(arr) {
+      var len = arr.length, min = Infinity;
+      while (len--) {
+        if (arr[len] < min) {
+          min = arr[len];
+        }
+      }
+      return min;
+    };
+    
+var received_data;
+var received_data2;
+function select_price20(day,qty,obj)
+{
+    var tott = obj.getAttribute("total");
+    
+  document.getElementById("qty").value = qty;
+  //get_selected_ringen2(qty);
+  var inp_calculate_value = document.getElementById("inp_calculate").value;
+  if (inp_calculate_value == "0")
+    {
+        get_selected_ringen2(1);
+    }
+  
+  var oplage_element_str = "";
+
+
+  var Productiedagen_element =  document.getElementById("inp_day");
+  var day2 = ""; 
+  if (day == '0'){
+    day2 = 'sameday';
+  }
+  else{
+    day2 = day;
+  }
+
+  Productiedagen_element.value = day2;
+
+  var oplage_element    = document.getElementById("inp_qty");
+  var per_meter_element = document.getElementById("inp_permeter");
+  var per_stuk_element  = document.getElementById("inp_perstuk");
+
+  var oplage_element_id = 0;
+
+  if (oplage_element !== undefined){
+       //oplage_element.value = qty;
+       oplage_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_id = oplage_element.id;
+
+       oplage_element_str = "Oplage per ontwerp";
+  }
+
+  if (per_meter_element !== undefined){
+      // per_meter_element.value = qty;
+       per_meter_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_str = "Oplage per meter";
+  }
+
+  if (per_stuk_element !== undefined){
+       //per_stuk_element.value = qty;
+       per_stuk_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_str = "Oplage per stuk";
+  }
+
+
+  var date = get_date(day);
+  var day_ = date.day;
+  var month = date.month;
+  var year = date.year;
+  var day_name = date.day_name;
+
+  date = day_name + " " + day_ + "-" + month + "-" + year; 
+
+
+
+  var date_element = document.getElementById("inp_leverdatum");
+  date_element.value = date;
+  
+  jQuery('#price_table td').addClass("nonselected_cell");
+  jQuery('#price_table td').removeClass("selected_cell");
+  
+  obj.classList.remove("nonselected_cell");
+  obj.classList.add("selected_cell");
+  
+  var td_price_element = "td_" + day + "_" + qty;
+  var el2 = document.getElementById("td_" + day + "_" + qty);
+  var exl_price = el2.getElementsByClassName("div_0").item(0).innerHTML;
+  
+  if (day == 0){
+    day = 'same day';
+  }
+    get_other_prices2(qty,tott);
+    calculate_shipping_fee();
+    show_dv_right2(qty);
+  }
+function select_price2(day,qty,obj)
+{
+    var tott = obj.getAttribute("total");
+    
+  document.getElementById("qty").value = qty;
+  //get_selected_ringen2(qty);
+  var inp_calculate_value = document.getElementById("inp_calculate").value;
+  if (inp_calculate_value == "0")
+    {
+        get_selected_ringen2(1);
+    }
+  
+  var oplage_element_str = "";
+
+
+  var Productiedagen_element =  document.getElementById("inp_day");
+  var day2 = ""; 
+  if (day == '0'){
+    day2 = 'sameday';
+  }
+  else{
+    day2 = day;
+  }
+
+  Productiedagen_element.value = day2;
+
+  var oplage_element    = document.getElementById("inp_qty");
+  var per_meter_element = document.getElementById("inp_permeter");
+  var per_stuk_element  = document.getElementById("inp_perstuk");
+
+  var oplage_element_id = 0;
+
+  if (oplage_element !== undefined){
+       //oplage_element.value = qty;
+       oplage_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_id = oplage_element.id;
+
+       oplage_element_str = "Oplage per ontwerp";
+  }
+
+  if (per_meter_element !== undefined){
+      // per_meter_element.value = qty;
+       per_meter_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_str = "Oplage per meter";
+  }
+
+  if (per_stuk_element !== undefined){
+       //per_stuk_element.value = qty;
+       per_stuk_element.value = 1;
+       document.getElementById("qty").value = qty;
+
+       oplage_element_str = "Oplage per stuk";
+  }
+
+
+  var date = get_date(day);
+  var day_ = date.day;
+  var month = date.month;
+  var year = date.year;
+  var day_name = date.day_name;
+
+  date = day_name + " " + day_ + "-" + month + "-" + year; 
+
+
+
+  var date_element = document.getElementById("inp_leverdatum");
+  date_element.value = date;
+  
+  jQuery('#price_table td').addClass("nonselected_cell");
+  jQuery('#price_table td').removeClass("selected_cell");
+  
+  obj.classList.remove("nonselected_cell");
+  obj.classList.add("selected_cell");
+  
+  var td_price_element = "td_" + day + "_" + qty;
+  var el2 = document.getElementById("td_" + day + "_" + qty);
+  var exl_price = el2.getElementsByClassName("div_0").item(0).innerHTML;
+  
+  if (day == 0){
+    day = 'same day';
+  }
+    get_other_prices(qty,tott);
+    calculate_shipping_fee();
+    show_dv_right2(qty);
+  }
+  function calculate_shipping_fee()
+  {
+                          var arr = [];
+                  var pname = document.getElementById("inp_pname").value;
+                 var knm = 0;
+                  for (var i = 0;i < 30;i++)
+                  {
+                    
+                    
+                    var content_id = "div_content_" + i;
+                    if (document.getElementById(content_id))
+                    
+                    {
+                    var cards = document.getElementById(content_id).getElementsByClassName("card");
+                    if (cards.length == 0)
+                    {
+                      if (document.getElementById("inp_width"))
+                      {
+                        var width = document.getElementById("inp_width").value;
+                        var height = document.getElementById("inp_height").value;
+                        var amount = document.getElementById("inp_amount").value;
+
+                        var new_arr = new Object();
+                        new_arr.pname = pname;
+                        new_arr.level = i;
+                        new_arr.opt_id = "";
+                        new_arr.value1 = width;
+                        new_arr.value2 = height;
+                        new_arr.value3 = amount;
+
+                        arr.push(new_arr);
+                        knm = i;
+
+                      }    
+                    }
+                    else
+                    {
+                      var selected_item = document.getElementById(content_id).getElementsByClassName("selected") 
+                      if (selected_item.length > 0)
+                      {
+                         selected_item = selected_item.item(0);
+                         var onclick_str = selected_item.getAttribute("onclick");
+						
+							if (onclick_str)
+							{
+								var splitt = onclick_str.split(",");
+								var selected_id = splitt[2];
+
+								var new_arr = new Object();
+								new_arr.pname = pname;
+								new_arr.level = i;
+								new_arr.opt_id = selected_id;
+								new_arr.value1 = "";
+								new_arr.value2 = "";
+								new_arr.value3 = "";
+
+								arr.push(new_arr);
+								knm = i;
+							}
+							else
+							{
+								var button_count = selected_item.getElementsByTagName("button").length;
+								if (button_count > 0)
+								{
+									var button_element = selected_item.getElementsByTagName("button").item(0);
+									var inp_element = selected_item.getElementsByTagName("input").item(0);
+									var button_onclick_str = button_element.getAttribute("onclick");
+									
+									var splitt = button_onclick_str.split(",");
+									var selected_id = splitt[3];
+
+									var new_arr = new Object();
+									new_arr.pname = pname;
+									new_arr.level = i;
+									new_arr.opt_id = selected_id;
+									new_arr.value1 = inp_element.value.trim();
+									new_arr.value2 = "acsp";
+									new_arr.value3 = "";
+
+									arr.push(new_arr);
+									knm = i;
+								
+								
+								}
+							}
+		
+                  }
+                  }
+                  
+                  
+                
+                    } 
+                  }
+                
+                
+                
+                var accessories_divs = document.getElementById("div_product_accessories").getElementsByClassName("selected");
+                  if (accessories_divs.length > 0)
+                  {
+                      for (var j = 0;j < accessories_divs.length;j++)
+                      {
+                          var option_id = accessories_divs.item(j).id;
+                          option_id = option_id.replace("div_acs_","");
+							
+						  var input = accessories_divs.item(j).getElementsByTagName("input");
+						  if (input.length > 0)
+						  {
+							var input_value = accessories_divs.item(j).getElementsByTagName("input").item(0).value.trim();
+							var new_arr = new Object();
+							new_arr.pname = pname;
+							new_arr.level = knm + 1;
+							new_arr.opt_id = option_id;
+							new_arr.value1 = input_value;
+							new_arr.value2 = "acs";
+							new_arr.value3 = "";
+                            
+                            
+                           
+
+						arr.push(new_arr);
+						  }
+               }
+                      
+                  }
+                
+                   var new_arr = new Object();
+                   new_arr.json = arr;
+                   new_arr.productname = document.getElementById("inp_pname").value.trim();  
+                   new_arr.productid = document.getElementById("inp_pid").value.trim();  
+                   new_arr.customerid = document.getElementById("inp_customerid").value.trim(); 
+                   new_arr.customeremail = document.getElementById("inp_customeremail").value.trim();
+                   new_arr.site =  window.location.hostname;
+
+                  var myJsonString = JSON.stringify(new_arr);
+                  //myJsonString = myJsonString.replace(/"/gi, "'");
+              console.log(myJsonString);
+              
+              var link = location.protocol + '//' + location.hostname + '/code/productionprocess/getdat.php';
+              //myJsonString = JSON.stringify(myJsonString);
+              console.log(myJsonString);
+              
+              
+              var productid = document.getElementById("inp_pid").value.trim();
+              var selected_cell = document.getElementsByClassName("selected_cell").item(0);
+              var selected_cell_id = selected_cell.id;
+              var selected_cell_split = selected_cell_id.split("_");
+              var qty = selected_cell_split[2];
+              var leverdatum = document.getElementById("inp_leverdatum").value;
+              var day = selected_cell_split[1];
+              if (day > 0)
+              {
+              jQuery.post(link,
+              {
+                json: myJsonString,
+                productid: productid,
+                qty: qty,
+                l: leverdatum,
+                m: "calculateshippinfee"
+              },
+              function(data, status){
+             
+                  if (data)
+                  {
+                      if (data.length > 0)
+                      {
+                        var json = JSON.parse(data);
+                        var stat = json.status;
+                        if (stat == "ok")
+                        {
+                            var shipping_fee = "";
+                            var shipping_fee_with_tax = "";
+                            var prices = json.prices;
+                            
+                            var shipping_prices_array = new Array();
+                            for (var i = 0;i < prices.length;i++)
+                            {
+                                var deliveries = prices[i].deliveries;
+                                for (var j = 0;j < deliveries.length;j++)
+                                {
+                                    var shipping_method = deliveries[j].shipping_method_api_code;
+                                    var shipping_prices = deliveries[j].prices;
+                                    var shipping_purchase_price = shipping_prices.purchase_price;
+                                    var purchase_price_incl_vat = shipping_prices.purchase_price_incl_vat;
+                                        
+                                       shipping_prices_array.push(shipping_purchase_price);
+                                    
+                                    
+                                }
+                                
+                            }
+                            
+                            
+                            shipping_fee = arrayMin(shipping_prices_array);
+                            shipping_fee = shipping_fee.toFixed(2);
+                            document.getElementById("a_shipping_fee").innerHTML = "€&nbsp;" + shipping_fee;
+                            
+                            
+                         }        
+                      }
+                      else
+                      {
+                          alert("An error occured.Please contact to the company");
+                      }
+                  }
+                  
+                  
+                
+              });
+  
+              }
+              
+    }
+  function get_option_text(opt_id,level)
+  {
+      console.log(opt_id);
+      console.log(level);
+      if (level > 1 && opt_id !== null)
+      {
+          var text = 0;
+          level = level - 1;
+          var content_element = document.getElementById("div_content_" + level);
+          var divs = content_element.getElementsByTagName("div");
+          for (var i = 0;i < divs.length;i++)
+          {
+                var onclick_element =  divs.item(i).getAttribute("onclick");
+                if (onclick_element !== null)
+                {
+                    var split = onclick_element.split(",")[2];
+                    if (split == opt_id)
+                    {
+                        var title = divs.item(i).getElementsByClassName("card-title").item(0).innerHTML;
+                   
+                         document.getElementById("a_text_" + level).innerText = title;
+                    }
+                   
+                }    
+                
+          } 
+      }
+     
+  }
+  
+  function get_opt(optionarray,level,opt_id,last,obj,sel,acs)
+    {
+        show_down(level); 
+		get_option_text(opt_id,level);
+        document.getElementById("div_product_quantity2").innerHTML = "";
+        document.getElementById("div_product_accessories").innerHTML = "";
+        document.getElementById("div_other_prices").innerHTML = "";
+        document.getElementById("div_panel").innerHTML = "";
+      
+		
+
+			
+		
+	  
+        if (sel == 1 && acs == 0)
+        {
+            select_current(level,obj);
+        }
+        if (sel == 1 && acs == 1)
+        {
+            select_current2(level,obj);
+        }
+         remove_divs(level);
+        var pname = document.getElementById("inp_pname").value;
+        if (last == 0)
+        {
+		var width = 0;
+		var height = 0;
+		if (document.getElementById("inp_width"))
+		{
+			width = document.getElementById("inp_width").value.trim();
+		};	
+		if (document.getElementById("inp_height"))
+		{
+			height = document.getElementById("inp_height").value.trim();
+		};	
+        var http = new XMLHttpRequest();
+			var url = location.protocol + '//' + location.hostname + '/code/productionprocess/getdat.php';
+			var params = 'm=getopt&level=' + level + '&parent=' + opt_id + '&pname=' + pname + '&width=' + width + '&height=' + height;
+      console.log(params);
+			http.open('POST', url, true);
+
+			//Send the proper header information along with the request
+			http.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+
+			http.onreadystatechange = function() {//Call a function when the state changes.
+				if(http.readyState == 4 && http.status == 200) {
+					var data = http.responseText;
+					     var json = JSON.parse(data);
+               
+						if (json.length > 0){
+						var title = "";
+						if (json[0].title)
+						{
+							title = json[0].title;
+						}
+						
+                   
+                    
+                   
+                    
+						var html1 =  `  <div class="jumbotron"  id="div_label_` + level + `" style="clear:both;height:40px">
+												<a style="float:left">
+                                                    <svg aria-hidden="true" focusable="false" data-prefix="fac" data-icon="input-radio-backdrop" class="svg-inline--fa fa-input-radio-backdrop fa-w-14 fa-7 text-white" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 437 512"><path fill="currentColor" d="M435.647,255c0,119.846-97.154,217-217,217s-217-97.154-217-217S98.8,38,218.647,38,435.647,135.154,435.647,255Z"></path></svg>
+                                                </a>
+                                                <a style="position:absolute;display:none" id="a_check_` + level + `">
+                                                <svg aria-hidden="true" focusable="false" data-prefix="fac" data-icon="check" class="svg-inline--fa fa-check fa-w-11 fa-3 text-green" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 512"><path fill="currentColor" d="M346 66a47 47 0 00-11 0c-24 4-46 16-58 32-52 65-98 138-137 217l-12 24-11-24c-13-27-25-52-38-75l-1-1c-3-2-12-4-30 1-25 8-43 21-47 28l-1 2 1 1a1457 1457 0 0179 172v2h2a23 23 0 007 1c9 0 19-2 31-7s22-10 29-16a35 35 0 0011-14c47-125 111-239 188-338l4-4z"></path></svg>
+                                                </a>
+                                                
+                                                <div style="width:auto;float:left;text-indent:10px"><a id="a_text2_` + level + `">` + title + `</a><\/div>
+                                                
+                                                <div style="float:right">
+                                                
+                                                    <a id="a_text_` + level + `"></a>
+                                                    <a id="a_up_` + level + `" onclick="show_down(` + level + `)" style="float:right;width: 20px;padding-left: 5px;cursor: pointer;"><svg aria-hidden="true" focusable="false" data-prefix="fac" data-icon="double-chevron-up" class="svg-inline--fa fa-double-chevron-up fa-w-12 fa-2 text-warm-gray-500" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 512"><path fill="currentColor" d="M0 395l185-185 185 185-38 38-147-153L38 433zm0-130L185 80l185 185-38 38-147-153L38 303z"></path></svg></a>
+                                                    <a id="a_down_` + level + `" onclick="show_up(` + level + `)" style="float:right;width: 20px;padding-left: 5px;cursor: pointer;display:none"><svg aria-hidden="true" focusable="false" data-prefix="fac" data-icon="double-chevron-down" class="svg-inline--fa fa-double-chevron-down fa-w-12 fa-2 text-warm-gray-500" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 512"><path fill="currentColor" d="M370 117L185 303 0 117l38-37 147 152L332 80zm0 130L185 433 0 247l38-37 147 152 147-152z"></path></svg></a>
+                                                </div>
+                                              <\/div>`; 
+                          require(['jquery'], function($) {
+
+                                            $(document).ready(function() {
+                                                var cnt = document.getElementById("div_product_options").innerHTML;
+                                                if (cnt.indexOf(html1) == -1)
+                                                {
+                                                    jQuery("#div_product_options").append(html1);
+                                                }
+                                                
+
+                                            });
+
+                                        });
+                                        
+						
+						
+						var html2 = "";
+						
+						var width_count = 0;
+						var height_count = 0;
+						var amount_count = 0;
+						var sizes = 0;
+						if (json.length > 0)
+						{
+							for (var i = 0; i < json.length;i++)
+							{
+								var opt_code = json[i].codee;
+								if (opt_code == 'width')
+								{
+									width_count += 1;
+									sizes += 1;
+								}
+								if (opt_code == 'height')
+								{
+									height_count += 1;
+									sizes += 1;
+								}
+								if (opt_code == 'amount')
+								{
+									amount_count += 1;	
+									sizes += 1;
+								}
+							}
+						}
+                    
+                    if (sizes > 0)
+                    {
+                            onclick_str =  "size_control(optionsarray," + (level + 1) + "," + json[0].id + "," + last + ");";   
+                           html2 =  `<div id="div_content_` + level + `" style="height:auto;" class="form-horizontal" style="padding:10px">`;
+                        if (width_count > 0)
+						{
+							html2 +=  `<div class="input-group col-sm-4 col-lg-4" style="float:left;margin-bottom:10px;">
+										<label class="control-label input-group-text" style="" for="width">Breedte: <\/label><br>
+										<input type="text" autocomplete="off" class="form-control" onkeypress='return (event.charCode >= 48 && event.charCode <= 57) || event.charCode == 46'  placeholder="" id="inp_width" style="float:left;width:50px;" aria-label="width" aria-describedby="basic-addon0">
+										<div class="input-group-append" style="float:left">
+											<span class="input-group-text" id="basic-addon0">cm<\/span>
+										<\/div>
+									<\/div>`;
+						}
+						if (height_count > 0)
+						{
+							html2 +=  `<div class="input-group  col-sm-4 col-lg-4"  style="float:left">
+											<label class="control-label input-group-text"  style="" for="height">Hoogte: <\/label><br>
+											<input type="text"  autocomplete="off" onkeypress='return (event.charCode >= 48 && event.charCode <= 57) || event.charCode == 46'   class="form-control" placeholder="" id="inp_height" style="width:50px;float:left;" aria-label="height" aria-describedby="basic-addon1">
+											<div class="input-group-append" style="float:left;">
+												<span class="input-group-text" id="basic-addon1">cm<\/span>
+											<\/div>
+									<\/div>`;
+						}			
+						if (amount_count > 0)
+						{
+							html2 +=  `<div class="input-group col-sm-4 col-lg-4">
+											<label class="control-label input-group-text"  style="" for="amount">Aantal: <\/label><br>
+											<input type="text" autocomplete="off" onkeypress='return (event.charCode >= 48 && event.charCode <= 57)'   class="form-control" placeholder="" style="float:left;width:50px;" id="inp_amount" aria-label="amount" aria-describedby="basic-addon2">
+											<div class="input-group-append" style="float:left">
+												<span class="input-group-text" id="basic-addon2">st<\/span>
+											<\/div>
+									<\/div>`;
+						}
+     
+                           html2 +=  `<div class="form-group">        
+                              <div>
+                                <button type="button" class="btn btn-danger btn-block" style="width:100%" onclick="` +  onclick_str + `">Ga Verder<\/button>
+                              <\/div>
+                            <\/div><\/div>`;
+                            
+                       
+                            
+                            require(['jquery'], function($) {
+
+                                            $(document).ready(function() {
+                                                var cnt2 = document.getElementById("div_product_options").innerHTML;
+                                                if (cnt2.indexOf(html2) == -1)
+                                                {
+                                                    jQuery("#div_product_options").append(html2);
+                                                }
+                                                
+
+                                            });
+
+                                        });    
+                       
+        
+        
+                    }
+                    else
+                    {
+                        html2 = `<div id="div_content_` + level + `" style="margin-top:10px;">`;
+                         for (var i = 0; i < json.length;i++)
+                        {
+                            var id    = json[i].id;
+                            var opt_code    = json[i].codee;
+                            var name        = json[i].name;
+                            var image       = json[i].image;
+                            var _level       = json[i].level;
+                            var description = json[i].description;
+                            var parent_id   = json[i].parent_id;
+                            var valuee      = json[i].valuee;
+                            
+                            var son = json[i].son;
+                            
+                            if (!description)
+                            {
+                                description = "";
+                            }
+                            
+                            var image_str = "";
+                            if (image)
+                            {
+                                
+                                image_str = `<img class="card-img-top" src="` + image + `" alt="Card image" style="width:100%">`;
+                            }
+                            var checkmark = `<img src="https://ttreprospaces.fra1.digitaloceanspaces.com/productoption/checkmark.svg" class="checkmark"  />`;
+                            
+                          if (valuee)
+                          {
+							   var image_str = "";
+                            if (image)
+                            {
+                                
+                                image_str = `<img class="card-img-top" src="` + image + `" alt="Card image" style="height:100px;width:100px;margin-left:auto;margin-right:auto">`;
+                            }
+                            onclick_str =  "num_control(this,optionsarray," + (level + 1) + "," + id + "," + son + ",this,1,1);";   
+                                 html2 +=   `<div class="card col-sm-4 col-lg-4" style="float:left;cursor:pointer;margin-bottom:10px;">
+								 ` + checkmark +  `
+                                            ` + image_str +  `
+                                                <div class="card-body" style="">
+                                                <h6 class="card-title" style="font-size:0.9em">` + name + `<\/h6>
+                                              
+                                                <p class="card-text" style="font-size:9px">` + description + `<\/p>
+                                                
+                                            <\/div>
+<div style="width:100%;margin-bottom:10px">
+                                                    <input type="text" class="inp_tun" onkeypress="return (event.charCode >= 48 && event.charCode <= 57) || event.charCode == 46" value="` + valuee + `" />
+                                                  <button type="button" style="float:right;border-radius:10px" class="btn btn-info" onclick=` + onclick_str + `>DOORGAN<\/button>
+                                                <\/div>
+                                        <\/div>`;
+                          }
+                          else
+                          {
+                                onclick_str =  "get_opt(optionsarray," + (level + 1) + "," + id + "," + son + ",this,1,0)";   
+                            html2 +=   `<div class="card col-sm-4 col-lg-4" style="float:left;cursor:pointer;margin-bottom:10px" onclick=` + onclick_str + `>
+                            ` + checkmark +  `
+                                            ` + image_str +  `
+                                                <div class="card-body" style="">
+                                                <h6 class="card-title" style="font-size:0.9em">` + name + `<\/h6>
+                                              
+                                                <p class="card-text" style="font-size:9px">` + description + `<\/p>
+                                            <\/div>
+                                        <\/div>`;
+                          }
+                           
+                        }
+                        html2 += `<\/div>`;
+                     
+                        
+                        require(['jquery'], function($) {
+
+                                            $(document).ready(function() {
+                                                var cnt2 = document.getElementById("div_product_options").innerHTML;
+                                                if (cnt2.indexOf(html2) == -1)
+                                                {
+                                                    jQuery("#div_product_options").append(html2);
+                                                }
+                                                
+
+                                            });
+
+                                        }); 
+                                        
+                                        
+                                        
+						
+						//setTimeout(resize_heights(level),1500);
+						slide_selected(level,last);
+                        show_down(level - 1);
+                         document.getElementById("a_check_" + (level - 1)).style.display = "block";
+					}
+                    }
+                    
+                    
+				}
+			}
+			http.send(params);
+        }
+          else
+          {
+              
+             // get_accessories(opt_id);
+			        document.getElementById("div_product_quantity2").innerHTML = '  <img height="200" src="' + location.protocol + '//' + location.hostname  + '/pub/media/materialprice/media/pattern/loading.gif"  style="width:30px;height:30px" width="200"><\/img>';
+            show_down(level - 1);    
+            document.getElementById("a_check_" + (level - 1)).style.display = "block";
+             calculate_table();
+          }
+         
+    }
+	
+	function sleep(milliseconds) {
+	  var start = new Date().getTime();
+	  for (var i = 0; i < 1e7; i++) {
+		if ((new Date().getTime() - start) > milliseconds){
+		  break;
+		}
+	  }
+}
+function delay(delayInms) {
+  return new Promise(resolve => {
+    setTimeout(() => {
+      resolve(2);
+    }, delayInms);
+  });
+}
+	async function slide_selected(level,son)
+	{
+		let delayres = await delay(1000);
+		if (son == 0)
+		{
+			var element = "div_content_" + (level + 1);
+            
+            if (document.getElementById("div_content_" + (level + 1)))
+            {
+                jQuery('html, body').animate({
+                    scrollTop: jQuery("#" + element).offset().top - 250
+                }, 1000);
+            }
+            else
+            {
+                slide_selected(level,son);
+            }
+             
+			
+		}
+		
+	}
+    
+    async function slide_accordion(id)
+	{
+		let delayres = await delay(500);
+		var element = "div_" + id;
+     jQuery('html, body').animate({
+            scrollTop: jQuery("#" + element).offset().top - 150
+        }, 1000);
+			
+
+
+	}
+
+	async function resize_heights(level)
+	{
+		var content = document.getElementById("div_content_" + level);
+		var cards = content.getElementsByClassName("card");
+		var hei = new Array();
+		for (var i = 0; i < cards.length;i++)
+		{
+			var card = content.getElementsByClassName("card").item(i);
+			let delayres = await delay(50);
+			var height = jQuery(".card-body").height();
+			var image_count = card.getElementsByTagName("img").length;
+			
+			const img = new Image();
+			img.onload = function() {
+			  height = jQuery(".card-body").height() + this.height;
+			  hei.push(height + 20);
+			}
+			img.src = card.getElementsByTagName("img").item(0).src;
+
+
+			var button_count = card.getElementsByTagName("button").length;
+			if (button_count > 0)
+			{
+				
+					hei.push(height + 50);
+			}
+		}
+		
+		var max_of_array = Math.max.apply(Math, hei);
+		for (var i = 0; i < cards.length;i++)
+		{
+			var card = content.getElementsByClassName("card").item(i);
+			card.style.height = max_of_array + "px";
+			
+		}
+		
+	
+		
+	}
+	function num_control(obj,optionsarray,level, id ,son ,obj ,a1,a2)
+	{
+		var numparent = obj.parentElement;
+		var num_parent_value = numparent.getElementsByTagName("input").item(0).value.trim();
+		if (num_parent_value.length > 0)
+		{
+			get_opt(optionsarray,level,id,son,obj,a1,a2);
+		}
+		else
+		{
+			alert("you must enter a value");	
+			document.getElementById("div_product_accessories").innerHTML = "";
+	}
+	}
+	function hide_qty(event,obj,id)
+	{
+ 
+    
+		if(amIclicked(event, obj))
+		{
+			jQuery("#div_acs_qty_" + id).css("display", "none");
+			var image = document.getElementById("div_acs_" + id).getAttribute("data-img");
+		
+			jQuery("#div_acs_" + id).css("background","url(" + image + ")");
+			jQuery("#div_acs_" + id).css("background-repeat","no-repeat");
+			jQuery("#div_acs_" + id).css("background-position","center top");
+				jQuery("#div_acs_" + id).css("background-size", "100% 80%");
+			obj.removeAttribute("onclick");
+			obj.setAttribute("onclick","show_qty(event,this," + id + ")");
+      
+			document.getElementById("div_product_quantity2").innerHTML = '  <img height="200" src="https://test.ttrepro.nl/media/pattern/loading.gif" style="width:30px;height:30px" width="200"><\/img>';
+			setTimeout(calculate_table,200);
+			
+			select_accessories();		
+		
+		
+		}
+		
+		
+		
+	}
+    function show_qty(event,obj,id)
+	{
+	
+		
+		if(amIclicked(event, obj))
+		{
+			jQuery("#div_acs_" + id).css("background", "");
+			jQuery("#div_acs_qty_" + id).css("display", "block");
+		
+			obj.removeAttribute("onclick");
+			obj.setAttribute("onclick","hide_qty(event,this," +  id + ")");
+			document.getElementById("div_product_quantity2").innerHTML = '  <img height="200" src="https://test.ttrepro.nl/media/pattern/loading.gif" style="width:30px;height:30px" width="200"><\/img>';
+			setTimeout(select_accessories,100);
+			setTimeout(calculate_table,200);
+      
+		}
+	}
+
+
+  
+  
+  
+  function amIclicked(e, element)
+{
+	select_accessories();
+    e = e || event;
+    var target = e.target || e.srcElement;
+
+	
+	if (target.id.indexOf("div_plus_") !== -1 || element.id.indexOf("div_plus_") !== -1)
+	{	
+		var qty_el = "";
+		if (target.id.length > 0)
+		{
+			qty_el = target.id.replace("div_plus_","qty_");
+		}
+		if (element.id.length > 0)
+		{
+			qty_el = element.id.replace("div_plus_","qty_");
+		}
+    var qty_el2 = qty_el.replace("qty_","");
+    console.log("+++++++div_acs_" + qty_el2);
+    
+    var acs_str = "";
+    if (qty_el2.indexOf("div_acs_") == -1)
+    {
+      acs_str = "div_acs_" + qty_el2;
+    }
+    else
+    {
+        acs_str = qty_el2;
+    }
+    
+
+    
+
+	 qty_el = qty_el.replace("div_acs_","qty_");
+		var deg1 = document.getElementById(qty_el).value.trim();
+		if (deg1.length == 0)
+		{
+			deg1 = "0";
+		}
+		var deg = parseInt(deg1); 
+		deg = deg + 1 ;
+		document.getElementById(qty_el).value = deg;
+    
+    document.getElementById("div_product_quantity2").innerHTML = '<img height="200" src="https://test.ttrepro.nl/media/pattern/loading.gif" style="width:30px;height:30px" width="200"><\/img>';
+
+    setTimeout(calculate_table,200);
+    
+	}
+	if (target.id.indexOf("div_minus_") !== -1 || element.id.indexOf("div_minus_") !== -1)
+	{	
+		var qty_el = "";
+		if (target.id.length > 0)
+		{
+			qty_el = target.id.replace("div_minus_","qty_");
+		}
+		if (element.id.length > 0)
+		{
+			qty_el = element.id.replace("div_minus_","qty_");
+		}
+        var qty_el2 = qty_el.replace("qty_","");
+    console.log("+++++++div_acs_" + qty_el2);
+    
+    var acs_str = "";
+    if (qty_el2.indexOf("div_acs_") == -1)
+    {
+      acs_str = "div_acs_" + qty_el2;
+    }
+    else
+    {
+        acs_str = qty_el2;
+    }
+    
+		var deg1 = document.getElementById(qty_el).value.trim();
+		if (deg1.length == 0)
+		{
+			deg1 = "0";
+		}
+		var deg = parseInt(deg1); 
+		deg = deg - 1 ;
+		if (deg >= 0)
+		{
+			document.getElementById(qty_el).value = deg;
+      
+      document.getElementById("div_product_quantity2").innerHTML = '<img height="200" src="https://test.ttrepro.nl/media/pattern/loading.gif" style="width:30px;height:30px" width="200"><\/img>';
+	  
+      setTimeout(calculate_table,200);
+		}
+		
+	}
+    if(target.id==element.id)
+        return true;
+    else
+        return false;
+}
+   function calculate_table()
+    {
+
+		
+		
+                
+                  var arr = [];
+                  var pname = document.getElementById("inp_pname").value;
+                 var knm = 0;
+                  for (var i = 0;i < 30;i++)
+                  {
+                    
+                    
+                    var content_id = "div_content_" + i;
+                    if (document.getElementById(content_id))
+                    
+                    {
+                    var cards = document.getElementById(content_id).getElementsByClassName("card");
+                    if (cards.length == 0)
+                    {
+                      if (document.getElementById("inp_width"))
+                      {
+                        var width = document.getElementById("inp_width").value;
+                        var height = document.getElementById("inp_height").value;
+                        var amount = document.getElementById("inp_amount").value;
+
+                        var new_arr = new Object();
+                        new_arr.pname = pname;
+                        new_arr.level = i;
+                        new_arr.opt_id = "";
+                        new_arr.value1 = width;
+                        new_arr.value2 = height;
+                        new_arr.value3 = amount;
+
+                        arr.push(new_arr);
+                        knm = i;
+
+                      }    
+                    }
+                    else
+                    {
+                      var selected_item = document.getElementById(content_id).getElementsByClassName("selected") 
+                      if (selected_item.length > 0)
+                      {
+                         selected_item = selected_item.item(0);
+                         var onclick_str = selected_item.getAttribute("onclick");
+						
+							if (onclick_str)
+							{
+								var splitt = onclick_str.split(",");
+								var selected_id = splitt[2];
+
+								var new_arr = new Object();
+								new_arr.pname = pname;
+								new_arr.level = i;
+								new_arr.opt_id = selected_id;
+								new_arr.value1 = "";
+								new_arr.value2 = "";
+								new_arr.value3 = "";
+
+								arr.push(new_arr);
+								knm = i;
+							}
+							else
+							{
+								var button_count = selected_item.getElementsByTagName("button").length;
+								if (button_count > 0)
+								{
+									var button_element = selected_item.getElementsByTagName("button").item(0);
+									var inp_element = selected_item.getElementsByTagName("input").item(0);
+									var button_onclick_str = button_element.getAttribute("onclick");
+									
+									var splitt = button_onclick_str.split(",");
+									var selected_id = splitt[3];
+
+									var new_arr = new Object();
+									new_arr.pname = pname;
+									new_arr.level = i;
+									new_arr.opt_id = selected_id;
+									new_arr.value1 = inp_element.value.trim();
+									new_arr.value2 = "";
+									new_arr.value3 = "";
+
+									arr.push(new_arr);
+									knm = i;
+								
+								
+								}
+							}
+		
+                  }
+                  }
+                  
+                  var accessories_divs = document.getElementById("div_product_accessories").getElementsByClassName("selected");
+                  if (accessories_divs.length > 0)
+                  {
+                      for (var j = 0;j < accessories_divs.length;j++)
+                      {
+                          var option_id = accessories_divs.item(j).id;
+                          option_id = option_id.replace("div_acs_","");
+							
+						  var input = accessories_divs.item(j).getElementsByTagName("input");
+						  if (input.length > 0)
+						  {
+							var input_value = accessories_divs.item(j).getElementsByTagName("input").item(0).value.trim();
+							var new_arr = new Object();
+							new_arr.pname = pname;
+							new_arr.level = knm + 1;
+							new_arr.opt_id = option_id;
+							new_arr.value1 = input_value;
+							new_arr.value2 = "acs";
+							new_arr.value3 = "";
+
+							arr.push(new_arr);
+						  }
+               }
+                      
+                  }
+                
+                    } 
+                  }
+                
+                
+                   var new_arr = new Object();
+                   new_arr.json = arr;
+                   new_arr.productname = document.getElementById("inp_pname").value.trim();  
+                   new_arr.productid = document.getElementById("inp_pid").value.trim();  
+                   new_arr.customerid = document.getElementById("inp_customerid").value.trim(); 
+                   new_arr.customeremail = document.getElementById("inp_customeremail").value.trim();
+
+
+                  var myJsonString = JSON.stringify(new_arr);
+              console.log(myJsonString);
+                var link = location.protocol + '//' + location.hostname + "/code/productionprocess/getdat.php";
+                var posted_data = "m=getpricetable&data=" +  myJsonString;   
+                
+                document.getElementById("inp_jsonstring").value =   myJsonString;
+                jQuery.post(link,
+                  {
+                    m: "getpricetablemainnew2",
+                    dat: myJsonString,
+                    site: "snellermedia"
+                  },
+                  function(data, status){
+                    if (data)
+                      {
+                            data = JSON.parse(data);
+                            var stat = data.stat;
+                            if (stat == 'fail')
+                            {
+                                //alert(data.msg);
+                            }
+                            else
+                            {
+                                
+                                document.getElementById("div_product_quantity2").innerHTML = "";
+                                document.getElementById("div_other_prices").innerHTML = "";
+                                document.getElementById("div_panel").innerHTML = "";
+                                
+                                received_data = data;
+                                fill_tablee3(data);
+                                document.getElementById("div_product_quantity2").style.display = "block";
+                                if (document.getElementById('price_table'))
+                                {
+                                    document.getElementById('price_table').scrollIntoView();
+                                }
+                                
+                            }
+                            
+                      }
+                  });
+             
+          
+		
+    }
+
+  function qty_minus(event,obj,id)
+  {
+	if(amIclicked(event, obj))
+    {
+		
+		
+	}	
+  }
+  function qty_plus(event,obj,id)
+  {
+	 if(amIclicked(event, obj))
+    {	
+			
+		
+	}		
+  }
+  
+  function getUrlVars() {
+    var vars = {};
+    var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+        vars[key] = value;
+    });
+    return vars;
+}
+  
+  
+      function fill_tablee3(data){
+console.log(data);
+
+if (data == undefined){
+  alert("I cant get the price table from server. Please check the file you have uploaded in admin panel");
+}
+
+
+var days_dizi = new Array();
+tax = document.getElementById("inp_tax").value;
+//var json = JSON.parse(data);
+var json = data;
+var days = json.days;
+var prices = json.prices;
+var day_definition = json.day_definition;
+day_definition_arr = day_definition;
+        
+        var url = new URL(window.location);
+        var c = url.searchParams.get("type");
+        
+
+   if (c == 'sameday')
+   {
+     days = "0|sameday";
+   }
+   else 
+   {
+      
+          var day_arr2 = days.split(",");  
+          days = "";
+          for(var j = 0;j < day_arr2.length;j++)
+          {
+                var dayy2 = day_arr2[j];
+                var dayy_num = dayy2.split("|")[0];
+                if (dayy_num !== "0"){
+                    days += dayy2 + ",";
+                }   
+            
+          }  
+     
+     
+   
+   } 
+  days = days.substring(0, days.length - 1);
+  
+
+var html = "";
+        if (prices){
+        html = `
+        <table id="price_table" class="table table-hover table-bordered" style="text-align:center">
+           <tbody id="price_tbody">
+              <tr class="">
+                 <th style="padding: 4px;" class="aantal header-table" style='width:50px'>
+                    <strong>Oplage<\/strong><br>
+                    <p class="small-header">per ontwerp<\/p>
+                 <\/th>
+                 `;
+                 var day_arr = days.split(",");
+                day_arr = day_arr[day_arr.length - 1];
+                 for(var i = 0;i < 1;i++){
+
+                 var day_text =  "";
+                 var dayy = day_arr[i];
+
+                 dayy = dayy.split("|")[0];
+                 dayy = parseInt(dayy);
+                 days_dizi.push(dayy);
+                 var dayy2 = dayy;
+                 var day_style = day_arr[i].split("|")[1];
+
+                 var day_html = "";
+
+
+
+
+                 var day_stylee = "";
+                 var day_text = "";
+
+
+
+                 if (day_style == 'sameday'){
+                 day_stylee = 'DeliverySameDay';
+                 day_text = 'sameday';
+                 }
+                 if (day_style == 'normaal'){
+                 day_stylee = 'DeliveryStandard';
+                 day_text = 'Normaal levering';
+                 }
+                 if (day_style == 'express'){
+                 day_stylee = 'DeliveryExpress';
+                 day_text = 'Express levering';
+                 }
+                 if (day_style == 'nextday'){
+                 day_stylee = 'DeliveryNextDay';
+                 day_text = 'Next-day';
+                 }
+                 day_style= "budget";
+                 if (day_style == 'budget'){
+                 day_stylee = 'Budget';
+                 day_text = 'Budget levering';
+                 }
+                 if ( day_stylee == ''){
+                 //day_style == 'normale';
+                 day_stylee = 'DeliveryStandard';
+                 day_text = day_style;
+                 }
+
+
+
+
+                 var day_cal = get_date(dayy);
+                 var day = day_cal.day;
+                 var month = day_cal.month_name;
+                 var day_textt = day_cal.day_name;
+
+
+
+                 var day_count = "";
+                 if (dayy2 === 0){
+                 day_count = "sameday";
+                 }
+                 else{
+                 day_count = dayy2 + " Productiedagen";
+                 }
+                 //day_text = "sameday";
+                 day_html = `
+                 <div class="Island Label Label--Delivery  Label--` + day_stylee +  `">` + day_text +  `<\/div>
+                 <time datetime="16-05-2018">
+                    <div style=';
+                       background: 0;
+                       text-align: center;
+                       font-size: .875em;
+                       font-weight: 400;'>` + day_textt +  `<\/div>
+                    <div class="Island Island--Half">
+                       <span class="DeliveryDay">` + day +  `<\/span>
+                       <span class="DeliveryMonth">` + month +  `<\/span>
+                    <\/div>
+                 <\/time>
+                 `;
+                 //<div  class="remaining_day">` + day_count +  `<\/div>
+                 html += `
+                 <th style="padding: 4px;" class="header-table" scope="col">
+                    <p class="small-header">` + day_html + `<\/p>
+                 <\/th>
+                 `;
+                 }
+                 html += `
+              <\/tr>
+
+              `;
+              for (var i = 0;i < prices.length;i++)
+              {
+              var o_qty = prices[i].adet;
+              var o_price_0 = parseFloat(prices[i].price_0);
+              var o_price_0_price = o_price_0 ;
+              var o_price_1 = parseFloat(prices[i].price_1);
+              var o_price_1_price = o_price_1 ;
+              var o_price_2 = parseFloat(prices[i].price_2);
+              var o_price_2_price = o_price_2 ;
+              var o_price_3 = parseFloat(prices[i].price_3);
+              var o_price_3_price = o_price_3 ;
+              var o_price_4 = parseFloat(prices[i].price_4);
+              var o_price_4_price = o_price_4 ;
+              var o_price_5 = parseFloat(prices[i].price_5);
+              var o_price_5_price = o_price_5 ;
+              var o_price_6 = parseFloat(prices[i].price_6);
+              var o_price_6_price = o_price_6 ;
+              var o_price_7 = parseFloat(prices[i].price_7);
+              var o_price_7_price = o_price_7 ;
+              var o_price_7 = parseFloat(prices[i].price_7);
+              var o_price_7_price = o_price_7 ;
+              var o_price_8 = parseFloat(prices[i].price_8);
+              var o_price_8_price = o_price_8;
+              var o_price_9 = parseFloat(prices[i].price_9);
+              var o_price_9_price = o_price_9;
+              var o_price_10 = parseFloat(prices[i].price_10);
+              var o_price_10_price = o_price_10;
+              var o_price_11 = parseFloat(prices[i].price_11);
+              var o_price_11_price = o_price_11;
+              var o_price_12 = parseFloat(prices[i].price_12);
+              var o_price_12_price = o_price_12;
+              var o_price_13 = parseFloat(prices[i].price_13);
+              var o_price_13_price = o_price_13;
+              var o_price_14 = parseFloat(prices[i].price_14);
+              var o_price_14_price = o_price_14;
+              var o_price_15 = parseFloat(prices[i].price_15);
+              var o_price_15_price = o_price_15;
+              var o_price_16 = parseFloat(prices[i].price_16);
+              var o_price_16_price = o_price_16;
+              var o_price_17 = parseFloat(prices[i].price_17);
+              var o_price_17_price = o_price_17;
+              var o_price_18 = parseFloat(prices[i].price_18);
+              var o_price_18_price = o_price_18;
+              var o_price_19 = parseFloat(prices[i].price_19);
+              var o_price_19_price = o_price_19;
+              var o_price_20 = parseFloat(prices[i].price_20);
+              var o_price_20_price = o_price_20;
+              var o_price_21 = parseFloat(prices[i].price_21);
+              var o_price_21_price = o_price_21;
+              var o_price_22 = parseFloat(prices[i].price_22);
+              var o_price_22_price = o_price_22;
+              var o_price_23 = parseFloat(prices[i].price_23);
+              var o_price_23_price = o_price_23;
+              var o_price_24 = parseFloat(prices[i].price_24);
+              var o_price_24_price = o_price_24;
+              var o_price_25 = parseFloat(prices[i].price_25);
+              var o_price_25_price = o_price_25;
+              var o_price_26 = parseFloat(prices[i].price_26);
+              var o_price_26_price = o_price_26;
+              var o_price_27 = parseFloat(prices[i].price_27);
+              var o_price_27_price = o_price_27;
+              var o_price_28 = parseFloat(prices[i].price_28);
+              var o_price_28_price = o_price_28;
+              var o_price_29 = parseFloat(prices[i].price_29);
+              var o_price_29_price = o_price_29;
+              var o_price_30 = parseFloat(prices[i].price_30);
+              var o_price_30_price = o_price_30;
+
+              //var ele = is_showable(o_qty);
+              var ele = 'block';
+              html +=  `
+              <tr id="tr_` + o_qty + `">
+                 <td><a>` + o_qty + `<\/a><\/td>
+                 `;
+                 for (var j = 0; j < days_dizi.length;j++){
+                 var days_dizi_el = days_dizi[j];
+
+                 var o_price_a = "o_price_" + days_dizi_el;
+                 var o_price_b = "o_price_" + days_dizi_el + "_price";
+                 var with_tax = parseFloat(eval(o_price_b)) * (100 + parseFloat(tax)) / 100;
+                 var total = eval(o_price_a);
+                 if (total > 0){
+                 html +=  `<td  id="td_` + days_dizi_el + "_" + o_qty +   `" total="` + total + `" onclick="select_price2(` + days_dizi_el +  `,` + o_qty + `,this)">
+                 <div class="div_0">` + convert_number(eval(o_price_b)) + `<\/div>
+                 <span class="span_0">excl.btw<\/span>
+                 <div class="div_1">` + convert_number(with_tax)  + `<\/div>
+                 <span class="span_1">incl.btw<\/span>
+                 <\/td>`;
+                 }
+                 else{
+				var img_link = location.protocol + '//' + location.hostname + '/media/wysiwyg/matrixprice/icon_call_for_the_price.svg';
+                html +=  `<td  id="td_` + days_dizi_el + "_" + o_qty +   `" total="` + total + `"><img src="` + img_link + `" height="40" /><\/td>`;
+             } 
+                 }           
+                 html +=  `
+              <\/tr>
+              `;
+
+
+              }
+              html += `      <tr id="trr_oplage" class="oplage" style="background-color: rgb(255, 255, 255);">
+                 <td style="padding: 4px;"><input autocomplete="off" style='text-align:center;width:60px;' placeholder="Oplage" type="number" name="qty" id="price_qty" maxlength="12" value="" title="Aantal" class="input-text qty validation-passed"><\/td>
+                 <td colspan="7" style="padding: 4px;cursor: pointer;"><span lass="handmatig-aantallen">indien uw gewenste aantallen er niet tussen staat, kunt u deze hier zelf invoeren<\/span><\/td>
+              <\/tr>
+           <\/tbody>
+        <\/table>
+        `;
+        }
+  else{
+    html = "<h1>There is no price setted for your account. Please talk to your sales manager<\/h1>";
+  }
+
+
+setTimeout(function(){document.getElementById("div_product_quantity2").innerHTML = html;
+                      
+                      if (document.getElementById("price_qty"))
+					  {
+                        document.getElementById("price_qty").addEventListener("keyup", searchQty);
+                      }
+                      },2000);
+
+}
+  
+  function addClassname(name, element) {
+	  element.classList.remove(name);
+	  element.classList.add(name);
+}
+  function remove_all_acs(obj)
+  {
+      var elements = obj.parentElement.getElementsByClassName("div_acss");
+      for (var i = 0;i < elements.length;i++)
+      {
+        elements.item(i).classList.remove("selected");
+        
+        
+      }
+    var element_s = obj.parentElement.getElementsByClassName("div_asc_qty");
+      for (var i = 0;i < element_s.length;i++)
+      {
+        element_s.item(i).style.display = "none";
+		var parelement = element_s.item(i).parentElement;
+		var par_id = parelement.id;
+		par_id = par_id.replace("div_acs_","");
+		var data_img = parelement.getAttribute("data-img");
+		jQuery(parelement).css("background","url(" + data_img + ")");
+		jQuery(parelement).css("background-repeat","no-repeat");
+		jQuery(parelement).css("background-position","center top");
+		jQuery(parelement).css("background-size", "100% 80%");
+		parelement.removeAttribute("onclick");
+		parelement.setAttribute("onclick","show_qty(event,this," + par_id + ")");
+		
+		document.getElementById("div_product_quantity2").innerHTML = '  <img height="200" src="https://test.ttrepro.nl/media/pattern/loading.gif" style="width:30px;height:30px" width="200"><\/img>';
+		setTimeout(calculate_table,200);
+			
+			
+      }
+    addClassname("selected",obj);
+
+    
+  }
+function convert_number(num)
+	{
+		return parseFloat(num).toFixed(2);
+	} 
+var timeout;    
+  function searchQty(){
+    clearTimeout(timeout);
+    timeout = setTimeout(function () {
+         var number = document.getElementById("price_qty").value;
+         var day_qty = document.getElementById("tr_1").getElementsByTagName("td").length - 1;
+         document.getElementById("price_qty").disabled  = true;
+          var customer_id = document.getElementById("inp_customerid").value;
+          var product_id = document.getElementById("inp_pid").value;
+          var jsonstring = document.getElementById("inp_jsonstring").value;
+          
+		var lnk = location.protocol + '//' + location.hostname + "/code/productionprocess/getdat.php";	
+      
+     
+
+		//var product_type = document.getElementById("product_type").value;
+		var tds = document.getElementById("trr_oplage").getElementsByTagName("td");
+
+    if (number == ''){
+      for (var j = 0;j < day_qty;j++){
+        tds.item(j + 1).innerHTML = "<center>-</center>";
+      }
+    }
+
+    if (number > 0){
+
+      var img_ = location.protocol + '//' + location.hostname  + "/pub/media/materialprice/media/pattern/loading.gif";
+      
+      for (var j = 1;j < tds.length;j++){
+        tds.item(j).innerHTML = "<center><img src='" + img_ + "' style='height:40px' /></center>";
+      }
+
+        
+
+        jQuery.post(lnk,
+          {   
+            m: "getpricetablemain customerid: customer_id,
+            productid: product_id,
+            json: jsonstring,
+            num: number,
+            type: "single",
+            site: "snellermedia"
+          },
+              function(data, status){
+                  //var id_order = get_which_row(number);
+    
+    
+                   
+                  console.log(data);
+                  var myObj = JSON.parse(data);
+                  received_data2 = myObj; 
+                  var days = myObj.days;
+                  var prices = myObj.prices;
+                  var adet = number;
+
+
+                
+                for (var m = 0;m < prices.length;m++)
+                {
+                    var selected_price = prices[m];
+                    var selected_adet = selected_price.adet;
+                    if (selected_adet == number)
+                    {
+                       prices = prices[m];
+                    }
+                    
+                }    
+                    console.log(prices);
+                    
+
+                  var tds = document.getElementById("trr_oplage").getElementsByTagName("td");  
+                  
+                  var row = document.getElementById("trr_oplage");
+                  console.log(tds.length);
+                  var first_tds = document.getElementById("tr_1").getElementsByTagName("td");
+                  
+                  if (first_tds.length > tds.length)
+                  {
+                    for (var k = 1;k < tds.length;k++)
+                      { 
+                        row.deleteCell(k);
+                      }  
+                  }
+                  days = days.split(",");
+                  
+                for (var l = days.length - 1;l < days.length;l++)
+                {
+                    var day_con = days[l];
+                    var day_con2 = day_con.split("|")[0]; 
+                    var  price =  eval("prices.price_" + day_con2);
+                    console.log(price); 
+                    if (price == 0)
+                    {
+                        if (tds.item(1))
+                        {
+                            var cell1 = tds.item(1);
+                            var lnk = location.protocol + '//' + location.hostname + "/media/wysiwyg/matrixprice/icon_call_for_the_price.svg";
+                            cell1.outerHTML = `<td id="td_` + day_con2 +  `_` + number + `" style="display:table-cell" total="NaN" class="nonselected_cell">
+                                                          <img src="` +  lnk + `" height="40">
+                                                  </td>`; 
+                        }
+                        else
+                        {
+                            var cell1 = row.insertCell(1);
+                            var lnk = location.protocol + '//' + location.hostname + "/media/wysiwyg/matrixprice/icon_call_for_the_price.svg";
+                            cell1.outerHTML = `<td id="td_` + day_con2 +  `_` + number + `" style="display:table-cell" total="NaN" class="nonselected_cell">
+                                                          <img src="` +  lnk + `" height="40">
+                                                  </td>`; 
+                        }
+                        
+                    }
+                    else
+                    {
+                        var tax = parseFloat(document.getElementById("inp_tax").value);
+                        var day_str3 = price.replace(".",",");
+                        var price2 = parseFloat(day_str3) * (100 + tax) / 100;
+                        
+                        
+                        var div_0_style = "block";
+                        var div_1_style = "none";
+                        var div_d_price = document.getElementById("div_d_price");
+                        if (div_d_price)
+                        {
+                            div_d_price = div_d_price.innerHTML;
+                            if (div_d_price.indexOf("incl. BTW") !== -1)
+                            {
+                                var div_0_style = "none";
+                                var div_1_style = "block";
+                            }
+                        }
+                        
+
+                        
+                        if (tds.item(1))
+                        {
+                            var cell1 = tds.item(1); 
+                            cell1.outerHTML = `<td id="td_` + day_con2 +  `_` + number + `" style="display:table-cell" total="` + price  + `" onclick="select_price20(` + day_con2 + `,` + number + ` ,this)">
+                                                       <div class="div_0" style="display:` + div_0_style + `">€&nbsp;` + price  + `</div>
+                                                       <span class="span_0" style="display:` + div_0_style + `">excl.btw</span>
+                                                       <div class="div_1" style="display:` + div_1_style + `">€&nbsp;` + price2 + `</div>
+                                                       <span class="span_1" style="display:` + div_1_style + `">incl.btw</span>
+                                                    </td>`;
+                        }
+                        else
+                        {
+                           var cell1 = row.insertCell(1);
+                            cell1.outerHTML = `<td id="td_` + day_con2 +  `_` + number + `" style="display:table-cell" total="` + price  + `" onclick="select_price20(` + day_con2 + `,` + number + ` ,this)">
+                                                       <div class="div_0" style="display:` + div_0_style + `">€&nbsp;` + price  + `</div>
+                                                       <span class="span_0" style="display:` + div_0_style + `">excl.btw</span>
+                                                       <div class="div_1" style="display:` + div_1_style + `">€&nbsp;` + price2 + `</div>
+                                                       <span class="span_1" style="display:` + div_1_style + `">incl.btw</span>
+                                                    </td>`; 
+                        }                        
+                        
+                    }
+                    
+                        
+                    
+                }
+                  
+                  
+                  
+
+                  var table = document.getElementById("price_table");
+                        
+                        
+
+                    
+                      var selected_td = document.getElementsByClassName("selected_cell");
+                      if (selected_td.length > 0) {
+                            var selectedtd = selected_td[0];
+                            var selectedtd_id = selectedtd.id;
+
+                            var selectedtd_split = selectedtd_id.split("_");
+                            var selected_day = selectedtd_split[1];
+                            var selected_qty = selectedtd_split[2];
+
+                            //var selected_day = document.getElementById("div_date1").getElementsByTagName("dd")[0].innerHTML;
+                            //var selected_qty = document.getElementById("div_oplage").getElementsByTagName("dd")[0].innerHTML;
+                            var td_id = "td_" + selected_day + "_" + adet;
+
+                            document.getElementById(td_id).click();
+
+                            
+
+                      }
+          document.getElementById("price_qty").disabled  = false;
+              });
+}
+    }, 2000);
+};
+
+function get_date(day){
+      var day_definition = day_definition_arr;
+      if (day_definition == undefined){
+          alert("Day Definition is undefined.Please check the xls file in produduct template");
+      }  
+       var day_snc = new Array();
+       for (var i = 0; i < day_definition.length;i++){
+             var day2 = day_definition[i]["which_day"];
+             if (day2 == day){
+                  return day_definition[i];
+             }
+
+       }
+}  
+function get_accessories(option_id) 
+{
+    var customer_id = document.getElementById("inp_customerid").value;
+    var link = location.protocol + '//' + location.hostname + '/code/productionprocess/getdat.php';
+    jQuery.post(link, 
+    {
+        oid: option_id,
+        cid: customer_id,
+        m: "getproductaccessories",
+        site: "snellermedia"
+    },
+    function(data, status) 
+    {
+       
+        if (data) 
+        {
+            console.log(data);
+            var json = JSON.parse(data);
+            if (json.length > 0) 
+            {
+                var html = `<div class="card bg-primary text-white" id="div_label_99" style="clear:both;margin-bottom:10px">
+												<div class="card-body"><span class="badge"><\/span>  Accessories<\/div>
+											  <\/div>`;
+                var checkmark_img = location.protocol + '//' + location.hostname  + "/pub/media/materialprice/media/checkmark.svg";                              
+                var checkmark = `<a><img src="` + checkmark_img + `" class="checkmark"  /></a>`;
+                var image_str = "";
+                
+                var no_image = location.protocol + '//' + location.hostname  + "/pub/media/geen.svg";
+                html += `<div id="div_acs_remove" onclick="remove_all_acs(this)" 
+												class="card col-sm-3" 
+													style="float:left;cursor:pointer;margin-bottom:10px;height:222px;background:url(` + no_image + `);background-repeat:no-repeat;background-position:center center;background-size:40% 40%">
+											` + checkmark + `
+											<div class="card-body" 
+											style="width:100%;position:relative;bottom:0;text-align:center;margin-top:165px">
+												 <h6 class="card-title" style="font-size:0.9em">Geen Accessories<\/h6>
+                                            <\/div>
+											<\/div>`;
+
+
+                for (var i = 0; i < json.length; i++) 
+                {
+                    var price = json[i].price;
+                    var acs_name = json[i].pname;
+                    var image = json[i].image;
+                    var id = json[i].id;
+                    var description = json[i].description;
+                    if (description == null)
+                    {
+                        description = "";
+                    }
+                    var checkmark_img = location.protocol + '//' + location.hostname  + "/pub/media/materialprice/media/checkmark.svg";
+                    checkmark = `<a  onclick="hide_qty(event,this,` + id + `)"><img src="` + checkmark_img + `" class="checkmark"  /></a>`;
+                    
+                    var screen_width = screen.width;
+                    var title_width = "width:180px";
+                    if (screen.width >= 1280)
+                    {
+                        title_width = "width:190px";
+                    }
+                    
+                    
+                    html += `<div class="card col-sm-3 div_acss" id="div_acs_` + id + `" data-img="` + image + `" 
+                                                style="float:left;cursor:pointer;margin-bottom:10px;background-image:url(` + image + `);background-repeat:no-repeat;
+                                                            background-position: center top;height:222px; background-size: 100% 70%;" onclick="show_qty(event,this,` + id + `)">
+                                                        ` + checkmark + `
+                               
+                                                    <div class="div_asc_qty" id="div_acs_qty_` + id + `" style="display:none;;"><div class="input-group" style="margin-top:75px">
+                                                  <span class="input-group-btn">
+                                                      <a style="background-color:red;height:35px;width:35px;line-height:26px;font-size:26px;color:white"  id="div_minus_` + id + `" class="btn btn-default btn-number"  data-type="minus" onclick="qty_minus(event,this,` + id + `)">
+                                                          -<span class="glyphicon glyphicon-minus"><\/span>
+                                                      <\/a>
+                                                  <\/span>
+                                                  <input type="text" style="text-align:center" id="qty_` + id + `" 
+                                                    class="form-control input-number" 
+                                                    onkeyup="calculate_table()"  min="1" max="1000">
+                                                  <span class="input-group-btn">
+                                                      <a  id="div_plus_` + id + `"  style="background-color:red;height:35px;width:35px;line-height:26px;font-size:26px;color:white" class="btn btn-default btn-number" onclick="qty_plus(event,this,` + id + `);return false;" >
+                                                          +<span class="glyphicon glyphicon-plus"><\/span>
+                                                      <\/a>
+                                                  <\/span>
+                                              <\/div><\/div>				
+                                                <div style="position:absolute;margin-top:160px;` + title_width + `"><h6 class="card-title" style="font-size:0.9em;color:#13c08d">€ ` + parseFloat(price).toFixed(2) + ` per stuck<\/h6>
+                                                    <h6 class="card-title" style="font-size:0.9em">` + acs_name + `<\/h6>
+                                                  
+                                                    <p class="card-text" style="font-size:9px">` + description + `<\/p><\/div>
+                                            <\/div>`;
+                }
+                                document.getElementById("div_product_accessories").innerHTML = html;
+                
+                              
+            }
+        }  
+    });
+ }
+
+  
+    function select_current(level,obj)
+    {
+        level = level - 1;
+        if (level >= 0)
+        {
+            var div_content_el = document.getElementById("div_content_" + level);
+            var cards = div_content_el.getElementsByClassName("card");
+            if (cards.length > 0)
+            {
+                for (var i = 0;i < cards.length;i++)
+                {
+                    cards.item(i).classList.remove("selected");
+                }
+                 obj.classList.add("selected");
+            }
+           
+        }
+        
+    }
+	
+    function select_current2(level,obj)
+    {
+        level = level - 1;
+        if (level >= 0)
+        {
+            var div_content_el = document.getElementById("div_content_" + level);
+            var cards = div_content_el.getElementsByClassName("card");
+            if (cards.length > 0)
+            {
+                for (var i = 0;i < cards.length;i++)
+                {
+                    cards.item(i).classList.remove("selected");
+                }
+                 obj.parentElement.parentElement.classList.add("selected");
+            }
+           
+        }
+        
+    }
+	
+	
+	
+    function add_to_array(array,level,opt_id)
+    {
+        level = level - 1;
+        if (level == 0)
+        {
+            
+        }
+        if (level > 0)
+        {
+            
+        }
+    };
+
+
+document.addEventListener("DOMContentLoaded", function(event) { 
+    setTimeout(load,500);
+});
+
+function load()
+{
+   
+    document.getElementById("product_name").innerHTML = document.getElementById("inp_pname2").value;
+    var description = document.getElementById("inp_description").value.trim();
+    var aanleveren = document.getElementById("inp_aanleveren").value.trim();
+    var maximale_formaten = document.getElementById("inp_maximale_formaten").value.trim();
+    
+    document.getElementById("div_1").innerHTML = description;
+    document.getElementById("div_2").innerHTML = aanleveren;
+    document.getElementById("div_3").innerHTML = maximale_formaten;
+    
+}
+
+	
+	function select_accessories()
+	{
+				var accessories_divs = document.getElementById("div_product_accessories");
+		var acs_items = accessories_divs.getElementsByClassName("div_asc_qty");
+		if (acs_items.length > 0)
+		{
+			for (var j = 0; j < acs_items.length;j++)
+			{
+				var display = acs_items.item(j).style.display ;
+				if (display == "block")
+				{
+					
+					var parelement = acs_items.item(j).parentElement;
+					var classname = parelement.className;
+						if (classname.indexOf("selected") == -1)
+						{
+							parelement.classList.add("selected");
+						}
+				}
+				else
+				{
+					var parelement = acs_items.item(j).parentElement;
+					parelement.classList.remove("selected");
+				}
+			}
+		}	
+		document.getElementById("div_acs_remove").classList.remove("selected");
+	}
+</script>
+
+
+<!-- matrix product end -->
+
+
+<?php
+
+
+
+
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+// @codingStandardsIgnoreFile
+$_config  = $this->helper('Sm\Market\Helper\Data');
+$tabStyle = $_config->getProductDetail('tab_style');
+
+$show_custom_tab   = $_config->getProductDetail('show_custom_tab');
+$custom_tab_name   = $_config->getProductDetail('custom_tab_name');
+$customtab_content = $_config->getProductDetail('customtab_content');
+?>
+<?php if ($detailedInfoGroup = $block->getGroupChildNames('detailed_info', 'getChildHtml')): ?>
+    <div class="product info detailed">
+        <?php $layout = $block->getLayout(); ?>
+        <div class="product data items <?php echo $tabStyle . '-style' ?>"
+             data-mage-init='{"tabs":{"openedState":"active"}}'>
+            <?php if ($tabStyle == "default" || $tabStyle == "vertical") { ?>
+                <ul class="resp-tabs-list">
+                    <?php foreach ($detailedInfoGroup as $name): ?>
+                        <?php
+                        $html = $layout->renderElement($name);
+                        if (!trim($html)) {
+                            continue;
+                        }
+                        $alias = $layout->getElementAlias($name);
+                        $label = $block->getChildData($alias, 'title');
+                        ?>
+                        <li class="data item title"
+                            aria-labeledby="tab-label-<?= /* @escapeNotVerified */
+                            $alias ?>-title"
+                            data-role="collapsible" id="tab-label-<?= /* @escapeNotVerified */
+                        $alias ?>">
+                            <a class="data switch"
+                               tabindex="-1"
+                               data-toggle="switch"
+                               href="#<?= /* @escapeNotVerified */
+                               $alias ?>"
+                               id="tab-label-<?= /* @escapeNotVerified */
+                               $alias ?>-title">
+                                <?= /* @escapeNotVerified */
+                                $label ?>
+                            </a>
+                        </li>
+                    <?php endforeach; ?>
+                    <?php if ($show_custom_tab) { ?>
+                        <li id="tab-label-customtab" class="data item title" aria-labeledby="tab-label-customtab-title"
+                            data-role="collapsible" role="tab" data-collapsible="true"
+                            aria-controls="product.info.customtab" aria-selected="false" aria-expanded="true"
+                            tabindex="0">
+                            <a class="data switch"
+                               tabindex="-1"
+                               data-toggle="switch"
+                               href="#<?= /* @escapeNotVerified */
+                               $alias ?>"
+                               id="tab-label-<?= /* @escapeNotVerified */
+                               $alias ?>-title">
+                                <?php echo $custom_tab_name ?>
+                            </a>
+                        </li>
+                    <?php } ?>
+                </ul>
+
+                <div class="resp-tabs-container">
+                    <?php foreach ($detailedInfoGroup as $name): ?>
+                        <?php
+                        $html = $layout->renderElement($name);
+                        if (!trim($html)) {
+                            continue;
+                        }
+                        $alias = $layout->getElementAlias($name);
+                        $label = $block->getChildData($alias, 'title');
+                        ?>
+
+                        <div class="data item content resp-tab-content" id="<?= /* @escapeNotVerified */
+                        $alias ?>" data-role="content">
+                            <?= /* @escapeNotVerified */
+                            $html ?>
+                        </div>
+                    <?php endforeach; ?>
+                    <?php if ($show_custom_tab) { ?>
+                        <div class="data item content resp-tab-content" id="customtab" data-role="content">
+                            <?php
+                            echo $customtab_content;
+                            ?>
+                        </div>
+                    <?php } ?>
+                </div>
+            <?php } else { ?>
+                <?php foreach ($detailedInfoGroup as $name): ?>
+                    <?php
+                    $html = $layout->renderElement($name);
+                    if (!trim($html)) {
+                        continue;
+                    }
+                    $alias = $layout->getElementAlias($name);
+                    $label = $block->getChildData($alias, 'title');
+                    ?>
+                    <h2 class="data item title resp-accordion"
+                        aria-labeledby="tab-label-<?= /* @escapeNotVerified */
+                        $alias ?>-title"
+                        data-role="collapsible" id="tab-label-<?= /* @escapeNotVerified */
+                    $alias ?>">
+                        <a class="data switch"
+                           tabindex="-1"
+                           data-toggle="switch"
+                           href="#<?= /* @escapeNotVerified */
+                           $alias ?>"
+                           id="tab-label-<?= /* @escapeNotVerified */
+                           $alias ?>-title">
+                            <?= /* @escapeNotVerified */
+                            $label ?>
+                        </a>
+                    </h2>
+
+                    <div class="data item content resp-tab-content" id="<?= /* @escapeNotVerified */
+                    $alias ?>" data-role="content">
+                        <?= /* @escapeNotVerified */
+                        $html ?>
+                    </div>
+                <?php endforeach; ?>
+                <?php if ($show_custom_tab) { ?>
+                    <h2 id="tab-label-customtab" class="data item title resp-accordion"
+                        aria-labeledby="tab-label-customtab-title" data-role="collapsible" role="tab"
+                        data-collapsible="true" aria-controls="product.info.customtab" aria-selected="false"
+                        aria-expanded="true" tabindex="0">
+                        <a class="data switch"
+                           tabindex="-1"
+                           data-toggle="switch"
+                           href="#<?= /* @escapeNotVerified */
+                           $alias ?>"
+                           id="tab-label-<?= /* @escapeNotVerified */
+                           $alias ?>-title">
+                            <?php echo $custom_tab_name ?>
+                        </a>
+                    </h2>
+                    <div class="data item content resp-tab-content" id="customtab" data-role="content">
+                        <?php
+                        echo $customtab_content;
+                        ?>
+                    </div>
+                <?php } ?>
+            <?php } ?>
+
+
+        </div>
+    </div>
+<?php endif; ?>
+
+<script>
+    function show_down(level)
+    {
+        if (document.getElementById("a_up_" + level))
+        {
+            document.getElementById("a_up_" + level).style.display = "none";
+            document.getElementById("a_down_" + level).style.display = "block";
+            document.getElementById("div_content_" + level).style.display = "none";
+        }
+        
+    }
+    function show_up(level)
+    {
+        if (document.getElementById("a_up_" + level))
+        {
+            document.getElementById("a_down_" + level).style.display = "none"; 
+            document.getElementById("a_up_" + level).style.display = "block";
+            document.getElementById("div_content_" + level).style.display = "block";
+        }
+        
+    }
+
+
+
+</script>

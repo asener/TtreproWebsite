@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45155\/42bdb8ac-46ad-457b-8936-dd02d0f25e88.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/42bdb8ac-46ad-457b-8936-dd02d0f25e88.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : zvvt-illustratie.jpg<\/a>\",\"li_size\":\"<a>Size : 0.46MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

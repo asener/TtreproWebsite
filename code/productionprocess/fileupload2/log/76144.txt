@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76144","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/efc8c0ec-a83d-4cfe-8714-196bc1689679\/file\/76144-ttrepro-6348-efc8c0ec-a83d-4cfe-8714-196bc1689679_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/efc8c0ec-a83d-4cfe-8714-196bc1689679\/thumbnail\/76144-ttrepro-6348-efc8c0ec-a83d-4cfe-8714-196bc1689679_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen 3000x2000 mm driven by taste.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 300.99cm<\/a>\",\"li_height\":\"<a>Height : 201.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

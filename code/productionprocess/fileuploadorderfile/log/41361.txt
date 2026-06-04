@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41361","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41361\/639348dd-9c1e-4eb5-8f87-455389417835.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/639348dd-9c1e-4eb5-8f87-455389417835\/639348dd-9c1e-4eb5-8f87-455389417835.jpg\",\"size\":\"20.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : INNOWATR-RollUpBanner-100x200cm-DEF-22feb24_Algemeen.pdf<\/a>\",\"li_size\":\"<a>Size : 19.76MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94458","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/94458\/083ba944-120c-48cc-80ad-cbdc60a0200f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/083ba944-120c-48cc-80ad-cbdc60a0200f\/083ba944-120c-48cc-80ad-cbdc60a0200f.jpg\",\"size\":\"10.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : landkaart 480x340.pdf<\/a>\",\"li_size\":\"<a>Size : 10.04MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 340cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91259","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8958\/91259\/f1dd3abe-57d1-4f94-969c-cea32d903cf9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f1dd3abe-57d1-4f94-969c-cea32d903cf9\/f1dd3abe-57d1-4f94-969c-cea32d903cf9.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gig_Lounge(240x50cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.5MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

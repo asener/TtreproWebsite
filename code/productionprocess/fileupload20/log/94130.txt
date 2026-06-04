@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/94130\/3c783dc3-b269-476a-87e5-21bbae9e666d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3c783dc3-b269-476a-87e5-21bbae9e666d\/3c783dc3-b269-476a-87e5-21bbae9e666d.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PEESDOEK-250CMx200CM.pdf<\/a>\",\"li_size\":\"<a>Size : 3.32MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

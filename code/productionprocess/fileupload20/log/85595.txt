@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85595","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/85595\/7a2277bc-9c33-4164-a3f1-8a2ae73c62ca.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7a2277bc-9c33-4164-a3f1-8a2ae73c62ca\/7a2277bc-9c33-4164-a3f1-8a2ae73c62ca.jpg\",\"size\":\"17.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x bedrijvenachterwand 1000x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 16.89MB<\/a>\",\"li_width\":\"<a>Width : 1000cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

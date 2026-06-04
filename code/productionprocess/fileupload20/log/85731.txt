@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85731","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85731\/d13b91e2-d1d6-48d3-a7f5-bb7637f04a83.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d13b91e2-d1d6-48d3-a7f5-bb7637f04a83\/d13b91e2-d1d6-48d3-a7f5-bb7637f04a83.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rijnpinters_doek_algemeen_250x125_2023.pdf<\/a>\",\"li_size\":\"<a>Size : 1.67MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 125cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84139","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/84139\/b71be2ea-6061-4d30-bd29-6d3b9c1352e4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b71be2ea-6061-4d30-bd29-6d3b9c1352e4\/b71be2ea-6061-4d30-bd29-6d3b9c1352e4.jpg\",\"size\":\"25.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tinq Spandoek (1).pdf<\/a>\",\"li_size\":\"<a>Size : 23.99MB<\/a>\",\"li_width\":\"<a>Width : 198cm<\/a>\",\"li_height\":\"<a>Height : 648cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

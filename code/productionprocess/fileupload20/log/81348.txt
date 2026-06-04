@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5835\/81348\/82098324-016a-4d39-8b57-34aab0555769.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/82098324-016a-4d39-8b57-34aab0555769.jpg\",\"size\":\"81.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CS Banner.jpg<\/a>\",\"li_size\":\"<a>Size : 77.7MB<\/a>\",\"li_width\":\"<a>Width : 490cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

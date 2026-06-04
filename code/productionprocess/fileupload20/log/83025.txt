@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83025","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/83025\/f7ba02d3-0884-415d-9011-fe0e832cba97.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f7ba02d3-0884-415d-9011-fe0e832cba97\/f7ba02d3-0884-415d-9011-fe0e832cba97.jpg\",\"size\":\"71.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CON23-28343 merkcampagne_LED banner_1000x2000_v3_Cert.pdf<\/a>\",\"li_size\":\"<a>Size : 68.45MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96475","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/96475\/e55b463c-4df6-4e57-9139-4b6cbd0aee69.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e55b463c-4df6-4e57-9139-4b6cbd0aee69\/e55b463c-4df6-4e57-9139-4b6cbd0aee69.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachvlag 80x220.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

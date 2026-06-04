@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82603","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/b2a21e96-2f43-4f9d-ae92-67abc1d64b0e\/b2a21e96-2f43-4f9d-ae92-67abc1d64b0e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b2a21e96-2f43-4f9d-ae92-67abc1d64b0e\/b2a21e96-2f43-4f9d-ae92-67abc1d64b0e_0.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : led_alt\u0131_13mtx2.20mt_1.pdf<\/a>\",\"li_size\":\"<a>Size : 348.94MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84265","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5609\/84265\/021b333e-fbf4-4fa0-9a7d-05ce9efa8ce4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/021b333e-fbf4-4fa0-9a7d-05ce9efa8ce4\/021b333e-fbf4-4fa0-9a7d-05ce9efa8ce4.jpg\",\"size\":\"0.2 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 7373 OSS bouwdoek huisregels HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

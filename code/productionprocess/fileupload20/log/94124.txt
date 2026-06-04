@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94124","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/94124\/1f12c7cd-4854-42c3-b4a2-b6bd6ed17d7f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1f12c7cd-4854-42c3-b4a2-b6bd6ed17d7f\/1f12c7cd-4854-42c3-b4a2-b6bd6ed17d7f.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Promotie op steeg PDF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

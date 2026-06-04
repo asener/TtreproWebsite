@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37024","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/15c09b4b-57d6-42dc-a08d-b975e581cd9f\/file\/37024-snellermedia-0-15c09b4b-57d6-42dc-a08d-b975e581cd9f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/15c09b4b-57d6-42dc-a08d-b975e581cd9f\/thumbnail\/37024-snellermedia-0-15c09b4b-57d6-42dc-a08d-b975e581cd9f_0.jpg\",\"size\":\"73 Mo\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Nom : SOUL BASE_Banni\u00e8re 100x200cm.pdf<\/font><\/font><\/a>\",\"li_size\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Taille : 69,61 Mo<\/font><\/font><\/a>\",\"li_width\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Largeur : 100.01cm<\/font><\/font><\/a>\",\"li_height\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Hauteur : 199.99cm<\/font><\/font><\/a>\",\"li_dpi\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Dpi : 60<\/font><\/font><\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37024","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5fd42d85-2e85-46d7-85c7-fc6ac35f1a8f\/file\/37024-snellermedia-0-5fd42d85-2e85-46d7-85c7-fc6ac35f1a8f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5fd42d85-2e85-46d7-85c7-fc6ac35f1a8f\/thumbnail\/37024-snellermedia-0-5fd42d85-2e85-46d7-85c7-fc6ac35f1a8f_0.jpg\",\"size\":\"73 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SOUL BASE_Banner 100x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 69.61MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

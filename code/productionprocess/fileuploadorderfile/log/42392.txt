@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42392","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42392\/e19a902a-22a0-4397-99e6-37a7a7581e7a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e19a902a-22a0-4397-99e6-37a7a7581e7a\/e19a902a-22a0-4397-99e6-37a7a7581e7a.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo vlag heart.pdf<\/a>\",\"li_size\":\"<a>Size : 0.22MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

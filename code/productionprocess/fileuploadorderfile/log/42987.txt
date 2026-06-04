@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42987","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42987\/243a85eb-5aaf-48c1-a303-f221cdf1f30d.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/243a85eb-5aaf-48c1-a303-f221cdf1f30d.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Friese_stal_Jorna-ZW.jpg<\/a>\",\"li_size\":\"<a>Size : 3.11MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 255cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

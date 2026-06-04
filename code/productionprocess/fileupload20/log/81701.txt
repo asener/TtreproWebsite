@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81701","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/81701\/842fd4df-70f8-4289-a522-0a63586bddcb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/842fd4df-70f8-4289-a522-0a63586bddcb\/842fd4df-70f8-4289-a522-0a63586bddcb.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek sportbedrukking-GOB 250x80cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

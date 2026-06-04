@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84221","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5774\/84221\/7776bce8-0ffb-427e-9c9d-7a6a2c9edaa9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7776bce8-0ffb-427e-9c9d-7a6a2c9edaa9\/7776bce8-0ffb-427e-9c9d-7a6a2c9edaa9.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Proactiv Vlag 1000 x 3000.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

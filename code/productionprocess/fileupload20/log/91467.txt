@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91467","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6131\/91467\/8933934d-09b0-4d87-9d4f-da14f192ac55.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8933934d-09b0-4d87-9d4f-da14f192ac55\/8933934d-09b0-4d87-9d4f-da14f192ac55.jpg\",\"size\":\"19.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Magnus Festival 2025 1x hekbanner Zondag.pdf<\/a>\",\"li_size\":\"<a>Size : 18.67MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

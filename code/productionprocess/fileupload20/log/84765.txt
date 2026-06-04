@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84765","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/84765\/9f8bf643-5e1b-4c42-aa3a-1c2bc9c3d2c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9f8bf643-5e1b-4c42-aa3a-1c2bc9c3d2c4\/9f8bf643-5e1b-4c42-aa3a-1c2bc9c3d2c4.jpg\",\"size\":\"36 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner-rood-445cm-X-130cm.pdf<\/a>\",\"li_size\":\"<a>Size : 34.37MB<\/a>\",\"li_width\":\"<a>Width : 445cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

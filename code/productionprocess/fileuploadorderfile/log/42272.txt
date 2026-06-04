@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42272","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42272\/5ab7a166-d440-481c-ad94-54be681cbe2b.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/5ab7a166-d440-481c-ad94-54be681cbe2b.jpg\",\"size\":\"6.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek-start.jpg<\/a>\",\"li_size\":\"<a>Size : 5.85MB<\/a>\",\"li_width\":\"<a>Width : 72cm<\/a>\",\"li_height\":\"<a>Height : 178cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

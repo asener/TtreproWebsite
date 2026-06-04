@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75964","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9ec93063-1dd2-4bf3-a839-11eb8229a143\/file\/75964-ttrepro-5277-9ec93063-1dd2-4bf3-a839-11eb8229a143_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9ec93063-1dd2-4bf3-a839-11eb8229a143\/thumbnail\/75964-ttrepro-5277-9ec93063-1dd2-4bf3-a839-11eb8229a143_0.jpg\",\"size\":\"6.5 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoeken 1100x760.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 75.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

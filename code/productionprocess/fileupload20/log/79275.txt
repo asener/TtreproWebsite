@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79275","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/79275\/bea4d080-c621-471b-8469-8d9c741e6bd1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bea4d080-c621-471b-8469-8d9c741e6bd1\/bea4d080-c621-471b-8469-8d9c741e6bd1.jpg\",\"size\":\"37.4 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 MF Raam_398x70cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 398cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

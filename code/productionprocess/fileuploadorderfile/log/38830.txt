@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38830","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/e33dc577-63b3-4dc0-bb7d-d78e38487245\/file\/e33dc577-63b3-4dc0-bb7d-d78e38487245_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/e33dc577-63b3-4dc0-bb7d-d78e38487245\/thumbnail\/e33dc577-63b3-4dc0-bb7d-d78e38487245_0.jpg\",\"size\":\"55 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : unTill-Black.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 9.91cm<\/a>\",\"li_height\":\"<a>Height : 2.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

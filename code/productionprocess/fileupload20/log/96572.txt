@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96572","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/96572\/0f2b4387-a009-4968-9d72-ce10933827f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f2b4387-a009-4968-9d72-ce10933827f5\/0f2b4387-a009-4968-9d72-ce10933827f5.jpg\",\"size\":\"20 MB\",\"qty\":\"4\",\"pms_textarea\":\"De kleuren rood\/roze\/geel waren prima zoals jullie ze geprint hebben, het gaat dus alleen om de kleur groen die niet acceptabel was.\\nDe juiste kleur zou moeten benaderen: CMYK 30-0-100-0 en in PMS 375.\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlaggen 4x 2250 mm breed.pdf<\/a>\",\"li_size\":\"<a>Size : 19.05MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

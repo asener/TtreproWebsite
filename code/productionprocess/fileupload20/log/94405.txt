@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94405","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8929\/94405\/cea99464-13e4-4f65-9f54-2bd7e5fbb625.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cea99464-13e4-4f65-9f54-2bd7e5fbb625\/cea99464-13e4-4f65-9f54-2bd7e5fbb625.jpg\",\"size\":\"70.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SDO glazenwasser Bord.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 55cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"0"}
+-----------------
+ 
+ 

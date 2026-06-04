@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86892","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8964\/86892\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tonpraoten 2025 PRINT MESH DOEK.pdf<\/a>\",\"li_size\":\"<a>Size : 7.43MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86892","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8964\/86892\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90\/bc48f81f-b5c0-4b83-9ebc-167d2dbbdb90.jpg\",\"size\":\"7.8 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tonpraoten 2025 PRINT MESH DOEK.pdf<\/a>\",\"li_size\":\"<a>Size : 7.43MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

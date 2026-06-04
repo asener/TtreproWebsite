@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86525","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/86525\/aebd8179-5195-4d70-a142-3d7f8ef5928c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aebd8179-5195-4d70-a142-3d7f8ef5928c\/aebd8179-5195-4d70-a142-3d7f8ef5928c.jpg\",\"size\":\"2.3 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EKOPLAZA (1).pdf<\/a>\",\"li_size\":\"<a>Size : 2.22MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

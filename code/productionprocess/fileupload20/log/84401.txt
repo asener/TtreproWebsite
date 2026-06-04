@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84401","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/84401\/0aa455c3-a39f-4453-8047-52d78c2c0c65.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0aa455c3-a39f-4453-8047-52d78c2c0c65\/0aa455c3-a39f-4453-8047-52d78c2c0c65.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner AA Logistics.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

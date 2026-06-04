@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78919","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/46577ecd-c39c-42e3-a28d-20ac41164efa\/file\/78919-ttrepro-6308-46577ecd-c39c-42e3-a28d-20ac41164efa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/46577ecd-c39c-42e3-a28d-20ac41164efa\/thumbnail\/78919-ttrepro-6308-46577ecd-c39c-42e3-a28d-20ac41164efa_0.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PvdD Rotterdam Spandoek 400 x 100 cm Def druk.pdf<\/a>\",\"li_size\":\"<a>Size : 3.19MB<\/a>\",\"li_width\":\"<a>Width : 401.5cm<\/a>\",\"li_height\":\"<a>Height : 101.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

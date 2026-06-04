@@ -1,0 +1,10 @@
+-----------------
+{"qid":"80853","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80853\/99e1f282-961a-48da-bf20-c17632e7fe61.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/99e1f282-961a-48da-bf20-c17632e7fe61\/99e1f282-961a-48da-bf20-c17632e7fe61.jpg\",\"size\":\"42.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 425-360-Second Home Invest.pdf<\/a>\",\"li_size\":\"<a>Size : 40.15MB<\/a>\",\"li_width\":\"<a>Width : 425cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"80853","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80853\/55d368f0-0196-4ad9-b328-6e1d89e6382b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/55d368f0-0196-4ad9-b328-6e1d89e6382b\/55d368f0-0196-4ad9-b328-6e1d89e6382b.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 425-360-LuxHomes.pdf<\/a>\",\"li_size\":\"<a>Size : 611.25MB<\/a>\",\"li_width\":\"<a>Width : 425cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83580","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5281\/83580\/9823c646-989e-4605-9884-cec5679ddd6f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9823c646-989e-4605-9884-cec5679ddd6f\/9823c646-989e-4605-9884-cec5679ddd6f.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"zemin acik grii olacak arflerdeki mavi de blauw PMS 280c\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 335x170 met pijl.pdf<\/a>\",\"li_size\":\"<a>Size : 0.41MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

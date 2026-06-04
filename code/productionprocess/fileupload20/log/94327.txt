@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94327","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/94327\/904bdf2f-c782-4c3d-99f9-2ca56e03a758.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/904bdf2f-c782-4c3d-99f9-2ca56e03a758\/904bdf2f-c782-4c3d-99f9-2ca56e03a758.jpg\",\"size\":\"72.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : asya bayrak siparis.pdf<\/a>\",\"li_size\":\"<a>Size : 68.76MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

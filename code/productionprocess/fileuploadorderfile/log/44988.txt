@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44988","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44988\/d5a7632a-98be-4a98-bdf6-0defe879fe70.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d5a7632a-98be-4a98-bdf6-0defe879fe70\/d5a7632a-98be-4a98-bdf6-0defe879fe70.jpg\",\"size\":\"21.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Correcte Spandoek Deijsinga en van Zaalstra 200 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 20.41MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

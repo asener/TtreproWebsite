@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c91132f5-9cef-4c33-8a63-dfe08ac4db3f\/file\/75978-ttrepro-5192-c91132f5-9cef-4c33-8a63-dfe08ac4db3f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c91132f5-9cef-4c33-8a63-dfe08ac4db3f\/thumbnail\/75978-ttrepro-5192-c91132f5-9cef-4c33-8a63-dfe08ac4db3f_0.jpg\",\"size\":\"6.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vakantiegasten-2023.pdf<\/a>\",\"li_size\":\"<a>Size : 5.78MB<\/a>\",\"li_width\":\"<a>Width : 140.02cm<\/a>\",\"li_height\":\"<a>Height : 80.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

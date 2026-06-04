@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37165","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f32fe7f5-2c0e-4357-9e88-951f5f25cd2b\/file\/37165-snellermedia-5777-f32fe7f5-2c0e-4357-9e88-951f5f25cd2b.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f32fe7f5-2c0e-4357-9e88-951f5f25cd2b\/thumbnail\/37165-snellermedia-5777-f32fe7f5-2c0e-4357-9e88-951f5f25cd2b.jpg\",\"size\":\"70.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Zwart wit gestreept.png<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

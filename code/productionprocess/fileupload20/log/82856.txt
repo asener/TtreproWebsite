@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82856","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82856\/e0e59bd1-66ff-492e-8854-2defcc152858.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e0e59bd1-66ff-492e-8854-2defcc152858\/e0e59bd1-66ff-492e-8854-2defcc152858.jpg\",\"size\":\"10.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 07052024 Bos Wand Planbord 3x2m.pdf<\/a>\",\"li_size\":\"<a>Size : 9.86MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

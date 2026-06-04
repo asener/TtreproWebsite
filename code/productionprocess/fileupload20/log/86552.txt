@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/86552\/7bcc3c4d-8c81-4a0e-9216-c3988147e2ae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7bcc3c4d-8c81-4a0e-9216-c3988147e2ae\/7bcc3c4d-8c81-4a0e-9216-c3988147e2ae.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tcf244204_Vlag_4500x3000mm_crt.pdf<\/a>\",\"li_size\":\"<a>Size : 1.26MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

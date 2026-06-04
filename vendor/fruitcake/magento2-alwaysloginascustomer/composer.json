@@ -1,0 +1,38 @@
+{
+    "name": "fruitcake/magento2-alwaysloginascustomer",
+    "description": "Magento2 Always allow admin to login as customer",
+    "keywords": [
+        "magento",
+        "magento2",
+        "login as customer"
+    ],
+    "license": [
+        "MIT"
+    ],
+    "type": "magento2-module",
+    "authors": [
+        {
+            "name": "Fruitcake",
+            "email": "info@fruitcake.nl"
+        }
+    ],
+    "require": {
+        "php": "^7|^8",
+        "magento/module-login-as-customer": "^100.4"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Fruitcake\\AlwaysLoginAsCustomer\\": ""
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.1-dev"
+        }
+    }
+}

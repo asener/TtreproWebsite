@@ -1,0 +1,111 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<li id="shipping" class="checkout-shipping-address" data-bind="fadeVisible: visible()">
+    <div class="step-block-header panel_header panel_header_address">
+        <div class="panel_icon">
+            <img src="/pub/media/icon/ontvanger.svg" id="left_ontvanger_img">
+            
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title has-success">
+                <span class="link--gray">Ontvanger</span>
+            </h4>
+            <span class="panel_main_subtitle">Kies het bezorgadres of wie de bestelling af komt halen.</span>
+           
+        </div>
+    </div>
+    
+    
+    <div id="checkout-step-shipping"
+         class="step-content"
+         data-role="content">
+
+        <each if="!quoteIsVirtual" args="getRegion('customer-email')" render="" />
+        <each args="getRegion('address-list')" render="" />
+        <each args="getRegion('address-list-additional-addresses')" render="" />
+
+        <!-- Address form pop up -->
+        <if args="!isFormInline">
+            <div class="new-address-popup">
+                <button type="button"
+                        class="action action-show-popup"
+                        click="showFormPopUp"
+                        visible="!isNewAddressAdded()">
+                    <span translate="'New Address'" />
+                </button>
+            </div>
+            <div id="opc-new-shipping-address"
+                 visible="isFormPopUpVisible()"
+                 render="shippingFormTemplate" />
+        </if>
+
+        <each args="getRegion('before-form')" render="" />
+
+        <!-- Inline address form -->
+        <render if="isFormInline" args="shippingFormTemplate" />
+    </div>
+</li>
+
+<!--Shipping method template-->
+<li id="opc-shipping_method"
+    class="checkout-shipping-method"
+    data-bind="fadeVisible: visible(), blockLoader: isLoading"
+    role="presentation">
+      <div class="step_error"></div>
+    
+    <div class="step-block-header panel_header panel_header_delivery-method">
+        <div class="panel_icon">
+            <img src="/pub/media/icon/vervoerder_of_afhaallocatie.svg">
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title">
+                <span>Vervoerder of afhaallocatie</span>
+            </h4>
+            <span class="panel_main_subtitle">Kies de gewenste vervoerder of locatie om de bestelling af te halen.</span>
+        </div>
+    </div>
+    
+    <div class="checkout-shipping-method">
+        
+
+        <each args="getRegion('before-shipping-method-form')" render="" />
+
+        <div id="checkout-step-shipping_method"
+             class="step-content"
+             data-role="content"
+             role="tabpanel"
+             aria-hidden="false">
+            <form id="co-shipping-method-form"
+                  class="form methods-shipping"
+                  if="rates().length"
+                  submit="setShippingInformation"
+                  novalidate="novalidate">
+
+                <render args="shippingMethodListTemplate"/>
+
+                <div id="onepage-checkout-shipping-method-additional-load">
+                    <each args="getRegion('shippingAdditional')" render="" />
+                </div>
+                <div role="alert"
+                     if="errorValidationMessage().length"
+                     class="message notice">
+                    <span text="errorValidationMessage()" />
+                </div>
+                <div class="actions-toolbar" id="shipping-method-buttons-container">
+                    <div class="primary">
+                        <button data-role="opc-continue" type="submit" class="button action continue primary">
+                            <span translate="'Next'" />
+                        </button>
+                    </div>
+                </div>
+            </form>
+            <div class="no-quotes-block"
+                 ifnot="rates().length > 0"
+                 translate="'Sorry, no quotes are available for this order at this time'" />
+        </div>
+    </div>
+</li>

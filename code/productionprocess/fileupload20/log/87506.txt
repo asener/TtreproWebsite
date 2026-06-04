@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87506","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/87506\/6e9e3f89-d960-45fe-a7ab-d2301bf15802.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6e9e3f89-d960-45fe-a7ab-d2301bf15802\/6e9e3f89-d960-45fe-a7ab-d2301bf15802.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2025_12x2 LG Ian[29]_V3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 1200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

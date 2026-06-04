@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46379\/9b4104f3-9a7c-4125-8743-0f54a0d333d9.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9b4104f3-9a7c-4125-8743-0f54a0d333d9.jpg\",\"size\":\"1.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflagg.ai<\/a>\",\"li_size\":\"<a>Size : 1.56MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

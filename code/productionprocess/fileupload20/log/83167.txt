@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83167","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/83167\/82fdd069-e03b-4d0c-973d-06be3c9a7df5.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/82fdd069-e03b-4d0c-973d-06be3c9a7df5.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Boreco opzet zeil 800x2000mm v1.ai<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

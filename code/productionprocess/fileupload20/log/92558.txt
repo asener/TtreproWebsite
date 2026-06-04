@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92558","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/92558\/2ce1e3c9-7466-4791-84a4-f501c7f5c2b5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2ce1e3c9-7466-4791-84a4-f501c7f5c2b5\/2ce1e3c9-7466-4791-84a4-f501c7f5c2b5.jpg\",\"size\":\"25.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOOD-61-505cm 2.pdf<\/a>\",\"li_size\":\"<a>Size : 24.7MB<\/a>\",\"li_width\":\"<a>Width : 540cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

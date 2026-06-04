@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81000","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/81000\/5d913008-969b-4932-bf90-7a5013c15874.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5d913008-969b-4932-bf90-7a5013c15874\/5d913008-969b-4932-bf90-7a5013c15874.jpg\",\"size\":\"0.2 MB\",\"qty\":\"25\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlag 1 1000x4000 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

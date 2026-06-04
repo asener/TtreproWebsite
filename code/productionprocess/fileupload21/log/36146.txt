@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36146","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60cfce74-b08e-44ee-8aba-dc9ac7444566\/file\/36146-snellermedia-0-60cfce74-b08e-44ee-8aba-dc9ac7444566_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60cfce74-b08e-44ee-8aba-dc9ac7444566\/thumbnail\/36146-snellermedia-0-60cfce74-b08e-44ee-8aba-dc9ac7444566_0.jpg\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rollupbanner OWB.pdf<\/a>\",\"li_size\":\"<a>Size : 10.22MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

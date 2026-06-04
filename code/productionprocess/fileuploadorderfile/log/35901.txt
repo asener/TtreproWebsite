@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35901","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3648bf4a-142d-4084-91a8-42b05883e8c4\/file\/35901-snellermedia-0-3648bf4a-142d-4084-91a8-42b05883e8c4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3648bf4a-142d-4084-91a8-42b05883e8c4\/thumbnail\/35901-snellermedia-0-3648bf4a-142d-4084-91a8-42b05883e8c4.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : new estatec banner.jpg<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 396.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

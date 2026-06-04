@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+  
+  <script>
+  var xhr = new XMLHttpRequest();
+xhr.addEventListener('load', function(e) {
+  var response = e.target.responseText;
+  console.log(response);
+});
+xhr.addEventListener('error', function(e) {
+  console.log('Request errored with status', e.target.status);
+});
+xhr.open('POST', 'https://api.proboprints.com/price');
+xhr.setRequestHeader('Authorization','Bearer Basic N2YxYTc5ZDYxOWE2NGRmNmJkMWI2YTYzMDk5YmM4MzE6OGIzYThFMjE0MUIwNDhjOWEyQUJkQWM2OThDRDEwQmI=');
+var body = '';
+body += '{\n';
+body += '	"error_email_addresses": ["customer@test.com"],\n';
+body += '	"callback_urls": ["http://test.com/status"],\n';
+body += '	"deliveries": [{\n';
+body += '			"address": {\n';
+body += '				"company_name": "Company",\n';
+body += '				"first_name": "John",\n';
+body += '				"last_name": "Doe",\n';
+body += '				"street": "Straatnaam",\n';
+body += '				"house_number": "1",\n';
+body += '				"addition": "A",\n';
+body += '				"postal_code": "1000AA",\n';
+body += '				"city": "Amsterdam",\n';
+body += '				"country": "NL",\n';
+body += '				"phone": "31612345678",\n';
+body += '				"email": "test@test.nl"\n';
+body += '			},\n';
+body += '			"delivery_date": "2020-08-12",\n';
+body += '      "shipping_method_code": "onbezorgd-standard"\n';
+body += '		}\n';
+body += '	],\n';
+body += '	"products": [{\n';
+body += '			"code": "backdrop",\n';
+body += '			"options": [{\n';
+body += '					"code": "width",\n';
+body += '					"value": 100\n';
+body += '				}, {\n';
+body += '					"code": "height",\n';
+body += '					"value": 100\n';
+body += '				}, {\n';
+body += '					"code": "amount",\n';
+body += '					"value": 1\n';
+body += '				}, {\n';
+body += '					"code": "blackback"\n';
+body += '				}, {\n';
+body += '					"code": "cut"\n';
+body += '				}, {\n';
+body += '					"code": "separate-images"\n';
+body += '				}\n';
+body += '			]\n';
+body += '		}\n';
+body += '	]\n';
+body += '}\n';
+body += '';
+xhr.send(body);
+  </script>
+</body>
+</html>

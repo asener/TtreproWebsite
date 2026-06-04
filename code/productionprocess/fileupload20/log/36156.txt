@@ -1,0 +1,15 @@
+-----------------
+{"qid":"36156","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/file\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/thumbnail\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.jpg\",\"size\":\"61.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 152.01cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36156","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/file\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/thumbnail\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.jpg\",\"size\":\"61.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 152.01cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36156","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/file\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/addce3e6-b587-4a3f-8bdf-017a894bfc65\/thumbnail\/36156-snellermedia-0-addce3e6-b587-4a3f-8bdf-017a894bfc65_0.jpg\",\"size\":\"61.6 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 152.01cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

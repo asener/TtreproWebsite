@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88549","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/88549\/843fe648-b2b7-4556-b9bb-eda511b0a976.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/843fe648-b2b7-4556-b9bb-eda511b0a976.jpg\",\"size\":\"2.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER 200x300 NOURI - omzomen en rondom ringen om 25cm.ai<\/a>\",\"li_size\":\"<a>Size : 2.74MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88549","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/88549\/843fe648-b2b7-4556-b9bb-eda511b0a976.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/843fe648-b2b7-4556-b9bb-eda511b0a976.jpg\",\"size\":\"3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER 200x300 NOURI - omzomen en rondom ringen om 25cm.ai<\/a>\",\"li_size\":\"<a>Size : 2.74MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

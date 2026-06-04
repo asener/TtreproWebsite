@@ -1,0 +1,10 @@
+-----------------
+{"qid":"96164","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/96164\/e40c8a90-175e-4b2b-8531-cdfddf619370.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e40c8a90-175e-4b2b-8531-cdfddf619370\/e40c8a90-175e-4b2b-8531-cdfddf619370.jpg\",\"size\":\"91.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROLBANIER.pdf<\/a>\",\"li_size\":\"<a>Size : 87.14MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"96164","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/96164\/e40c8a90-175e-4b2b-8531-cdfddf619370.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e40c8a90-175e-4b2b-8531-cdfddf619370\/e40c8a90-175e-4b2b-8531-cdfddf619370.jpg\",\"size\":\"91.4 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROLBANIER.pdf<\/a>\",\"li_size\":\"<a>Size : 87.14MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

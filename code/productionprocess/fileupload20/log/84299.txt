@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84299","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/84299\/f8e33424-c317-46ec-bd74-39e9213750bf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f8e33424-c317-46ec-bd74-39e9213750bf\/f8e33424-c317-46ec-bd74-39e9213750bf.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bella Brasa Opening Soon PVC Doek 285x285cm JPEG V2.pdf<\/a>\",\"li_size\":\"<a>Size : 153.7MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 285cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

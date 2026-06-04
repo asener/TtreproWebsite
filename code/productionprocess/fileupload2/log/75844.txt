@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75844","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/27942eee-1be7-4c37-a4a3-44f800017c3f\/file\/75844-ttrepro-6002-27942eee-1be7-4c37-a4a3-44f800017c3f.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/27942eee-1be7-4c37-a4a3-44f800017c3f\/thumbnail\/75844-ttrepro-6002-27942eee-1be7-4c37-a4a3-44f800017c3f.jpg\",\"size\":\"0.3 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Maatschap Fysiotherapie Werkendam_bc_front 2-01_160223.jpg<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 66.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 13.65<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

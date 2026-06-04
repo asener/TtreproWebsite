@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9066\/94177\/2bb42483-e14a-4835-a26a-75a05f338c5b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2bb42483-e14a-4835-a26a-75a05f338c5b\/2bb42483-e14a-4835-a26a-75a05f338c5b.jpg\",\"size\":\"87 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vrijstaand spandoekframe PronkWerken 200x150 upload.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37345","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/file\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/thumbnail\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4316533.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 225.99cm<\/a>\",\"li_height\":\"<a>Height : 150.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37345","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/file\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/thumbnail\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4316533.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 225.99cm<\/a>\",\"li_height\":\"<a>Height : 150.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37345","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/file\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69122e58-11c0-46db-bfca-e8dd20911bf1\/thumbnail\/37345-snellermedia-0-69122e58-11c0-46db-bfca-e8dd20911bf1_0.jpg\",\"size\":\"1.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4316533.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 225.99cm<\/a>\",\"li_height\":\"<a>Height : 150.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

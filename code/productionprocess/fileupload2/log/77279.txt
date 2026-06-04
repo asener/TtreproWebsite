@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77279","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/347a7962-0de4-402f-a019-ff5ca3ec3889\/file\/77279-ttrepro-5701-347a7962-0de4-402f-a019-ff5ca3ec3889_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/347a7962-0de4-402f-a019-ff5ca3ec3889\/thumbnail\/77279-ttrepro-5701-347a7962-0de4-402f-a019-ff5ca3ec3889_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BC Meppel vlag 100x400cm Ombee.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 103.05cm<\/a>\",\"li_height\":\"<a>Height : 403.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88650","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/88650\/0acfebac-0db3-4a1b-a341-d1c2c21b50f2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0acfebac-0db3-4a1b-a341-d1c2c21b50f2\/0acfebac-0db3-4a1b-a341-d1c2c21b50f2.jpg\",\"size\":\"51.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_Rechter zij aanzicht 1950x2850mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 285cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

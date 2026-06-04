@@ -1,0 +1,15 @@
+-----------------
+{"qid":"85637","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85637\/46005234-270a-4dc3-a51b-48c09e37fd00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/46005234-270a-4dc3-a51b-48c09e37fd00\/46005234-270a-4dc3-a51b-48c09e37fd00.jpg\",\"size\":\"0.9 GB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HY_CE_00397_Pull Up Banner_850x2250mm 2 versies-2.pdf<\/a>\",\"li_size\":\"<a>Size : 846.53MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85637","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85637\/46005234-270a-4dc3-a51b-48c09e37fd00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/46005234-270a-4dc3-a51b-48c09e37fd00\/46005234-270a-4dc3-a51b-48c09e37fd00.jpg\",\"size\":\"1 GB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HY_CE_00397_Pull Up Banner_850x2250mm 2 versies-2.pdf<\/a>\",\"li_size\":\"<a>Size : 846.53MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85637","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85637\/46005234-270a-4dc3-a51b-48c09e37fd00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/46005234-270a-4dc3-a51b-48c09e37fd00\/46005234-270a-4dc3-a51b-48c09e37fd00.jpg\",\"size\":\"1.1 GB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HY_CE_00397_Pull Up Banner_850x2250mm 2 versies-2.pdf<\/a>\",\"li_size\":\"<a>Size : 846.53MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

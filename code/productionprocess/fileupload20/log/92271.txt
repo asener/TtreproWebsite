@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92271","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/92271\/b65a26f9-a931-44b8-b306-4dc7ba92912d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b65a26f9-a931-44b8-b306-4dc7ba92912d\/b65a26f9-a931-44b8-b306-4dc7ba92912d.jpg\",\"size\":\"7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK PANNAKOOI.pdf<\/a>\",\"li_size\":\"<a>Size : 6.63MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

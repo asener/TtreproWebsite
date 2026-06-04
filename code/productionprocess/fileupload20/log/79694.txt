@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79694","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/79694\/ffe12a70-d182-4d43-943a-18f6f5af7000.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ffe12a70-d182-4d43-943a-18f6f5af7000\/ffe12a70-d182-4d43-943a-18f6f5af7000.jpg\",\"size\":\"22.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Narrenbord_2024.pdf<\/a>\",\"li_size\":\"<a>Size : 21.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79694","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/79694\/ffe12a70-d182-4d43-943a-18f6f5af7000.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ffe12a70-d182-4d43-943a-18f6f5af7000\/ffe12a70-d182-4d43-943a-18f6f5af7000.jpg\",\"size\":\"22.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Narrenbord_2024.pdf<\/a>\",\"li_size\":\"<a>Size : 21.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

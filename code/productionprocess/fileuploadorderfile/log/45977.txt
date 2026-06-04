@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45977","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45977\/949242e3-4cd0-47e1-889a-c2abab89d918.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/949242e3-4cd0-47e1-889a-c2abab89d918\/949242e3-4cd0-47e1-889a-c2abab89d918.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TM-24-MK-TeamMate-Rollup-2000x2500mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.45MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

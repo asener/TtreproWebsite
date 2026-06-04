@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7455bd16-4f75-4f55-b954-42f718aa79e0\/file\/76342-ttrepro-6327-7455bd16-4f75-4f55-b954-42f718aa79e0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7455bd16-4f75-4f55-b954-42f718aa79e0\/thumbnail\/76342-ttrepro-6327-7455bd16-4f75-4f55-b954-42f718aa79e0_0.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NSL EL CID banner 2023 200x600cm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.33MB<\/a>\",\"li_width\":\"<a>Width : 100.08cm<\/a>\",\"li_height\":\"<a>Height : 300.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

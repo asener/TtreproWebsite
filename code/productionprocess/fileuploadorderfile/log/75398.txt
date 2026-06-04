@@ -1,0 +1,10 @@
+-----------------
+{"qid":"75398","im":"[{\"side\":\"single\",\"file_location\":null,\"thumbnail_file_location\":null,\"size\":\"12.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"\",\"li_size\":\"\",\"li_width\":\"\",\"li_height\":\"\",\"li_dpi\":\"\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"75398","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1ada8788-fb54-4b9a-b96f-893b50f43e91\/file\/75398-ttrepro-6324-1ada8788-fb54-4b9a-b96f-893b50f43e91_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1ada8788-fb54-4b9a-b96f-893b50f43e91\/thumbnail\/75398-ttrepro-6324-1ada8788-fb54-4b9a-b96f-893b50f43e91_0.jpg\",\"size\":\"12.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afestijn-AlanKrokisi   BASKI.pdf<\/a>\",\"li_size\":\"<a>Size : 11.85MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

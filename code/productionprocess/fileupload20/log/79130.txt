@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/0cc6fb7b-6ef2-4005-8fb5-dd21b72a02f6\/file\/0cc6fb7b-6ef2-4005-8fb5-dd21b72a02f6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/0cc6fb7b-6ef2-4005-8fb5-dd21b72a02f6\/thumbnail\/0cc6fb7b-6ef2-4005-8fb5-dd21b72a02f6_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NENEFA_Straightflag_80x315cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 324.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

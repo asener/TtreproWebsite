@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88164","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88164\/d20352f6-52fd-4d39-aba5-dc47126fe393.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d20352f6-52fd-4d39-aba5-dc47126fe393\/d20352f6-52fd-4d39-aba5-dc47126fe393.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RaboPersCo_Logowand_650x250cm_v2_DEF_1X DRUKKEN.pdf<\/a>\",\"li_size\":\"<a>Size : 1.64MB<\/a>\",\"li_width\":\"<a>Width : 650cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88164","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88164\/d20352f6-52fd-4d39-aba5-dc47126fe393.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d20352f6-52fd-4d39-aba5-dc47126fe393\/d20352f6-52fd-4d39-aba5-dc47126fe393.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RaboPersCo_Logowand_650x250cm_v2_DEF_1X DRUKKEN.pdf<\/a>\",\"li_size\":\"<a>Size : 1.64MB<\/a>\",\"li_width\":\"<a>Width : 650cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

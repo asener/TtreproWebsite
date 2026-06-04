@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43646","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/43646\/1f3bbfef-75d9-483c-ae61-0a1b60d832ce.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/1f3bbfef-75d9-483c-ae61-0a1b60d832ce\/1f3bbfef-75d9-483c-ae61-0a1b60d832ce.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag_Securiteit_rood_100x300cm_PRESS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

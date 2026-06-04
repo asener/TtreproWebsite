@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42961","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42961\/0662b17b-756d-424f-8c7b-c38c9b4d3f02.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0662b17b-756d-424f-8c7b-c38c9b4d3f02\/0662b17b-756d-424f-8c7b-c38c9b4d3f02.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : aank banner.master...pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 159cm<\/a>\",\"li_height\":\"<a>Height : 99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

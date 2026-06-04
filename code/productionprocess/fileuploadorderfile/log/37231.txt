@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37231","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/file\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/thumbnail\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NXTGEN_AF_Banner_Nieuwestijl.pdf<\/a>\",\"li_size\":\"<a>Size : 515MB<\/a>\",\"li_width\":\"<a>Width : 86.64cm<\/a>\",\"li_height\":\"<a>Height : 216.68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37231","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/file\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/thumbnail\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NXTGEN_AF_Banner_Nieuwestijl.pdf<\/a>\",\"li_size\":\"<a>Size : 515MB<\/a>\",\"li_width\":\"<a>Width : 86.64cm<\/a>\",\"li_height\":\"<a>Height : 216.68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37231","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/file\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939b941f-ca68-472a-9d48-894719e17c6f\/thumbnail\/37231-snellermedia-0-939b941f-ca68-472a-9d48-894719e17c6f_0.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NXTGEN_AF_Banner_Nieuwestijl.pdf<\/a>\",\"li_size\":\"<a>Size : 515MB<\/a>\",\"li_width\":\"<a>Width : 86.64cm<\/a>\",\"li_height\":\"<a>Height : 216.68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35196","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/59e67688-f68d-4f7e-a9a7-8c0aae0511a8\/file\/35196-snellermedia-0-59e67688-f68d-4f7e-a9a7-8c0aae0511a8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/59e67688-f68d-4f7e-a9a7-8c0aae0511a8\/thumbnail\/35196-snellermedia-0-59e67688-f68d-4f7e-a9a7-8c0aae0511a8_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : jackkast-voorkant-helm-final doek.pdf<\/a>\",\"li_size\":\"<a>Size : 114.14MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

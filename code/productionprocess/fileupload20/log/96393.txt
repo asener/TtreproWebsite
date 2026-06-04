@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96393","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9103\/96393\/39c0fce5-59a8-43d3-a96e-3cb19cf98cd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/39c0fce5-59a8-43d3-a96e-3cb19cf98cd6\/39c0fce5-59a8-43d3-a96e-3cb19cf98cd6.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Almelo-Banner-3000x1350.pdf<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

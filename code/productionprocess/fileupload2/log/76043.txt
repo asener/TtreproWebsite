@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76043","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/87fc7ddf-ae1d-495b-8c8d-c3a7780fc805\/file\/76043-ttrepro-6267-87fc7ddf-ae1d-495b-8c8d-c3a7780fc805_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/87fc7ddf-ae1d-495b-8c8d-c3a7780fc805\/thumbnail\/76043-ttrepro-6267-87fc7ddf-ae1d-495b-8c8d-c3a7780fc805_0.jpg\",\"size\":\"16.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mascha-25-150-150.pdf<\/a>\",\"li_size\":\"<a>Size : 15.45MB<\/a>\",\"li_width\":\"<a>Width : 150.64cm<\/a>\",\"li_height\":\"<a>Height : 150.64cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

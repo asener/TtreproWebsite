@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79524","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/79524\/f7dff32e-8403-452f-84ca-088a00722d2c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f7dff32e-8403-452f-84ca-088a00722d2c\/f7dff32e-8403-452f-84ca-088a00722d2c.jpg\",\"size\":\"85.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 703-0702_103 Doek buiten frame \ufffd De Maat_5800x2800mm_50PR_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 81.8MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 280cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

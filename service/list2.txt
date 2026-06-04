@@ -1,0 +1,8 @@
+1-88|Budget banner|7.45|88
+89-176|Budget banner|14.90|176
+177-264|Budget banner|22.35|264
+265-352|Budget banner|29.80|352
+353-440|Budget banner|37.25|440
+441|Budget banner|44.70|441
+442|Budget banner|59.95|442
+

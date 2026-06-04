@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/039194a2-d161-4a65-be90-e838c00bf287\/file\/35692-snellermedia-0-039194a2-d161-4a65-be90-e838c00bf287_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/039194a2-d161-4a65-be90-e838c00bf287\/thumbnail\/35692-snellermedia-0-039194a2-d161-4a65-be90-e838c00bf287_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 117.51cm<\/a>\",\"li_height\":\"<a>Height : 20cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

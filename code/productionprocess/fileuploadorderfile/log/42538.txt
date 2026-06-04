@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42538","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42538\/3ec34d55-40a5-405d-8080-346f50782b8c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/3ec34d55-40a5-405d-8080-346f50782b8c\/3ec34d55-40a5-405d-8080-346f50782b8c.jpg\",\"size\":\"13.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DiFluid-BG-Right_smart_brew_control_illus_2.pdf<\/a>\",\"li_size\":\"<a>Size : 12.63MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 284cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

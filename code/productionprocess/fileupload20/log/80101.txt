@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80101","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80101\/f90a36e2-6473-4417-b82e-b41dd5d846fa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f90a36e2-6473-4417-b82e-b41dd5d846fa\/f90a36e2-6473-4417-b82e-b41dd5d846fa.jpg\",\"size\":\"5.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : A kar whiskey - wij stoke nie.pdf<\/a>\",\"li_size\":\"<a>Size : 4.93MB<\/a>\",\"li_width\":\"<a>Width : 740cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

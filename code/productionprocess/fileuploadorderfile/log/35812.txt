@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35812","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/file\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/thumbnail\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.jpg\",\"size\":\"4.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekbannner Bert 60 Jaar.pdf<\/a>\",\"li_size\":\"<a>Size : 4.66MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35812","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/file\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/thumbnail\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.jpg\",\"size\":\"4.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekbannner Bert 60 Jaar.pdf<\/a>\",\"li_size\":\"<a>Size : 4.66MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35812","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/file\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93aca0d-fe60-4576-af84-f6a44c57dc05\/thumbnail\/35812-snellermedia-0-a93aca0d-fe60-4576-af84-f6a44c57dc05_0.jpg\",\"size\":\"4.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekbannner Bert 60 Jaar.pdf<\/a>\",\"li_size\":\"<a>Size : 4.66MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81237","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/81237\/369dcb23-ffc7-49e3-924f-5c5b0f857089.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/369dcb23-ffc7-49e3-924f-5c5b0f857089\/369dcb23-ffc7-49e3-924f-5c5b0f857089.jpg\",\"size\":\"5.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2241402_142x200cm poster HR.pdf<\/a>\",\"li_size\":\"<a>Size : 5.45MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 142cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

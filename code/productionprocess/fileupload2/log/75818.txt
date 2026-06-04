@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/780b492d-b817-47de-bf3c-221d05659669\/file\/75818-ttrepro-6328-780b492d-b817-47de-bf3c-221d05659669_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/780b492d-b817-47de-bf3c-221d05659669\/thumbnail\/75818-ttrepro-6328-780b492d-b817-47de-bf3c-221d05659669_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drankghekdoeken 2400x1550mm BNW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 241.48cm<\/a>\",\"li_height\":\"<a>Height : 156.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

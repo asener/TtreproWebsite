@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86827","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/86827\/1099928b-5d6e-4055-b12a-844b1c704dcf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1099928b-5d6e-4055-b12a-844b1c704dcf\/1099928b-5d6e-4055-b12a-844b1c704dcf.jpg\",\"size\":\"11.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Zell Am Steeg 2025 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 10.91MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

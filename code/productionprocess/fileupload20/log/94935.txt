@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94935","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/94935\/178ab470-2dc6-47f9-8745-4b7528785a19.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/178ab470-2dc6-47f9-8745-4b7528785a19\/178ab470-2dc6-47f9-8745-4b7528785a19.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINTEN VLAGGEN KLEYWEGEN 600X400 MM.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

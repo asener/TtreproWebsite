@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36275","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ce987d0-b5d0-47ba-b35b-2937fac207b9\/file\/36275-snellermedia-0-6ce987d0-b5d0-47ba-b35b-2937fac207b9.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ce987d0-b5d0-47ba-b35b-2937fac207b9\/thumbnail\/36275-snellermedia-0-6ce987d0-b5d0-47ba-b35b-2937fac207b9.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bord buiten 18-09-23  - Final.jpg<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 16.36cm<\/a>\",\"li_dpi\":\"<a>Dpi : 114.55<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

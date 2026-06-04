@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82272","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82272\/11c63196-307e-4291-a33d-f73ccc47d1b7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/11c63196-307e-4291-a33d-f73ccc47d1b7\/11c63196-307e-4291-a33d-f73ccc47d1b7.jpg\",\"size\":\"11.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag of Ukraine 225x150 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 10.55MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

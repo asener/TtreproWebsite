@@ -1,0 +1,15 @@
+-----------------
+{"qid":"40295","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40295\/35e508bb-6fc6-4313-957e-00cf3b2af6da.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/35e508bb-6fc6-4313-957e-00cf3b2af6da\/35e508bb-6fc6-4313-957e-00cf3b2af6da.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.definitief .pdf<\/a>\",\"li_size\":\"<a>Size : 3.21MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40295","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40295\/35e508bb-6fc6-4313-957e-00cf3b2af6da.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/35e508bb-6fc6-4313-957e-00cf3b2af6da\/35e508bb-6fc6-4313-957e-00cf3b2af6da.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.definitief .pdf<\/a>\",\"li_size\":\"<a>Size : 3.21MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40295","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40295\/35e508bb-6fc6-4313-957e-00cf3b2af6da.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/35e508bb-6fc6-4313-957e-00cf3b2af6da\/35e508bb-6fc6-4313-957e-00cf3b2af6da.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.definitief .pdf<\/a>\",\"li_size\":\"<a>Size : 3.21MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

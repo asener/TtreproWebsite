@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35590","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/file\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/thumbnail\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YASH-BeNeLux_Standee - Aug 28, 2023 - Print ready.pdf<\/a>\",\"li_size\":\"<a>Size : 3.35MB<\/a>\",\"li_width\":\"<a>Width : 81.28cm<\/a>\",\"li_height\":\"<a>Height : 203.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35590","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/file\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/thumbnail\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YASH-BeNeLux_Standee - Aug 28, 2023 - Print ready.pdf<\/a>\",\"li_size\":\"<a>Size : 3.35MB<\/a>\",\"li_width\":\"<a>Width : 81.28cm<\/a>\",\"li_height\":\"<a>Height : 203.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35590","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/file\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c8c31f2-76ca-475c-b0f4-1ae17f9108ff\/thumbnail\/35590-snellermedia-0-9c8c31f2-76ca-475c-b0f4-1ae17f9108ff_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YASH-BeNeLux_Standee - Aug 28, 2023 - Print ready.pdf<\/a>\",\"li_size\":\"<a>Size : 3.35MB<\/a>\",\"li_width\":\"<a>Width : 81.28cm<\/a>\",\"li_height\":\"<a>Height : 203.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8d6ac95f-c068-4de8-b95c-42deda7e7c97\/file\/35590-snellermedia-0-8d6ac95f-c068-4de8-b95c-42deda7e7c97_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8d6ac95f-c068-4de8-b95c-42deda7e7c97\/thumbnail\/35590-snellermedia-0-8d6ac95f-c068-4de8-b95c-42deda7e7c97_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YASH-BeNeLux_Standee - Aug 28, 2023 - Print ready.pdf<\/a>\",\"li_size\":\"<a>Size : 3.35MB<\/a>\",\"li_width\":\"<a>Width : 81.28cm<\/a>\",\"li_height\":\"<a>Height : 203.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

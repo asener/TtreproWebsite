@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77723","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5aca2871-ad2c-44c5-b7ce-59d2cf38e4f5\/file\/77723-ttrepro-5943-5aca2871-ad2c-44c5-b7ce-59d2cf38e4f5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5aca2871-ad2c-44c5-b7ce-59d2cf38e4f5\/thumbnail\/77723-ttrepro-5943-5aca2871-ad2c-44c5-b7ce-59d2cf38e4f5_0.jpg\",\"size\":\"61.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Voorwaarts communicatie 500x200cm 4 PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

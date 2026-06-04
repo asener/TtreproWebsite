@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77657","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/db5467c3-85b4-4d09-a3bb-a686a7a34066\/file\/77657-ttrepro-6056-db5467c3-85b4-4d09-a3bb-a686a7a34066_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/db5467c3-85b4-4d09-a3bb-a686a7a34066\/thumbnail\/77657-ttrepro-6056-db5467c3-85b4-4d09-a3bb-a686a7a34066_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Manen-Keukens-230232-Reclamebord.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 57.61cm<\/a>\",\"li_height\":\"<a>Height : 7.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

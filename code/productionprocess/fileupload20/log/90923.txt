@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90923","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6117\/90923\/1194644d-5888-463d-a5b6-cdafd32ba986.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1194644d-5888-463d-a5b6-cdafd32ba986\/1194644d-5888-463d-a5b6-cdafd32ba986.jpg\",\"size\":\"28 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bayrak1.pdf<\/a>\",\"li_size\":\"<a>Size : 26.66MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 600cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

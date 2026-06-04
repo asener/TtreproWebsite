@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92365","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/92365\/1680b7fd-0048-45eb-8463-dc3472b496d2.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1680b7fd-0048-45eb-8463-dc3472b496d2.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dranghek Brasserie in t Groen.ai<\/a>\",\"li_size\":\"<a>Size : 0.91MB<\/a>\",\"li_width\":\"<a>Width : 395cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

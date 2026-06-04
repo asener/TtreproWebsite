@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40486","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/40486\/ef5166c2-58b3-4a81-9c43-1a6025b1f6a8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ef5166c2-58b3-4a81-9c43-1a6025b1f6a8\/ef5166c2-58b3-4a81-9c43-1a6025b1f6a8.jpg\",\"size\":\"52.3 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BB vlaggen 300x100 2023 (2023.11.30).pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

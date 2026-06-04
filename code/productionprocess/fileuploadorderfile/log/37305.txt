@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37305","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b750045c-5970-4d24-a9ec-31dad634ae86\/file\/37305-snellermedia-0-b750045c-5970-4d24-a9ec-31dad634ae86.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b750045c-5970-4d24-a9ec-31dad634ae86\/thumbnail\/37305-snellermedia-0-b750045c-5970-4d24-a9ec-31dad634ae86.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner career 1st jpg.jpg<\/a>\",\"li_size\":\"<a>Size : 1.13MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 381.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 43.69<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

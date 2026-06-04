@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42792","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42792\/05999553-1796-432f-bff7-54df66af29fb.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/05999553-1796-432f-bff7-54df66af29fb\/05999553-1796-432f-bff7-54df66af29fb.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rapidseedbox Roll-up 1.pdf<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

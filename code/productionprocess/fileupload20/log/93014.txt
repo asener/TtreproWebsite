@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93014","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93014\/2c96da7a-b514-49ca-bf9a-cf7ecf1f9668.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2c96da7a-b514-49ca-bf9a-cf7ecf1f9668\/2c96da7a-b514-49ca-bf9a-cf7ecf1f9668.jpg\",\"size\":\"40.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DU bord 10% strandverhuur aug 25 fronlit schoongesneden.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95851","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/95851\/d787dcdc-7b58-4e5f-bd21-99ad8577fe4a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d787dcdc-7b58-4e5f-bd21-99ad8577fe4a\/d787dcdc-7b58-4e5f-bd21-99ad8577fe4a.jpg\",\"size\":\"1.8 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Buiten Valentijn 235 x 95.pdf<\/a>\",\"li_size\":\"<a>Size : 1.74MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

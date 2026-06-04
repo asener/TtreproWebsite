@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42024","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42024\/80fbfd86-192c-4b91-a70f-6f581b141922.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/80fbfd86-192c-4b91-a70f-6f581b141922.jpg\",\"size\":\"37.5 KB\",\"qty\":\"10\",\"pms_textarea\":\"oranje RAL 2004\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : image005.jpg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

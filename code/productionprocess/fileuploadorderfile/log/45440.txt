@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45440","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12554\/45440\/1ba256c5-dbc9-473b-833a-02a37d0f0aef.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/1ba256c5-dbc9-473b-833a-02a37d0f0aef.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Simust (2).png<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

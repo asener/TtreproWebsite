@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77122","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88520815-ee5d-4096-8547-a6dfa7b66e1b\/file\/77122-ttrepro-5836-88520815-ee5d-4096-8547-a6dfa7b66e1b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88520815-ee5d-4096-8547-a6dfa7b66e1b\/thumbnail\/77122-ttrepro-5836-88520815-ee5d-4096-8547-a6dfa7b66e1b_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo SLT voor lichte achtergrond (CMYK).pdf<\/a>\",\"li_size\":\"<a>Size : 0.73MB<\/a>\",\"li_width\":\"<a>Width : 135.01cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77122","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88520815-ee5d-4096-8547-a6dfa7b66e1b\/file\/77122-ttrepro-5836-88520815-ee5d-4096-8547-a6dfa7b66e1b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88520815-ee5d-4096-8547-a6dfa7b66e1b\/thumbnail\/77122-ttrepro-5836-88520815-ee5d-4096-8547-a6dfa7b66e1b_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo SLT voor lichte achtergrond (CMYK).pdf<\/a>\",\"li_size\":\"<a>Size : 0.73MB<\/a>\",\"li_width\":\"<a>Width : 135.01cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"95681","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/95681\/ad7ebc28-53d5-41f8-96eb-8dc2a77dffcc.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ad7ebc28-53d5-41f8-96eb-8dc2a77dffcc.jpg\",\"size\":\"12.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bar Spandoek 2026 - 360x60cm (150dpi).jpg<\/a>\",\"li_size\":\"<a>Size : 11.69MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95681","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/95681\/ad7ebc28-53d5-41f8-96eb-8dc2a77dffcc.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ad7ebc28-53d5-41f8-96eb-8dc2a77dffcc.jpg\",\"size\":\"12.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bar Spandoek 2026 - 360x60cm (150dpi).jpg<\/a>\",\"li_size\":\"<a>Size : 11.69MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

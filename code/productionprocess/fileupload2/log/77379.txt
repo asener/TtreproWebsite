@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3338edd7-a9ff-4b22-b1e2-1d095b475b86\/file\/77379-ttrepro-5800-3338edd7-a9ff-4b22-b1e2-1d095b475b86_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3338edd7-a9ff-4b22-b1e2-1d095b475b86\/thumbnail\/77379-ttrepro-5800-3338edd7-a9ff-4b22-b1e2-1d095b475b86_0.jpg\",\"size\":\"15.1 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HB-85X300-BLACK.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

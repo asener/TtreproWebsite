@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94268","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9067\/94268\/4b562dbb-723a-4b45-80e6-a1ac610dfacc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4b562dbb-723a-4b45-80e6-a1ac610dfacc\/4b562dbb-723a-4b45-80e6-a1ac610dfacc.jpg\",\"size\":\"98.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mesh 5 meter FINAL (1).pdf<\/a>\",\"li_size\":\"<a>Size : 94.07MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

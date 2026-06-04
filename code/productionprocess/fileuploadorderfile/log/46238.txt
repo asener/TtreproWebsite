@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46238","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46238\/85735b8d-31f3-418b-89a1-f59a329cdfd1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/85735b8d-31f3-418b-89a1-f59a329cdfd1\/85735b8d-31f3-418b-89a1-f59a329cdfd1.jpg\",\"size\":\"22.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flex_Banner-1.pdf<\/a>\",\"li_size\":\"<a>Size : 21.38MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

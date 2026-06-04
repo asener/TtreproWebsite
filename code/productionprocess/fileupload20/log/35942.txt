@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35942","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/90b7bf43-4e9b-4304-bed0-57cdb9696158\/file\/35942-snellermedia-5723-90b7bf43-4e9b-4304-bed0-57cdb9696158.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/90b7bf43-4e9b-4304-bed0-57cdb9696158\/thumbnail\/35942-snellermedia-5723-90b7bf43-4e9b-4304-bed0-57cdb9696158.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Raadhuisstraat 2, 15Koog aan de Zaan.jpg<\/a>\",\"li_size\":\"<a>Size : 1.47MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 470.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 63.5<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35942","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/43ab3308-1f29-40b2-a8ef-5d2443bda71b\/file\/35942-snellermedia-5723-43ab3308-1f29-40b2-a8ef-5d2443bda71b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/43ab3308-1f29-40b2-a8ef-5d2443bda71b\/thumbnail\/35942-snellermedia-5723-43ab3308-1f29-40b2-a8ef-5d2443bda71b.jpg\",\"size\":\"14.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Raadhuisstraat 2, 15Koog aan de Zaan (1).jpg<\/a>\",\"li_size\":\"<a>Size : 13.5MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 482.34cm<\/a>\",\"li_dpi\":\"<a>Dpi : 288.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

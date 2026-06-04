@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94285","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6285\/94285\/150e46d7-4daf-44dd-b2e8-bb9cb7457e27.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/150e46d7-4daf-44dd-b2e8-bb9cb7457e27\/150e46d7-4daf-44dd-b2e8-bb9cb7457e27.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Touchee_LOGO_ est 1995 wit.jpeg pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 1.61MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

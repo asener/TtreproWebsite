@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85517","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/85517\/397fb3c0-b920-461e-9d6e-1bc48f17b0f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/397fb3c0-b920-461e-9d6e-1bc48f17b0f6\/397fb3c0-b920-461e-9d6e-1bc48f17b0f6.jpg\",\"size\":\"17.9 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BZSV dataflex.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41511","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41511\/db43263d-35b5-46fc-bc21-ccc1c17e297e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/db43263d-35b5-46fc-bc21-ccc1c17e297e\/db43263d-35b5-46fc-bc21-ccc1c17e297e.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 240223-Nivon-Wandelspel-v2-10mm-afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 0.65MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41511\/51f23b64-9c65-4e0c-85ab-a9fbb6572f3c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/51f23b64-9c65-4e0c-85ab-a9fbb6572f3c\/51f23b64-9c65-4e0c-85ab-a9fbb6572f3c.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 240223-Nivon-Wandelspel-v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.65MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41511","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41511\/ae681d49-74d7-4d0c-86ec-08bb2d4dc5d0.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/ae681d49-74d7-4d0c-86ec-08bb2d4dc5d0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 240223-Nivon-Wandelspel-v2-10mm-afloop.ai<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

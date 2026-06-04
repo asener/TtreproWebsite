@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6349\/90183\/f94e6a40-45b3-4760-b7ca-697ceb0684e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f94e6a40-45b3-4760-b7ca-697ceb0684e2\/f94e6a40-45b3-4760-b7ca-697ceb0684e2.jpg\",\"size\":\"75.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Orta 543 B x 290 H.pdf<\/a>\",\"li_size\":\"<a>Size : 72.4MB<\/a>\",\"li_width\":\"<a>Width : 543cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

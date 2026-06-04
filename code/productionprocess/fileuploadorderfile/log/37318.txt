@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37318","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac5fbd24-c309-46a6-9481-82c1d0b090e2\/file\/37318-snellermedia-0-ac5fbd24-c309-46a6-9481-82c1d0b090e2.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac5fbd24-c309-46a6-9481-82c1d0b090e2\/thumbnail\/37318-snellermedia-0-ac5fbd24-c309-46a6-9481-82c1d0b090e2.jpg\",\"size\":\"20.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baneru Boathus 980x410 sm druk.jpg<\/a>\",\"li_size\":\"<a>Size : 19.39MB<\/a>\",\"li_width\":\"<a>Width : 970cm<\/a>\",\"li_height\":\"<a>Height : 167.35cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72.74<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

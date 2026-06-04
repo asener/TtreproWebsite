@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93945","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/93945\/e92c1fee-41c3-470a-a2a3-b6d42633b403.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e92c1fee-41c3-470a-a2a3-b6d42633b403\/e92c1fee-41c3-470a-a2a3-b6d42633b403.jpg\",\"size\":\"14.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BMW_PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 13.68MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

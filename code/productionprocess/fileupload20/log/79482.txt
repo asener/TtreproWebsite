@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6203\/79482\/1187e4c8-dbe5-4044-996b-683721686dea.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1187e4c8-dbe5-4044-996b-683721686dea\/1187e4c8-dbe5-4044-996b-683721686dea.jpg\",\"size\":\"17.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Visjes rollup 85x200 final.pdf<\/a>\",\"li_size\":\"<a>Size : 17.0MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77007","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d53fca8d-29f0-4374-ae16-440c566f13a1\/file\/77007-ttrepro-5967-d53fca8d-29f0-4374-ae16-440c566f13a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d53fca8d-29f0-4374-ae16-440c566f13a1\/thumbnail\/77007-ttrepro-5967-d53fca8d-29f0-4374-ae16-440c566f13a1_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Taurus - VST Fire Solutions 2.pdf<\/a>\",\"li_size\":\"<a>Size : 218.46MB<\/a>\",\"li_width\":\"<a>Width : 508cm<\/a>\",\"li_height\":\"<a>Height : 323cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

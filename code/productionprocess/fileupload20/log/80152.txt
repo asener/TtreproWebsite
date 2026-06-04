@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80152","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/71504dcd-45b1-41e0-968e-ea28c0f89e8e\/71504dcd-45b1-41e0-968e-ea28c0f89e8e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/71504dcd-45b1-41e0-968e-ea28c0f89e8e\/71504dcd-45b1-41e0-968e-ea28c0f89e8e_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doeken_voor-achterkant_120x100cm_optocht_CSMV-2[1].pdf<\/a>\",\"li_size\":\"<a>Size : 68.19MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

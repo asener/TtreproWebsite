@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/94507\/c5dad5d8-c8e7-4195-abc0-5b756eb948c3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c5dad5d8-c8e7-4195-abc0-5b756eb948c3\/c5dad5d8-c8e7-4195-abc0-5b756eb948c3.jpg\",\"size\":\"5.7 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier vanderkolk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

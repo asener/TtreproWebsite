@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7998\/41041\/75bb8109-47d8-49cb-aba9-20a34a9ff875.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/75bb8109-47d8-49cb-aba9-20a34a9ff875.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tisja_janssen_print.jpg<\/a>\",\"li_size\":\"<a>Size : 2.94MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 141cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

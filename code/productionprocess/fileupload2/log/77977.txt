@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77977","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/668bfcbb-4eab-4968-a187-6e20c6516d48\/file\/77977-ttrepro-6282-668bfcbb-4eab-4968-a187-6e20c6516d48_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/668bfcbb-4eab-4968-a187-6e20c6516d48\/thumbnail\/77977-ttrepro-6282-668bfcbb-4eab-4968-a187-6e20c6516d48_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202206 Ontmoeting - Mastvlag DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.49MB<\/a>\",\"li_width\":\"<a>Width : 153.49cm<\/a>\",\"li_height\":\"<a>Height : 103.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

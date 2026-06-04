@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99464","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8886\/99464\/0855c878-ee92-4b03-9a8f-5df59a913376.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0855c878-ee92-4b03-9a8f-5df59a913376\/0855c878-ee92-4b03-9a8f-5df59a913376.jpg\",\"size\":\"42.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ESH Media_Template Moving Billboard A_4230x2490mm_HR (1).pdf<\/a>\",\"li_size\":\"<a>Size : 40.87MB<\/a>\",\"li_width\":\"<a>Width : 423cm<\/a>\",\"li_height\":\"<a>Height : 249cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

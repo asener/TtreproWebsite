@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45801","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45801\/211ca709-2db4-4961-90d2-8f3d2879c157.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/211ca709-2db4-4961-90d2-8f3d2879c157\/211ca709-2db4-4961-90d2-8f3d2879c157.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WWW.LAURYCONTOUR.COM-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

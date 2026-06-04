@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45743","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/4890\/45743\/7f9612ef-63f9-4020-8a82-4d779e952ed7.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/7f9612ef-63f9-4020-8a82-4d779e952ed7.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BEWI_GARAGE_Straat_90x40cm.jpg<\/a>\",\"li_size\":\"<a>Size : 3.02MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

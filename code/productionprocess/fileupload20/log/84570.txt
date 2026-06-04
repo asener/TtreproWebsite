@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84570","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/84570\/5f4cc2a7-8153-47b9-980a-868f355b0352.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5f4cc2a7-8153-47b9-980a-868f355b0352\/5f4cc2a7-8153-47b9-980a-868f355b0352.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 01_2024_JaarmarktFestival_Bouwhekbanner_338x174_Druk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

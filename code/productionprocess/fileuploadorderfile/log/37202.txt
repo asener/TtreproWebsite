@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37202","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ec9bb3ee-166a-42aa-8501-4a6867a96ff8\/file\/37202-snellermedia-0-ec9bb3ee-166a-42aa-8501-4a6867a96ff8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ec9bb3ee-166a-42aa-8501-4a6867a96ff8\/thumbnail\/37202-snellermedia-0-ec9bb3ee-166a-42aa-8501-4a6867a96ff8_0.jpg\",\"size\":\"4.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KUSTOM FORGED (2).pdf<\/a>\",\"li_size\":\"<a>Size : 1.36MB<\/a>\",\"li_width\":\"<a>Width : 70.03cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37202","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ec9bb3ee-166a-42aa-8501-4a6867a96ff8\/file\/37202-snellermedia-0-ec9bb3ee-166a-42aa-8501-4a6867a96ff8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ec9bb3ee-166a-42aa-8501-4a6867a96ff8\/thumbnail\/37202-snellermedia-0-ec9bb3ee-166a-42aa-8501-4a6867a96ff8_0.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KUSTOM FORGED (2).pdf<\/a>\",\"li_size\":\"<a>Size : 1.36MB<\/a>\",\"li_width\":\"<a>Width : 70.03cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

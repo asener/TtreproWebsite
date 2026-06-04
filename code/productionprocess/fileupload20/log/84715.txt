@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84715","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/84715\/374c7d4d-b674-414f-92be-f43481dc50e7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/374c7d4d-b674-414f-92be-f43481dc50e7\/374c7d4d-b674-414f-92be-f43481dc50e7.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPG - Straightflag 80x220cmm Links.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

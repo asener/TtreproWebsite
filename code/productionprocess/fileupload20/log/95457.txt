@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95457","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/95457\/bd3f1225-bdf2-47a7-971b-c4e205ad9338.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bd3f1225-bdf2-47a7-971b-c4e205ad9338\/bd3f1225-bdf2-47a7-971b-c4e205ad9338.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Design kantoor kleine doek 1660x3290.pdf<\/a>\",\"li_size\":\"<a>Size : 1.62MB<\/a>\",\"li_width\":\"<a>Width : 166cm<\/a>\",\"li_height\":\"<a>Height : 329cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

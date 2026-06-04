@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79089","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/0af3bf03-ba10-448b-8f81-75bed3effb77\/file\/0af3bf03-ba10-448b-8f81-75bed3effb77_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/0af3bf03-ba10-448b-8f81-75bed3effb77\/thumbnail\/0af3bf03-ba10-448b-8f81-75bed3effb77_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : cag kebap-80 x 70 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 157.84MB<\/a>\",\"li_width\":\"<a>Width : 81.99cm<\/a>\",\"li_height\":\"<a>Height : 72cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

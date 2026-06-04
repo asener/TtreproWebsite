@@ -1,0 +1,15 @@
+-----------------
+{"qid":"40645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40645\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ec3622d5-b180-4575-b4bc-d7eb05b6654b\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.jpg\",\"size\":\"22.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jochgem-220-150.pdf<\/a>\",\"li_size\":\"<a>Size : 21.67MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40645\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ec3622d5-b180-4575-b4bc-d7eb05b6654b\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.jpg\",\"size\":\"23.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jochgem-220-150.pdf<\/a>\",\"li_size\":\"<a>Size : 21.67MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40645\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ec3622d5-b180-4575-b4bc-d7eb05b6654b\/ec3622d5-b180-4575-b4bc-d7eb05b6654b.jpg\",\"size\":\"23.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jochgem-220-150.pdf<\/a>\",\"li_size\":\"<a>Size : 21.67MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

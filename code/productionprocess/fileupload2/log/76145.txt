@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76145","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9bd580ba-328c-4a07-82cf-13e7ecce5b2a\/file\/76145-ttrepro-5751-9bd580ba-328c-4a07-82cf-13e7ecce5b2a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9bd580ba-328c-4a07-82cf-13e7ecce5b2a\/thumbnail\/76145-ttrepro-5751-9bd580ba-328c-4a07-82cf-13e7ecce5b2a_0.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Template straightflag 80 x 220 cm - links.pdf<\/a>\",\"li_size\":\"<a>Size : 1.76MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 231.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84953","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/84953\/a280bf21-3094-4dad-97ef-314e827dea8c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a280bf21-3094-4dad-97ef-314e827dea8c\/a280bf21-3094-4dad-97ef-314e827dea8c.jpg\",\"size\":\"0.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EPOS tafelkleed 2000x2500mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

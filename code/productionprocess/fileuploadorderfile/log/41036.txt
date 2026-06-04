@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41036","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41036\/008c8b47-109d-4fcd-b591-25df3a4ffc8c.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/008c8b47-109d-4fcd-b591-25df3a4ffc8c.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bag1.jpg<\/a>\",\"li_size\":\"<a>Size : 2.23MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76049","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cfb6797b-78bc-4c62-8464-09c24ff84518\/file\/76049-ttrepro-5776-cfb6797b-78bc-4c62-8464-09c24ff84518_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cfb6797b-78bc-4c62-8464-09c24ff84518\/thumbnail\/76049-ttrepro-5776-cfb6797b-78bc-4c62-8464-09c24ff84518_0.jpg\",\"size\":\"14.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MBO_ZO_mesh_lichtstraat.pdf<\/a>\",\"li_size\":\"<a>Size : 13.39MB<\/a>\",\"li_width\":\"<a>Width : 167.01cm<\/a>\",\"li_height\":\"<a>Height : 37.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

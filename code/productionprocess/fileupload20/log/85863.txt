@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85863","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/85863\/f2c100e0-15c7-40ed-b8cf-6f69402c6b3d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f2c100e0-15c7-40ed-b8cf-6f69402c6b3d\/f2c100e0-15c7-40ed-b8cf-6f69402c6b3d.jpg\",\"size\":\"33.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek-pro 844x399_def02.pdf<\/a>\",\"li_size\":\"<a>Size : 32.01MB<\/a>\",\"li_width\":\"<a>Width : 844cm<\/a>\",\"li_height\":\"<a>Height : 399cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

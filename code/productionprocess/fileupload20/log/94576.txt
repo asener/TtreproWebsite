@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94576","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/9f609174-b12e-4a5a-bd0a-cd69ce67c487\/9f609174-b12e-4a5a-bd0a-cd69ce67c487_5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9f609174-b12e-4a5a-bd0a-cd69ce67c487\/9f609174-b12e-4a5a-bd0a-cd69ce67c487_5.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quan071025Do-da2532.pdf<\/a>\",\"li_size\":\"<a>Size : 1.99MB<\/a>\",\"li_width\":\"<a>Width : 70<\/a>\",\"li_height\":\"<a>Height : 70<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

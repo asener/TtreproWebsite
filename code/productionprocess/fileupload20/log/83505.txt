@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83505","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/83505\/76e56d7f-1414-49c4-b9e6-db4470394dd4.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/76e56d7f-1414-49c4-b9e6-db4470394dd4.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Erkamp ING toernooi spandoek.ai<\/a>\",\"li_size\":\"<a>Size : 1.74MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 115cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43049","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10367\/43049\/f07c2fd6-ad30-4e19-99c7-15a29e2a68cb.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f07c2fd6-ad30-4e19-99c7-15a29e2a68cb\/f07c2fd6-ad30-4e19-99c7-15a29e2a68cb.jpg\",\"size\":\"31 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll_up_banner_850x2000__02.pdf<\/a>\",\"li_size\":\"<a>Size : 29.52MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94485","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/94485\/eee35143-f808-4489-90f9-39cd9d79a247.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/eee35143-f808-4489-90f9-39cd9d79a247\/eee35143-f808-4489-90f9-39cd9d79a247.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EO lifesaving Rollup 85x200.pdf<\/a>\",\"li_size\":\"<a>Size : 23.88MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

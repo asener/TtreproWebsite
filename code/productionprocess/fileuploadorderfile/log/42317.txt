@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42317","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42317\/114375a8-17e1-4c21-bef4-ac1093644028.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/114375a8-17e1-4c21-bef4-ac1093644028\/114375a8-17e1-4c21-bef4-ac1093644028.jpg\",\"size\":\"33.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner H2W.pdf<\/a>\",\"li_size\":\"<a>Size : 32.21MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

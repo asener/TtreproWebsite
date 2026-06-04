@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5777\/43630\/d75a0e69-c7cd-454e-b4f3-32cc958c105b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d75a0e69-c7cd-454e-b4f3-32cc958c105b\/d75a0e69-c7cd-454e-b4f3-32cc958c105b.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner kingsparty.pdf<\/a>\",\"li_size\":\"<a>Size : 198.47MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95529","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/95529\/770e4e07-212d-44c7-a12f-1cf49a13a4bc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/770e4e07-212d-44c7-a12f-1cf49a13a4bc\/770e4e07-212d-44c7-a12f-1cf49a13a4bc.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FLOH_Type2_Rozemeijer.pdf<\/a>\",\"li_size\":\"<a>Size : 2.1MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

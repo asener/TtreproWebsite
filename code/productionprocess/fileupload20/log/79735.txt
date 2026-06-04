@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79735","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8874\/79735\/6e3736f3-53af-494d-a066-c8b02d753906.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6e3736f3-53af-494d-a066-c8b02d753906\/6e3736f3-53af-494d-a066-c8b02d753906.jpg\",\"size\":\"4.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 85 x 200 cm roll up-2.pdf<\/a>\",\"li_size\":\"<a>Size : 4.0MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

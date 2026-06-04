@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83599","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83599\/b9a4f4b7-368f-45cf-9b7e-b357827650e6.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b9a4f4b7-368f-45cf-9b7e-b357827650e6.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek cocktail - 60x210cm.jpg<\/a>\",\"li_size\":\"<a>Size : 2.9MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

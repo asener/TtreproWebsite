@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38798","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7506ac3e-3296-40e9-a961-29d358f3baa2\/file\/7506ac3e-3296-40e9-a961-29d358f3baa2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7506ac3e-3296-40e9-a961-29d358f3baa2\/thumbnail\/7506ac3e-3296-40e9-a961-29d358f3baa2_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231130-Reclamebord-2500x950mm-handbalvereniging-LRC.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 251.5cm<\/a>\",\"li_height\":\"<a>Height : 96.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

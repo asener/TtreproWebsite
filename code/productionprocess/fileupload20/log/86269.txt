@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86269","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6378\/86269\/dd924976-88a6-4da0-85ec-9028405e6f24.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dd924976-88a6-4da0-85ec-9028405e6f24\/dd924976-88a6-4da0-85ec-9028405e6f24.jpg\",\"size\":\"4.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20241108 VWT Bouwhekbanner Ketelaars HR.pdf<\/a>\",\"li_size\":\"<a>Size : 4.29MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

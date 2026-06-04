@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35839","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8599f03e-0fa0-4fe0-b093-d015bebf0054\/file\/35839-snellermedia-3540-8599f03e-0fa0-4fe0-b093-d015bebf0054_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8599f03e-0fa0-4fe0-b093-d015bebf0054\/thumbnail\/35839-snellermedia-3540-8599f03e-0fa0-4fe0-b093-d015bebf0054_0.jpg\",\"size\":\"32.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp 1 (2x).pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 25.01cm<\/a>\",\"li_height\":\"<a>Height : 9.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46567","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12684\/46567\/07f3b0e1-c6ce-4542-a912-d6f2c7d5625d.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/07f3b0e1-c6ce-4542-a912-d6f2c7d5625d\/07f3b0e1-c6ce-4542-a912-d6f2c7d5625d.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Nammur Kaapi (Flag Design)-02-07-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 7.67MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

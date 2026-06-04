@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94618","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/94618\/8afee9a9-bd48-4396-8524-2aa5e354533f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8afee9a9-bd48-4396-8524-2aa5e354533f\/8afee9a9-bd48-4396-8524-2aa5e354533f.jpg\",\"size\":\"7.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Prijslijst_Oranjerie.pdf<\/a>\",\"li_size\":\"<a>Size : 7.39MB<\/a>\",\"li_width\":\"<a>Width : 78cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

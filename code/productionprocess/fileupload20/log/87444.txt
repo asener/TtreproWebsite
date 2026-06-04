@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87444","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/87444\/f20be54c-fd23-473c-872a-0eb433bce011.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f20be54c-fd23-473c-872a-0eb433bce011\/f20be54c-fd23-473c-872a-0eb433bce011.jpg\",\"size\":\"5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_15575_DBK_Rolbanner_Werving_Techniekers.pdf<\/a>\",\"li_size\":\"<a>Size : 4.75MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

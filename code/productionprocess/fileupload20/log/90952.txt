@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90952","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/90952\/cf325cff-7d26-472f-b25b-3a4bc36be582.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cf325cff-7d26-472f-b25b-3a4bc36be582\/cf325cff-7d26-472f-b25b-3a4bc36be582.jpg\",\"size\":\"0.1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SDA DIBO STEIGERDOEK TT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

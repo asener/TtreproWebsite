@@ -1,0 +1,10 @@
+-----------------
+{"qid":"82629","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82629\/85f41670-2b54-4d98-a184-ee476c7694b9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85f41670-2b54-4d98-a184-ee476c7694b9\/85f41670-2b54-4d98-a184-ee476c7694b9.jpg\",\"size\":\"0.3 GB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 5x frontlit_fr2024_338x174hekwerkbanner_floorplan zazo NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 310.14MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"82629","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82629\/85f41670-2b54-4d98-a184-ee476c7694b9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85f41670-2b54-4d98-a184-ee476c7694b9\/85f41670-2b54-4d98-a184-ee476c7694b9.jpg\",\"size\":\"0.3 GB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 5x frontlit_fr2024_338x174hekwerkbanner_floorplan zazo NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 310.14MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44101","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5399\/44101\/eca33850-c466-4502-a506-f7adbebafeac.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/eca33850-c466-4502-a506-f7adbebafeac\/eca33850-c466-4502-a506-f7adbebafeac.jpg\",\"size\":\"7.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FAW Flag Amsterdam.pdf<\/a>\",\"li_size\":\"<a>Size : 7.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

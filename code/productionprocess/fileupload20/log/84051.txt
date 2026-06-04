@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84051","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8910\/84051\/e7292ac3-ae97-4365-9936-6521d1d7f5e8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e7292ac3-ae97-4365-9936-6521d1d7f5e8\/e7292ac3-ae97-4365-9936-6521d1d7f5e8.jpg\",\"size\":\"15.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"sema yesil renk sana soylemis pms ini\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 600 x 200 cm son (1).pdf<\/a>\",\"li_size\":\"<a>Size : 14.91MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

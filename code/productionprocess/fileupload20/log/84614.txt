@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84614","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84614\/5d7f7dc8-dfac-47e6-b13e-2d44b45aa49f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5d7f7dc8-dfac-47e6-b13e-2d44b45aa49f\/5d7f7dc8-dfac-47e6-b13e-2d44b45aa49f.jpg\",\"size\":\"1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek-Odijk komt thuis 2023 250x129.pdf<\/a>\",\"li_size\":\"<a>Size : 0.96MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 129cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

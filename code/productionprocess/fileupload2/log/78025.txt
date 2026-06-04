@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78025","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4db3fd9c-fd38-41d6-a8e2-b351dccf21b9\/file\/78025-ttrepro-6073-4db3fd9c-fd38-41d6-a8e2-b351dccf21b9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4db3fd9c-fd38-41d6-a8e2-b351dccf21b9\/thumbnail\/78025-ttrepro-6073-4db3fd9c-fd38-41d6-a8e2-b351dccf21b9_0.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJbooth banner_2000x500mm_v1_2023_Cruise 2x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.91MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

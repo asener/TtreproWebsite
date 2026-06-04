@@ -1,0 +1,10 @@
+-----------------
+{"qid":"46251","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46251\/30a623a4-a0d6-4d04-9602-abfa129238c3.docx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek garage .docx<\/a>\",\"li_size\":\"<a>Size : 10.17MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"46251","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46251\/30a623a4-a0d6-4d04-9602-abfa129238c3.docx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"11.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek garage .docx<\/a>\",\"li_size\":\"<a>Size : 10.17MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

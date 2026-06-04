@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/99577\/38e735c8-89df-4398-b845-2d1bd9c790dc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/38e735c8-89df-4398-b845-2d1bd9c790dc\/38e735c8-89df-4398-b845-2d1bd9c790dc.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 00-DEF-COMPANEROS-VISUAL-SS2027-200cmX240cm.pdf<\/a>\",\"li_size\":\"<a>Size : 247.56MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

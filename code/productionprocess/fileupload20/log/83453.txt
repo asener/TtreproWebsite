@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83453","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/83453\/00550583-4811-4e1e-b904-faee6011d83f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/00550583-4811-4e1e-b904-faee6011d83f\/00550583-4811-4e1e-b904-faee6011d83f.jpg\",\"size\":\"8.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spabndoek celebrations 265 b230h.pdf<\/a>\",\"li_size\":\"<a>Size : 8.23MB<\/a>\",\"li_width\":\"<a>Width : 265cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

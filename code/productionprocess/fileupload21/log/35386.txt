@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35386","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c9ef41bd-20bf-4e8a-bb39-10ca248572dd\/file\/35386-snellermedia-0-c9ef41bd-20bf-4e8a-bb39-10ca248572dd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c9ef41bd-20bf-4e8a-bb39-10ca248572dd\/thumbnail\/35386-snellermedia-0-c9ef41bd-20bf-4e8a-bb39-10ca248572dd_0.jpg\",\"size\":\"15.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WAT IS IN NEDERLAND.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

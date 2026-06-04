@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92847","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/92847\/e15b29c5-d440-4dd8-8b56-562c2f24d7c9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e15b29c5-d440-4dd8-8b56-562c2f24d7c9\/e15b29c5-d440-4dd8-8b56-562c2f24d7c9.jpg\",\"size\":\"0.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MDI vlaggen wit.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

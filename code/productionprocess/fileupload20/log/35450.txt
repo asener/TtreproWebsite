@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35450","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157\/file\/35450-snellermedia-0-e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157\/thumbnail\/35450-snellermedia-0-e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beach flag.png<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 1157.96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.11<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35450","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157\/file\/35450-snellermedia-0-e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157\/thumbnail\/35450-snellermedia-0-e4d3bfc2-be6e-4b10-b2e3-5ddf7a62b157.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beach flag.png<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 1157.96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.11<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

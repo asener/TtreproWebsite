@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83057","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6688\/83057\/294fd98f-6aa4-49e2-a424-ca174fe34e43.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/294fd98f-6aa4-49e2-a424-ca174fe34e43\/294fd98f-6aa4-49e2-a424-ca174fe34e43.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Haptotherapie Beachflag 80x220.pdf<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+
+   <event name="checkout_controller_onepage_saveorder">
+       <observer name="alisener_svorder_observer_checkoutcontrolleronepagesaveordercode" instance="Alisener\Svorder\Observer\Checkoutcontrolleronepagesaveordercode" />
+   </event>
+
+   <event name="checkout_type_onepage_save_order_after">
+       <observer name="alisener_svorder_observer_checkouttypeonepagesaveorderaftercode" instance="Alisener\Svorder\Observer\Checkouttypeonepagesaveorderaftercode" />
+   </event>
+
+   <event name="sales_order_payment_place_start">
+       <observer name="alisener_svorder_observer_salesorderpaymentplacestartcode" instance="Alisener\Svorder\Observer\Salesorderpaymentplacestartcode" />
+   </event>
+
+   <event name="sales_order_payment_place_end">
+       <observer name="alisener_svorder_observer_salesorderpaymentplaceendcode" instance="Alisener\Svorder\Observer\Salesorderpaymentplaceendcode" />
+   </event>
+
+   <event name="sales_order_payment_void">
+       <observer name="alisener_svorder_observer_salesorderpaymentvoidcode" instance="Alisener\Svorder\Observer\Salesorderpaymentvoidcode" />
+   </event>
+
+
+</config>

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37600","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bd44eabe-b4d6-497d-88cc-2e12d4557ab9\/file\/37600-snellermedia-2852-bd44eabe-b4d6-497d-88cc-2e12d4557ab9.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bd44eabe-b4d6-497d-88cc-2e12d4557ab9\/thumbnail\/37600-snellermedia-2852-bd44eabe-b4d6-497d-88cc-2e12d4557ab9.jpg\",\"size\":\"82.6 KB\",\"qty\":\"100\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2023-10-18 at 14.50.07.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37600","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3c05f7bf-18ba-4328-8ffa-e22cd0c6e8f0\/file\/37600-snellermedia-2852-3c05f7bf-18ba-4328-8ffa-e22cd0c6e8f0.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3c05f7bf-18ba-4328-8ffa-e22cd0c6e8f0\/thumbnail\/37600-snellermedia-2852-3c05f7bf-18ba-4328-8ffa-e22cd0c6e8f0.jpg\",\"size\":\"82.6 KB\",\"qty\":\"100\",\"pms_textarea\":\"pms289c\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2023-10-18 at 14.50.07.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

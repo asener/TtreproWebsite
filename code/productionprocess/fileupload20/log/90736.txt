@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90736","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9019\/90736\/fb9cbf4e-9497-4762-a3f8-0c2ad055528d.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/fb9cbf4e-9497-4762-a3f8-0c2ad055528d.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drukbestand_Lumiad 5G banner 85x200cm.ai<\/a>\",\"li_size\":\"<a>Size : 3.06MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

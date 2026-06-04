@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37917","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f2431662-7241-4d95-a0f0-e7086bc30a71\/file\/37917-snellermedia-0-f2431662-7241-4d95-a0f0-e7086bc30a71.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f2431662-7241-4d95-a0f0-e7086bc30a71\/thumbnail\/37917-snellermedia-0-f2431662-7241-4d95-a0f0-e7086bc30a71.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek foto 3.jpg<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 1325.27cm<\/a>\",\"li_dpi\":\"<a>Dpi : 28.55<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

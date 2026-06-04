@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40156","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40156\/756b53f5-bdc6-4ae9-a35d-e93602038137.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/756b53f5-bdc6-4ae9-a35d-e93602038137\/756b53f5-bdc6-4ae9-a35d-e93602038137.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ducologo-jarig.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

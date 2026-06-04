@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98809","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/98809\/e63bab84-0b3e-467e-9c25-5a79e4264b9f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e63bab84-0b3e-467e-9c25-5a79e4264b9f\/e63bab84-0b3e-467e-9c25-5a79e4264b9f.jpg\",\"size\":\"27.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tekengebied 1.pdf<\/a>\",\"li_size\":\"<a>Size : 26.07MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

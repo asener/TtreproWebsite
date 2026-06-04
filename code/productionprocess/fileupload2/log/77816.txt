@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77816","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/334be557-f98b-41c7-90a3-807bab43147a\/file\/77816-ttrepro-5866-334be557-f98b-41c7-90a3-807bab43147a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/334be557-f98b-41c7-90a3-807bab43147a\/thumbnail\/77816-ttrepro-5866-334be557-f98b-41c7-90a3-807bab43147a_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisregels_3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 343.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

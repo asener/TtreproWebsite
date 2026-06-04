@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80528","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/80528\/ea02a9c1-1d56-4cab-a329-140cbfbf51b4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ea02a9c1-1d56-4cab-a329-140cbfbf51b4\/ea02a9c1-1d56-4cab-a329-140cbfbf51b4.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : erdal yerni isyeri vianen.pdf<\/a>\",\"li_size\":\"<a>Size : 4.13MB<\/a>\",\"li_width\":\"<a>Width : 510cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77154","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ef84c36b-3559-458c-bce7-05a3fa520bab\/file\/77154-ttrepro-5525-ef84c36b-3559-458c-bce7-05a3fa520bab_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ef84c36b-3559-458c-bce7-05a3fa520bab\/thumbnail\/77154-ttrepro-5525-ef84c36b-3559-458c-bce7-05a3fa520bab_0.jpg\",\"size\":\"1.2 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier 6x.pdf<\/a>\",\"li_size\":\"<a>Size : 1.11MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

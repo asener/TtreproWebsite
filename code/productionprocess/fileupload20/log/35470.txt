@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35470","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cb48f473-b1af-4e09-94de-f1419213a050\/file\/35470-snellermedia-0-cb48f473-b1af-4e09-94de-f1419213a050_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cb48f473-b1af-4e09-94de-f1419213a050\/thumbnail\/35470-snellermedia-0-cb48f473-b1af-4e09-94de-f1419213a050_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SB_Logos_All_Color_BG_Deel14.pdf<\/a>\",\"li_size\":\"<a>Size : 0.49MB<\/a>\",\"li_width\":\"<a>Width : 67.73cm<\/a>\",\"li_height\":\"<a>Height : 38.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

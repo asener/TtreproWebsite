@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78090","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d6f6ba2a-efd0-4b59-bb5d-8a35fed4cb35\/file\/78090-ttrepro-6209-d6f6ba2a-efd0-4b59-bb5d-8a35fed4cb35_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d6f6ba2a-efd0-4b59-bb5d-8a35fed4cb35\/thumbnail\/78090-ttrepro-6209-d6f6ba2a-efd0-4b59-bb5d-8a35fed4cb35_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GRIFAC_202320_Banner_Fietshelling_500x73cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 508cm<\/a>\",\"li_height\":\"<a>Height : 92.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

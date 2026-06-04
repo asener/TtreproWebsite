@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90525","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/90525\/fa61d61a-31d2-4334-bcc8-b66d642bf2ec.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/fa61d61a-31d2-4334-bcc8-b66d642bf2ec.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : stock-photo-istanbul-yal-ve-bo-az-k-pr-s-2534021751.jpg<\/a>\",\"li_size\":\"<a>Size : 0.45MB<\/a>\",\"li_width\":\"<a>Width : 185cm<\/a>\",\"li_height\":\"<a>Height : 185cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/85394\/55376e9e-c9db-45a4-bd91-f9277fe1f5eb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/55376e9e-c9db-45a4-bd91-f9277fe1f5eb\/55376e9e-c9db-45a4-bd91-f9277fe1f5eb.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202409 Den Besten Bouw - XL Doek 2400x175 DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 1.19MB<\/a>\",\"li_width\":\"<a>Width : 2400cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

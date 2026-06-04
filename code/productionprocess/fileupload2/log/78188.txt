@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/108fb0d4-e9bd-4846-8e8a-e093a84f8865\/file\/78188-ttrepro-6310-108fb0d4-e9bd-4846-8e8a-e093a84f8865_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/108fb0d4-e9bd-4846-8e8a-e093a84f8865\/thumbnail\/78188-ttrepro-6310-108fb0d4-e9bd-4846-8e8a-e093a84f8865_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202307-08 doek Sint 2023 2800x2000 def.pdf<\/a>\",\"li_size\":\"<a>Size : 129MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 219.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83083","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/83083\/34b3020b-608f-4fab-81cf-114d546d8399.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34b3020b-608f-4fab-81cf-114d546d8399\/34b3020b-608f-4fab-81cf-114d546d8399.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mizzan_spandoek 335x175.pdf<\/a>\",\"li_size\":\"<a>Size : 123.05MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

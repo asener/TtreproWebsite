@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44113","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/11436\/44113\/89c346a5-2c79-4d9a-9d0b-4a2148c20f8f.psd\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/89c346a5-2c79-4d9a-9d0b-4a2148c20f8f.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROALDE banner kopie.psd<\/a>\",\"li_size\":\"<a>Size : 376.32MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

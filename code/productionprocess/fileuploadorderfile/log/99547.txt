@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99547\/d1e07857-d6ce-4345-a54e-e6140e313eaa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d1e07857-d6ce-4345-a54e-e6140e313eaa\/d1e07857-d6ce-4345-a54e-e6140e313eaa.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2032 Mesh Banner 300x100 blue - 10 st.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

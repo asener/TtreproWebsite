@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77107","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/67b3b6f1-a0cf-4aa6-8668-32bb2a96f5f8\/file\/77107-ttrepro-5846-67b3b6f1-a0cf-4aa6-8668-32bb2a96f5f8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/67b3b6f1-a0cf-4aa6-8668-32bb2a96f5f8\/thumbnail\/77107-ttrepro-5846-67b3b6f1-a0cf-4aa6-8668-32bb2a96f5f8_0.jpg\",\"size\":\"7.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2302658 1x baniervlag 100x300cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.86MB<\/a>\",\"li_width\":\"<a>Width : 101.99cm<\/a>\",\"li_height\":\"<a>Height : 302.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

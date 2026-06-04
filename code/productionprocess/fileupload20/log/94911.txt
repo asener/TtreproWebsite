@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94911","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/94911\/95263720-29f0-4bb0-87e0-f0a54d0baee4.tif\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/95263720-29f0-4bb0-87e0-f0a54d0baee4.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mediq Kerst Doek 578x229cm.tif<\/a>\",\"li_size\":\"<a>Size : 378.65MB<\/a>\",\"li_width\":\"<a>Width : 578cm<\/a>\",\"li_height\":\"<a>Height : 229cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

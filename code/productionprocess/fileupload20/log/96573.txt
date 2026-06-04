@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96573","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/96573\/0e84d56e-66db-4352-8bc0-f08cb6515af1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0e84d56e-66db-4352-8bc0-f08cb6515af1\/0e84d56e-66db-4352-8bc0-f08cb6515af1.jpg\",\"size\":\"10.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"De kleuren rood\/roze\/geel waren prima zoals jullie ze geprint hebben, het gaat dus alleen om de kleur groen die niet acceptabel was.\\nDe juiste kleur zou moeten benaderen: CMYK 30-0-100-0 en in PMS 375.\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlaggen 6x 1500 mm breed.pdf<\/a>\",\"li_size\":\"<a>Size : 10.39MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

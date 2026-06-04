@@ -1,0 +1,15 @@
+-----------------
+{"qid":"85514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/85514\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.jpg\",\"size\":\"16.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo hoes elektromotor.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/85514\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.jpg\",\"size\":\"16.9 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo hoes elektromotor.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/85514\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9\/98b283bb-2b51-4005-82e2-d0a02fa9e0d9.jpg\",\"size\":\"17.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo hoes elektromotor.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

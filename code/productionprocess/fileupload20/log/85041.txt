@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/85041\/310e3532-bba1-4b04-99cb-6f89d7d5157b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/310e3532-bba1-4b04-99cb-6f89d7d5157b\/310e3532-bba1-4b04-99cb-6f89d7d5157b.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhek_gemeente-rijswijk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.81MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

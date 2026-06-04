@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92248","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/92248\/11b3e22e-c15a-49a9-96ab-6860b686fd13.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/11b3e22e-c15a-49a9-96ab-6860b686fd13\/11b3e22e-c15a-49a9-96ab-6860b686fd13.jpg\",\"size\":\"9.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SLUIZ 328 x 173 cm (2).pdf<\/a>\",\"li_size\":\"<a>Size : 8.98MB<\/a>\",\"li_width\":\"<a>Width : 328cm<\/a>\",\"li_height\":\"<a>Height : 173cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42516","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42516\/03e4a282-27a5-4a84-9694-4eb0bd620611.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/03e4a282-27a5-4a84-9694-4eb0bd620611\/03e4a282-27a5-4a84-9694-4eb0bd620611.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BannerPR_V1_BL10mm.pdf<\/a>\",\"li_size\":\"<a>Size : 154.47MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

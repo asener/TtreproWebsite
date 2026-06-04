@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81332","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5833\/81332\/5d7516b8-949f-4d91-99a1-e7363e6feb3b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5d7516b8-949f-4d91-99a1-e7363e6feb3b\/5d7516b8-949f-4d91-99a1-e7363e6feb3b.jpg\",\"size\":\"0.2 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : IPA-rollup-banner-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 170.13MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

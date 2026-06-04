@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98309","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/98309\/cca6e7ca-b2e1-4d1a-9005-ab1c58fea1aa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cca6e7ca-b2e1-4d1a-9005-ab1c58fea1aa\/cca6e7ca-b2e1-4d1a-9005-ab1c58fea1aa.jpg\",\"size\":\"8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PEESDOEK-HELLEVOETSLUIS-LOGO-50CMx70CM.pdf<\/a>\",\"li_size\":\"<a>Size : 7.67MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

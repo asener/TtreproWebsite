@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84153","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/84153\/7e2aa9b1-c648-49ab-9e97-79a584a4d742.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7e2aa9b1-c648-49ab-9e97-79a584a4d742\/7e2aa9b1-c648-49ab-9e97-79a584a4d742.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Direk Bayrag\u0131 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

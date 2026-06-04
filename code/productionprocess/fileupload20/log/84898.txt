@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84898","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/84898\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c.jpg\",\"size\":\"1.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1802_2022_02_11_15_20_07_van_der_hulst_baniervlag_390150_2022_met_tunnel_en_longlife_pdf_pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 390cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84898","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/84898\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c\/0517b4d8-0826-4d2f-a87d-7fe52b32f62c.jpg\",\"size\":\"1.5 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1802_2022_02_11_15_20_07_van_der_hulst_baniervlag_390150_2022_met_tunnel_en_longlife_pdf_pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 390cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

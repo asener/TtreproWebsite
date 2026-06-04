@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/91494\/b7f0d538-0da7-4aee-aa35-f61cd478d620.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b7f0d538-0da7-4aee-aa35-f61cd478d620\/b7f0d538-0da7-4aee-aa35-f61cd478d620.jpg\",\"size\":\"56.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CUERVO STEIGER SPANDOEK 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 53.78MB<\/a>\",\"li_width\":\"<a>Width : 175cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

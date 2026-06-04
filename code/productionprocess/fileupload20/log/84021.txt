@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/84021\/bf1e16ad-c09b-47a1-b889-9a9c0f75b8ad.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bf1e16ad-c09b-47a1-b889-9a9c0f75b8ad\/bf1e16ad-c09b-47a1-b889-9a9c0f75b8ad.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SirWInston_AirtexSteentjes_WandE_310x400cm_1op10.pdf<\/a>\",\"li_size\":\"<a>Size : 99.88MB<\/a>\",\"li_width\":\"<a>Width : 310cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

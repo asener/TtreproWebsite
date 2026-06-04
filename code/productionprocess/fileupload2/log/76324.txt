@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76324","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ef97e05-2ac1-4bd5-8298-8bf5b6f0064f\/file\/76324-ttrepro-5866-0ef97e05-2ac1-4bd5-8298-8bf5b6f0064f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ef97e05-2ac1-4bd5-8298-8bf5b6f0064f\/thumbnail\/76324-ttrepro-5866-0ef97e05-2ac1-4bd5-8298-8bf5b6f0064f_0.jpg\",\"size\":\"58.2 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF_Banner Schilte en Projectum.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 172.01cm<\/a>\",\"li_height\":\"<a>Height : 462cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

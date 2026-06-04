@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87487","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/87487\/f884b883-f404-45e3-b271-49ad1715b25d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f884b883-f404-45e3-b271-49ad1715b25d\/f884b883-f404-45e3-b271-49ad1715b25d.jpg\",\"size\":\"83.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2250430_24134 Banner rollerbaan zijde 03a DRUKWERK (1) (1).pdf<\/a>\",\"li_size\":\"<a>Size : 79.82MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

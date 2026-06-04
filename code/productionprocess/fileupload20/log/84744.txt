@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/84744\/d4ab6d2a-7ae6-43bc-b089-4944ad688150.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d4ab6d2a-7ae6-43bc-b089-4944ad688150\/d4ab6d2a-7ae6-43bc-b089-4944ad688150.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Desto-Banner_02 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

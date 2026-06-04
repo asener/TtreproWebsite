@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37076","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/11a69206-fb0e-4fdd-bd6b-31002bfb04ff\/file\/37076-snellermedia-5835-11a69206-fb0e-4fdd-bd6b-31002bfb04ff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/11a69206-fb0e-4fdd-bd6b-31002bfb04ff\/thumbnail\/37076-snellermedia-5835-11a69206-fb0e-4fdd-bd6b-31002bfb04ff_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-093 Vlag Making Waves_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 17.99cm<\/a>\",\"li_height\":\"<a>Height : 11.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

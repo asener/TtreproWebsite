@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84054","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/84054\/ea759ee0-ffd3-4ec2-b3e5-6339e656f1c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ea759ee0-ffd3-4ec2-b3e5-6339e656f1c4\/ea759ee0-ffd3-4ec2-b3e5-6339e656f1c4.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : pc van de meide.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

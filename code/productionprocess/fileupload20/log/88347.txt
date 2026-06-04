@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88347","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/88347\/0b77ea22-32f1-4621-b16a-d795cbac5b54.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0b77ea22-32f1-4621-b16a-d795cbac5b54\/0b77ea22-32f1-4621-b16a-d795cbac5b54.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lars van Rooijen - Joker doek 2000x1250mm .pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 125cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

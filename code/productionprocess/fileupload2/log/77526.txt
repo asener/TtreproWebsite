@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77526","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3b9d06eb-63cd-4139-9db6-21e80b49e228\/file\/77526-ttrepro-5205-3b9d06eb-63cd-4139-9db6-21e80b49e228.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3b9d06eb-63cd-4139-9db6-21e80b49e228\/thumbnail\/77526-ttrepro-5205-3b9d06eb-63cd-4139-9db6-21e80b49e228.jpg\",\"size\":\"10.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2stuks 770x40.jpg<\/a>\",\"li_size\":\"<a>Size : 10.41MB<\/a>\",\"li_width\":\"<a>Width : 770cm<\/a>\",\"li_height\":\"<a>Height : 1.97cm<\/a>\",\"li_dpi\":\"<a>Dpi : 92.36<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

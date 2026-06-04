@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88042","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6172\/88042\/cddef783-fc32-4694-b83c-4230b20095bb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cddef783-fc32-4694-b83c-4230b20095bb\/cddef783-fc32-4694-b83c-4230b20095bb.jpg\",\"size\":\"5.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KERN-0009_Bouwbord_Bouwapp_3370x1750mm_03_Met_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 5.02MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

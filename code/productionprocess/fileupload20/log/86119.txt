@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86119","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8827\/86119\/93f6810a-09ca-4c9a-995e-8229c9d0abea.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/93f6810a-09ca-4c9a-995e-8229c9d0abea.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roto_Marke_DST-NL-CMYK (1).eps<\/a>\",\"li_size\":\"<a>Size : 0.86MB<\/a>\",\"li_width\":\"<a>Width : 47cm<\/a>\",\"li_height\":\"<a>Height : 47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

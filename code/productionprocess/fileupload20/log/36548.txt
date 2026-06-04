@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36548","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7dc22900-9513-48ac-9feb-76bb2efc0054\/file\/36548-snellermedia-5803-7dc22900-9513-48ac-9feb-76bb2efc0054_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7dc22900-9513-48ac-9feb-76bb2efc0054\/thumbnail\/36548-snellermedia-5803-7dc22900-9513-48ac-9feb-76bb2efc0054_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tomikBeach2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 68.05cm<\/a>\",\"li_height\":\"<a>Height : 315.03cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36548","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7dc22900-9513-48ac-9feb-76bb2efc0054\/file\/36548-snellermedia-5803-7dc22900-9513-48ac-9feb-76bb2efc0054_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7dc22900-9513-48ac-9feb-76bb2efc0054\/thumbnail\/36548-snellermedia-5803-7dc22900-9513-48ac-9feb-76bb2efc0054_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tomikBeach2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 68.05cm<\/a>\",\"li_height\":\"<a>Height : 315.03cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

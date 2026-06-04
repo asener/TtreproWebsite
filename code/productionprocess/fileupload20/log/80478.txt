@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80478","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80478\/d7900b70-bfba-45c9-9521-1bb04f0f2a6d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d7900b70-bfba-45c9-9521-1bb04f0f2a6d\/d7900b70-bfba-45c9-9521-1bb04f0f2a6d.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Super Maarko370x340.pdf<\/a>\",\"li_size\":\"<a>Size : 189.9MB<\/a>\",\"li_width\":\"<a>Width : 370cm<\/a>\",\"li_height\":\"<a>Height : 340cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

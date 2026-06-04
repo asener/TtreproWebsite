@@ -1,0 +1,15 @@
+-----------------
+{"qid":"38260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae247189-06da-49e4-b5aa-443fe873ae64\/file\/38260-snellermedia-0-ae247189-06da-49e4-b5aa-443fe873ae64_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae247189-06da-49e4-b5aa-443fe873ae64\/thumbnail\/38260-snellermedia-0-ae247189-06da-49e4-b5aa-443fe873ae64_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FoundaHealth_Banner_MockUp.pdf<\/a>\",\"li_size\":\"<a>Size : 1.45MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 205.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/29de991a-fd58-4ed4-a075-3c100ccffd5a\/file\/38260-snellermedia-0-29de991a-fd58-4ed4-a075-3c100ccffd5a.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/29de991a-fd58-4ed4-a075-3c100ccffd5a\/thumbnail\/38260-snellermedia-0-29de991a-fd58-4ed4-a075-3c100ccffd5a.jpg\",\"size\":\"86.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FoundaHealth_Banner.ai<\/a>\",\"li_size\":\"<a>Size : 82.68MB<\/a>\",\"li_width\":\"<a>Width : 114.12cm<\/a>\",\"li_height\":\"<a>Height : 275.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/29de991a-fd58-4ed4-a075-3c100ccffd5a\/file\/38260-snellermedia-0-29de991a-fd58-4ed4-a075-3c100ccffd5a.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/29de991a-fd58-4ed4-a075-3c100ccffd5a\/thumbnail\/38260-snellermedia-0-29de991a-fd58-4ed4-a075-3c100ccffd5a.jpg\",\"size\":\"90.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FoundaHealth_Banner.ai<\/a>\",\"li_size\":\"<a>Size : 82.68MB<\/a>\",\"li_width\":\"<a>Width : 114.12cm<\/a>\",\"li_height\":\"<a>Height : 275.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

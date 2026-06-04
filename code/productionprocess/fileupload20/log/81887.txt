@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6314\/81887\/040a4408-7411-4436-9eb0-1df279470ee0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/040a4408-7411-4436-9eb0-1df279470ee0\/040a4408-7411-4436-9eb0-1df279470ee0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek groningen groot.pdf<\/a>\",\"li_size\":\"<a>Size : 189.59MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

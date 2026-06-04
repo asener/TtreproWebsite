@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35525","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/901ab7e1-ffba-4ada-b221-5277b4610450\/file\/35525-snellermedia-0-901ab7e1-ffba-4ada-b221-5277b4610450_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/901ab7e1-ffba-4ada-b221-5277b4610450\/thumbnail\/35525-snellermedia-0-901ab7e1-ffba-4ada-b221-5277b4610450_0.jpg\",\"size\":\"15.5 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : i wit 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90899","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/90899\/c2de2a44-c052-4f75-a5cb-4a0d7f646778.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c2de2a44-c052-4f75-a5cb-4a0d7f646778\/c2de2a44-c052-4f75-a5cb-4a0d7f646778.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek polymount 835x150cm ttrepro.pdf<\/a>\",\"li_size\":\"<a>Size : 0.71MB<\/a>\",\"li_width\":\"<a>Width : 835cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

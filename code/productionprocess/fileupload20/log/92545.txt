@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9051\/92545\/ef4740a0-ec7c-4bca-b2b3-ec9116c61338.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef4740a0-ec7c-4bca-b2b3-ec9116c61338\/ef4740a0-ec7c-4bca-b2b3-ec9116c61338.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 57_41-_unbekannt_Caravan_002_smv_5300x3950mm_1zu10_01.pdf<\/a>\",\"li_size\":\"<a>Size : 1.54MB<\/a>\",\"li_width\":\"<a>Width : 530cm<\/a>\",\"li_height\":\"<a>Height : 395cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81729","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/81729\/08beb3ec-6532-4563-a1b9-c7932b5cff84.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/08beb3ec-6532-4563-a1b9-c7932b5cff84\/08beb3ec-6532-4563-a1b9-c7932b5cff84.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : cennet_Lokma_200_100.pdf<\/a>\",\"li_size\":\"<a>Size : 3.42MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

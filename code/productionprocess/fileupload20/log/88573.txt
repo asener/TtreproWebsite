@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88573","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/88573\/a92ad677-4c3d-46f7-9cff-6e95877f21f8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a92ad677-4c3d-46f7-9cff-6e95877f21f8\/a92ad677-4c3d-46f7-9cff-6e95877f21f8.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KaashandelVDStok BeachL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

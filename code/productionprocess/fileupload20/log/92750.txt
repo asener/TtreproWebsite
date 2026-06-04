@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92750","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/92750\/13e297d9-1c14-4190-9c04-09e6b7a2542b.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/13e297d9-1c14-4190-9c04-09e6b7a2542b.jpg\",\"size\":\"1.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek Border.ai<\/a>\",\"li_size\":\"<a>Size : 1.66MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

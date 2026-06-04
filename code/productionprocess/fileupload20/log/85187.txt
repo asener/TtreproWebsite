@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85187","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/85187\/4b1ec114-a9be-4108-af35-55fa44f155b4.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4b1ec114-a9be-4108-af35-55fa44f155b4.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF EXPLAIN SLUIZ OUTLET ROAD BANNER.jpg<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 478cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

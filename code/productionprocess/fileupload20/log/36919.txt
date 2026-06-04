@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36919","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f85d3d77-28b4-495a-bbae-2d44ccfa6fd8\/file\/36919-snellermedia-5787-f85d3d77-28b4-495a-bbae-2d44ccfa6fd8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f85d3d77-28b4-495a-bbae-2d44ccfa6fd8\/thumbnail\/36919-snellermedia-5787-f85d3d77-28b4-495a-bbae-2d44ccfa6fd8_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ferox Bord (841 x 1189 mm).pdf<\/a>\",\"li_size\":\"<a>Size : 3.28MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 118.92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

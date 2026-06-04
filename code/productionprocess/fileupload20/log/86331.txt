@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86331","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/86331\/b980cfa3-0824-4f58-b050-3e8aa84f2bc2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b980cfa3-0824-4f58-b050-3e8aa84f2bc2\/b980cfa3-0824-4f58-b050-3e8aa84f2bc2.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024 Vakif TV Bovenij decor 8x3m.pdf<\/a>\",\"li_size\":\"<a>Size : 2.53MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

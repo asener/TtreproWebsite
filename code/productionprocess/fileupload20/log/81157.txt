@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81157","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/81157\/722abdea-72b3-4198-9d7b-106c94b4a20a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/722abdea-72b3-4198-9d7b-106c94b4a20a\/722abdea-72b3-4198-9d7b-106c94b4a20a.jpg\",\"size\":\"99.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sfeer_03082024_200x300.pdf<\/a>\",\"li_size\":\"<a>Size : 94.98MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

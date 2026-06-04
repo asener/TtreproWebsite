@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34798","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d0925a1c-724d-42da-9cad-b1c5cd80802f\/file\/34798-snellermedia-5535-d0925a1c-724d-42da-9cad-b1c5cd80802f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d0925a1c-724d-42da-9cad-b1c5cd80802f\/thumbnail\/34798-snellermedia-5535-d0925a1c-724d-42da-9cad-b1c5cd80802f.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Ingang markt Veerstraat def.jpg<\/a>\",\"li_size\":\"<a>Size : 3.29MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 16.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 126.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

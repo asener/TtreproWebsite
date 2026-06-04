@@ -1,0 +1,5 @@
+-----------------
+{"qid":"39824","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/39824\/34a0fb63-304d-4def-b076-d94bf2f786e5.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/34a0fb63-304d-4def-b076-d94bf2f786e5\/34a0fb63-304d-4def-b076-d94bf2f786e5.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Colliers_tubebaan_2440,5x850_drukbestand.pdf<\/a>\",\"li_size\":\"<a>Size : 1.57MB<\/a>\",\"li_width\":\"<a>Width : 244cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

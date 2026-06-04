@@ -1,0 +1,20 @@
+-----------------
+{"qid":"94714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/94714\/cb3c4926-de15-440b-a857-e20d022757f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb3c4926-de15-440b-a857-e20d022757f5\/cb3c4926-de15-440b-a857-e20d022757f5.jpg\",\"size\":\"20.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek1 2025 - 400x300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.87MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/94714\/cb3c4926-de15-440b-a857-e20d022757f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb3c4926-de15-440b-a857-e20d022757f5\/cb3c4926-de15-440b-a857-e20d022757f5.jpg\",\"size\":\"20.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek1 2025 - 400x300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.87MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/94714\/cb3c4926-de15-440b-a857-e20d022757f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb3c4926-de15-440b-a857-e20d022757f5\/cb3c4926-de15-440b-a857-e20d022757f5.jpg\",\"size\":\"20.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek1 2025 - 400x300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.87MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/94714\/cb3c4926-de15-440b-a857-e20d022757f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb3c4926-de15-440b-a857-e20d022757f5\/cb3c4926-de15-440b-a857-e20d022757f5.jpg\",\"size\":\"21.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek1 2025 - 400x300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.87MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

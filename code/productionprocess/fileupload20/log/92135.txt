@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92135","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/92135\/fb850358-f28b-489f-b06c-1dd12d78bdab.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb850358-f28b-489f-b06c-1dd12d78bdab\/fb850358-f28b-489f-b06c-1dd12d78bdab.jpg\",\"size\":\"6.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK ( RING OLMAYACAK).pdf<\/a>\",\"li_size\":\"<a>Size : 6.28MB<\/a>\",\"li_width\":\"<a>Width : 227cm<\/a>\",\"li_height\":\"<a>Height : 227cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

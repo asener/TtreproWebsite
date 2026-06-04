@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86426","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/86426\/d546a896-e9ed-4e2f-804b-c99c9b296673.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d546a896-e9ed-4e2f-804b-c99c9b296673.jpg\",\"size\":\"7.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1stuk130x85.jpg<\/a>\",\"li_size\":\"<a>Size : 7.31MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38698","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/305cfec9-05e5-4cdc-8182-becb91dcd6f0\/file\/305cfec9-05e5-4cdc-8182-becb91dcd6f0.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/305cfec9-05e5-4cdc-8182-becb91dcd6f0\/thumbnail\/305cfec9-05e5-4cdc-8182-becb91dcd6f0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Knurft banner v1.png<\/a>\",\"li_size\":\"<a>Size : 261.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 600.61<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38698","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/305cfec9-05e5-4cdc-8182-becb91dcd6f0\/file\/305cfec9-05e5-4cdc-8182-becb91dcd6f0.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/305cfec9-05e5-4cdc-8182-becb91dcd6f0\/thumbnail\/305cfec9-05e5-4cdc-8182-becb91dcd6f0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Knurft banner v1.png<\/a>\",\"li_size\":\"<a>Size : 261.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 600.61<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88066","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/88066\/ec07b396-2342-4f97-a94d-8f51cc115481.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec07b396-2342-4f97-a94d-8f51cc115481\/ec07b396-2342-4f97-a94d-8f51cc115481.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo_1500x1400 voorkant tt repro.pdf<\/a>\",\"li_size\":\"<a>Size : 7.48MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

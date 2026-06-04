@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/85660\/58ed9fc1-2f5f-45cb-a20e-e9d7782f35dd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/58ed9fc1-2f5f-45cb-a20e-e9d7782f35dd\/58ed9fc1-2f5f-45cb-a20e-e9d7782f35dd.jpg\",\"size\":\"21.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJbooth banner_2000x500mm_ADE-2024_v1-3.pdf<\/a>\",\"li_size\":\"<a>Size : 20.14MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

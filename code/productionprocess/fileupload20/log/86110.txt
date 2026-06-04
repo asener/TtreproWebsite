@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86110","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8955\/86110\/7979d24a-e313-44e4-84da-d96dc903ba1f.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/7979d24a-e313-44e4-84da-d96dc903ba1f.jpg\",\"size\":\"14 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van Kopie van Ontwerp zonder titel.png<\/a>\",\"li_size\":\"<a>Size : 13.4MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

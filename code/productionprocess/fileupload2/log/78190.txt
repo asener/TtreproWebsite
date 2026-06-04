@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce55dd0d-22f7-40bd-846b-6daf625c1c76\/file\/78190-ttrepro-6209-ce55dd0d-22f7-40bd-846b-6daf625c1c76_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce55dd0d-22f7-40bd-846b-6daf625c1c76\/thumbnail\/78190-ttrepro-6209-ce55dd0d-22f7-40bd-846b-6daf625c1c76_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TSUBAKI_Spandoek_500x73_3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 72.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81967\/abd30761-1c52-46f9-8603-1099b3083570.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/abd30761-1c52-46f9-8603-1099b3083570\/abd30761-1c52-46f9-8603-1099b3083570.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bankencommunicatie_Medusa.pdf<\/a>\",\"li_size\":\"<a>Size : 0.53MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

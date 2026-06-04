@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84787","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/84787\/85fcb17d-83fb-4eac-8f95-282d94f3fde9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85fcb17d-83fb-4eac-8f95-282d94f3fde9\/85fcb17d-83fb-4eac-8f95-282d94f3fde9.jpg\",\"size\":\"5.2 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : intrema banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.0MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

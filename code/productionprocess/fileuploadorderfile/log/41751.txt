@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41751","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41751\/09c47b94-60d5-4429-82b3-b90581da19f1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/09c47b94-60d5-4429-82b3-b90581da19f1.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek.jpg<\/a>\",\"li_size\":\"<a>Size : 2.67MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41751","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41751\/09c47b94-60d5-4429-82b3-b90581da19f1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/09c47b94-60d5-4429-82b3-b90581da19f1.jpg\",\"size\":\"2.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek.jpg<\/a>\",\"li_size\":\"<a>Size : 2.67MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

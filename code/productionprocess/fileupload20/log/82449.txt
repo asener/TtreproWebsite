@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82449","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/82449\/09730013-4b3d-4fe5-a71c-88bf213a3003.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/09730013-4b3d-4fe5-a71c-88bf213a3003\/09730013-4b3d-4fe5-a71c-88bf213a3003.jpg\",\"size\":\"52.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De Boer - Noordwest Ziekenhuis - Behang kamer 26 afd 231 - 530x273cm.pdf<\/a>\",\"li_size\":\"<a>Size : 50.27MB<\/a>\",\"li_width\":\"<a>Width : 530cm<\/a>\",\"li_height\":\"<a>Height : 273cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

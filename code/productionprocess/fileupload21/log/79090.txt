@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79090","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/27b26f20-93f0-4ef9-b705-b8bdbda8577e\/file\/27b26f20-93f0-4ef9-b705-b8bdbda8577e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/27b26f20-93f0-4ef9-b705-b8bdbda8577e\/thumbnail\/27b26f20-93f0-4ef9-b705-b8bdbda8577e_0.jpg\",\"size\":\"86.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : cag kebap-400 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 82.59MB<\/a>\",\"li_width\":\"<a>Width : 401.99cm<\/a>\",\"li_height\":\"<a>Height : 102.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

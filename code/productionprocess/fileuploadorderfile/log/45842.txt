@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45842","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45842\/71eb584b-ff64-4c6b-9985-39a088f4ceb2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/71eb584b-ff64-4c6b-9985-39a088f4ceb2\/71eb584b-ff64-4c6b-9985-39a088f4ceb2.jpg\",\"size\":\"87.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Steigerdoek_1300x210_V1.pdf<\/a>\",\"li_size\":\"<a>Size : 83.5MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

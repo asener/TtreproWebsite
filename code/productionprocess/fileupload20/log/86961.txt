@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86961","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/86961\/9e9e8896-a3ce-406e-9e66-fb026bec38c3.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/9e9e8896-a3ce-406e-9e66-fb026bec38c3.jpg\",\"size\":\"23.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OHO Spandoek 2024.ai<\/a>\",\"li_size\":\"<a>Size : 22.53MB<\/a>\",\"li_width\":\"<a>Width : 334cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

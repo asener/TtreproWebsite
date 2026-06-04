@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86790","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/5a4beadb-a085-4fc7-b6b3-7ea559fff29f\/5a4beadb-a085-4fc7-b6b3-7ea559fff29f_1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5a4beadb-a085-4fc7-b6b3-7ea559fff29f\/5a4beadb-a085-4fc7-b6b3-7ea559fff29f_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_15586_Doek_2_3_4_Inrichting_Beurs_Groene_Sector.pdf<\/a>\",\"li_size\":\"<a>Size : 3.51MB<\/a>\",\"li_width\":\"<a>Width : 111<\/a>\",\"li_height\":\"<a>Height : 215<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76140","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/15e17729-4f14-46f0-a7cb-b176934ff293\/file\/76140-ttrepro-5655-15e17729-4f14-46f0-a7cb-b176934ff293_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/15e17729-4f14-46f0-a7cb-b176934ff293\/thumbnail\/76140-ttrepro-5655-15e17729-4f14-46f0-a7cb-b176934ff293_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Akdeniz_Meshdoek_181x100_2xprinten.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 55.32cm<\/a>\",\"li_height\":\"<a>Height : 9.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

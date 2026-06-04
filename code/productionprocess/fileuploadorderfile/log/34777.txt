@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34777","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1bfb927d-d677-476c-a6dc-bcd653d3b72e\/file\/34777-snellermedia-0-1bfb927d-d677-476c-a6dc-bcd653d3b72e.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1bfb927d-d677-476c-a6dc-bcd653d3b72e\/thumbnail\/34777-snellermedia-0-1bfb927d-d677-476c-a6dc-bcd653d3b72e.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Uitnodiging pa 2023 (1).jpg<\/a>\",\"li_size\":\"<a>Size : 0.63MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 63.09cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.58<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

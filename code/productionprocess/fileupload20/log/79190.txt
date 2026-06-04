@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5550\/79190\/cc1961c5-c1c4-497a-bbdc-281ef656de87.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cc1961c5-c1c4-497a-bbdc-281ef656de87\/cc1961c5-c1c4-497a-bbdc-281ef656de87.jpg\",\"size\":\"56.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TK baniervlag 80x300cm_naar TTrepro.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

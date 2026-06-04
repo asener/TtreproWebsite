@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90485","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6713\/90485\/cba34c57-2097-4783-8627-276feb68fcc1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cba34c57-2097-4783-8627-276feb68fcc1\/cba34c57-2097-4783-8627-276feb68fcc1.jpg\",\"size\":\"11.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3,5Mx2,45M-Binnenmaas.pdf<\/a>\",\"li_size\":\"<a>Size : 11.11MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34397","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/627cea09-44f1-4b48-8ada-38fe1c75906d\/file\/34397-snellermedia-3540-627cea09-44f1-4b48-8ada-38fe1c75906d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/627cea09-44f1-4b48-8ada-38fe1c75906d\/thumbnail\/34397-snellermedia-3540-627cea09-44f1-4b48-8ada-38fe1c75906d_0.jpg\",\"size\":\"69.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Horizontale banner - Final.pdf<\/a>\",\"li_size\":\"<a>Size : 65.91MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

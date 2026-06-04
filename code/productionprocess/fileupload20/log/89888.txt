@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89888","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/89888\/b73c8c04-ea23-4d1c-ab07-0323225e5158.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b73c8c04-ea23-4d1c-ab07-0323225e5158\/b73c8c04-ea23-4d1c-ab07-0323225e5158.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek DWARS ballentent 388x174.pdf<\/a>\",\"li_size\":\"<a>Size : 166.15MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43276","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43276\/b6201bf5-397b-43c4-be90-d2c253183ecc.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/b6201bf5-397b-43c4-be90-d2c253183ecc\/b6201bf5-397b-43c4-be90-d2c253183ecc.jpg\",\"size\":\"17.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp zonder titel.pdf<\/a>\",\"li_size\":\"<a>Size : 16.55MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

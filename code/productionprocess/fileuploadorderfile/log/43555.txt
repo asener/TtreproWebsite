@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43555","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5583\/43555\/af91482e-df77-41ca-a61b-332db44c7ec9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/af91482e-df77-41ca-a61b-332db44c7ec9\/af91482e-df77-41ca-a61b-332db44c7ec9.jpg\",\"size\":\"11.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x4spandoek_hr.pdf<\/a>\",\"li_size\":\"<a>Size : 11.16MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

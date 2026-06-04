@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94899","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/94899\/6e5ca2fd-ba30-4d7e-935c-e0f17dffc5f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6e5ca2fd-ba30-4d7e-935c-e0f17dffc5f5\/6e5ca2fd-ba30-4d7e-935c-e0f17dffc5f5.jpg\",\"size\":\"13.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek buiten kermes 12-25 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 13.06MB<\/a>\",\"li_width\":\"<a>Width : 275cm<\/a>\",\"li_height\":\"<a>Height : 165cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

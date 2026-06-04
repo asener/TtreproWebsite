@@ -1,0 +1,10 @@
+-----------------
+{"qid":"43289","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43289\/1e62f471-f996-47b5-9248-11af8fbe7806.docx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : harry goed alleen.docx<\/a>\",\"li_size\":\"<a>Size : 2.07MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43289","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43289\/1e62f471-f996-47b5-9248-11af8fbe7806.docx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : harry goed alleen.docx<\/a>\",\"li_size\":\"<a>Size : 2.07MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

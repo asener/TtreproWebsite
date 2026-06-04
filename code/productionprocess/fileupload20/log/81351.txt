@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81351","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81351\/5e7f9e30-a8b9-4a92-bdf9-00ecbff53fa3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e7f9e30-a8b9-4a92-bdf9-00ecbff53fa3\/5e7f9e30-a8b9-4a92-bdf9-00ecbff53fa3.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : p con vlag 150x100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

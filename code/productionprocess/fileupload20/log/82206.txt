@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82206","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/82206\/5343b74e-712a-441c-9958-ca829386a696.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5343b74e-712a-441c-9958-ca829386a696\/5343b74e-712a-441c-9958-ca829386a696.jpg\",\"size\":\"2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup_banner(DRUK).pdf<\/a>\",\"li_size\":\"<a>Size : 1.93MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

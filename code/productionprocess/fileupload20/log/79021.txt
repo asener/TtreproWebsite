@@ -1,0 +1,15 @@
+-----------------
+{"qid":"79021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/file\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/thumbnail\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.jpg\",\"size\":\"60.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : delphi yelken bayrak.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/file\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/thumbnail\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.jpg\",\"size\":\"60.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : delphi yelken bayrak.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/file\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d\/thumbnail\/ca4f4eb8-6bc5-4ce9-a2b3-3b56210aa69d_0.jpg\",\"size\":\"60.1 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : delphi yelken bayrak.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

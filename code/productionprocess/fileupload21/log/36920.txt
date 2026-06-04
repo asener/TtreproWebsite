@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9bcb51d2-6aba-49bf-85de-d14ff558fcc4\/file\/36920-snellermedia-3879-9bcb51d2-6aba-49bf-85de-d14ff558fcc4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9bcb51d2-6aba-49bf-85de-d14ff558fcc4\/thumbnail\/36920-snellermedia-3879-9bcb51d2-6aba-49bf-85de-d14ff558fcc4_0.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 60cm x 90cm-Forex.pdf<\/a>\",\"li_size\":\"<a>Size : 6.3MB<\/a>\",\"li_width\":\"<a>Width : 60.01cm<\/a>\",\"li_height\":\"<a>Height : 89.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

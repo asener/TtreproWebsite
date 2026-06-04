@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43162","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43162\/82cc2707-8e70-48cb-a309-be9c378d83b9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/82cc2707-8e70-48cb-a309-be9c378d83b9\/82cc2707-8e70-48cb-a309-be9c378d83b9.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp bouwhekdoek waterschap V V.pdf<\/a>\",\"li_size\":\"<a>Size : 1.17MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

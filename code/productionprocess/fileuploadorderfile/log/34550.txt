@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34550","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b6917ad9-44eb-4c1c-b9b3-cb9de4ccc8a9\/file\/34550-snellermedia-3740-b6917ad9-44eb-4c1c-b9b3-cb9de4ccc8a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b6917ad9-44eb-4c1c-b9b3-cb9de4ccc8a9\/thumbnail\/34550-snellermedia-3740-b6917ad9-44eb-4c1c-b9b3-cb9de4ccc8a9_0.jpg\",\"size\":\"37 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : invoice______n0v2m6dH.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90689","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6701\/90689\/02a35d9f-83df-49d4-95e4-ef5b42b003ea.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/02a35d9f-83df-49d4-95e4-ef5b42b003ea\/02a35d9f-83df-49d4-95e4-ef5b42b003ea.jpg\",\"size\":\"58.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kapsalon Rimonda - Spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 56.1MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

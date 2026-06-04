@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34423","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/52662e9d-f498-4591-aed4-002b1f32dc22\/file\/34423-snellermedia-0-52662e9d-f498-4591-aed4-002b1f32dc22_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/52662e9d-f498-4591-aed4-002b1f32dc22\/thumbnail\/34423-snellermedia-0-52662e9d-f498-4591-aed4-002b1f32dc22_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pride_Oost_23_banier_350x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 349.99cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

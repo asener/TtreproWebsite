@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77558","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d0bac434-ce1b-43e2-9fbb-b0f5f02e6d21\/file\/77558-ttrepro-8831-d0bac434-ce1b-43e2-9fbb-b0f5f02e6d21_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d0bac434-ce1b-43e2-9fbb-b0f5f02e6d21\/thumbnail\/77558-ttrepro-8831-d0bac434-ce1b-43e2-9fbb-b0f5f02e6d21_0.jpg\",\"size\":\"49.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BLOKKENSCHEMA-Doek-soi.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

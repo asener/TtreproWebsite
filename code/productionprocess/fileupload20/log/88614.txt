@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88614","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/88614\/e30b226e-af42-4c2c-a270-6cb724bd96df.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e30b226e-af42-4c2c-a270-6cb724bd96df.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afbeelding formaat spandoek.ai<\/a>\",\"li_size\":\"<a>Size : 155.92MB<\/a>\",\"li_width\":\"<a>Width : 286cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

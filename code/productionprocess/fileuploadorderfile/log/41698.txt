@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41698","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41698\/ff6d1e18-26a0-4f35-949f-f960bb898e1d.eps\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/ff6d1e18-26a0-4f35-949f-f960bb898e1d.jpg\",\"size\":\"1.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo_Sesar Toneel zw-achter CMYK (1).eps<\/a>\",\"li_size\":\"<a>Size : 1.46MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

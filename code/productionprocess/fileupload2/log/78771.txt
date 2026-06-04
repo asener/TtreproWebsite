@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78771","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/12475031-d3f8-4830-8430-dd909123702c\/file\/78771-ttrepro-5943-12475031-d3f8-4830-8430-dd909123702c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/12475031-d3f8-4830-8430-dd909123702c\/thumbnail\/78771-ttrepro-5943-12475031-d3f8-4830-8430-dd909123702c_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baniervlag 100x350cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.54MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 349.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

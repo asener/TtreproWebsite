@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87212","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6006\/87212\/fb1a398c-7abb-4053-82f5-fbf05f443b3f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb1a398c-7abb-4053-82f5-fbf05f443b3f\/fb1a398c-7abb-4053-82f5-fbf05f443b3f.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek groot 550  x 100 cm 1 stuk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

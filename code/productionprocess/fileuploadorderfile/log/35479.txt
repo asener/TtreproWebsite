@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2247c135-c164-49d6-9200-ed230c936012\/file\/35479-snellermedia-5563-2247c135-c164-49d6-9200-ed230c936012.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2247c135-c164-49d6-9200-ed230c936012\/thumbnail\/35479-snellermedia-5563-2247c135-c164-49d6-9200-ed230c936012.jpg\",\"size\":\"27.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kamal CPI  11.jpg<\/a>\",\"li_size\":\"<a>Size : 25.8MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 166.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300.02<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2247c135-c164-49d6-9200-ed230c936012\/file\/35479-snellermedia-5563-2247c135-c164-49d6-9200-ed230c936012.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2247c135-c164-49d6-9200-ed230c936012\/thumbnail\/35479-snellermedia-5563-2247c135-c164-49d6-9200-ed230c936012.jpg\",\"size\":\"28.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kamal CPI  11.jpg<\/a>\",\"li_size\":\"<a>Size : 25.8MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 166.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300.02<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

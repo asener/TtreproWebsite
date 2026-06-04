@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75674","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a9d27e49-a1bd-440c-b64a-eb35897cdd68\/file\/75674-ttrepro-5592-a9d27e49-a1bd-440c-b64a-eb35897cdd68_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a9d27e49-a1bd-440c-b64a-eb35897cdd68\/thumbnail\/75674-ttrepro-5592-a9d27e49-a1bd-440c-b64a-eb35897cdd68_0.jpg\",\"size\":\"25.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 KEER (1284 CM X 334 CM ) yeni logo.pdf<\/a>\",\"li_size\":\"<a>Size : 24.64MB<\/a>\",\"li_width\":\"<a>Width : 321.1cm<\/a>\",\"li_height\":\"<a>Height : 83.57cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

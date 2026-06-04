@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88445","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88445\/02580b77-da8c-4998-bd09-155c58102c30.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/02580b77-da8c-4998-bd09-155c58102c30\/02580b77-da8c-4998-bd09-155c58102c30.jpg\",\"size\":\"11.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Haven solas cover IMO..pdf<\/a>\",\"li_size\":\"<a>Size : 11.12MB<\/a>\",\"li_width\":\"<a>Width : 615cm<\/a>\",\"li_height\":\"<a>Height : 103cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

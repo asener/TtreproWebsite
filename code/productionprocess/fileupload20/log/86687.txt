@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86687","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/86687\/d9d1ae55-fd56-4c4b-a632-cd11af36d5ab.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d9d1ae55-fd56-4c4b-a632-cd11af36d5ab\/d9d1ae55-fd56-4c4b-a632-cd11af36d5ab.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek_62.5x26.5.pdf<\/a>\",\"li_size\":\"<a>Size : 0.78MB<\/a>\",\"li_width\":\"<a>Width : 625cm<\/a>\",\"li_height\":\"<a>Height : 265cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

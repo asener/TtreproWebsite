@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84769","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8950\/84769\/85f5f41c-21e4-4004-82dd-bf0e7db6c050.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85f5f41c-21e4-4004-82dd-bf0e7db6c050\/85f5f41c-21e4-4004-82dd-bf0e7db6c050.jpg\",\"size\":\"0.1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner ground zero fnoize klaar.pdf<\/a>\",\"li_size\":\"<a>Size : 102.77MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84769","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8950\/84769\/69a279d3-972c-4bd9-a1dd-1cd38ac93939.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/69a279d3-972c-4bd9-a1dd-1cd38ac93939\/69a279d3-972c-4bd9-a1dd-1cd38ac93939.jpg\",\"size\":\"20.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner ground zero fnoize 1 klaar.pdf<\/a>\",\"li_size\":\"<a>Size : 19.57MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

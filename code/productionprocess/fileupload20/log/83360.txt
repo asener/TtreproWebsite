@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83360","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/83360\/1cf78cb0-b065-4b55-b262-a958d7d078ec.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1cf78cb0-b065-4b55-b262-a958d7d078ec\/1cf78cb0-b065-4b55-b262-a958d7d078ec.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BULLDOGS BANNER GROOT 196x596cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.57MB<\/a>\",\"li_width\":\"<a>Width : 196cm<\/a>\",\"li_height\":\"<a>Height : 596cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

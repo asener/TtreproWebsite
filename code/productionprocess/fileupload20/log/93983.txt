@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93983","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8892\/93983\/97c931a4-f413-41b3-9436-04f2915dcd3c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/97c931a4-f413-41b3-9436-04f2915dcd3c\/97c931a4-f413-41b3-9436-04f2915dcd3c.jpg\",\"size\":\"6.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 cm afloop banner DCA.pdf<\/a>\",\"li_size\":\"<a>Size : 6.48MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

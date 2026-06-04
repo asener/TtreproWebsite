@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76707","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48a2de2d-103b-44ab-b7a1-800986dd29b8\/file\/76707-ttrepro-6023-48a2de2d-103b-44ab-b7a1-800986dd29b8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/48a2de2d-103b-44ab-b7a1-800986dd29b8\/thumbnail\/76707-ttrepro-6023-48a2de2d-103b-44ab-b7a1-800986dd29b8_0.jpg\",\"size\":\"5.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14086_Poster_A1_BOMAG_Actie_Light_Equip_MATEXPO.pdf<\/a>\",\"li_size\":\"<a>Size : 5.05MB<\/a>\",\"li_width\":\"<a>Width : 61.38cm<\/a>\",\"li_height\":\"<a>Height : 86.11cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

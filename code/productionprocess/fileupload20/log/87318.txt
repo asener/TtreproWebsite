@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87318","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/87318\/4d3dd397-2996-4a7e-b485-91fef10afb3b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4d3dd397-2996-4a7e-b485-91fef10afb3b\/4d3dd397-2996-4a7e-b485-91fef10afb3b.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Show your stripes - 225x150cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.34MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

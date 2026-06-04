@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38817","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/cfb07302-bd3d-4bc3-ba5b-1a3ffd56740b\/file\/cfb07302-bd3d-4bc3-ba5b-1a3ffd56740b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/cfb07302-bd3d-4bc3-ba5b-1a3ffd56740b\/thumbnail\/cfb07302-bd3d-4bc3-ba5b-1a3ffd56740b_0.jpg\",\"size\":\"33.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Agroposta Beurs Horecava 400x250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 31.48MB<\/a>\",\"li_width\":\"<a>Width : 400.01cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

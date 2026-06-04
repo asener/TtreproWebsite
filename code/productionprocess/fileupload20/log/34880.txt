@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae77dc68-5370-43ff-9dea-ced57c411074\/file\/34880-snellermedia-0-ae77dc68-5370-43ff-9dea-ced57c411074.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae77dc68-5370-43ff-9dea-ced57c411074\/thumbnail\/34880-snellermedia-0-ae77dc68-5370-43ff-9dea-ced57c411074.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : funi.jpg<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 68.63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 26.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"40288","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40288\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.jpg\",\"size\":\"44.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo pickleballday.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40288","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40288\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.jpg\",\"size\":\"44.5 KB\",\"qty\":\"17\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo pickleballday.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40288","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40288\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa\/9c50dd4e-2107-4fc4-8ae4-95e68a3f54fa.jpg\",\"size\":\"45.6 KB\",\"qty\":\"17\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo pickleballday.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

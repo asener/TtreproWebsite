@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77404","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/71858583-6d87-474f-b130-29880b0e5e5f\/file\/77404-ttrepro-5701-71858583-6d87-474f-b130-29880b0e5e5f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/71858583-6d87-474f-b130-29880b0e5e5f\/thumbnail\/77404-ttrepro-5701-71858583-6d87-474f-b130-29880b0e5e5f_0.jpg\",\"size\":\"46.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 35_PVC_7250x3600mm Allmyhomes.pdf<\/a>\",\"li_size\":\"<a>Size : 44.5MB<\/a>\",\"li_width\":\"<a>Width : 372.5cm<\/a>\",\"li_height\":\"<a>Height : 190.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

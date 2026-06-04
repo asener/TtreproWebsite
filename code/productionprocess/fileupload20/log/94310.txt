@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/94310\/5b8b0c33-b156-4d91-a854-881e2d7f6d4c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b8b0c33-b156-4d91-a854-881e2d7f6d4c\/5b8b0c33-b156-4d91-a854-881e2d7f6d4c.jpg\",\"size\":\"54.7 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vaandel_500x1000mm_Clubtrain_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 52.17MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

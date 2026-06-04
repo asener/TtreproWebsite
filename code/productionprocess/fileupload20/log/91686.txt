@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91686","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/91686\/fc71d167-5cee-4a7e-89d0-6504198184e6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc71d167-5cee-4a7e-89d0-6504198184e6\/fc71d167-5cee-4a7e-89d0-6504198184e6.jpg\",\"size\":\"62.4 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TR Banier 400x100cm_NIEUW_2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

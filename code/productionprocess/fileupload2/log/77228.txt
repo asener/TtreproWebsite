@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77228","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1ed255e-ccbe-4060-88a9-f66e982be486\/file\/77228-ttrepro-5701-a1ed255e-ccbe-4060-88a9-f66e982be486_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1ed255e-ccbe-4060-88a9-f66e982be486\/thumbnail\/77228-ttrepro-5701-a1ed255e-ccbe-4060-88a9-f66e982be486_0.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NM230901 - BW Admire 200 x 200_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 8.51MB<\/a>\",\"li_width\":\"<a>Width : 202.07cm<\/a>\",\"li_height\":\"<a>Height : 202.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

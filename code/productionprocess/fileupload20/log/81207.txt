@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5296\/81207\/7eaab9d4-d3f0-424f-a8f8-0ef675d67087.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7eaab9d4-d3f0-424f-a8f8-0ef675d67087\/7eaab9d4-d3f0-424f-a8f8-0ef675d67087.jpg\",\"size\":\"69.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisregels340x175cm Leek nieuwe foto.pdf<\/a>\",\"li_size\":\"<a>Size : 66.03MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

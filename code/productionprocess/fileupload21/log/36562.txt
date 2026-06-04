@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36562","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0c68b49d-4894-432a-aa75-90adbf9929ef\/file\/36562-snellermedia-5168-0c68b49d-4894-432a-aa75-90adbf9929ef.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0c68b49d-4894-432a-aa75-90adbf9929ef\/thumbnail\/36562-snellermedia-5168-0c68b49d-4894-432a-aa75-90adbf9929ef.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MANIFEST DESTINY FINAL RESULT.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 28.13cm<\/a>\",\"li_dpi\":\"<a>Dpi : 32.51<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

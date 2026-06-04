@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35602","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/39a7af62-803d-4ae7-a07f-714b68957b7b\/file\/35602-snellermedia-2712-39a7af62-803d-4ae7-a07f-714b68957b7b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/39a7af62-803d-4ae7-a07f-714b68957b7b\/thumbnail\/35602-snellermedia-2712-39a7af62-803d-4ae7-a07f-714b68957b7b.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SSPPL IBZ@N_flyer_print_DK.jpg<\/a>\",\"li_size\":\"<a>Size : 9.31MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 282.91cm<\/a>\",\"li_dpi\":\"<a>Dpi : 192.39<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

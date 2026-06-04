@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80444","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80444\/42c6d41e-93b6-43e0-97a8-103e7c99dcd0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/42c6d41e-93b6-43e0-97a8-103e7c99dcd0\/42c6d41e-93b6-43e0-97a8-103e7c99dcd0.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2HB-505-360-02.pdf<\/a>\",\"li_size\":\"<a>Size : 9.88MB<\/a>\",\"li_width\":\"<a>Width : 505cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

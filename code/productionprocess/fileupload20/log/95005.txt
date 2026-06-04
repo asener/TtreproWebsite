@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95005","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/95005\/7b20009f-c32c-4000-b10a-be47e58203cb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7b20009f-c32c-4000-b10a-be47e58203cb\/7b20009f-c32c-4000-b10a-be47e58203cb.jpg\",\"size\":\"0.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3 x meshbanner 2400x500mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

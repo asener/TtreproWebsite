@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/95547\/38761364-76df-42e7-a6b8-8860d421967b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/38761364-76df-42e7-a6b8-8860d421967b\/38761364-76df-42e7-a6b8-8860d421967b.jpg\",\"size\":\"17.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4_Green_Room_left_wall_studio_cover_240x250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 16.82MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

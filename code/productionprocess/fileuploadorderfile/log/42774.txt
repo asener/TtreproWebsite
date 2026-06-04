@@ -1,0 +1,10 @@
+-----------------
+{"qid":"42774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10217\/42774\/144df978-8d98-4ac0-919f-7aec1c303100.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/144df978-8d98-4ac0-919f-7aec1c303100\/144df978-8d98-4ac0-919f-7aec1c303100.jpg\",\"size\":\"4.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner IJsselstein (G) .pdf<\/a>\",\"li_size\":\"<a>Size : 4.28MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10217\/42774\/144df978-8d98-4ac0-919f-7aec1c303100.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/144df978-8d98-4ac0-919f-7aec1c303100\/144df978-8d98-4ac0-919f-7aec1c303100.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner IJsselstein (G) .pdf<\/a>\",\"li_size\":\"<a>Size : 4.28MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

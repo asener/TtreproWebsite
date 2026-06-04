@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84748","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8949\/84748\/81488e4b-0201-4098-ad57-210282248470.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/81488e4b-0201-4098-ad57-210282248470\/81488e4b-0201-4098-ad57-210282248470.jpg\",\"size\":\"26.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : www.footballambitions.com (1).pdf<\/a>\",\"li_size\":\"<a>Size : 25.3MB<\/a>\",\"li_width\":\"<a>Width : 182cm<\/a>\",\"li_height\":\"<a>Height : 92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

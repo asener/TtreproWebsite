@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85724","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8830\/85724\/8d8f06e4-9850-4a89-91d0-665344090180.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8d8f06e4-9850-4a89-91d0-665344090180\/8d8f06e4-9850-4a89-91d0-665344090180.jpg\",\"size\":\"69.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Logodoek_Algemeen.pdf<\/a>\",\"li_size\":\"<a>Size : 65.94MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

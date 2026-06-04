@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86126","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5842\/86126\/93c15a57-c9fc-431f-aa2f-a6a8580a7b9c.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/93c15a57-c9fc-431f-aa2f-a6a8580a7b9c.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ronde banner_cirkel.ai<\/a>\",\"li_size\":\"<a>Size : 176.77MB<\/a>\",\"li_width\":\"<a>Width : 570cm<\/a>\",\"li_height\":\"<a>Height : 570cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

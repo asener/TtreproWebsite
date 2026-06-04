@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86127","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/86127\/d2d0547c-8aeb-4325-a871-3a7cd09f24b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d2d0547c-8aeb-4325-a871-3a7cd09f24b1\/d2d0547c-8aeb-4325-a871-3a7cd09f24b1.jpg\",\"size\":\"67.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag-Sandler-M_75x260cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

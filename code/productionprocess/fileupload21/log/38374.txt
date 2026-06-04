@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38374","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f5cadb9d-6aa9-41b3-b814-25d45c59d142\/file\/38374-snellermedia-3540-f5cadb9d-6aa9-41b3-b814-25d45c59d142_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f5cadb9d-6aa9-41b3-b814-25d45c59d142\/thumbnail\/38374-snellermedia-3540-f5cadb9d-6aa9-41b3-b814-25d45c59d142_0.jpg\",\"size\":\"1.2 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MUSEUM.pdf<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 75.99cm<\/a>\",\"li_height\":\"<a>Height : 256.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

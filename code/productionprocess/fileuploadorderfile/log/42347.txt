@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42347","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2567\/42347\/b903656e-abd7-46fb-8087-7a72c4700d06.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/b903656e-abd7-46fb-8087-7a72c4700d06\/b903656e-abd7-46fb-8087-7a72c4700d06.jpg\",\"size\":\"0.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Wegbanner Koningsdag 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.55MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

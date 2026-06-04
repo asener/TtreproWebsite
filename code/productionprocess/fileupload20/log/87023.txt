@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87023","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/87023\/62abff1f-5ed0-434c-87b2-e977c754562a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/62abff1f-5ed0-434c-87b2-e977c754562a\/62abff1f-5ed0-434c-87b2-e977c754562a.jpg\",\"size\":\"1.5 MB\",\"qty\":\"9\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NW-Banier-100x300cm-logo onder.pdf<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/ecbfb0c9-e67f-4f58-927e-6c6ffecfd580\/ecbfb0c9-e67f-4f58-927e-6c6ffecfd580_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ecbfb0c9-e67f-4f58-927e-6c6ffecfd580\/ecbfb0c9-e67f-4f58-927e-6c6ffecfd580_0.jpg\",\"size\":\"62.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex finale.pdf<\/a>\",\"li_size\":\"<a>Size : 57.51MB<\/a>\",\"li_width\":\"<a>Width : 1255cm<\/a>\",\"li_height\":\"<a>Height : 233cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

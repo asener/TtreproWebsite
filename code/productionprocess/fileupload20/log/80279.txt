@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80279","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/80279\/bce7b213-4b4f-45bd-9c0e-ecc69d3406d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bce7b213-4b4f-45bd-9c0e-ecc69d3406d9\/bce7b213-4b4f-45bd-9c0e-ecc69d3406d9.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag 85x300-2stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 0.94MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

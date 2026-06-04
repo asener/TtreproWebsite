@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85189","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/85189\/e5373808-cd7c-4fc2-a2a1-7bc5fe59ec3a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e5373808-cd7c-4fc2-a2a1-7bc5fe59ec3a\/e5373808-cd7c-4fc2-a2a1-7bc5fe59ec3a.jpg\",\"size\":\"15.9 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 241109_VLAG_optie2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

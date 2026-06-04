@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90609","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6042\/90609\/c29e96f7-c884-4a84-8216-db6463eb6bde.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c29e96f7-c884-4a84-8216-db6463eb6bde\/c29e96f7-c884-4a84-8216-db6463eb6bde.jpg\",\"size\":\"0.5 MB\",\"qty\":\"7\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20252404 HSVW Doeken Prod (1op10).pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : 2046cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

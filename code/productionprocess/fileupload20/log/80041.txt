@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/80041\/1a3fe508-5c3e-43a9-8247-fb55ac4b1e99.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1a3fe508-5c3e-43a9-8247-fb55ac4b1e99\/1a3fe508-5c3e-43a9-8247-fb55ac4b1e99.jpg\",\"size\":\"2.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SWBA_Spandoek_Giethoorn_160x170.pdf<\/a>\",\"li_size\":\"<a>Size : 2.07MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

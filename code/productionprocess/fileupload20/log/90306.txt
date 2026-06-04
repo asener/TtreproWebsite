@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90306","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9010\/90306\/3e5444d1-81dc-48e3-80b8-cbac756a050b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e5444d1-81dc-48e3-80b8-cbac756a050b\/3e5444d1-81dc-48e3-80b8-cbac756a050b.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Koningsdag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.63MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

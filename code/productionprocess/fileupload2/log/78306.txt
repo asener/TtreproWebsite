@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78306","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e5354527-91c1-4235-b91d-6f6f0ed051d2\/file\/78306-ttrepro-5821-e5354527-91c1-4235-b91d-6f6f0ed051d2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e5354527-91c1-4235-b91d-6f6f0ed051d2\/thumbnail\/78306-ttrepro-5821-e5354527-91c1-4235-b91d-6f6f0ed051d2_0.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Carwash Maastricht 3x1.pdf<\/a>\",\"li_size\":\"<a>Size : 10.36MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

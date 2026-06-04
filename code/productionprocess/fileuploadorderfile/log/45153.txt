@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45153","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45153\/d27e449b-c825-403c-9b01-e389ae9432ff.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d27e449b-c825-403c-9b01-e389ae9432ff\/d27e449b-c825-403c-9b01-e389ae9432ff.jpg\",\"size\":\"68.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek CITMON.pdf<\/a>\",\"li_size\":\"<a>Size : 64.96MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45153","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45153\/d27e449b-c825-403c-9b01-e389ae9432ff.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d27e449b-c825-403c-9b01-e389ae9432ff\/d27e449b-c825-403c-9b01-e389ae9432ff.jpg\",\"size\":\"68.1 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek CITMON.pdf<\/a>\",\"li_size\":\"<a>Size : 64.96MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

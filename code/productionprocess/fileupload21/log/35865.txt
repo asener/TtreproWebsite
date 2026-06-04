@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35865","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14847cb3-5f7f-4a34-a1ba-0690959cbac6\/file\/35865-snellermedia-0-14847cb3-5f7f-4a34-a1ba-0690959cbac6.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14847cb3-5f7f-4a34-a1ba-0690959cbac6\/thumbnail\/35865-snellermedia-0-14847cb3-5f7f-4a34-a1ba-0690959cbac6.jpg\",\"size\":\"30.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Diamondrweb.jpg<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 23.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 19.26<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

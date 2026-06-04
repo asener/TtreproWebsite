@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78595","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dba83dbf-3de9-494d-a295-56b7f4265a45\/file\/78595-ttrepro-5597-dba83dbf-3de9-494d-a295-56b7f4265a45_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dba83dbf-3de9-494d-a295-56b7f4265a45\/thumbnail\/78595-ttrepro-5597-dba83dbf-3de9-494d-a295-56b7f4265a45_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cyndium vlag rood 200x100.pdf<\/a>\",\"li_size\":\"<a>Size : 0.53MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75847","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6174f394-2cb5-4306-a50d-1e6a5b19e181\/file\/75847-ttrepro-6161-6174f394-2cb5-4306-a50d-1e6a5b19e181_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6174f394-2cb5-4306-a50d-1e6a5b19e181\/thumbnail\/75847-ttrepro-6161-6174f394-2cb5-4306-a50d-1e6a5b19e181_0.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xSpandoek500x327cm-Omzoomd-GatenElke50cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.45MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 326.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

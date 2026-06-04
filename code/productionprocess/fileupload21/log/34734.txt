@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34734","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/824b1081-8029-42df-9792-61659afac52a\/file\/34734-snellermedia-5527-824b1081-8029-42df-9792-61659afac52a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/824b1081-8029-42df-9792-61659afac52a\/thumbnail\/34734-snellermedia-5527-824b1081-8029-42df-9792-61659afac52a_0.jpg\",\"size\":\"4.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Nijlstraat_50procent_04.pdf<\/a>\",\"li_size\":\"<a>Size : 4.22MB<\/a>\",\"li_width\":\"<a>Width : 147.99cm<\/a>\",\"li_height\":\"<a>Height : 372.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

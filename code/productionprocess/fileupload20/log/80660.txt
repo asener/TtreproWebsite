@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6013\/80660\/4f8923dc-e763-464f-a04c-1fc15a029c74.pptx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"4.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek CS.pptx<\/a>\",\"li_size\":\"<a>Size : 4.39MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

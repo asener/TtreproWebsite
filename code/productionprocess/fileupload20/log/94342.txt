@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/94342\/e2d5c771-e816-459b-9b84-4d2a6ec6d44d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e2d5c771-e816-459b-9b84-4d2a6ec6d44d.jpg\",\"size\":\"7.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : svy2025.jpg<\/a>\",\"li_size\":\"<a>Size : 6.78MB<\/a>\",\"li_width\":\"<a>Width : 132cm<\/a>\",\"li_height\":\"<a>Height : 103cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

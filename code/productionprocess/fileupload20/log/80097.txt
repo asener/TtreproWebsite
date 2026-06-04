@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80097","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/80097\/48b67389-2c99-4d36-8406-25f3bb504242.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/48b67389-2c99-4d36-8406-25f3bb504242.jpg\",\"size\":\"32.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Voorkant 3000x1400mm.ai<\/a>\",\"li_size\":\"<a>Size : 30.93MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/97818\/9a65bcfe-a6f3-4bb0-8ded-21fc1c4cb7ba.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9a65bcfe-a6f3-4bb0-8ded-21fc1c4cb7ba\/9a65bcfe-a6f3-4bb0-8ded-21fc1c4cb7ba.jpg\",\"size\":\"71.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 5x2 m Isseldent.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

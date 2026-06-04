@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99032","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/99032\/8f199fc1-6b72-47f3-94c4-3819bd7445a1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f199fc1-6b72-47f3-94c4-3819bd7445a1\/8f199fc1-6b72-47f3-94c4-3819bd7445a1.jpg\",\"size\":\"38.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rsm_spandoek2026_200x282-PRESS.pdf<\/a>\",\"li_size\":\"<a>Size : 36.81MB<\/a>\",\"li_width\":\"<a>Width : 282cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

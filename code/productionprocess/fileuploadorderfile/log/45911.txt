@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45911","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45911\/023d0a42-995f-473d-a976-414b9af4cf73.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/023d0a42-995f-473d-a976-414b9af4cf73\/023d0a42-995f-473d-a976-414b9af4cf73.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll_up_banner_1000x2000_Marketingmethode QR_final.pdf<\/a>\",\"li_size\":\"<a>Size : 0.53MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

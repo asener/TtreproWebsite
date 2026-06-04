@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76559","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a0f41e09-8699-4746-9ecd-e68de66f305c\/file\/76559-ttrepro-5967-a0f41e09-8699-4746-9ecd-e68de66f305c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a0f41e09-8699-4746-9ecd-e68de66f305c\/thumbnail\/76559-ttrepro-5967-a0f41e09-8699-4746-9ecd-e68de66f305c_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ANG Baniervlag 4000x1200mm opzet v6.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

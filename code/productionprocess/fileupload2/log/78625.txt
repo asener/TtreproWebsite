@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78625","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/91971191-e777-4069-9f35-71f91b82e1d2\/file\/78625-ttrepro-5597-91971191-e777-4069-9f35-71f91b82e1d2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/91971191-e777-4069-9f35-71f91b82e1d2\/thumbnail\/78625-ttrepro-5597-91971191-e777-4069-9f35-71f91b82e1d2_0.jpg\",\"size\":\"9.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranklijst 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 8.73MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 42.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78625","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/91971191-e777-4069-9f35-71f91b82e1d2\/file\/78625-ttrepro-5597-91971191-e777-4069-9f35-71f91b82e1d2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/91971191-e777-4069-9f35-71f91b82e1d2\/thumbnail\/78625-ttrepro-5597-91971191-e777-4069-9f35-71f91b82e1d2_0.jpg\",\"size\":\"9.6 MB\",\"qty\":\"11\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranklijst 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 8.73MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 42.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

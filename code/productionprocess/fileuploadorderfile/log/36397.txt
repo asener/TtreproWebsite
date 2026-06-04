@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36397","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/470fc841-48e3-47ae-a885-34782610438f\/file\/36397-snellermedia-3879-470fc841-48e3-47ae-a885-34782610438f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/470fc841-48e3-47ae-a885-34782610438f\/thumbnail\/36397-snellermedia-3879-470fc841-48e3-47ae-a885-34782610438f.jpg\",\"size\":\"12 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 320cmX220cm  spandoek ring om de 50cm.jpg<\/a>\",\"li_size\":\"<a>Size : 11.43MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 152.78cm<\/a>\",\"li_dpi\":\"<a>Dpi : 71.28<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

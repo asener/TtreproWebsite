@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4e55fbe-0b3b-457e-b3a8-ecbeaf4abf8b\/file\/35442-snellermedia-5637-e4e55fbe-0b3b-457e-b3a8-ecbeaf4abf8b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e4e55fbe-0b3b-457e-b3a8-ecbeaf4abf8b\/thumbnail\/35442-snellermedia-5637-e4e55fbe-0b3b-457e-b3a8-ecbeaf4abf8b_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LogoballetBanner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 149.86cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37226","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9555c68f-24be-4a2a-9b89-dc410de48ed2\/file\/37226-snellermedia-3862-9555c68f-24be-4a2a-9b89-dc410de48ed2.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9555c68f-24be-4a2a-9b89-dc410de48ed2\/thumbnail\/37226-snellermedia-3862-9555c68f-24be-4a2a-9b89-dc410de48ed2.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tafelvlag-2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 33cm<\/a>\",\"li_height\":\"<a>Height : 16.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.79<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90532","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9014\/90532\/b4f1ca6a-91bf-4cd4-9e22-27197d1d0b49.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4f1ca6a-91bf-4cd4-9e22-27197d1d0b49\/b4f1ca6a-91bf-4cd4-9e22-27197d1d0b49.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner rembrandtkwartier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

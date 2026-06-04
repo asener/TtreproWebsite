@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85837","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/85837\/89cb4c10-c5d8-415b-9470-5305cc55ce4e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89cb4c10-c5d8-415b-9470-5305cc55ce4e\/89cb4c10-c5d8-415b-9470-5305cc55ce4e.jpg\",\"size\":\"96.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Geldermalsen.pdf<\/a>\",\"li_size\":\"<a>Size : 91.64MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"96527","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/96527\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RAB260355_Lonneke Kerr_Aanpassing Perswand_800x350cm_V01GJK.pdf<\/a>\",\"li_size\":\"<a>Size : 1.62MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"96527","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/96527\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b\/06819fbb-70de-4f8b-a2f8-d7c599b3cc5b.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RAB260355_Lonneke Kerr_Aanpassing Perswand_800x350cm_V01GJK.pdf<\/a>\",\"li_size\":\"<a>Size : 1.62MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

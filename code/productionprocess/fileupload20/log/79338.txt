@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79338","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5901\/79338\/a4050ad7-b547-46ae-aaad-82dcc9e8b13b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a4050ad7-b547-46ae-aaad-82dcc9e8b13b\/a4050ad7-b547-46ae-aaad-82dcc9e8b13b.jpg\",\"size\":\"47.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Peter1000_Doek.pdf<\/a>\",\"li_size\":\"<a>Size : 44.92MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

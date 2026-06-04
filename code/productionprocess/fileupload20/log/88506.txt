@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88506","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/88506\/7c0970d3-f956-4100-8846-984538382676.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c0970d3-f956-4100-8846-984538382676\/7c0970d3-f956-4100-8846-984538382676.jpg\",\"size\":\"0.9 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baniervlaggen WN Nederland.pdf<\/a>\",\"li_size\":\"<a>Size : 0.9MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

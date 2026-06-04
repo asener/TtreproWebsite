@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87808","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/87808\/02aaa077-b308-477a-b362-3ed6d7885927.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/02aaa077-b308-477a-b362-3ed6d7885927.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PPB_Doek_2950x2950mm_v2.ai<\/a>\",\"li_size\":\"<a>Size : 2.57MB<\/a>\",\"li_width\":\"<a>Width : 295cm<\/a>\",\"li_height\":\"<a>Height : 295cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

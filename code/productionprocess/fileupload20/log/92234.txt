@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92234","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/92234\/984672c7-5895-457f-984e-ee2e0ed49683.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/984672c7-5895-457f-984e-ee2e0ed49683\/984672c7-5895-457f-984e-ee2e0ed49683.jpg\",\"size\":\"0.6 MB\",\"qty\":\"40\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 02-bouwinrichting-bouwhekdoeken-CW 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.56MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

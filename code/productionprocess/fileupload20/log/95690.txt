@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95690","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9091\/95690\/c08ccf88-8181-441b-a3ba-22b522065ac7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c08ccf88-8181-441b-a3ba-22b522065ac7\/c08ccf88-8181-441b-a3ba-22b522065ac7.jpg\",\"size\":\"18.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Bouwhekdoek_335x175cm_Cmyk_02_Drukker.pdf<\/a>\",\"li_size\":\"<a>Size : 18.02MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77790","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7128a15-9d9b-4cdc-b510-625a23d9e654\/file\/77790-ttrepro-5776-a7128a15-9d9b-4cdc-b510-625a23d9e654_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7128a15-9d9b-4cdc-b510-625a23d9e654\/thumbnail\/77790-ttrepro-5776-a7128a15-9d9b-4cdc-b510-625a23d9e654_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"39\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAGNEETBORD 5 (39x) - Mistery moon- 199x96cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.36MB<\/a>\",\"li_width\":\"<a>Width : 199cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

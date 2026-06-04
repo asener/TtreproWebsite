@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/85818\/2f8942b0-7c99-4e66-8918-d131c3d5251f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2f8942b0-7c99-4e66-8918-d131c3d5251f\/2f8942b0-7c99-4e66-8918-d131c3d5251f.jpg\",\"size\":\"18.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekbanner mesh.pdf<\/a>\",\"li_size\":\"<a>Size : 17.7MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

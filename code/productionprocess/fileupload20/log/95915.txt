@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95915","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/95915\/23c72cd3-8364-4b7e-9ede-a148666fbe23.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/23c72cd3-8364-4b7e-9ede-a148666fbe23\/23c72cd3-8364-4b7e-9ede-a148666fbe23.jpg\",\"size\":\"10.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VIJ_KLOK_A0.pdf<\/a>\",\"li_size\":\"<a>Size : 10.05MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

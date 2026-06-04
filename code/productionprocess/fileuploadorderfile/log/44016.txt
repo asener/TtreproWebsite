@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44016","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44016\/c605c989-a42b-4915-921a-9873c6fd0033.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/c605c989-a42b-4915-921a-9873c6fd0033.jpg\",\"size\":\"6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20 ft bar.jpg<\/a>\",\"li_size\":\"<a>Size : 5.77MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

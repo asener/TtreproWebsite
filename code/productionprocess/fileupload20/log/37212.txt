@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37212","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b50d9cf7-61fa-4070-acc9-3fa0a90ad2aa\/file\/37212-snellermedia-5851-b50d9cf7-61fa-4070-acc9-3fa0a90ad2aa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b50d9cf7-61fa-4070-acc9-3fa0a90ad2aa\/thumbnail\/37212-snellermedia-5851-b50d9cf7-61fa-4070-acc9-3fa0a90ad2aa_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KUSTOM (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 27.98cm<\/a>\",\"li_height\":\"<a>Height : 4.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86031","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/86031\/c881817c-2503-446a-9a3d-adb1f94391d7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c881817c-2503-446a-9a3d-adb1f94391d7\/c881817c-2503-446a-9a3d-adb1f94391d7.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foresters Doek_Jeugdkamp_new_hr.pdf<\/a>\",\"li_size\":\"<a>Size : 1.46MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

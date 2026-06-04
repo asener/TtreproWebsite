@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78501","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b8d71938-4468-4353-8a0c-b1e80f086fd1\/file\/78501-ttrepro-5821-b8d71938-4468-4353-8a0c-b1e80f086fd1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b8d71938-4468-4353-8a0c-b1e80f086fd1\/thumbnail\/78501-ttrepro-5821-b8d71938-4468-4353-8a0c-b1e80f086fd1_0.jpg\",\"size\":\"5.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek 2 1000x2000.pdf<\/a>\",\"li_size\":\"<a>Size : 4.53MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

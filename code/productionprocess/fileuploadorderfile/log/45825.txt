@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45825","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2178\/45825\/a91d0421-6793-4100-81a9-d815ef2e689c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/a91d0421-6793-4100-81a9-d815ef2e689c\/a91d0421-6793-4100-81a9-d815ef2e689c.jpg\",\"size\":\"9.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Template straightflag 80 x 220 cm - links-GREMLIN.pdf<\/a>\",\"li_size\":\"<a>Size : 8.89MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

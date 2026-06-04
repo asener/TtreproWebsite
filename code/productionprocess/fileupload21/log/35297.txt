@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35297","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/819f224f-c400-499c-939d-7bcb67e35984\/file\/35297-snellermedia-0-819f224f-c400-499c-939d-7bcb67e35984_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/819f224f-c400-499c-939d-7bcb67e35984\/thumbnail\/35297-snellermedia-0-819f224f-c400-499c-939d-7bcb67e35984_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FinalFile-IBTA - International Basketball Tournament Amsterdam-Logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 35.28cm<\/a>\",\"li_height\":\"<a>Height : 35.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

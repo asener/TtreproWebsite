@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/88108\/ea077f2b-c36d-4d62-a7c1-2f0518f1456f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ea077f2b-c36d-4d62-a7c1-2f0518f1456f.jpg\",\"size\":\"23 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airdex Doek contoursnijeden 424cm X 364cm.jpg<\/a>\",\"li_size\":\"<a>Size : 21.89MB<\/a>\",\"li_width\":\"<a>Width : 424cm<\/a>\",\"li_height\":\"<a>Height : 364cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

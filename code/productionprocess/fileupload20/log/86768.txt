@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86768","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/86768\/03ba3ffe-c3af-43f9-8566-d8702a1aa2c7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/03ba3ffe-c3af-43f9-8566-d8702a1aa2c7\/03ba3ffe-c3af-43f9-8566-d8702a1aa2c7.jpg\",\"size\":\"12 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TwigNest-Banner-DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 11.45MB<\/a>\",\"li_width\":\"<a>Width : 104cm<\/a>\",\"li_height\":\"<a>Height : 204cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

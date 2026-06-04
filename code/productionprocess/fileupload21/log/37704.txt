@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37704","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/736f71bb-b0aa-4c8f-90ca-4a074aabcafa\/file\/37704-snellermedia-0-736f71bb-b0aa-4c8f-90ca-4a074aabcafa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/736f71bb-b0aa-4c8f-90ca-4a074aabcafa\/thumbnail\/37704-snellermedia-0-736f71bb-b0aa-4c8f-90ca-4a074aabcafa_0.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Barbershop De Valk Roll-up banner.pdf<\/a>\",\"li_size\":\"<a>Size : 1.69MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

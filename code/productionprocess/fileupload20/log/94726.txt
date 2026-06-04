@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94726","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/94726\/1e57d5b1-9e31-440c-bb89-79b1b101e1fd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e57d5b1-9e31-440c-bb89-79b1b101e1fd\/1e57d5b1-9e31-440c-bb89-79b1b101e1fd.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banieren-1000x3000-def_02.pdf<\/a>\",\"li_size\":\"<a>Size : 0.58MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

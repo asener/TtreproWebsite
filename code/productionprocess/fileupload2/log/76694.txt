@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76694","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/673952b4-dd67-43bd-8f16-64178564ac9c\/file\/76694-ttrepro-6387-673952b4-dd67-43bd-8f16-64178564ac9c.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/673952b4-dd67-43bd-8f16-64178564ac9c\/thumbnail\/76694-ttrepro-6387-673952b4-dd67-43bd-8f16-64178564ac9c.jpg\",\"size\":\"23.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baklijst_ttrepro.jpg<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 35.56<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79811","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6693\/79811\/3d2e75f5-d06c-41e0-a80f-c3422acde86f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3d2e75f5-d06c-41e0-a80f-c3422acde86f\/3d2e75f5-d06c-41e0-a80f-c3422acde86f.jpg\",\"size\":\"3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ElektroRail banner 2024 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.86MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

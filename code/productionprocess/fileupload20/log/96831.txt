@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/96831\/7c795e04-a7f4-43fa-b54a-105cc88d16f2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c795e04-a7f4-43fa-b54a-105cc88d16f2\/7c795e04-a7f4-43fa-b54a-105cc88d16f2.jpg\",\"size\":\"17 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VLAG DOEK TTREPR GOUDSE VLOEREN.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

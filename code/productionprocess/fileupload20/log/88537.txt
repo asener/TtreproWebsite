@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88537","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/88537\/ef8f6d4f-3f35-4cd6-a530-74a915734cb7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef8f6d4f-3f35-4cd6-a530-74a915734cb7\/ef8f6d4f-3f35-4cd6-a530-74a915734cb7.jpg\",\"size\":\"3.4 MB\",\"qty\":\"11\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2031 beachflag white.pdf<\/a>\",\"li_size\":\"<a>Size : 3.25MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

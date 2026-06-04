@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90484","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/90484\/8ed7f20d-0ad9-4d41-877b-aa3e7e3b7090.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ed7f20d-0ad9-4d41-877b-aa3e7e3b7090\/8ed7f20d-0ad9-4d41-877b-aa3e7e3b7090.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner v1 WLA 200 x 250 CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 151.69MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

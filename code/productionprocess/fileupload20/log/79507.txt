@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/79507\/34844a26-8105-49d9-9530-7a0cd6bf9897.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34844a26-8105-49d9-9530-7a0cd6bf9897\/34844a26-8105-49d9-9530-7a0cd6bf9897.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel1-2 Print hoezen Cijfers 15 cm kleine finish   okser blanco.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 166cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/79507\/34844a26-8105-49d9-9530-7a0cd6bf9897.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34844a26-8105-49d9-9530-7a0cd6bf9897\/34844a26-8105-49d9-9530-7a0cd6bf9897.jpg\",\"size\":\"0.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel1-2 Print hoezen Cijfers 15 cm kleine finish   okser blanco.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 166cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

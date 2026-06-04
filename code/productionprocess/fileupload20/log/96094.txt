@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96094","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5799\/96094\/ff2acb08-60ac-44a1-b469-d3e0cf305074.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ff2acb08-60ac-44a1-b469-d3e0cf305074\/ff2acb08-60ac-44a1-b469-d3e0cf305074.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xspandoek250x70cm-Omzoomd-GatenElke20cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

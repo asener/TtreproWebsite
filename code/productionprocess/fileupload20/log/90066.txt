@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90066","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90066\/4cbc90df-b494-43c0-9003-1c3e9d315d10.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4cbc90df-b494-43c0-9003-1c3e9d315d10\/4cbc90df-b494-43c0-9003-1c3e9d315d10.jpg\",\"size\":\"81.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M9-C - 1952X6880 4X.pdf<\/a>\",\"li_size\":\"<a>Size : 77.74MB<\/a>\",\"li_width\":\"<a>Width : 195.2cm<\/a>\",\"li_height\":\"<a>Height : 688cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91736","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/91736\/bd3f674a-9bab-44ec-b177-f18b61152255.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bd3f674a-9bab-44ec-b177-f18b61152255\/bd3f674a-9bab-44ec-b177-f18b61152255.jpg\",\"size\":\"2.2 MB\",\"qty\":\"30\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier mzf 35x300.pdf<\/a>\",\"li_size\":\"<a>Size : 2.09MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

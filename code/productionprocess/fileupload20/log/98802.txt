@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98802","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/98802\/09c87eef-eb44-4eb9-a848-757fd1df1b35.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/09c87eef-eb44-4eb9-a848-757fd1df1b35\/09c87eef-eb44-4eb9-a848-757fd1df1b35.jpg\",\"size\":\"3.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2_2 Dranghekbanner_215x73_V01.pdf<\/a>\",\"li_size\":\"<a>Size : 2.99MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

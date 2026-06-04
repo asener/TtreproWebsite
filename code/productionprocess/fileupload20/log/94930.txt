@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94930","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/94930\/e87c4547-2733-4e98-9ea7-ffbc4e2f5150.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e87c4547-2733-4e98-9ea7-ffbc4e2f5150\/e87c4547-2733-4e98-9ea7-ffbc4e2f5150.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hisar Europe banier 100x400.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

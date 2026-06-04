@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80562","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/80562\/dc4c16e9-3d0e-4f28-8097-642e71f253d2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dc4c16e9-3d0e-4f28-8097-642e71f253d2\/dc4c16e9-3d0e-4f28-8097-642e71f253d2.jpg\",\"size\":\"48.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2240761 bouwhekdoek 3200x1800HR.pdf<\/a>\",\"li_size\":\"<a>Size : 46.25MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

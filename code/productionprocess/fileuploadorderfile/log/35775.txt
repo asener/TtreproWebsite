@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35775","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3866d3a8-150b-41b3-984a-10f1ab71200e\/file\/35775-snellermedia-5696-3866d3a8-150b-41b3-984a-10f1ab71200e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3866d3a8-150b-41b3-984a-10f1ab71200e\/thumbnail\/35775-snellermedia-5696-3866d3a8-150b-41b3-984a-10f1ab71200e_0.jpg\",\"size\":\"43.1 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NEWvlaggenljn.pdf<\/a>\",\"li_size\":\"<a>Size : 38.56MB<\/a>\",\"li_width\":\"<a>Width : 211.6cm<\/a>\",\"li_height\":\"<a>Height : 40.57cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

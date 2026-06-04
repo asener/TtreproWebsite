@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42355\/f8b11023-407e-483a-a549-46cdc656ee0c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f8b11023-407e-483a-a549-46cdc656ee0c\/f8b11023-407e-483a-a549-46cdc656ee0c.jpg\",\"size\":\"25.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BossBaby.pdf<\/a>\",\"li_size\":\"<a>Size : 23.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

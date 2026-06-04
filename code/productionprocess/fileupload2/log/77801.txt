@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77801","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7a1c0acd-dfa6-43f4-b689-49a4156c1dd3\/file\/77801-ttrepro-5866-7a1c0acd-dfa6-43f4-b689-49a4156c1dd3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7a1c0acd-dfa6-43f4-b689-49a4156c1dd3\/thumbnail\/77801-ttrepro-5866-7a1c0acd-dfa6-43f4-b689-49a4156c1dd3_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Podium_doeken.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 136.98cm<\/a>\",\"li_height\":\"<a>Height : 297cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

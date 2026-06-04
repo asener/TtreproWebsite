@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35548","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b1ffc9c4-ac0a-4025-9a99-825b8e58e426\/file\/35548-snellermedia-0-b1ffc9c4-ac0a-4025-9a99-825b8e58e426.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b1ffc9c4-ac0a-4025-9a99-825b8e58e426\/thumbnail\/35548-snellermedia-0-b1ffc9c4-ac0a-4025-9a99-825b8e58e426.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van Blue Geometric Modern Clean Business Retractable Banner.png<\/a>\",\"li_size\":\"<a>Size : 7.57MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 468.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 81.69<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

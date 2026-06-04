@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93069","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/93069\/98c1e8b2-7d50-49a9-b209-f52e0e76bc11.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/98c1e8b2-7d50-49a9-b209-f52e0e76bc11.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp_.ai<\/a>\",\"li_size\":\"<a>Size : 4.06MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 108cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

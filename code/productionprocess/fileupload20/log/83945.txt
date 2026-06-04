@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83945","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83945\/bda0904e-cebf-424f-b54b-c03fa42ec004.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bda0904e-cebf-424f-b54b-c03fa42ec004\/bda0904e-cebf-424f-b54b-c03fa42ec004.jpg\",\"size\":\"0.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BM  zonder datum meshspandoek_390x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 390cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

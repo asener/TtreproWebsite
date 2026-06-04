@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46196","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/13183\/46196\/af489800-fa2b-43e4-b7e7-d1d206d35553.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/af489800-fa2b-43e4-b7e7-d1d206d35553.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot_20240619_004455_Samsung Internet (1).jpg<\/a>\",\"li_size\":\"<a>Size : 0.52MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

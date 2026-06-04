@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87291","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/87291\/97397eb0-7ec7-4f30-ab43-f09f3f027f26.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/97397eb0-7ec7-4f30-ab43-f09f3f027f26\/97397eb0-7ec7-4f30-ab43-f09f3f027f26.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TZB SPANDOEK GROEN verduurzaam bouwhek tt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

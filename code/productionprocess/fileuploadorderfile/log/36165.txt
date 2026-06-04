@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36165","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b328eb6-7f8e-43d5-b1bd-f8e333e3820e\/file\/36165-snellermedia-0-5b328eb6-7f8e-43d5-b1bd-f8e333e3820e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b328eb6-7f8e-43d5-b1bd-f8e333e3820e\/thumbnail\/36165-snellermedia-0-5b328eb6-7f8e-43d5-b1bd-f8e333e3820e_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KINOP Algemeen Banner (85 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 108.75MB<\/a>\",\"li_width\":\"<a>Width : 86.22cm<\/a>\",\"li_height\":\"<a>Height : 201.19cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36165","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b328eb6-7f8e-43d5-b1bd-f8e333e3820e\/file\/36165-snellermedia-0-5b328eb6-7f8e-43d5-b1bd-f8e333e3820e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b328eb6-7f8e-43d5-b1bd-f8e333e3820e\/thumbnail\/36165-snellermedia-0-5b328eb6-7f8e-43d5-b1bd-f8e333e3820e_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KINOP Algemeen Banner (85 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 108.75MB<\/a>\",\"li_width\":\"<a>Width : 86.22cm<\/a>\",\"li_height\":\"<a>Height : 201.19cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

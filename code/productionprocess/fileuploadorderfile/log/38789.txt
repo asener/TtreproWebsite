@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38789","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3467152e-2391-47d0-85e6-4e2cc266c8cb\/file\/3467152e-2391-47d0-85e6-4e2cc266c8cb.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3467152e-2391-47d0-85e6-4e2cc266c8cb\/thumbnail\/3467152e-2391-47d0-85e6-4e2cc266c8cb.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ziekenhuis klein huis (lokaal a_b).png<\/a>\",\"li_size\":\"<a>Size : 1.37MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 34.14<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

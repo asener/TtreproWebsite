@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82350","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/82350\/7801b5d2-707b-441d-aac5-1223fc1539a9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7801b5d2-707b-441d-aac5-1223fc1539a9\/7801b5d2-707b-441d-aac5-1223fc1539a9.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kidslodge-zonnetje_doek-bioscoop_214x175cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.58MB<\/a>\",\"li_width\":\"<a>Width : 214cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

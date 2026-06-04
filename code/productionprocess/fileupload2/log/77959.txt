@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77959","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc5bd00d-b718-4a2e-a1c3-57def7ec23b9\/file\/77959-ttrepro-6209-fc5bd00d-b718-4a2e-a1c3-57def7ec23b9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc5bd00d-b718-4a2e-a1c3-57def7ec23b9\/thumbnail\/77959-ttrepro-6209-fc5bd00d-b718-4a2e-a1c3-57def7ec23b9_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AdSpruit_Baniervlag_100x400_Druk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

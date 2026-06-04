@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45232","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12464\/45232\/dc30c4a6-237a-4c94-a695-cfff9fd63ffc.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/dc30c4a6-237a-4c94-a695-cfff9fd63ffc.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : reclamebord_duurzaamwarmwonen_20240528_jpg.jpg<\/a>\",\"li_size\":\"<a>Size : 0.22MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

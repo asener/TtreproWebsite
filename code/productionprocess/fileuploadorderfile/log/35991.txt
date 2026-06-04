@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35991","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab720337-ef53-4c7e-b6fb-14bbfd821586\/file\/35991-snellermedia-0-ab720337-ef53-4c7e-b6fb-14bbfd821586.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab720337-ef53-4c7e-b6fb-14bbfd821586\/thumbnail\/35991-snellermedia-0-ab720337-ef53-4c7e-b6fb-14bbfd821586.jpg\",\"size\":\"82.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflags ontwerp 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 508.62cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.06<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

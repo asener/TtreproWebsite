@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/79880\/7855703a-48a3-44e1-a4a3-661d4d38a279.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7855703a-48a3-44e1-a4a3-661d4d38a279\/7855703a-48a3-44e1-a4a3-661d4d38a279.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1-N\u00fcnberg Fuar zet 98cmx98cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.45MB<\/a>\",\"li_width\":\"<a>Width : 98cm<\/a>\",\"li_height\":\"<a>Height : 98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

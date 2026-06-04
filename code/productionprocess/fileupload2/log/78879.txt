@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78879","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e7d7db2b-fb63-414c-b354-e6f93b3a24a6\/file\/78879-ttrepro-6056-e7d7db2b-fb63-414c-b354-e6f93b3a24a6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e7d7db2b-fb63-414c-b354-e6f93b3a24a6\/thumbnail\/78879-ttrepro-6056-e7d7db2b-fb63-414c-b354-e6f93b3a24a6_0.jpg\",\"size\":\"93.9 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VVIJV_delicoffee_2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 297cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

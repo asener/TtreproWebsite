@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41362","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41362\/0f63a0c9-fab0-4b14-9d20-30726d5909a2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0f63a0c9-fab0-4b14-9d20-30726d5909a2\/0f63a0c9-fab0-4b14-9d20-30726d5909a2.jpg\",\"size\":\"17.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : INNOWATR-RollUpBanner-100x200cm-DEF-22feb24_Partners.pdf<\/a>\",\"li_size\":\"<a>Size : 16.52MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99540","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/99540\/81163aa6-c332-4e72-b403-6463f05135ec.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/81163aa6-c332-4e72-b403-6463f05135ec\/81163aa6-c332-4e72-b403-6463f05135ec.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MJ SPANDOEK 2026.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

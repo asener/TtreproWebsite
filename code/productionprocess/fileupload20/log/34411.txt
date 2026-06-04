@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34411","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a2dd8f1e-afbe-41f6-ab84-02a802cbd72b\/file\/34411-snellermedia-0-a2dd8f1e-afbe-41f6-ab84-02a802cbd72b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a2dd8f1e-afbe-41f6-ab84-02a802cbd72b\/thumbnail\/34411-snellermedia-0-a2dd8f1e-afbe-41f6-ab84-02a802cbd72b.jpg\",\"size\":\"58 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 4,3 m groen 2.jpg<\/a>\",\"li_size\":\"<a>Size : 55.33MB<\/a>\",\"li_width\":\"<a>Width : 430cm<\/a>\",\"li_height\":\"<a>Height : 23.26cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

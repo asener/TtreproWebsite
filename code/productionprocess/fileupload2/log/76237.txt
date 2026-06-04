@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76237","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5cba14c6-b41e-4571-b632-544be43becb6\/file\/76237-ttrepro-6239-5cba14c6-b41e-4571-b632-544be43becb6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5cba14c6-b41e-4571-b632-544be43becb6\/thumbnail\/76237-ttrepro-6239-5cba14c6-b41e-4571-b632-544be43becb6_0.jpg\",\"size\":\"6.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner OR36 L.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

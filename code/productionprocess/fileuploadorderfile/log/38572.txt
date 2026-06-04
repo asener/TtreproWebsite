@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38572","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/ec151793-c4c1-4425-a3b4-325beea3b558\/file\/ec151793-c4c1-4425-a3b4-325beea3b558.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/ec151793-c4c1-4425-a3b4-325beea3b558\/thumbnail\/ec151793-c4c1-4425-a3b4-325beea3b558.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek versie 2.ai<\/a>\",\"li_size\":\"<a>Size : 169.05MB<\/a>\",\"li_width\":\"<a>Width : 236.36cm<\/a>\",\"li_height\":\"<a>Height : 123.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

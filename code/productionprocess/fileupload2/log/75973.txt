@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75973","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3707a015-68c2-479b-ac65-8b887b30f4d7\/file\/75973-ttrepro-6315-3707a015-68c2-479b-ac65-8b887b30f4d7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3707a015-68c2-479b-ac65-8b887b30f4d7\/thumbnail\/75973-ttrepro-6315-3707a015-68c2-479b-ac65-8b887b30f4d7_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TRAB_Frontlit155x96_Springschutting.pdf<\/a>\",\"li_size\":\"<a>Size : 1.42MB<\/a>\",\"li_width\":\"<a>Width : 155.01cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

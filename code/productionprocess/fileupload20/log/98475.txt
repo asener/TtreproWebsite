@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98475","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6267\/98475\/f14fa742-3b59-43b6-815e-4d697610646e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f14fa742-3b59-43b6-815e-4d697610646e\/f14fa742-3b59-43b6-815e-4d697610646e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek-jvautocleaning-4-2026-def-390-165cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.34MB<\/a>\",\"li_width\":\"<a>Width : 390cm<\/a>\",\"li_height\":\"<a>Height : 165cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

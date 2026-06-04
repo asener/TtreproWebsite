@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77947","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/716a692b-0353-44c7-9f02-3e55517da676\/file\/77947-ttrepro-6313-716a692b-0353-44c7-9f02-3e55517da676_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/716a692b-0353-44c7-9f02-3e55517da676\/thumbnail\/77947-ttrepro-6313-716a692b-0353-44c7-9f02-3e55517da676_0.jpg\",\"size\":\"5.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek cisca.pdf<\/a>\",\"li_size\":\"<a>Size : 5.18MB<\/a>\",\"li_width\":\"<a>Width : 302.05cm<\/a>\",\"li_height\":\"<a>Height : 102.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

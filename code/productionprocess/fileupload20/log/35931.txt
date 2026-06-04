@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deb1696d-88bf-4420-af4d-7279a5e5cdeb\/file\/35931-snellermedia-0-deb1696d-88bf-4420-af4d-7279a5e5cdeb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deb1696d-88bf-4420-af4d-7279a5e5cdeb\/thumbnail\/35931-snellermedia-0-deb1696d-88bf-4420-af4d-7279a5e5cdeb_0.jpg\",\"size\":\"14.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 205x85.pdf<\/a>\",\"li_size\":\"<a>Size : 14.05MB<\/a>\",\"li_width\":\"<a>Width : 86.89cm<\/a>\",\"li_height\":\"<a>Height : 201.89cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

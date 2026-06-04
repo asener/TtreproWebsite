@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81837","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8902\/81837\/0630b882-1675-409d-bde2-63e6da9025fb.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/0630b882-1675-409d-bde2-63e6da9025fb.jpg\",\"size\":\"0.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FB Banner klaar .jpg<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96466","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5296\/96466\/b9dd53b9-72bc-43cb-a641-d06d346d9de1.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b9dd53b9-72bc-43cb-a641-d06d346d9de1.jpg\",\"size\":\"10.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dranghek-10% fotograven-01.jpg<\/a>\",\"li_size\":\"<a>Size : 10.42MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

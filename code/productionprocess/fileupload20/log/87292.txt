@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87292","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/87292\/31d53aae-1c6d-4f40-84fd-c4606f22e8f8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/31d53aae-1c6d-4f40-84fd-c4606f22e8f8\/31d53aae-1c6d-4f40-84fd-c4606f22e8f8.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16063_Zeildoek_255x100cm_Riverland_Tech_Explorers.pdf<\/a>\",\"li_size\":\"<a>Size : 11.01MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

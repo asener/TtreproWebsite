@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/80514\/227b425c-0998-4e74-a405-65e3b32c2e55.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/227b425c-0998-4e74-a405-65e3b32c2e55\/227b425c-0998-4e74-a405-65e3b32c2e55.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 60240087 logobanner_20240220.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 607cm<\/a>\",\"li_height\":\"<a>Height : 243cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

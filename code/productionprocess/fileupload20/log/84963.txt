@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84963","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/84963\/0af8c9bc-b3b7-4651-92a8-91590e408010.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0af8c9bc-b3b7-4651-92a8-91590e408010\/0af8c9bc-b3b7-4651-92a8-91590e408010.jpg\",\"size\":\"52.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beachflag-straightflag-65x315-links-elastiek-nl.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

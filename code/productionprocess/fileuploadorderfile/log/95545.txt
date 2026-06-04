@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/95545\/6418a11b-4b35-4daa-bda4-a71a3ca69637.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6418a11b-4b35-4daa-bda4-a71a3ca69637\/6418a11b-4b35-4daa-bda4-a71a3ca69637.jpg\",\"size\":\"18.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1_Bar_mesh_cupboard_cover_105x82cm.pdf<\/a>\",\"li_size\":\"<a>Size : 17.25MB<\/a>\",\"li_width\":\"<a>Width : 105cm<\/a>\",\"li_height\":\"<a>Height : 82cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

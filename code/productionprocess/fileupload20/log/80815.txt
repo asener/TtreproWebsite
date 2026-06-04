@@ -1,0 +1,10 @@
+-----------------
+{"qid":"80815","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_0.jpg\",\"size\":\"28.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frame_SepersCS.pdf<\/a>\",\"li_size\":\"<a>Size : 26.5MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frame_SepersCS.pdf<\/a>\",\"li_size\":\"<a>Size : 23.91MB<\/a>\",\"li_width\":\"<a>Width : 100<\/a>\",\"li_height\":\"<a>Height : 200<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"80815","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cbf1ce5a-288a-488d-9405-9d0a5671c79f\/cbf1ce5a-288a-488d-9405-9d0a5671c79f_0.jpg\",\"size\":\"28.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frame_SepersCS.pdf<\/a>\",\"li_size\":\"<a>Size : 26.5MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

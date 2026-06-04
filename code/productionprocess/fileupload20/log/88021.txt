@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8966\/88021\/52663757-ca34-441b-9d92-749bb9340efd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/52663757-ca34-441b-9d92-749bb9340efd\/52663757-ca34-441b-9d92-749bb9340efd.jpg\",\"size\":\"1.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 iL Sogno Poster BB_2025.pdf<\/a>\",\"li_size\":\"<a>Size : 1.71MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

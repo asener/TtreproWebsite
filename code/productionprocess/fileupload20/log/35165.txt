@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35165","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e5a3912e-dd52-4236-910e-a0df072d8c8f\/file\/35165-snellermedia-0-e5a3912e-dd52-4236-910e-a0df072d8c8f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e5a3912e-dd52-4236-910e-a0df072d8c8f\/thumbnail\/35165-snellermedia-0-e5a3912e-dd52-4236-910e-a0df072d8c8f_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TIMS LOGO VLAG ( Nummer 1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.42MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 35cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

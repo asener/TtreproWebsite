@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99732","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/99732\/5f71c105-dcae-4e52-b6e0-0af92c644e36.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5f71c105-dcae-4e52-b6e0-0af92c644e36\/5f71c105-dcae-4e52-b6e0-0af92c644e36.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CP-MERCH-548Bx87H-10\ufffd_v2_ringenomde50cm_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 2.95MB<\/a>\",\"li_width\":\"<a>Width : 548cm<\/a>\",\"li_height\":\"<a>Height : 87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

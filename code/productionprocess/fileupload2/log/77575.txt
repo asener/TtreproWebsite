@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77575","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/aa878532-5bdd-426b-92fb-d8f8162bac2f\/file\/77575-ttrepro-5553-aa878532-5bdd-426b-92fb-d8f8162bac2f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/aa878532-5bdd-426b-92fb-d8f8162bac2f\/thumbnail\/77575-ttrepro-5553-aa878532-5bdd-426b-92fb-d8f8162bac2f_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhek Banner Oktober Tuin Ori\u00ebntatiedagen.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

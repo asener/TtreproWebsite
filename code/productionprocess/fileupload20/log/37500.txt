@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37500","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f0ab15d5-12e4-4eb8-b5ef-ef97dee70802\/file\/37500-snellermedia-0-f0ab15d5-12e4-4eb8-b5ef-ef97dee70802.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f0ab15d5-12e4-4eb8-b5ef-ef97dee70802\/thumbnail\/37500-snellermedia-0-f0ab15d5-12e4-4eb8-b5ef-ef97dee70802.jpg\",\"size\":\"5.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AdobeStock_569024102.jpeg<\/a>\",\"li_size\":\"<a>Size : 5.1MB<\/a>\",\"li_width\":\"<a>Width : 274cm<\/a>\",\"li_height\":\"<a>Height : 254cm<\/a>\",\"li_dpi\":\"<a>Dpi : 37.97<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

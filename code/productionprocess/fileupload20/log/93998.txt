@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93998","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/93998\/617ee9ec-92db-4e14-b8d4-e34d83cfbfbf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/617ee9ec-92db-4e14-b8d4-e34d83cfbfbf\/617ee9ec-92db-4e14-b8d4-e34d83cfbfbf.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cynergize_100x250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.37MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

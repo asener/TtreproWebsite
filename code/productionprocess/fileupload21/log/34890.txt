@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34890","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a251d76f-ff60-49e6-a181-4a9472d7375c\/file\/34890-snellermedia-0-a251d76f-ff60-49e6-a181-4a9472d7375c.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a251d76f-ff60-49e6-a181-4a9472d7375c\/thumbnail\/34890-snellermedia-0-a251d76f-ff60-49e6-a181-4a9472d7375c.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : lgbti-flag-artwork-CMYK-print_gesneden.jpg<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 449.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 8.95<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

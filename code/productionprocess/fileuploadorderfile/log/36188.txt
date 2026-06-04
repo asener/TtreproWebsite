@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f45d0693-a0b4-4c1d-ba43-f050527ed436\/file\/36188-snellermedia-0-f45d0693-a0b4-4c1d-ba43-f050527ed436.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f45d0693-a0b4-4c1d-ba43-f050527ed436\/thumbnail\/36188-snellermedia-0-f45d0693-a0b4-4c1d-ba43-f050527ed436.jpg\",\"size\":\"13 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ICGAD23_Rollup-HR.jpg<\/a>\",\"li_size\":\"<a>Size : 12.38MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 343.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

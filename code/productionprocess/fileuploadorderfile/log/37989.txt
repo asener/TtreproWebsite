@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37989","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3b92eeeb-507b-4ac8-8b49-4a2147c93ed1\/file\/37989-snellermedia-0-3b92eeeb-507b-4ac8-8b49-4a2147c93ed1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3b92eeeb-507b-4ac8-8b49-4a2147c93ed1\/thumbnail\/37989-snellermedia-0-3b92eeeb-507b-4ac8-8b49-4a2147c93ed1_0.jpg\",\"size\":\"13.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner boven stelling.pdf<\/a>\",\"li_size\":\"<a>Size : 12.73MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 25.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

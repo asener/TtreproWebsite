@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82943","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5711\/82943\/a37d91b0-556a-493b-aa66-d4523ce9a792.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a37d91b0-556a-493b-aa66-d4523ce9a792\/a37d91b0-556a-493b-aa66-d4523ce9a792.jpg\",\"size\":\"36.2 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Toppers_Heineken_16_3113x1300mm_10pct_TT_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 311cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

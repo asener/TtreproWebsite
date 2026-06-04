@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90892","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/90892\/c581f76f-972b-4ce0-97be-23afec9c5a5f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c581f76f-972b-4ce0-97be-23afec9c5a5f\/c581f76f-972b-4ce0-97be-23afec9c5a5f.jpg\",\"size\":\"19.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20250512_ACCENT_HOFFMAN_DOEK_2_V4.pdf<\/a>\",\"li_size\":\"<a>Size : 18.63MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

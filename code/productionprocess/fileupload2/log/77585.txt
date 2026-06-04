@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77585","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c871c64-add1-468a-86d1-5a4b0e2305bb\/file\/77585-ttrepro-8832-0c871c64-add1-468a-86d1-5a4b0e2305bb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c871c64-add1-468a-86d1-5a4b0e2305bb\/thumbnail\/77585-ttrepro-8832-0c871c64-add1-468a-86d1-5a4b0e2305bb_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachvlag_NielsFitClass_23_press.pdf<\/a>\",\"li_size\":\"<a>Size : 0.16MB<\/a>\",\"li_width\":\"<a>Width : 62.34cm<\/a>\",\"li_height\":\"<a>Height : 279.65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

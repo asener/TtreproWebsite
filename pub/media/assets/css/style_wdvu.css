@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.containerCon *{
+
+}
+.containerCon ul,.containerCon label,.containerCon p{
+	margin-bottom: 0 !important;
+}
+containerCon. body{
+	font-family: 'Poppins', sans-serif !important;
+	font-weight: 500 !important;
+}
+.containerCon{
+	height: 100% !important;
+	border-radius: 10px !important;
+	-webkit-box-shadow: 0px 0px 9px -2px rgba(0,0,0,0.68) !important;
+	box-shadow: 0px 0px 9px -2px rgba(0,0,0,0.68) !important;
+	overflow: hidden !important;
+	padding: 20px !important;
+	padding-bottom: 0 !important;
+}
+.containerCon .topBoxLeft, .bottomBoxLeft{
+	width: 100% !important;
+	height: 100% !important;
+	background-color: #f287b7 !important;
+	padding: 20px !important;
+	border-top-left-radius: 10px !important;
+	border-bottom-left-radius: 10px !important;
+	position: relative !important;
+	z-index: -3 !important;
+}
+
+.containerCon .bottomBoxLeft
+{
+	background-color: #3ab191 !important;
+	border-bottom-left-radius: 0px !important;
+	border-bottom-right-radius: 10px !important;
+	overflow: hidden !important;
+}
+.containerCon .img
+{
+	width: 100% !important;
+	position: relative !important;
+}
+
+.containerCon .img img{
+	width: 100% !important;
+	object-fit: cover !important;
+}
+
+.containerCon .topBoxLeft .countPage, .containerCon .bottomBoxLeft .countPage{
+	position: absolute !important;
+	top: -108px !important;
+	right: -14px !important;
+	font-size: 290px !important;
+	color: rgba(255,255,255,0.7) !important;
+	display: flex !important;
+	z-index: -1 !important;
+}
+
+.containerCon .bottomBoxLeft .countPage span{
+
+	color: rgba(255,255,255,0.7) !important;
+
+}
+
+
+.containerCon .bottomBoxLeft .countPage{
+	top: -149px !important;
+	right: -18px !important;
+	color: #62c0a7 !important;
+}
+
+.containerCon .bottomBoxLeft .countPage span{
+
+	color: #62c0a7 !important;
+}
+.containerCon .topBoxRithtTop{
+	width: 100% !important;
+	padding-top: 20px !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: space-between !important;
+}
+
+@media (min-width:1200px)
+{
+	.containerCon .topBoxRithtTop article label
+	{
+		font-size: 56px !important;
+		color: #f287b7 !important;
+		line-height: 70px !important;
+	}
+}
+
+
+.containerCon .topBoxRithtTop article label span{
+	font-weight: bold !important;
+}
+
+.containerCon .topBoxRithtTopImg{
+	width: 100% !important;
+}
+
+.containerCon .topBoxRithtTopImg img{
+	width: 100% !important;
+	max-width: 294px !important;
+	object-fit: cover !important;
+}
+
+.containerCon .topBoxRithtBottom{
+	font-size: 20px !important;
+	padding-top: 20px !important;
+	margin-top: 20px !important;
+	border-top: 6px solid #f287b7 !important;
+	color: #58595b !important;
+}
+
+@media (min-width:1200px)
+{
+	.containerCon .bottomBoxLeft label
+	{
+		font-size: 3.5vw !important;
+		color: #fff !important;
+		line-height: 70px !important;
+	}
+}
+.bottomBoxRithtTop
+{
+	padding-top: 15px;
+}
+
+
+.containerCon .bottomBoxLeft article{
+	color: #fff !important;
+	font-size: 20px !important;
+	position: relative !important;
+	padding-top: 40px !important;
+	margin-top: 35px !important;
+}
+
+.containerCon .bottomBoxLeft article:before{
+	content: " " !important;
+	width: 200px !important;
+	height: 6px !important;
+	background-color: #fff !important;
+	position: absolute !important;
+	top: 0 !important;
+	left: 0 !important;
+}
+
+.containerCon .bottomBoxLeftImg{
+	width: 200px !important;
+
+}
+.containerCon .bottomBoxLeftImg img{
+	width: 100% !important;
+	object-fit: cover !important;
+}
+.containerCon .bottomBoxLeft img{
+	margin-bottom: -186px !important;
+	margin-right: -20px !important;
+}
+
+.containerCon .bottomBoxRithtTop label{
+	font-size: 56px !important;
+	line-height: 70px !important;
+	color: #53b7e8 !important;
+	position: relative !important;
+	padding-bottom: 20px !important;
+	margin-bottom: 30px !important;
+	margin-top: -20px !important;
+}
+.containerCon .bottomBoxRithtTop label:before{
+	content: " " !important;
+	width: 115% !important;
+	height: 6px !important;
+	background-color: #53b7e8 !important;
+	position: absolute !important;
+	bottom: -20px !important;
+}
+.containerCon .bottomBoxRithtTop p{
+	font-size: 290px !important;
+	position: absolute !important;
+	right: -10px !important;
+	top: -131px !important;
+	z-index: -1 !important;
+	color: #c4e9fb !important;
+}
+
+.containerCon .bottomBoxRithtTop span{
+	font-size: 20px !important;
+	color: #58595b !important;
+	display: block !important;
+	margin-top: 27px !important;
+}
+.containerCon footer{
+	width: 100% !important;
+	display: flex !important;
+	justify-content: space-between !important;
+	align-items: center !important;
+	padding: 20px !important;
+	background-color: #797b7d !important;
+	margin-top: 20px !important;
+	color: #fff !important;
+	font-size: 30px !important;
+	border-top-left-radius: 10px !important;
+	border-top-right-radius: 10px !important;
+}
+.containerCon footer span{
+	width: 3.5vw !important;
+	display: flex !important;
+	align-items: center !important;
+}
+.containerCon footer a, .containerCon footer a:hover{
+	color: #abe1fa !important;
+	text-decoration: none !important;
+	font-weight: 900 !important;
+	font-size: 30px !important;
+}
+.col-md-6
+{
+	position: relative !important;
+}
+

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38349","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/aaa41508-c653-4ae7-b75e-76b601b33574\/file\/38349-snellermedia-5038-aaa41508-c653-4ae7-b75e-76b601b33574_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/aaa41508-c653-4ae7-b75e-76b601b33574\/thumbnail\/38349-snellermedia-5038-aaa41508-c653-4ae7-b75e-76b601b33574_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231113 banner Electron Lasers.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99122","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6124\/99122\/7749d880-f430-408a-9bdf-2938af225847.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7749d880-f430-408a-9bdf-2938af225847\/7749d880-f430-408a-9bdf-2938af225847.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 70759_4x CROP frontlit SPECIAAL - M1CFE078A1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.71MB<\/a>\",\"li_width\":\"<a>Width : 2000cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75593","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b939e81f-0b94-4bc6-8563-42055c330b6a\/file\/75593-ttrepro-6684-b939e81f-0b94-4bc6-8563-42055c330b6a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b939e81f-0b94-4bc6-8563-42055c330b6a\/thumbnail\/75593-ttrepro-6684-b939e81f-0b94-4bc6-8563-42055c330b6a_0.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoekbanner Nel.pdf<\/a>\",\"li_size\":\"<a>Size : 2.76MB<\/a>\",\"li_width\":\"<a>Width : 179.99cm<\/a>\",\"li_height\":\"<a>Height : 60.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

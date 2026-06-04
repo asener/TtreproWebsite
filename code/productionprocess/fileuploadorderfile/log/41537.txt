@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41537","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41537\/c2720374-7fdf-4186-8f35-3393dfc68bfc.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c2720374-7fdf-4186-8f35-3393dfc68bfc\/c2720374-7fdf-4186-8f35-3393dfc68bfc.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dutch Old Stars 2022_logo (1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 125cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

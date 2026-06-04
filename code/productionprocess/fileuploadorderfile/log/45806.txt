@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45806","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45806\/48e21197-0adb-46b6-8a51-9cba64dab51a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/48e21197-0adb-46b6-8a51-9cba64dab51a\/48e21197-0adb-46b6-8a51-9cba64dab51a.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner muntjes Whiskyjongens.pdf<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

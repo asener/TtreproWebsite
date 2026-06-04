@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85726","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/85726\/b2fc0d81-d1bc-4728-87bc-3516d16ae829.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b2fc0d81-d1bc-4728-87bc-3516d16ae829\/b2fc0d81-d1bc-4728-87bc-3516d16ae829.jpg\",\"size\":\"5.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 36.kkty_sahnearkasi_onaylanan.pdf<\/a>\",\"li_size\":\"<a>Size : 5.37MB<\/a>\",\"li_width\":\"<a>Width : 1400cm<\/a>\",\"li_height\":\"<a>Height : 560cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

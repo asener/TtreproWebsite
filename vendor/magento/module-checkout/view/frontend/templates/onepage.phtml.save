@@ -1,0 +1,906 @@
+<link rel="stylesheet" href="https://<?= $_SERVER['SERVER_NAME'] ?>/pub/media/css/checkout_styles.css">
+<input type="hidden" id="max_day" />
+  <!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal4" id="btn_open_modal4" style="display:none"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal4" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Adresboek</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal4">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="input-group">
+              <div class="input-group-btn">
+                <button class="btn btn-default" type="button">
+                  <i class="fa fa-search"></i>
+                </button>
+              </div>
+              <input type="text" class="form-control" placeholder="Search" onkeyup="search_address(this)">
+              <a style="text-align: center;font-size: 13px;margin-left: 20px;color: blue;" onclick="new_address()"><span>+</span><br><span>Nieuw adres</span></a>
+              
+              
+            </div>
+          </form>
+          <div style="width: 100%;max-height: 400px;overflow: auto;">
+              <ul id="ul_address">
+                
+
+              </ul>
+
+
+          </div>
+    
+
+          </div>
+
+
+      
+        
+        
+        <div class="modal-footer">
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+ <!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal6" id="btn_open_modal6" style="display:none">Open Modal</button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal6" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Nieuw adres</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal6">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="col-md-12 mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+           <div class="form-outline mb-4">
+            <label class="form-label" for="item_country_id6">Land</label>
+            <select class="select"   id="item_country_id6" aria-required="true" aria-invalid="false">
+              <option value=""> </option>
+              <option data-title="Austria" value="AT">Austria</option>
+              <option data-title="Belgium" value="BE">Belgium</option>
+              <option data-title="Bulgaria" value="BG">Bulgaria</option>
+              <option data-title="Denmark" value="DK">Denmark</option>
+              <option data-title="France" value="FR">France</option>
+              <option data-title="Germany" value="DE">Germany</option>
+              <option data-title="Greece" value="GR">Greece</option>
+              <option data-title="Hungary" value="HU">Hungary</option>
+              <option data-title="Iceland" value="IS">Iceland</option>
+              <option data-title="Italy" value="IT">Italy</option>
+              <option data-title="Netherlands" value="NL" selected>Netherlands</option>
+              <option data-title="Spain" value="ES">Spain</option>
+              <option data-title="United Kingdom" value="GB">United Kingdom</option>
+            </select>
+          
+          </div> 
+          
+          <div class="form-outline mb-4" id="div_item_street6" style="display:none">
+            <label class="form-label" for="item_street6">Straatnaam</label>
+            <input type="text" id="item_street6" class="form-control" />
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_postalcode6">
+            <label class="form-label" for="item_postalcode6">Postcode</label>
+            <input type="text" id="item_postalcode6" onkeyup="get_address_by_post_code_(6)" class="form-control" />
+          </div> 
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_housenumber6">
+            <label class="form-label" for="item_housenumber6"  style="float:left;margin-left:0"  >Huisnummer</label>
+            <input type="text" id="item_housenumber6" class="form-control" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_toevoeging6">
+            <label class="form-label" for="item_toevoeging6"  style="float:left;margin-left:0" >Toevoeging</label>
+            <input type="text" id="item_toevoeging6" class="form-control" />
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none"  id="div_item_city6">
+            <label class="form-label" for="item_city6"  style="float:left;margin-left:0" >Plaatsnaam</label>
+            <input type="text" id="item_city6" class="form-control" />
+          </div>
+      
+            <div style="text-align:center"><a style="text-decoration:underline;cursor:pointer" onclick="show_other_addres_items(6)" id="div_handmatig6">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="item_company6">Bedrijfsnaam</label>
+            <input type="text" id="item_company6" class="form-control" />
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_firstname6">Voornaam</label>
+                <input type="text" id="item_firstname6" class="form-control" />
+                
+              </div>
+            </div>
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_lastname6">Achternaam</label>
+                <input type="text" id="item_lastname6" class="form-control" />
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone6">Telefoonnummer</label>
+            <input type="number" id="item_phone6" class="form-control" />
+            
+          </div>
+    
+          
+
+          <div style="width:100%;">  
+                <input type="checkbox" id="save_in_address_book6" name="save_in_address_book6" value="" 
+                checked onclick="save_address_book6()">
+                <label for="save_in_address_book6">Opslaan in adresboek</label>  
+           </div>     
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success btn-block" onclick="save_new_address()" style="width:100%">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+
+ <!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal7" id="btn_open_modal7" style="display:none"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal7" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Nieuw adres</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal7">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="col-md-12 mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+           <div class="form-outline mb-4">
+            <label class="form-label" for="item_country_id7">Land</label>
+            <select class="select"   id="item_country_id7" aria-required="true" aria-invalid="false">
+              <option value=""> </option>
+              <option data-title="Austria" value="AT">Austria</option>
+              <option data-title="Belgium" value="BE">Belgium</option>
+              <option data-title="Bulgaria" value="BG">Bulgaria</option>
+              <option data-title="Denmark" value="DK">Denmark</option>
+              <option data-title="France" value="FR">France</option>
+              <option data-title="Germany" value="DE">Germany</option>
+              <option data-title="Greece" value="GR">Greece</option>
+              <option data-title="Hungary" value="HU">Hungary</option>
+              <option data-title="Iceland" value="IS">Iceland</option>
+              <option data-title="Italy" value="IT">Italy</option>
+              <option data-title="Netherlands" value="NL" selected>Netherlands</option>
+              <option data-title="Spain" value="ES">Spain</option>
+              <option data-title="United Kingdom" value="GB">United Kingdom</option>
+            </select>
+          
+          </div> 
+          
+          <div class="form-outline mb-4" id="div_item_street7" style="display:none">
+            <label class="form-label" for="item_street7">Straatnaam</label>
+            <input type="text" id="item_street7" class="form-control" />
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_postalcode7">
+            <label class="form-label" for="item_postalcode7">Postcode</label>
+            <input type="text" id="item_postalcode7"  onkeyup="get_address_by_post_code_(7)" class="form-control" />
+          </div> 
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_housenumber7">
+            <label class="form-label" for="item_housenumber7"  style="float:left;margin-left:0"  >Huisnummer</label>
+            <input type="text" id="item_housenumber7" class="form-control" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_toevoeging7">
+            <label class="form-label" for="item_toevoeging7"  style="float:left;margin-left:0" >Toevoeging</label>
+            <input type="text" id="item_toevoeging7" class="form-control" />
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none"  id="div_item_city7">
+            <label class="form-label" for="item_city7"  style="float:left;margin-left:0" >Plaatsnaam</label>
+            <input type="text" id="item_city7" class="form-control" />
+          </div>
+      
+            <div style="text-align:center"><a style="text-decoration:underline;cursor:pointer" onclick="show_other_addres_items(7)" id="div_handmatig7">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="item_company7">Bedrijfsnaam</label>
+            <input type="text" id="item_company7" class="form-control" />
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_firstname7">Voornaam</label>
+                <input type="text" id="item_firstname7" class="form-control" />
+                
+              </div>
+            </div>
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_lastname7">Achternaam</label>
+                <input type="text" id="item_lastname7" class="form-control" />
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone7">Telefoonnummer</label>
+            <input type="number" id="item_phone7" class="form-control" />
+            
+          </div>
+    
+          
+
+          <div style="width:100%;">  
+                <input type="checkbox" id="save_in_address_book7" name="save_in_address_book7" value="" 
+                checked onclick="save_address_book7()">
+                <label for="save_in_address_book7">Opslaan in adresboek</label>  
+           </div>     
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success btn-block" onclick="save_new_address2()" style="width:100%">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+
+
+
+
+
+  <!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal" id="btn_open_modal" style="display:none">Open Modal</button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Standaard Bezorgadres</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="col-md-12 mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone">E-mail</label>
+            <input type="text" id="item_email" class="form-control" disabled />
+          </div>
+          
+
+           <div class="form-outline mb-4">
+            <label class="form-label" for="item_country_id">Land</label>
+            <select class="select"   id="item_country_id" aria-required="true" aria-invalid="false">
+              <option value=""> </option>
+              <option data-title="Austria" value="AT">Austria</option>
+              <option data-title="Belgium" value="BE">Belgium</option>
+              <option data-title="Bulgaria" value="BG">Bulgaria</option>
+              <option data-title="Denmark" value="DK">Denmark</option>
+              <option data-title="France" value="FR">France</option>
+              <option data-title="Germany" value="DE">Germany</option>
+              <option data-title="Greece" value="GR">Greece</option>
+              <option data-title="Hungary" value="HU">Hungary</option>
+              <option data-title="Iceland" value="IS">Iceland</option>
+              <option data-title="Italy" value="IT">Italy</option>
+              <option data-title="Netherlands" value="NL" selected>Netherlands</option>
+              <option data-title="Spain" value="ES">Spain</option>
+              <option data-title="United Kingdom" value="GB">United Kingdom</option>
+            </select>
+          
+          </div> 
+          
+          <div class="form-outline mb-4" id="div_item_street" style="display:none">
+            <label class="form-label" for="item_street">Straatnaam</label>
+            <input type="text" id="item_street" class="form-control" />
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_postalcode">
+            <label class="form-label" for="item_postalcode">Postcode</label>
+            <input type="text" id="item_postalcode"  onkeyup="get_address_by_post_code_(0)" class="form-control" />
+          </div> 
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_housenumber">
+            <label class="form-label" for="item_housenumber"  style="float:left;margin-left:0"  >Huisnummer</label>
+            <input type="text" id="item_housenumber" class="form-control" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_toevoeging">
+            <label class="form-label" for="item_toevoeging"  style="float:left;margin-left:0" >Toevoeging</label>
+            <input type="text" id="item_toevoeging" class="form-control" />
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none"  id="div_item_city">
+            <label class="form-label" for="item_city"  style="float:left;margin-left:0" >Plaatsnaam</label>
+            <input type="text" id="item_city" class="form-control" />
+          </div>
+      
+            <div style="text-align:center"><a style="text-decoration:underline;cursor:pointer" onclick="show_other_addres_items(0)" id="div_handmatig">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="item_company">Bedrijfsnaam</label>
+            <input type="text" id="item_company" class="form-control" />
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_firstname">Voornaam</label>
+                <input type="text" id="item_firstname" class="form-control" />
+                
+              </div>
+            </div>
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_lastname">Achternaam</label>
+                <input type="text" id="item_lastname" class="form-control" />
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone">Telefoonnummer</label>
+            <input type="number" id="item_phone" class="form-control" />
+            
+          </div>
+          
+          <div style="width:100%;">
+                <input type="checkbox" id="compare_address" name="compare_address" value="" checked onclick="control_address()">
+                <label for="compare_address">Maak een nieuw account aan met deze informatie</label>
+          </div>
+          <div style="width:100%;">  
+                <input type="checkbox" id="save_in_address_book" name="save_in_address_book" value="" 
+                checked onclick="save_address_book()">
+                <label for="save_in_address_book">Opslaan in adresboek</label>  
+           </div>     
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success btn-block" onclick="save_address()" style="width:100%">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+
+
+<!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal2" id="btn_open_modal2" style="display:none">Open Modal</button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal2" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Factuur Adres</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal2">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="col-md-12 mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+           <div class="form-outline mb-4">
+            <label class="form-label" for="item_country_id2">Land</label>
+          <select class="select"   id="item_country_id2" aria-required="true" aria-invalid="false">
+              <option value=""> </option>
+              <option data-title="Austria" value="AT">Austria</option>
+              <option data-title="Belgium" value="BE">Belgium</option>
+              <option data-title="Bulgaria" value="BG">Bulgaria</option>
+              <option data-title="Denmark" value="DK">Denmark</option>
+              <option data-title="France" value="FR">France</option>
+              <option data-title="Germany" value="DE">Germany</option>
+              <option data-title="Greece" value="GR">Greece</option>
+              <option data-title="Hungary" value="HU">Hungary</option>
+              <option data-title="Iceland" value="IS">Iceland</option>
+              <option data-title="Italy" value="IT">Italy</option>
+              <option data-title="Netherlands" value="NL" selected>Netherlands</option>
+              <option data-title="Spain" value="ES">Spain</option>
+              <option data-title="United Kingdom" value="GB">United Kingdom</option>
+          </select>
+          
+          </div> 
+          
+          <div class="form-outline mb-4" id="div_item_street2" style="display:none">
+            <label class="form-label" for="item_street2">Straatnaam</label>
+            <input type="text" id="item_street2" class="form-control" />
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_postalcode2">
+            <label class="form-label" for="item_postalcode2">Postcode</label>
+            <input type="text" id="item_postalcode2"  onkeyup="get_address_by_post_code_(2)" class="form-control" />
+          </div> 
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_housenumber2">
+            <label class="form-label" for="item_housenumber2"  style="float:left;margin-left:0"  >Huisnummer</label>
+            <input type="text" id="item_housenumber2" class="form-control" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_toevoeging2">
+            <label class="form-label" for="item_toevoeging2"  style="float:left;margin-left:0" >Toevoeging</label>
+            <input type="text" id="item_toevoeging2" class="form-control" />
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none"  id="div_item_city2">
+            <label class="form-label" for="item_city2"  style="float:left;margin-left:0" >Plaatsnaam</label>
+            <input type="text" id="item_city2" class="form-control" />
+          </div>
+      
+            <div style="text-align:center"><a style="text-decoration:underline;cursor:pointer" onclick="show_other_addres_items(2)" id="div_handmatig2">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="item_company2">Bedrijfsnaam</label>
+            <input type="text" id="item_company2" class="form-control" />
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_firstname2">Voornaam</label>
+                <input type="text" id="item_firstname2" class="form-control" />
+                
+              </div>
+            </div>
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_lastname2">Achternaam</label>
+                <input type="text" id="item_lastname2" class="form-control" />
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone2">Telefoonnummer</label>
+            <input type="number" id="item_phone2" class="form-control" />
+            
+          </div>
+   
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success btn-block" onclick="save_address2()" style="width:100%">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+
+<!-- Trigger the modal with a button -->
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal3" id="btn_open_modal3" style="display:none">Open Modal</button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal3" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Bezorgadres</h4></div>
+          <div><button type="button" class="close" data-dismiss="modal" id="btn_close_modal3">&times;</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="col-md-12 mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+           <div class="form-outline mb-4">
+            <label class="form-label" for="item_country_id3">Land</label>
+            <select class="select"   id="item_country_id3" aria-required="true" aria-invalid="false">
+              <option value=""> </option>
+              <option data-title="Austria" value="AT">Austria</option>
+              <option data-title="Belgium" value="BE">Belgium</option>
+              <option data-title="Bulgaria" value="BG">Bulgaria</option>
+              <option data-title="Denmark" value="DK">Denmark</option>
+              <option data-title="France" value="FR">France</option>
+              <option data-title="Germany" value="DE">Germany</option>
+              <option data-title="Greece" value="GR">Greece</option>
+              <option data-title="Hungary" value="HU">Hungary</option>
+              <option data-title="Iceland" value="IS">Iceland</option>
+              <option data-title="Italy" value="IT">Italy</option>
+              <option data-title="Netherlands" value="NL" selected>Netherlands</option>
+              <option data-title="Spain" value="ES">Spain</option>
+              <option data-title="United Kingdom" value="GB">United Kingdom</option>
+            </select>
+          
+          </div> 
+          
+          <div class="form-outline mb-4" id="div_item_street3" style="display:none">
+            <label class="form-label" for="item_street3">Straatnaam</label>
+            <input type="text" id="item_street3" class="form-control" />
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_postalcode3">
+            <label class="form-label" for="item_postalcode3">Postcode</label>
+            <input type="text" id="item_postalcode3"  onkeyup="get_address_by_post_code_(3)" class="form-control" />
+          </div> 
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_housenumber3">
+            <label class="form-label" for="item_housenumber3"  style="float:left;margin-left:0"  >Huisnummer</label>
+            <input type="text" id="item_housenumber3" class="form-control" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0" id="div_item_toevoeging3">
+            <label class="form-label" for="item_toevoeging3"  style="float:left;margin-left:0" >Toevoeging</label>
+            <input type="text" id="item_toevoeging3" class="form-control" />
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none"  id="div_item_city3">
+            <label class="form-label" for="item_city3"  style="float:left;margin-left:0" >Plaatsnaam</label>
+            <input type="text" id="item_city3" class="form-control" />
+          </div>
+      
+            <div style="text-align:center"><a style="text-decoration:underline;cursor:pointer" onclick="show_other_addres_items(3)" id="div_handmatig3">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="item_company3">Bedrijfsnaam</label>
+            <input type="text" id="item_company3" class="form-control" />
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_firstname3">Voornaam</label>
+                <input type="text" id="item_firstname3" class="form-control" />
+                
+              </div>
+            </div>
+            <div class="col">
+              <div class="form-outline">
+              <label class="form-label" for="item_lastname3">Achternaam</label>
+                <input type="text" id="item_lastname3" class="form-control" />
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label" for="item_phone3">Telefoonnummer</label>
+            <input type="number" id="item_phone3" class="form-control" />
+            
+          </div>
+   
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer">
+          <button type="button" class="btn btn-success btn-block" onclick="save_address3()" style="width:100%">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+/** @var $block \Magento\Checkout\Block\Onepage */
+/** @var \Magento\Framework\View\Helper\SecureHtmlRenderer $secureRenderer */
+?>
+<div class="col-lg-12">
+<div class="col-lg-9" style="float:left">
+    <h1 style="font-size: 21px;margin-bottom: 15px !important;font-weight: bold;">Bestelling afronden</h1>
+    <div id="div_step" class="jumbotron" style="height: 45px;background-color: #fff !important;border:1px solid #dede;border-radius: 10px;padding: 20px;box-shadow: 0 0 20px rgb(0 0 0 / 10%);
+    -webkit-box-shadow: 0 0 20px rgb(0 0 0 / 10%)">
+        <div class="select1 active" id="step1"><a>1. Bestelling</a></div>
+        <div class="seperator"></div>
+        <div class="select1"  id="step2"><a>2. Afronden</a></div>
+        <div class="seperator"></div>
+        <div class="select1"  id="step3"><a>3. Bevestiging</a></div>
+       
+
+
+
+
+    </div>
+
+<div id="checkout" data-bind="scope:'checkout'" class="checkout-container">
+    <div id="checkout-loader" data-role="checkout-loader" class="loading-mask" data-mage-init='{"checkoutLoader": {}}'>
+        <div class="loader">
+            <img src="<?= $block->escapeUrl($block->getViewFileUrl('images/loader-1.gif')) ?>"
+                 alt="<?= $block->escapeHtmlAttr(__('Loading...')) ?>">
+        </div>
+    </div>
+    <?= /* @noEscape */ $secureRenderer->renderStyleAsTag("position: absolute;", "#checkout-loader img") ?>
+    <!-- ko template: getTemplate() --><!-- /ko -->
+    <script type="text/x-magento-init">
+        {
+            "#checkout": {
+                "Magento_Ui/js/core/app": <?= /* @noEscape */ $block->getJsLayout() ?>
+            }
+        }
+    </script>
+    <?php $serializedCheckoutConfig = /* @noEscape */ $block->getSerializedCheckoutConfig();
+    $scriptString = <<<script
+        window.checkoutConfig = {$serializedCheckoutConfig};
+        // Create aliases for customer.js model from customer module
+        window.isCustomerLoggedIn = window.checkoutConfig.isCustomerLoggedIn;
+        window.customerData = window.checkoutConfig.customerData;
+script;
+    ?>
+    <?= /* @noEscape */ $secureRenderer->renderTag('script', [], $scriptString, false) ?>
+    <?php $scriptString = <<<script
+        require([
+            'mage/url',
+            'Magento_Ui/js/block-loader'
+        ], function(url, blockLoader) {
+            blockLoader("{$block->escapeJs($block->escapeUrl($block->getViewFileUrl('images/loader-1.gif')))}");
+            return url.setBaseUrl('{$block->escapeJs($block->escapeUrl($block->getBaseUrl()))}');
+        })
+script;
+    ?>
+    <?= /* @noEscape */ $secureRenderer->renderTag('script', [], $scriptString, false) ?>
+</div>
+</div>
+<div class="col-lg-3" id="checkout_side_bar" style="float: left;">
+<div class="checkout_summary_cards">
+    <div class="card card_inline card_small first">
+    <div class="card_icon">
+        <i class="icon icon_new-recipient"></i>
+    </div>
+    <div class="card_main">
+        Ontvanger
+        <span class="card_content">
+            <span>
+                <span id="card_recipient"></span>
+            </span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small">
+    <div class="card_icon">
+        <i class="icon icon_new-calender"></i>
+    </div>
+    <div class="card_main">
+        Afhaal- of bezorgdatum
+        <span class="card_content">
+            <span class="card_content _has-price">
+                <span class="card_content_date" id="card_date"></span>
+                <span id="card_extra_fee"></span>
+            </span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small">
+    <div class="card_icon">
+        <i class="icon icon_new-carrier"></i>
+    </div>
+    <div class="card_main">
+        Vervoerder of afhaallocatie
+        <span class="card_content _has-price">
+            <span id="card_shipping_text"></span>
+            <span id="card_shipping_price"></span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small">
+    <div class="card_icon">
+        <i class="icon icon_new-paymentmethod2"></i>
+    </div>
+    <div class="card_main">
+        Betaalmethode
+        <span class="card_content">
+            <span class="card_content_novalue"></span>
+        </span>
+    </div>
+</div>
+<div class="paneltable">
+    <div class="tfooter tfooter_pricing tfooter_totals">
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright" style="text-align:center;margin:12px">
+                <span class="tcontent tcontent_calculation-label">Totaal producten</span>
+                <span class="tcontent tcontent_calculation-price" id="total_producten"></span>
+            </div>
+        </div>
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright" style="text-align:center;margin:-10px;margin-top:-22px">
+                <span class="tcontent tcontent_calculation-label-big ">Totaal excl. btw</span>
+                <span class="tcontent tcontent_calculation-price-big" style="float:right" id="total_producten_excl"></span>
+            </div>
+        </div>
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright ">
+                <span class="tcontent tcontent_calculation-label">Totaal incl. btw</span>
+                <span class="tcontent tcontent_calculation-price" id="total_producten_incl"></span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="" style="margin-top: 16px; display: none;">
+     <span class="msg _is-orange">
+              <span><span>Je kunt mogelijk een nóg scherpere prijs krijgen voor deze bestelling.</span>
+                <a href="#">Klik hier om een offerte aan te vragen.</a></span>
+            </span>
+</div>
+
+<div class="card_footer card_footer_actions">
+    <button id="btn-placeOrder" class="btn btn-default" style=" width:100%;
+    margin-top:10px;
+    border-radius:10px;
+    text-transform:capitalize;" onclick="control_settings()" disabled>
+        <span style="color:rgb(0,65,97);font-weight:600;letter-spacing:1px">Doorgaan met bestellen</span>
+    </button>
+</div>
+
+
+<div  id="checkout_actions" style="display: block;margin-top: 10px;" class="card_footer card_footer_actions centered">
+    <a class="link">Winkelwagen legen</a>
+    <span class="devider"></span>
+    <a class="link" onclick="bewaren_voor_later()">Bewaren voor later</a>
+</div>
+
+<div class="card card_inline card_small mt-3" style="border-top: 1px solid rgba(0,65,97, .130)de !important;">
+    <div class="card_icon">
+        <img src="Checkout_files/Heb-je-een-vraag.svg" style="width: 35px;">
+    </div>
+    <div class="card_main">
+        <span class="link--gray">Heb je een vraag?</span>
+        <span class="card_content">
+            <span class="card_content_novalue"><a>+31 (0) 85 773 19 68</a></span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small">
+    <div class="card_icon">
+        <img src="Checkout_files/chat.svg" style="width: 35px;">
+    </div>
+    <div class="card_main">
+        <span class="link--gray">Chat</span>
+        <span class="card_content">
+            <span class="card_content_novalue"><a>Klik hier</a></span>
+        </span>
+    </div>
+</div>
+
+
+
+</div>

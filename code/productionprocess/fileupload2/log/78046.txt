@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78046","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce15b625-097c-4745-9009-81da41a49464\/file\/78046-ttrepro-5526-ce15b625-097c-4745-9009-81da41a49464_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce15b625-097c-4745-9009-81da41a49464\/thumbnail\/78046-ttrepro-5526-ce15b625-097c-4745-9009-81da41a49464_0.jpg\",\"size\":\"6.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 iL Sogno Poster Buitenbord_STROOK.pdf<\/a>\",\"li_size\":\"<a>Size : 5.99MB<\/a>\",\"li_width\":\"<a>Width : 52cm<\/a>\",\"li_height\":\"<a>Height : 34.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78046","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce15b625-097c-4745-9009-81da41a49464\/file\/78046-ttrepro-5526-ce15b625-097c-4745-9009-81da41a49464_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce15b625-097c-4745-9009-81da41a49464\/thumbnail\/78046-ttrepro-5526-ce15b625-097c-4745-9009-81da41a49464_0.jpg\",\"size\":\"6.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 iL Sogno Poster Buitenbord_STROOK.pdf<\/a>\",\"li_size\":\"<a>Size : 5.99MB<\/a>\",\"li_width\":\"<a>Width : 52cm<\/a>\",\"li_height\":\"<a>Height : 34.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

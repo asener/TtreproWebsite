@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78186","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8e81e2a4-ec51-4893-a4b8-a52036c07981\/file\/78186-ttrepro-5714-8e81e2a4-ec51-4893-a4b8-a52036c07981_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8e81e2a4-ec51-4893-a4b8-a52036c07981\/thumbnail\/78186-ttrepro-5714-8e81e2a4-ec51-4893-a4b8-a52036c07981_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel1-2 Print hoezen Cijfers 15 cm kleine finish   okser.pdf<\/a>\",\"li_size\":\"<a>Size : 0.8MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 166.83cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99493","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5683\/99493\/1a56cd53-e2e3-4e71-8f80-637d5ce63706.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1a56cd53-e2e3-4e71-8f80-637d5ce63706\/1a56cd53-e2e3-4e71-8f80-637d5ce63706.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0019_Carre_TLBT_Geveldoek_Struisvogel_4300x4300mm_v3_HRC.pdf<\/a>\",\"li_size\":\"<a>Size : 376.39MB<\/a>\",\"li_width\":\"<a>Width : 430cm<\/a>\",\"li_height\":\"<a>Height : 430cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

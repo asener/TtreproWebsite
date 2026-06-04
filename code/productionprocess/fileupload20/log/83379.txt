@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/83379\/ab1a00c7-2d9d-44f9-b24f-9f6ba484dbc2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ab1a00c7-2d9d-44f9-b24f-9f6ba484dbc2\/ab1a00c7-2d9d-44f9-b24f-9f6ba484dbc2.jpg\",\"size\":\"72.1 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TVR_LRT BANIER_100x400cm..pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

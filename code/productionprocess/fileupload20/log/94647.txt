@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94647","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/94647\/a6d1a9e3-bbc6-4b6e-ace1-b1bb48cf8fda.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/a6d1a9e3-bbc6-4b6e-ace1-b1bb48cf8fda.jpg\",\"size\":\"1.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Oosterlicht College - Bouwhekdoek 1750x3550mm - v2.ai<\/a>\",\"li_size\":\"<a>Size : 1.78MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

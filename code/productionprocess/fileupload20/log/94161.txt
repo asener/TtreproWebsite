@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94161","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8879\/94161\/8aa5b30a-5236-4fc9-bbfe-28ff78cc6bff.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8aa5b30a-5236-4fc9-bbfe-28ff78cc6bff\/8aa5b30a-5236-4fc9-bbfe-28ff78cc6bff.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek3x1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

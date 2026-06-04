@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85473","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5125\/85473\/01284f0b-1a73-44fa-8d8d-5f83472fc421.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/01284f0b-1a73-44fa-8d8d-5f83472fc421\/01284f0b-1a73-44fa-8d8d-5f83472fc421.jpg\",\"size\":\"64.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 stuk 300 x 50 cm omzomen en ringen alleen hoeken.pdf<\/a>\",\"li_size\":\"<a>Size : 61.63MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

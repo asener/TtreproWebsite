@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78842","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9f188285-9454-408a-8060-e4ccf33b40cb\/file\/78842-ttrepro-6304-9f188285-9454-408a-8060-e4ccf33b40cb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9f188285-9454-408a-8060-e4ccf33b40cb\/thumbnail\/78842-ttrepro-6304-9f188285-9454-408a-8060-e4ccf33b40cb_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ECS rollup banner 2023 tt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

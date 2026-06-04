@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88565","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/88565\/db2d0f55-fe2c-446d-9d1d-253878000b2b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/db2d0f55-fe2c-446d-9d1d-253878000b2b\/db2d0f55-fe2c-446d-9d1d-253878000b2b.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BvdK roll up wordt geen geldezel_C.pdf<\/a>\",\"li_size\":\"<a>Size : 2.86MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88565","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/88565\/db2d0f55-fe2c-446d-9d1d-253878000b2b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/db2d0f55-fe2c-446d-9d1d-253878000b2b\/db2d0f55-fe2c-446d-9d1d-253878000b2b.jpg\",\"size\":\"3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BvdK roll up wordt geen geldezel_C.pdf<\/a>\",\"li_size\":\"<a>Size : 2.86MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

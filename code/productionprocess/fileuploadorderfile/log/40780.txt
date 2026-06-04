@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40780","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40780\/8259b2ef-cb34-42eb-87f5-99c5ac47d279.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/8259b2ef-cb34-42eb-87f5-99c5ac47d279.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Brown Minimalist Makeup Artist Beauty Poster (Posters).png<\/a>\",\"li_size\":\"<a>Size : 2.13MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

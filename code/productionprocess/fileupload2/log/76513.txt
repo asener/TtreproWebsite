@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76513","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e9534eec-8509-42ee-9ed4-7f150e0c74d3\/file\/76513-ttrepro-6023-e9534eec-8509-42ee-9ed4-7f150e0c74d3.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e9534eec-8509-42ee-9ed4-7f150e0c74d3\/thumbnail\/76513-ttrepro-6023-e9534eec-8509-42ee-9ed4-7f150e0c74d3.jpg\",\"size\":\"25.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_13433_Open_Dagen_22_Poster_A1_01.jpg<\/a>\",\"li_size\":\"<a>Size : 24.64MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 82.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 221.9<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

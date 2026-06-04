@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78000","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/646555f1-71f1-4de2-8d0f-ce72cb7ae03f\/file\/78000-ttrepro-5525-646555f1-71f1-4de2-8d0f-ce72cb7ae03f.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/646555f1-71f1-4de2-8d0f-ce72cb7ae03f\/thumbnail\/78000-ttrepro-5525-646555f1-71f1-4de2-8d0f-ce72cb7ae03f.jpg\",\"size\":\"52.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : verticaal_01.jpg<\/a>\",\"li_size\":\"<a>Size : 50.15MB<\/a>\",\"li_width\":\"<a>Width : 154cm<\/a>\",\"li_height\":\"<a>Height : 512.75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 149.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

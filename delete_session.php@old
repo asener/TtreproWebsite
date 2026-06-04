@@ -1,0 +1,65 @@
+<?php
+include("code/productionprocess/connection.php");
+include("code/productionprocess/fetch.php");
+
+$customer_id = $_POST["cid"];
+//$customer_id = 6328;
+
+$files1 = scandir("var/session");
+foreach ($files1 as $f)
+{
+    $file_data = file_get_contents("var/session/".$f);
+    $customer_id_length = strlen($customer_id);
+    
+    $srch = '"customer_id";s:'.$customer_id_length.':"'.$customer_id.'"';
+    //$srch = '"customer_id";s:';
+    $srch_1 = '"admin_user"';
+ 
+    echo $srch.PHP_EOL;
+    if (strpos($file_data,$srch) !== false && strpos($file_data,$srch_1) == false)
+    {
+        echo $f.PHP_EOL;
+        if (strlen($f) > 3)
+        {
+            unlink("var/session/".$f);
+        }
+        
+        
+        
+    }
+    else
+    {
+        echo "yok".PHP_EOL;
+    }
+    
+    
+    $srch2 = 'customer_id';
+    if (strpos($file_data,$srch2) !== false)
+    {
+        
+        
+    }
+    else
+    {
+        echo "yok".PHP_EOL;
+        
+        echo $f.PHP_EOL;
+        if (strlen($f) > 3)
+        {
+            unlink("var/session/".$f);
+        }
+        
+       
+    }
+    
+    
+    
+}
+
+
+
+
+
+
+
+?>

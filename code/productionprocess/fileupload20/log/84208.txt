@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84208","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/84208\/39b6790f-5e68-42dc-a268-758425898530.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/39b6790f-5e68-42dc-a268-758425898530\/39b6790f-5e68-42dc-a268-758425898530.jpg\",\"size\":\"0.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202407 Den Hoed - Vlag 297x70 DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.49MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 297cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

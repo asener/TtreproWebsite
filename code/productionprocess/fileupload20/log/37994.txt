@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37994","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/81a07d1b-ecbe-44ca-8124-e4117e00bc82\/file\/37994-snellermedia-0-81a07d1b-ecbe-44ca-8124-e4117e00bc82.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/81a07d1b-ecbe-44ca-8124-e4117e00bc82\/thumbnail\/37994-snellermedia-0-81a07d1b-ecbe-44ca-8124-e4117e00bc82.jpg\",\"size\":\"42.9 KB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo CFCI.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 239.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

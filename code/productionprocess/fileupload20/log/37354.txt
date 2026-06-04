@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37354","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c81d2b7-6fee-4639-b3be-746ca74b9258\/file\/37354-snellermedia-5399-9c81d2b7-6fee-4639-b3be-746ca74b9258_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9c81d2b7-6fee-4639-b3be-746ca74b9258\/thumbnail\/37354-snellermedia-5399-9c81d2b7-6fee-4639-b3be-746ca74b9258_0.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amsterdam.pdf<\/a>\",\"li_size\":\"<a>Size : 7.48MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37354","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f74a092f-3d3b-46be-a71e-2b369c3ee7bb\/file\/37354-snellermedia-5399-f74a092f-3d3b-46be-a71e-2b369c3ee7bb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f74a092f-3d3b-46be-a71e-2b369c3ee7bb\/thumbnail\/37354-snellermedia-5399-f74a092f-3d3b-46be-a71e-2b369c3ee7bb_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Israel W AGWS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 70.2cm<\/a>\",\"li_height\":\"<a>Height : 37.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

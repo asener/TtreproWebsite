@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88619","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/88619\/3020123b-d3dd-4989-91c8-ad9116479a42.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3020123b-d3dd-4989-91c8-ad9116479a42\/3020123b-d3dd-4989-91c8-ad9116479a42.jpg\",\"size\":\"4.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges 3xbouwhekdoek_serie2_ doek 3.pdf<\/a>\",\"li_size\":\"<a>Size : 4.31MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

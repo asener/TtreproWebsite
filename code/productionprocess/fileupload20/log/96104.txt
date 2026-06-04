@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96104","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/96104\/ecd5e6dd-cf40-4761-a2d8-2cf938387952.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ecd5e6dd-cf40-4761-a2d8-2cf938387952\/ecd5e6dd-cf40-4761-a2d8-2cf938387952.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TZB SPANDOEK GROEN verduurzaam 8 x 4 tt .pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

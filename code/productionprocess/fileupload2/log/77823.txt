@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77823","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b93e049b-9db5-4059-889d-c0b1a5cb78d3\/file\/77823-ttrepro-5701-b93e049b-9db5-4059-889d-c0b1a5cb78d3.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b93e049b-9db5-4059-889d-c0b1a5cb78d3\/thumbnail\/77823-ttrepro-5701-b93e049b-9db5-4059-889d-c0b1a5cb78d3.jpg\",\"size\":\"76.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x 525-360-berkenrhode.jpg<\/a>\",\"li_size\":\"<a>Size : 72.79MB<\/a>\",\"li_width\":\"<a>Width : 525cm<\/a>\",\"li_height\":\"<a>Height : 246.78cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150.12<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

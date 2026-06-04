@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/65b67894-7453-45b6-8509-9f66f832bb62\/file\/77611-ttrepro-5592-65b67894-7453-45b6-8509-9f66f832bb62.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/65b67894-7453-45b6-8509-9f66f832bb62\/thumbnail\/77611-ttrepro-5592-65b67894-7453-45b6-8509-9f66f832bb62.jpg\",\"size\":\"12 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 320cmX220cm  spandoek ring om de 50cm.jpg<\/a>\",\"li_size\":\"<a>Size : 11.43MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 152.78cm<\/a>\",\"li_dpi\":\"<a>Dpi : 71.28<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

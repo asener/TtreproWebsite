@@ -1,0 +1,33 @@
+.dz-clickable{
+  border:1px solid #B3C1FF;
+  background-color: #eee;
+  padding: 10px;
+  display: block;
+  width: calc(100% - 20px);
+}
+
+.fx {
+  width: calc(100% - 20px);
+  background-color: white;
+  border: 1px solid #eee;
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px;
+  position: relative;
+}
+
+.fx #prog {
+  height: 100%;
+  background-color: blue;
+  text-align: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  color:white;
+}
+
+.result { 
+  margin: 15px 0px;
+  padding:10px;
+  border: 1px solid #eee;
+}

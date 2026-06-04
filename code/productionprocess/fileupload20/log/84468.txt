@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84468","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/84468\/9220d033-2d52-43e0-b595-ace20be6bea0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9220d033-2d52-43e0-b595-ace20be6bea0\/9220d033-2d52-43e0-b595-ace20be6bea0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : J-M Banner 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.39MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

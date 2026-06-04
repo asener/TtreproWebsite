@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82275","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8892\/82275\/a82a1cf9-fcc4-433f-9d44-7f01e0069d15.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/a82a1cf9-fcc4-433f-9d44-7f01e0069d15.jpg\",\"size\":\"12.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek_gevel.eps<\/a>\",\"li_size\":\"<a>Size : 11.86MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

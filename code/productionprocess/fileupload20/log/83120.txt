@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83120","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5727\/83120\/0dc2e05a-723a-404b-9919-a2355cfc7951.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0dc2e05a-723a-404b-9919-a2355cfc7951\/0dc2e05a-723a-404b-9919-a2355cfc7951.jpg\",\"size\":\"26.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HollandaFuar_NL-2 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 25.05MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

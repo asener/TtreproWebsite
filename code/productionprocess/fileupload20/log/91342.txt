@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/91342\/4f34f7ea-5e76-4528-916f-89c4b0d8f15d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4f34f7ea-5e76-4528-916f-89c4b0d8f15d\/4f34f7ea-5e76-4528-916f-89c4b0d8f15d.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : XcelerateAMS_StageSection6_3x3.pdf<\/a>\",\"li_size\":\"<a>Size : 2.12MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

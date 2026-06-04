@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99274","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/99274\/1d336064-c8d3-4a8c-b1da-921c7d74d428.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d336064-c8d3-4a8c-b1da-921c7d74d428\/1d336064-c8d3-4a8c-b1da-921c7d74d428.jpg\",\"size\":\"79.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GNR 27349 New Wine Hekbanner_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 75.75MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90210","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/90210\/b9b23cbf-fa6c-4336-879a-8ea3b2110098.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b9b23cbf-fa6c-4336-879a-8ea3b2110098\/b9b23cbf-fa6c-4336-879a-8ea3b2110098.jpg\",\"size\":\"0.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOODTRUCK coffee <\/a>\",\"li_size\":\"<a>Size : 0.67MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

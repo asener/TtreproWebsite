@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86779","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/86779\/fc88316d-7c8e-4bcc-a8bd-341ae2d993ce.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/fc88316d-7c8e-4bcc-a8bd-341ae2d993ce.jpg\",\"size\":\"0.3 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024 PlantCollect banier 400 x 100 Plantstein aanpassing.jpg<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

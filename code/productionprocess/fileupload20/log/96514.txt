@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9103\/96514\/14c1a1d9-a3ef-4c68-bd9c-336146998b57.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/14c1a1d9-a3ef-4c68-bd9c-336146998b57\/14c1a1d9-a3ef-4c68-bd9c-336146998b57.jpg\",\"size\":\"8.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-Almere-335 x 175 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 8.02MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

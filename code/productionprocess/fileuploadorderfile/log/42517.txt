@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42517","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42517\/c282acb5-8929-47fd-830e-40db838c56a7.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c282acb5-8929-47fd-830e-40db838c56a7\/c282acb5-8929-47fd-830e-40db838c56a7.jpg\",\"size\":\"77.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll up - full design ready for reproduction (6).pdf<\/a>\",\"li_size\":\"<a>Size : 74.1MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

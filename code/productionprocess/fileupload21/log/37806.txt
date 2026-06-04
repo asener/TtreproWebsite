@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37806","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d0bc20d9-56e0-47cf-9c7d-8d2598c4ba12\/file\/37806-snellermedia-0-d0bc20d9-56e0-47cf-9c7d-8d2598c4ba12.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d0bc20d9-56e0-47cf-9c7d-8d2598c4ba12\/thumbnail\/37806-snellermedia-0-d0bc20d9-56e0-47cf-9c7d-8d2598c4ba12.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Black Beige Elegant Modern Welcome Sign Wedding Retractable Banner (3).png<\/a>\",\"li_size\":\"<a>Size : 9.34MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 468.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

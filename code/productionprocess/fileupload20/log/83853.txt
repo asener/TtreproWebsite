@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83853","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6324\/83853\/64b5330d-c21f-4926-9478-be576801b35d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/64b5330d-c21f-4926-9478-be576801b35d\/64b5330d-c21f-4926-9478-be576801b35d.jpg\",\"size\":\"60.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 300_60_branda.pdf<\/a>\",\"li_size\":\"<a>Size : 58.08MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

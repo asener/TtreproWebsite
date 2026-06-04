@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85641","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/85641\/a65f3f06-98e3-419a-ba65-c8877eecd5e4.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/a65f3f06-98e3-419a-ba65-c8877eecd5e4.jpg\",\"size\":\"5.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4stuks210x175rouwkaart.jpg<\/a>\",\"li_size\":\"<a>Size : 4.89MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

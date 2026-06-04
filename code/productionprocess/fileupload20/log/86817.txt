@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86817","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6016\/86817\/21baf02a-b529-43c4-83a9-eef3e1aa0354.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/21baf02a-b529-43c4-83a9-eef3e1aa0354\/21baf02a-b529-43c4-83a9-eef3e1aa0354.jpg\",\"size\":\"25.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOUWHEK_2x_DURO.pdf<\/a>\",\"li_size\":\"<a>Size : 24.35MB<\/a>\",\"li_width\":\"<a>Width : 334cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

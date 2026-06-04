@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78349","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/08d8e307-4f47-4cf2-85c4-3b4c2b756376\/file\/78349-ttrepro-6002-08d8e307-4f47-4cf2-85c4-3b4c2b756376_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/08d8e307-4f47-4cf2-85c4-3b4c2b756376\/thumbnail\/78349-ttrepro-6002-08d8e307-4f47-4cf2-85c4-3b4c2b756376_0.jpg\",\"size\":\"23.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROLL UP - ZAMAKONA YARDS.pdf<\/a>\",\"li_size\":\"<a>Size : 22.16MB<\/a>\",\"li_width\":\"<a>Width : 106.01cm<\/a>\",\"li_height\":\"<a>Height : 205.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

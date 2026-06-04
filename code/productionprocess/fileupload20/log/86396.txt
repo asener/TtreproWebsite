@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86396","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5860\/86396\/53a390de-33b5-42bb-929a-61b98ff34bd7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/53a390de-33b5-42bb-929a-61b98ff34bd7\/53a390de-33b5-42bb-929a-61b98ff34bd7.jpg\",\"size\":\"1.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANIER 4000x1000MM.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83818","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/83818\/d6cf890a-0bec-4a30-ae37-cb3869b7cb29.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d6cf890a-0bec-4a30-ae37-cb3869b7cb29\/d6cf890a-0bec-4a30-ae37-cb3869b7cb29.jpg\",\"size\":\"0.8 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : decor.pdf<\/a>\",\"li_size\":\"<a>Size : 733.64MB<\/a>\",\"li_width\":\"<a>Width : 688cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

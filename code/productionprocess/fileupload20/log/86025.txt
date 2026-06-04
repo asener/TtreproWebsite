@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86025","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/86025\/74551822-07b3-4b30-8799-9a44237490d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/74551822-07b3-4b30-8799-9a44237490d9\/74551822-07b3-4b30-8799-9a44237490d9.jpg\",\"size\":\"16.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_15102_Zeildoeken_Stand_Truss_Vakbeurs_Recycling_Zeil_midden.pdf<\/a>\",\"li_size\":\"<a>Size : 15.94MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

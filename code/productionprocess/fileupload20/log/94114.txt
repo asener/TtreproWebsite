@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94114","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/94114\/70b1d50c-b2bc-4307-b7ca-b823264ababf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/70b1d50c-b2bc-4307-b7ca-b823264ababf\/70b1d50c-b2bc-4307-b7ca-b823264ababf.jpg\",\"size\":\"6.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DRINKS_hrfst365 x 50cm 5mm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.42MB<\/a>\",\"li_width\":\"<a>Width : 365cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

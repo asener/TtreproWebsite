@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/95611\/4a878853-0a0b-46b7-8a3f-b265f6b19e2a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4a878853-0a0b-46b7-8a3f-b265f6b19e2a\/4a878853-0a0b-46b7-8a3f-b265f6b19e2a.jpg\",\"size\":\"1.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Febo_MAX4.pdf<\/a>\",\"li_size\":\"<a>Size : 1.43MB<\/a>\",\"li_width\":\"<a>Width : 700cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

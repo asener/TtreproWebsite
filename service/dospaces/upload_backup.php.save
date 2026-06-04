@@ -1,0 +1,26 @@
+<?php
+
+require_once('../../app/Mage.php'); //Path to Magento
+umask(0);
+Mage::app();
+require_once("../../vendor/autoload.php");
+
+$key = "QLMFQU53WRCEIERACVRX";
+$secret = "BLWfAKrPwFU1hTHjNoWRPs52FVUcnvLoOgCkjnaVoCE";
+$space_name = "ttreprospaces";
+$region = "fra1";
+$space = new SpacesConnect($key, $secret, $space_name, $region);
+
+$yuklenecek_dosya  = "../../media/pdfdownload/x_2020002328_1___ttr27054.pdf";
+$yuklencek_dosya_2 = "../../media/thumbnail/14067.jpeg";
+
+
+$up1 = $space->UploadFile($yuklenecek_dosya, "public");
+var_dump($up1);
+
+$up2 =  $space->UploadFile($yuklencek_dosya_2, "public");
+
+var_dump($up2);
+
+
+?>

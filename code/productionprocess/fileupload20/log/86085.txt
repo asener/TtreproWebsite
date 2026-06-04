@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6121\/86085\/137977d0-4f3f-4e9e-b4bf-ddcb5dff7bd8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/137977d0-4f3f-4e9e-b4bf-ddcb5dff7bd8\/137977d0-4f3f-4e9e-b4bf-ddcb5dff7bd8.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek bij klant def.pdf<\/a>\",\"li_size\":\"<a>Size : 1.29MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

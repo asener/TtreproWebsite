@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93916","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93916\/3b059b25-4a70-4606-a37c-3f5a6af84d4c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3b059b25-4a70-4606-a37c-3f5a6af84d4c\/3b059b25-4a70-4606-a37c-3f5a6af84d4c.jpg\",\"size\":\"27.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x220cm-VanDerVlist-links-groter.pdf<\/a>\",\"li_size\":\"<a>Size : 26.38MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

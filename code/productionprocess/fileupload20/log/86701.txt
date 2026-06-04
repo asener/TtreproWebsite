@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86701","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6215\/86701\/a5166ab8-8787-48fe-ac6d-b76effb8f13b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a5166ab8-8787-48fe-ac6d-b76effb8f13b\/a5166ab8-8787-48fe-ac6d-b76effb8f13b.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_PQR_kerststand 138 x 37.pdf<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 138cm<\/a>\",\"li_height\":\"<a>Height : 37cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

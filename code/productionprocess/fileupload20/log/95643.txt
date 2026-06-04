@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/95643\/3e626aa2-c5f9-44d1-afd9-9643887bc3ab.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e626aa2-c5f9-44d1-afd9-9643887bc3ab\/3e626aa2-c5f9-44d1-afd9-9643887bc3ab.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek material kapinin ustu.pdf<\/a>\",\"li_size\":\"<a>Size : 2.97MB<\/a>\",\"li_width\":\"<a>Width : 251cm<\/a>\",\"li_height\":\"<a>Height : 276cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

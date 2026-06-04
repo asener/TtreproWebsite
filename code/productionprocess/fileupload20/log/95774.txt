@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/95774\/a0aca10e-b735-4063-9308-52b01da09a69.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a0aca10e-b735-4063-9308-52b01da09a69\/a0aca10e-b735-4063-9308-52b01da09a69.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20260119_Fitlight_Stand_Gaming 950x1755.pdf<\/a>\",\"li_size\":\"<a>Size : 1.47MB<\/a>\",\"li_width\":\"<a>Width : 95cm<\/a>\",\"li_height\":\"<a>Height : 175.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

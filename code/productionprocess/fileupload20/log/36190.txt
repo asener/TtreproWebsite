@@ -1,0 +1,20 @@
+-----------------
+{"qid":"36190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f08999a3-5443-4666-b424-cc33326ff87f\/file\/36190-snellermedia-5770-f08999a3-5443-4666-b424-cc33326ff87f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f08999a3-5443-4666-b424-cc33326ff87f\/thumbnail\/36190-snellermedia-5770-f08999a3-5443-4666-b424-cc33326ff87f_0.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 120 x 200 CM 90dpi cmyk.pdf<\/a>\",\"li_size\":\"<a>Size : 17.28MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/file\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/thumbnail\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 120 x 200 CM 90dpi cmyk.pdf<\/a>\",\"li_size\":\"<a>Size : 17.28MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/file\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/thumbnail\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 120 x 200 CM 90dpi cmyk.pdf<\/a>\",\"li_size\":\"<a>Size : 17.28MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36190","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/file\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/adb7920b-d100-4306-add6-7a2e271adccc\/thumbnail\/36190-snellermedia-5770-adb7920b-d100-4306-add6-7a2e271adccc_0.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 120 x 200 CM 90dpi cmyk.pdf<\/a>\",\"li_size\":\"<a>Size : 17.28MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1154460c-dedf-44c9-8664-28867995c03c\/file\/36190-snellermedia-5770-1154460c-dedf-44c9-8664-28867995c03c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1154460c-dedf-44c9-8664-28867995c03c\/thumbnail\/36190-snellermedia-5770-1154460c-dedf-44c9-8664-28867995c03c_0.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 120 x 200 CM 90dpi cmyk.pdf<\/a>\",\"li_size\":\"<a>Size : 17.28MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

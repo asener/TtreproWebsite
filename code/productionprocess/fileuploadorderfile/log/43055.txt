@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43055","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43055\/ec13f32d-999f-45d6-af82-53eadadf4c2a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ec13f32d-999f-45d6-af82-53eadadf4c2a\/ec13f32d-999f-45d6-af82-53eadadf4c2a.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VG Eigenraam - Banners - 110x100cm_Banden vervangen_LR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

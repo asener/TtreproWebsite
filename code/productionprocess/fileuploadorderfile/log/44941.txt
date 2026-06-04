@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44941","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12318\/44941\/952ef87e-ba18-4d7a-b0c3-ef5f660b401c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/952ef87e-ba18-4d7a-b0c3-ef5f660b401c\/952ef87e-ba18-4d7a-b0c3-ef5f660b401c.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Cluster V<\/a>\",\"li_size\":\"<a>Size : 8.76MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42554","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42554\/1ab7fd4e-ac63-42b7-9874-ff1fb988b9f4.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/1ab7fd4e-ac63-42b7-9874-ff1fb988b9f4.jpg\",\"size\":\"7.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Naamloos-9.png<\/a>\",\"li_size\":\"<a>Size : 6.78MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

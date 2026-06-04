@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81903","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/81903\/e01c4f4c-cc58-42cd-b31b-778b54870830.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e01c4f4c-cc58-42cd-b31b-778b54870830\/e01c4f4c-cc58-42cd-b31b-778b54870830.jpg\",\"size\":\"0.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beach ChargeCars 315x80cm DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.56MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

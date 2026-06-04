@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81213","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/81213\/089d7eac-c2c5-4bfe-81c3-f0252cf30255.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/089d7eac-c2c5-4bfe-81c3-f0252cf30255.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek - 2000x1300mm - PVA Schilder-en-klusbedrijf - V3.ai<\/a>\",\"li_size\":\"<a>Size : 3.29MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

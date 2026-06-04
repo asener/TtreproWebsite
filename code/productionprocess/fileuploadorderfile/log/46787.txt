@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46787","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/vlaggenactie.ams3.digitaloceanspaces.com\/files\/vlaggenactie\/0\/46787\/9279fb9a-ac8c-494d-8224-7a62c099d50d.png\",\"thumbnail_file_location\":\"https:\/\/vlaggenactie.ams3.digitaloceanspaces.com\/thumbnail\/9279fb9a-ac8c-494d-8224-7a62c099d50d.jpg\",\"size\":\"81.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : snellermedia_logo_n.png<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 111cm<\/a>\",\"li_height\":\"<a>Height : 111cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

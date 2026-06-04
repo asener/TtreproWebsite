@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75445","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3edff2a5-e78e-4f19-9224-d5fd44e54243\/file\/75445-ttrepro-6282-3edff2a5-e78e-4f19-9224-d5fd44e54243_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3edff2a5-e78e-4f19-9224-d5fd44e54243\/thumbnail\/75445-ttrepro-6282-3edff2a5-e78e-4f19-9224-d5fd44e54243_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202306 Struijk - Beachvlag DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 1.28MB<\/a>\",\"li_width\":\"<a>Width : 84.42cm<\/a>\",\"li_height\":\"<a>Height : 224.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37525","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/87236b4a-7f50-410d-9e5d-9fd0cdc5cf58\/file\/37525-snellermedia-3540-87236b4a-7f50-410d-9e5d-9fd0cdc5cf58_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/87236b4a-7f50-410d-9e5d-9fd0cdc5cf58\/thumbnail\/37525-snellermedia-3540-87236b4a-7f50-410d-9e5d-9fd0cdc5cf58_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 150x200-Banier Brainwash.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

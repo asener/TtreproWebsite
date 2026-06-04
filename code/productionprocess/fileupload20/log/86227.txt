@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86227","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/86227\/aedea241-7782-4a0c-b91f-6110cc83931b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aedea241-7782-4a0c-b91f-6110cc83931b\/aedea241-7782-4a0c-b91f-6110cc83931b.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek kraam - 460x70cm (DRUK).pdf<\/a>\",\"li_size\":\"<a>Size : 1.49MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35261","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/08f2acaf-8c0d-4f84-9c03-d5e21d1e0953\/file\/35261-snellermedia-0-08f2acaf-8c0d-4f84-9c03-d5e21d1e0953.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/08f2acaf-8c0d-4f84-9c03-d5e21d1e0953\/thumbnail\/35261-snellermedia-0-08f2acaf-8c0d-4f84-9c03-d5e21d1e0953.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Salsa Libre (85 x 200 cm).jpg<\/a>\",\"li_size\":\"<a>Size : 2.17MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 470.53cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

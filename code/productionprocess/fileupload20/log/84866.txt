@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84866","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6135\/84866\/3c6b708f-3028-4f68-bbc5-7c0311e47fc0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3c6b708f-3028-4f68-bbc5-7c0311e47fc0\/3c6b708f-3028-4f68-bbc5-7c0311e47fc0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"84\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo Xtra.pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

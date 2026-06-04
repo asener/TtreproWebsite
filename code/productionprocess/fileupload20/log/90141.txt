@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90141\/b4dd21da-719c-4b95-b792-f4ca6afc91c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4dd21da-719c-4b95-b792-f4ca6afc91c6\/b4dd21da-719c-4b95-b792-f4ca6afc91c6.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FB-4-2900X5150 1X.pdf<\/a>\",\"li_size\":\"<a>Size : 238.05MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 515cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"92223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/92223\/d14745f9-41a3-495d-baf6-cbd1ae40fd7c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d14745f9-41a3-495d-baf6-cbd1ae40fd7c\/d14745f9-41a3-495d-baf6-cbd1ae40fd7c.jpg\",\"size\":\"40.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAR-ILU_Forex.pdf<\/a>\",\"li_size\":\"<a>Size : 38.39MB<\/a>\",\"li_width\":\"<a>Width : 92cm<\/a>\",\"li_height\":\"<a>Height : 53cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"92223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/92223\/2f5f253d-5c56-421b-a5a4-bc206c6608fb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2f5f253d-5c56-421b-a5a4-bc206c6608fb\/2f5f253d-5c56-421b-a5a4-bc206c6608fb.jpg\",\"size\":\"36.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAR-ILU_Forex.pdf<\/a>\",\"li_size\":\"<a>Size : 34.46MB<\/a>\",\"li_width\":\"<a>Width : 92cm<\/a>\",\"li_height\":\"<a>Height : 53cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"92223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/92223\/2f5f253d-5c56-421b-a5a4-bc206c6608fb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2f5f253d-5c56-421b-a5a4-bc206c6608fb\/2f5f253d-5c56-421b-a5a4-bc206c6608fb.jpg\",\"size\":\"36.1 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAR-ILU_Forex.pdf<\/a>\",\"li_size\":\"<a>Size : 34.46MB<\/a>\",\"li_width\":\"<a>Width : 92cm<\/a>\",\"li_height\":\"<a>Height : 53cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

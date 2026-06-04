@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76370","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/49742121-3123-446c-93a3-4b2f69c2e175\/file\/76370-ttrepro-8802-49742121-3123-446c-93a3-4b2f69c2e175_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/49742121-3123-446c-93a3-4b2f69c2e175\/thumbnail\/76370-ttrepro-8802-49742121-3123-446c-93a3-4b2f69c2e175_0.jpg\",\"size\":\"31.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 114 x 80 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 29.29MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 113.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

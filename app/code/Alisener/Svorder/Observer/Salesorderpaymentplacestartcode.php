@@ -1,0 +1,42 @@
+<?php
+namespace Alisener\Svorder\Observer;
+
+class Salesorderpaymentplacestartcode implements \Magento\Framework\Event\ObserverInterface
+{
+    public function execute(\Magento\Framework\Event\Observer $observer)
+  {
+     //$order= $observer->getData('order');
+   //$order->doSomething();
+
+    $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+    $cart = $objectManager->get('\Magento\Checkout\Model\Cart');
+
+    $quote = $cart->getQuote();
+    $quoteId = $quote->getId();
+
+      $params = "m=calculatecart2&site=ttrepro&cart_id=".$quoteId;
+      $link   = "https://ttrepro.nl/code/productionprocess/getdat.php";
+
+
+
+      $snc = $this->post_dataa($link,$params);
+      
+
+     return $this;
+  }
+      public function post_dataa($link,$post_data)
+    {
+        $ch = curl_init();
+
+        curl_setopt($ch, CURLOPT_URL,$link);
+        curl_setopt($ch, CURLOPT_POST, 1);
+        curl_setopt($ch, CURLOPT_POSTFIELDS,$post_data);
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+        $server_output = curl_exec($ch);
+
+        curl_close ($ch);
+
+        return $server_output;
+    }
+}

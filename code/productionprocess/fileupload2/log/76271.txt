@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76271","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4b158033-afdd-4c15-87b5-fdcdc454cc6a\/file\/76271-ttrepro-5525-4b158033-afdd-4c15-87b5-fdcdc454cc6a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4b158033-afdd-4c15-87b5-fdcdc454cc6a\/thumbnail\/76271-ttrepro-5525-4b158033-afdd-4c15-87b5-fdcdc454cc6a_0.jpg\",\"size\":\"28.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek 280 x 150.pdf<\/a>\",\"li_size\":\"<a>Size : 27.11MB<\/a>\",\"li_width\":\"<a>Width : 280.6cm<\/a>\",\"li_height\":\"<a>Height : 150.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46158","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46158\/83972a37-6137-47d4-b8f7-fa4906ed14a7.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/83972a37-6137-47d4-b8f7-fa4906ed14a7\/83972a37-6137-47d4-b8f7-fa4906ed14a7.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Samenwerken voor een Unieke Concertbeleving! Bij Concert360 geloven we in de kracht van samenwerking. Wij nodigen evenementenorganisatoren en artiesten uit om samen met ons een onvergetelijke 360\u00b0.pdf<\/a>\",\"li_size\":\"<a>Size : 1.45MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

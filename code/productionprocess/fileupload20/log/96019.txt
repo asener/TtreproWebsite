@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96019","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/96019\/5d46a897-9ec1-4380-b174-42cc648743d1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5d46a897-9ec1-4380-b174-42cc648743d1\/5d46a897-9ec1-4380-b174-42cc648743d1.jpg\",\"size\":\"14.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xspandoek -400 X 60cm-niet omzoomd-GeenRingen.pdf<\/a>\",\"li_size\":\"<a>Size : 13.43MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

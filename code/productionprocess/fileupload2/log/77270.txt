@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77270","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/64dc4de1-48de-474f-aa62-d7113785f76a\/file\/77270-ttrepro-6028-64dc4de1-48de-474f-aa62-d7113785f76a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/64dc4de1-48de-474f-aa62-d7113785f76a\/thumbnail\/77270-ttrepro-6028-64dc4de1-48de-474f-aa62-d7113785f76a_0.jpg\",\"size\":\"16.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HOUT - 244cm x 70cm - 2x.pdf<\/a>\",\"li_size\":\"<a>Size : 14.95MB<\/a>\",\"li_width\":\"<a>Width : 244.02cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

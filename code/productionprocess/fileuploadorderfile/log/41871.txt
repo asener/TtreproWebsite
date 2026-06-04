@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41871","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41871\/ea479764-36b8-4d15-941e-adac261a0829.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ea479764-36b8-4d15-941e-adac261a0829\/ea479764-36b8-4d15-941e-adac261a0829.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2307-14 SG VISIA Roll-up.pdf<\/a>\",\"li_size\":\"<a>Size : 209.11MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

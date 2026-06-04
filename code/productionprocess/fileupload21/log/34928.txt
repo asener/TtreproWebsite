@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34928","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4c4c790f-3b8a-4026-b7eb-bf3a4cf64a76\/file\/34928-snellermedia-3540-4c4c790f-3b8a-4026-b7eb-bf3a4cf64a76.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4c4c790f-3b8a-4026-b7eb-bf3a4cf64a76\/thumbnail\/34928-snellermedia-3540-4c4c790f-3b8a-4026-b7eb-bf3a4cf64a76.jpg\",\"size\":\"18.5 MB\",\"qty\":\"9\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner QLS_DeetosSnel.eps<\/a>\",\"li_size\":\"<a>Size : 17.63MB<\/a>\",\"li_width\":\"<a>Width : 0cm<\/a>\",\"li_height\":\"<a>Height : 0cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

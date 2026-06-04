@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84286","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/84286\/311e15f6-38e2-40b5-9823-41e23f6f36c4.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/311e15f6-38e2-40b5-9823-41e23f6f36c4.jpg\",\"size\":\"98.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BZT - Vlag - v2.ai<\/a>\",\"li_size\":\"<a>Size : 94.22MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

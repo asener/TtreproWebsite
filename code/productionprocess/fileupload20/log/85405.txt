@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85405","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/85405\/f47e6998-ba4b-459d-8bad-ae9f30b405bb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f47e6998-ba4b-459d-8bad-ae9f30b405bb\/f47e6998-ba4b-459d-8bad-ae9f30b405bb.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 177 x 188 cm  1 ek pay.pdf<\/a>\",\"li_size\":\"<a>Size : 645.29MB<\/a>\",\"li_width\":\"<a>Width : 177cm<\/a>\",\"li_height\":\"<a>Height : 188cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

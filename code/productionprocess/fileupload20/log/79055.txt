@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79055","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/5c8b910e-7190-427e-9231-a89f92c76583\/file\/5c8b910e-7190-427e-9231-a89f92c76583_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/5c8b910e-7190-427e-9231-a89f92c76583\/thumbnail\/5c8b910e-7190-427e-9231-a89f92c76583_0.jpg\",\"size\":\"62.8 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D4W-GOE-OPMAAK VLAG-150x300.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 302.01cm<\/a>\",\"li_height\":\"<a>Height : 152.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79309","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/79309\/cb2a1fd4-c17f-4c21-a865-bc5c18a94c4b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb2a1fd4-c17f-4c21-a865-bc5c18a94c4b\/cb2a1fd4-c17f-4c21-a865-bc5c18a94c4b.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banyo doek 250x200 1 REGEL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.43MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

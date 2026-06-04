@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91908","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6324\/91908\/33e7247a-c2c5-4ae1-b50f-c1b3a291fab8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/33e7247a-c2c5-4ae1-b50f-c1b3a291fab8\/33e7247a-c2c5-4ae1-b50f-c1b3a291fab8.jpg\",\"size\":\"9.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : alc-1.pdf<\/a>\",\"li_size\":\"<a>Size : 9.42MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

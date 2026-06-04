@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80731","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80731\/4a3e259d-49c8-4f61-8e2e-4e1815e1e456.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4a3e259d-49c8-4f61-8e2e-4e1815e1e456\/4a3e259d-49c8-4f61-8e2e-4e1815e1e456.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlieten baniervlag 300x100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

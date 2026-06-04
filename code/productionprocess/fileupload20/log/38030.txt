@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38030","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7cb4c090-c948-4e56-902c-db012bcefd82\/file\/38030-snellermedia-3862-7cb4c090-c948-4e56-902c-db012bcefd82.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7cb4c090-c948-4e56-902c-db012bcefd82\/thumbnail\/38030-snellermedia-3862-7cb4c090-c948-4e56-902c-db012bcefd82.jpg\",\"size\":\"49.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1fijnekerstgewenst.png<\/a>\",\"li_size\":\"<a>Size : 47.39MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 600<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

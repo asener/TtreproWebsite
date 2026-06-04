@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77408","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6c7d72fa-acd5-4a7e-9ed1-aa9416cf72dc\/file\/77408-ttrepro-5701-6c7d72fa-acd5-4a7e-9ed1-aa9416cf72dc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6c7d72fa-acd5-4a7e-9ed1-aa9416cf72dc\/thumbnail\/77408-ttrepro-5701-6c7d72fa-acd5-4a7e-9ed1-aa9416cf72dc_0.jpg\",\"size\":\"59.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 42_PVC_7250-3600-Lustica-bay.pdf<\/a>\",\"li_size\":\"<a>Size : 56.86MB<\/a>\",\"li_width\":\"<a>Width : 72.5cm<\/a>\",\"li_height\":\"<a>Height : 35.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

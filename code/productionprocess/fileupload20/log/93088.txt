@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93088","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/04eb29c9-c2ae-41ac-9c00-b60f6e77a98e\/04eb29c9-c2ae-41ac-9c00-b60f6e77a98e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/04eb29c9-c2ae-41ac-9c00-b60f6e77a98e\/04eb29c9-c2ae-41ac-9c00-b60f6e77a98e_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bud-stage-bannier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 2267cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

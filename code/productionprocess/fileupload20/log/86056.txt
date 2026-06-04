@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86056","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/86056\/dda430a1-03aa-4d49-8479-c56a4a9d7b6d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dda430a1-03aa-4d49-8479-c56a4a9d7b6d\/dda430a1-03aa-4d49-8479-c56a4a9d7b6d.jpg\",\"size\":\"21.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sunrise spandoek 237x97 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 20.65MB<\/a>\",\"li_width\":\"<a>Width : 97cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

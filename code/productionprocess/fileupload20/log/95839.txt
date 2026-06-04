@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95839","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/95839\/2692a100-33ed-48aa-9e79-7121f9da7188.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2692a100-33ed-48aa-9e79-7121f9da7188\/2692a100-33ed-48aa-9e79-7121f9da7188.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Partnership Benelux Retreat 2026_Signage_Stage_HALF-SIZE_v3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

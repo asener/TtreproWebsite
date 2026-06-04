@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78302","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2b32a7a-e37b-4c62-b7ce-7508bf3f1a26\/file\/78302-ttrepro-8850-c2b32a7a-e37b-4c62-b7ce-7508bf3f1a26_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2b32a7a-e37b-4c62-b7ce-7508bf3f1a26\/thumbnail\/78302-ttrepro-8850-c2b32a7a-e37b-4c62-b7ce-7508bf3f1a26_0.jpg\",\"size\":\"8.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier Gloria 2023 10%_dHR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.53MB<\/a>\",\"li_width\":\"<a>Width : 42.05cm<\/a>\",\"li_height\":\"<a>Height : 12.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

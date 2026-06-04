@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79797","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5776\/79797\/a006fd76-b9f4-412d-a39f-acb07721f5d2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a006fd76-b9f4-412d-a39f-acb07721f5d2\/a006fd76-b9f4-412d-a39f-acb07721f5d2.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF Doek Goede reis met ringen om de 30cm, eenzijdig aflopend 485x232cm .pdf<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : 485cm<\/a>\",\"li_height\":\"<a>Height : 232cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

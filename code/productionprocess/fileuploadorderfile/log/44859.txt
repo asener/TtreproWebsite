@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44859","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44859\/50157532-8649-4a1f-a501-480eaea90b0e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/50157532-8649-4a1f-a501-480eaea90b0e\/50157532-8649-4a1f-a501-480eaea90b0e.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : seyes.pdf voor banner 380x70.pdf<\/a>\",\"li_size\":\"<a>Size : 7.41MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"40336","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40336\/05b3cb3e-5b2c-45bf-9263-51d9c6099156.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/05b3cb3e-5b2c-45bf-9263-51d9c6099156\/05b3cb3e-5b2c-45bf-9263-51d9c6099156.jpg\",\"size\":\"57.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pull up Banner_Leadersphip Event_85x200_Jan2024.pdf<\/a>\",\"li_size\":\"<a>Size : 54.69MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40336","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40336\/05b3cb3e-5b2c-45bf-9263-51d9c6099156.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/05b3cb3e-5b2c-45bf-9263-51d9c6099156\/05b3cb3e-5b2c-45bf-9263-51d9c6099156.jpg\",\"size\":\"60.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pull up Banner_Leadersphip Event_85x200_Jan2024.pdf<\/a>\",\"li_size\":\"<a>Size : 54.69MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

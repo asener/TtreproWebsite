@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44527","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44527\/11394984-fd83-4322-bcf0-bba1277f7eb4.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/11394984-fd83-4322-bcf0-bba1277f7eb4.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Frontrunners 330 x 170 (zonder logo's).png<\/a>\",\"li_size\":\"<a>Size : 3.68MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

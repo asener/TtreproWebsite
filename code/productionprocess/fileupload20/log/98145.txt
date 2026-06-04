@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98145","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/98145\/a3ce969b-1eae-44b0-a30c-ba1c9d7294e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a3ce969b-1eae-44b0-a30c-ba1c9d7294e2\/a3ce969b-1eae-44b0-a30c-ba1c9d7294e2.jpg\",\"size\":\"29.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bhb-bv-2026-kingsday.pdf<\/a>\",\"li_size\":\"<a>Size : 28.17MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

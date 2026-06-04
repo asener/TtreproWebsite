@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/31e657c4-2ade-4da8-9ef5-f7a268fc33e8\/file\/77053-ttrepro-6028-31e657c4-2ade-4da8-9ef5-f7a268fc33e8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/31e657c4-2ade-4da8-9ef5-f7a268fc33e8\/thumbnail\/77053-ttrepro-6028-31e657c4-2ade-4da8-9ef5-f7a268fc33e8_0.jpg\",\"size\":\"7.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : _BANNER - 388cmBx174cmH-HEK-TIMETABLES 7 - 1x.pdf<\/a>\",\"li_size\":\"<a>Size : 6.5MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

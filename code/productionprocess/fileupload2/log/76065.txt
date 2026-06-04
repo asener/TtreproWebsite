@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76065","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4ca836d8-d6e9-406b-8794-f29e0f6cc33b\/file\/76065-ttrepro-5967-4ca836d8-d6e9-406b-8794-f29e0f6cc33b.PDF\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4ca836d8-d6e9-406b-8794-f29e0f6cc33b\/thumbnail\/76065-ttrepro-5967-4ca836d8-d6e9-406b-8794-f29e0f6cc33b.jpg\",\"size\":\"69.3 KB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : van Kleinwee vlaggen 1000x3000mm.PDF<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

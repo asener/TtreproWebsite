@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/79509\/c858be31-047f-4c2d-8d7d-7f7b4cbae63a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c858be31-047f-4c2d-8d7d-7f7b4cbae63a\/c858be31-047f-4c2d-8d7d-7f7b4cbae63a.jpg\",\"size\":\"0.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-05 Letters Parcours stroken kort 2520x520mm ABCDEF 16cm koker.pdf<\/a>\",\"li_size\":\"<a>Size : 0.89MB<\/a>\",\"li_width\":\"<a>Width : 252cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/94388\/5202e97d-deb4-48bc-9065-72fbd73f3748.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5202e97d-deb4-48bc-9065-72fbd73f3748\/5202e97d-deb4-48bc-9065-72fbd73f3748.jpg\",\"size\":\"0.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VHT_MM12278_vlag_1200x4000mm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.64MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

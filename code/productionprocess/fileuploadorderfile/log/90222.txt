@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90222","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/90222\/e7d85e28-3cc5-4749-95e2-39f9980adbcf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e7d85e28-3cc5-4749-95e2-39f9980adbcf\/e7d85e28-3cc5-4749-95e2-39f9980adbcf.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : reclamebord-6000x2000-blauw-ag-letter-wit 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

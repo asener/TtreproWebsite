@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87592","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/87592\/cfa7d999-a60b-41a8-908d-295da094d62a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cfa7d999-a60b-41a8-908d-295da094d62a\/cfa7d999-a60b-41a8-908d-295da094d62a.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner lunch aangepast open 84 x 182 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.43MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45443","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45443\/0c8f317e-eeb7-4fb1-9bc0-29dc6a34e37e.eps\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/0c8f317e-eeb7-4fb1-9bc0-29dc6a34e37e.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TABS ROLL UP BANNER.eps<\/a>\",\"li_size\":\"<a>Size : 138.45MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

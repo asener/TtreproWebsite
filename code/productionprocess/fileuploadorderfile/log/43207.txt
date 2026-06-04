@@ -1,0 +1,10 @@
+-----------------
+{"qid":"43207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10456\/43207\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FDM Banner bar korte kant.pdf<\/a>\",\"li_size\":\"<a>Size : 3.03MB<\/a>\",\"li_width\":\"<a>Width : 490cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10456\/43207\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad\/5a99d9e5-b0e4-457a-8e4a-7dc3c36261ad.jpg\",\"size\":\"3.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FDM Banner bar korte kant.pdf<\/a>\",\"li_size\":\"<a>Size : 3.03MB<\/a>\",\"li_width\":\"<a>Width : 490cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

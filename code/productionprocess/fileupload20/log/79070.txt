@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79070","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/9f6b4f07-e800-400c-85c1-a3c4e57d686c\/file\/9f6b4f07-e800-400c-85c1-a3c4e57d686c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/9f6b4f07-e800-400c-85c1-a3c4e57d686c\/thumbnail\/9f6b4f07-e800-400c-85c1-a3c4e57d686c_0.jpg\",\"size\":\"83 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 60230048 PlantCollect banier 400 x 100 cm   Plantstein.pdf<\/a>\",\"li_size\":\"<a>Size : 79.07MB<\/a>\",\"li_width\":\"<a>Width : 12.31cm<\/a>\",\"li_height\":\"<a>Height : 42.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

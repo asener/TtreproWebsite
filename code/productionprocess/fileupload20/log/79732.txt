@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79732","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/79732\/52ff426d-c1f2-449c-ac2d-47d3ceb09db6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/52ff426d-c1f2-449c-ac2d-47d3ceb09db6\/52ff426d-c1f2-449c-ac2d-47d3ceb09db6.jpg\",\"size\":\"1.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2240231 Ammann vlag 1x3mtr HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.43MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

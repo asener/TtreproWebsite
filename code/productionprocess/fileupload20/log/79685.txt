@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79685","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/79685\/6d43eb71-65af-4ec7-867d-bcbd9a9bc032.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d43eb71-65af-4ec7-867d-bcbd9a9bc032\/6d43eb71-65af-4ec7-867d-bcbd9a9bc032.jpg\",\"size\":\"94.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek SVH-FCU 300x100cm PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f96590b4-ec66-45e9-81b2-5092fbc2c209\/file\/36233-snellermedia-5777-f96590b4-ec66-45e9-81b2-5092fbc2c209.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f96590b4-ec66-45e9-81b2-5092fbc2c209\/thumbnail\/36233-snellermedia-5777-f96590b4-ec66-45e9-81b2-5092fbc2c209.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner_voor_candy_wall.png<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 319.95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

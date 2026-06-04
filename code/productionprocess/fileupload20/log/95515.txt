@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95515","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/95515\/d819646a-2117-417b-a71b-1a8dcf9bd7e5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d819646a-2117-417b-a71b-1a8dcf9bd7e5\/d819646a-2117-417b-a71b-1a8dcf9bd7e5.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Curling_spelregels_Banner_2025.pdf<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 230cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

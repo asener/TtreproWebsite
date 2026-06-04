@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34519","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2a0af0a2-c5cf-4e08-b263-18531262bae1\/file\/34519-snellermedia-5029-2a0af0a2-c5cf-4e08-b263-18531262bae1.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2a0af0a2-c5cf-4e08-b263-18531262bae1\/thumbnail\/34519-snellermedia-5029-2a0af0a2-c5cf-4e08-b263-18531262bae1.jpg\",\"size\":\"11.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NEW_Achterwand Chocomel.ai<\/a>\",\"li_size\":\"<a>Size : 10.9MB<\/a>\",\"li_width\":\"<a>Width : 49.49cm<\/a>\",\"li_height\":\"<a>Height : 22.19cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

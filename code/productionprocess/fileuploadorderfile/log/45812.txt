@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45812","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45812\/21cfe9f6-500b-417a-bd63-6cba65c7f13b.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/21cfe9f6-500b-417a-bd63-6cba65c7f13b.jpg\",\"size\":\"6.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll up banner meer ruimte.png<\/a>\",\"li_size\":\"<a>Size : 6.24MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

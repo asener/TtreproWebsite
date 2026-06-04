@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75945","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/281d34b4-c14d-4915-8ad2-b5bb1ee3bf9b\/file\/75945-ttrepro-5851-281d34b4-c14d-4915-8ad2-b5bb1ee3bf9b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/281d34b4-c14d-4915-8ad2-b5bb1ee3bf9b\/thumbnail\/75945-ttrepro-5851-281d34b4-c14d-4915-8ad2-b5bb1ee3bf9b_0.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CONC-2023 Jun banner pand 215x243.pdf<\/a>\",\"li_size\":\"<a>Size : 9.94MB<\/a>\",\"li_width\":\"<a>Width : 216.99cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80474","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80474\/4e54fe1d-36c5-4c36-9701-57d8a949549b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4e54fe1d-36c5-4c36-9701-57d8a949549b\/4e54fe1d-36c5-4c36-9701-57d8a949549b.jpg\",\"size\":\"77.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ballonnen287x245.pdf<\/a>\",\"li_size\":\"<a>Size : 74.32MB<\/a>\",\"li_width\":\"<a>Width : 287cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

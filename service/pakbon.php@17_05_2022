@@ -1,0 +1,187 @@
+<?php
+require_once  '../vendor/autoload.php';
+require_once('../app/Mage.php'); //Path to Magento
+umask(0);
+Mage::app();
+
+$base_url = Mage::getBaseurl();
+$base_url = str_replace("index.php/","",$base_url);
+
+
+
+
+$mpdf = new \Mpdf\Mpdf();
+$html = '<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Page Title</title>
+<!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<!-- Latest compiled JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+</head>
+<body>
+<div class="container" style="margin-top:50px">
+	<div style="width:150px;height:200px;float:left">
+
+
+    <img src="'.$base_url.'skin/frontend/sm_market/default/images/yellow/logo.png" />
+
+	  <br>
+	  <br>
+	  <br>
+	  <strong>Vlagzo BV</strong>
+	  <br>
+	  <a>Zwaluwenweg 22</a>
+	  <br>
+	  <a>3762VC SOEST</a>
+	</div>
+	<div style="width:150px;height:200px;float:right">
+		<table  class="table" style="font-size:11px"  cellpadding="10">
+			<tbody>
+				<tr>
+					<td>adres</td>
+          <td>:&nbsp;</td>
+					<td>Probo Sign B.V.
+					Fortuinweg 17
+					9101 PE Dokkum
+					Nederland
+					</td>
+				</tr>
+				<tr>
+					<td>telefoon&nbsp;&nbsp;</td>
+          <td>:&nbsp;</td>
+					<td>0519 222130</td>
+				</tr>
+				<tr>
+					<td>e-mail</td>
+          <td>:&nbsp;</td>
+					<td>info@probo.nl</td>
+				</tr>
+				
+				<tr>
+					<td>website</td>
+          <td>:&nbsp;</td>
+					<td>www.probo.nl</td>
+				</tr>
+				
+				<tr>
+					<td>iban</td>
+          <td>:&nbsp;</td>
+					<td>NL23 ABNA 0411 4054 70</td>
+				</tr>
+				
+				<tr>
+					<td>bic</td>
+          <td>:&nbsp;</td>
+					<td>ABNANL2A</td>
+				</tr>
+				<tr>
+					<td>btw</td>
+          <td>:&nbsp;</td>
+					<td>NL851685183B01</td>
+				</tr>
+				
+				<tr>
+					<td>kvk</td>
+          <td>:&nbsp;</td>
+					<td>55391974</td>
+				</tr>
+				
+			</tbody>
+		</table>
+	
+	
+	</div>
+</div>
+
+<div class="container" style="clear:both;margin-top:20px">
+<div style="width:130px;margin:auto;font-weight:bold"><h3>Pakbon</h3></div>
+	
+	<div style="float:left;width:220px">
+		<table class="table" style="font-size:12px">
+			<tr>
+				<td>Pakbonnummer</td>
+        <td>:&nbsp;</td>
+				<td>187246525</td>
+			</tr>
+			
+			<tr>
+				<td>Klantnummer</td>
+        <td>:&nbsp;</td>
+				<td>004</td>
+			</tr>
+			
+			<tr>
+				<td>BTW-nummer</td>
+        <td>:&nbsp;</td>
+				<td>NL01234532B10</td>
+			</tr>
+			
+			<tr>
+				<td>Pakbondatum</td>
+        <td>:&nbsp;</td>
+				<td>14-10-2015</td>
+			</tr>
+		</table>
+	</div>
+	
+	</div>
+  <div class="container" style="margin-bottom:10px">
+      <a>Hierbij ontvangt u de pakbon voor factuurnummer 201509 en onderstaande bestelling.</a>
+  </div>
+  
+  
+<div class="container">
+	<table class="table table-bordered" style="font-size:12px" cell-padding="10px">
+		<thead>
+      <tr>
+				<th scope="col" colspan="6"  style="padding:10px">Naam / Beschrijving</th>
+				<th scope="col"  style="padding:10px">Aantal</th>
+				</tr>
+		</thead>
+    <tbody>
+      <tr>
+        <td colspan="6" style="padding:10px">Fiets</td>  
+        <td style="padding:10px;width:50px">1</td>
+      </tr>
+      <tr>
+        <td colspan="6"  style="padding:10px">Fietspomp</td>  
+        <td  style="padding:10px;width:50px">1</td>
+      </tr>
+      <tr>
+        <td  colspan="6" style="padding:10px">Buitenband</td>  
+        <td  style="padding:10px;width:50px">2</td>
+      </tr>
+      <tr>
+        <td colspan="6"  style="padding:10px">Binnenband</td>  
+        <td  style="padding:10px;width:50px">2</td>
+      </tr>
+    </tbody>
+	</table>
+</div>
+
+
+
+  <div class="container" style="margin-top:10px">
+      <a>Mocht u de bijbehorende factuur nog niet betaald hebben, dan wallen wij u daar naar verwijzen.</a>
+  </div>
+
+</body>
+</html>
+	
+		
+	';
+
+
+$mpdf->WriteHTML($html);
+//$mpdf->Output();
+
+//$mpdf->saveAs("1.pdf");
+$mpdf->Output('pakbon.pdf','F');
+?>

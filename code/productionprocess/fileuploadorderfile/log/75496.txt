@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75496","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1479b46f-ae7a-430b-ab5d-05b0ea26412b\/file\/75496-ttrepro-5701-1479b46f-ae7a-430b-ab5d-05b0ea26412b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1479b46f-ae7a-430b-ab5d-05b0ea26412b\/thumbnail\/75496-ttrepro-5701-1479b46f-ae7a-430b-ab5d-05b0ea26412b_0.jpg\",\"size\":\"62.9 KB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 6 x longlife DSvlag400x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

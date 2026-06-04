@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75916","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eacbb293-28d2-4757-82a8-6975f905c031\/file\/75916-ttrepro-6073-eacbb293-28d2-4757-82a8-6975f905c031_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eacbb293-28d2-4757-82a8-6975f905c031\/thumbnail\/75916-ttrepro-6073-eacbb293-28d2-4757-82a8-6975f905c031_0.jpg\",\"size\":\"99.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drifters_Banner_Promo_3380x1740mm_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 94.25MB<\/a>\",\"li_width\":\"<a>Width : 358cm<\/a>\",\"li_height\":\"<a>Height : 193.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38251","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bed8d73a-a595-4792-a87b-db795952d9ce\/file\/38251-snellermedia-3540-bed8d73a-a595-4792-a87b-db795952d9ce_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bed8d73a-a595-4792-a87b-db795952d9ce\/thumbnail\/38251-snellermedia-3540-bed8d73a-a595-4792-a87b-db795952d9ce_0.jpg\",\"size\":\"76.7 KB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kleurcode-corderius (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 22.58cm<\/a>\",\"li_height\":\"<a>Height : 16.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77253","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f49ffb3f-5ef6-4d0e-a3cf-dd4557a27f73\/file\/77253-ttrepro-6302-f49ffb3f-5ef6-4d0e-a3cf-dd4557a27f73_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f49ffb3f-5ef6-4d0e-a3cf-dd4557a27f73\/thumbnail\/77253-ttrepro-6302-f49ffb3f-5ef6-4d0e-a3cf-dd4557a27f73_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tent signing ADE.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 230.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84262","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/84262\/b8b198c2-ed66-4fe2-af15-2d1130a31c52.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b8b198c2-ed66-4fe2-af15-2d1130a31c52\/b8b198c2-ed66-4fe2-af15-2d1130a31c52.jpg\",\"size\":\"22.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_wiezo_banner_118x128_geringd_gezoomd_djbooth_zijkant1.pdf<\/a>\",\"li_size\":\"<a>Size : 21.61MB<\/a>\",\"li_width\":\"<a>Width : 118cm<\/a>\",\"li_height\":\"<a>Height : 128cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

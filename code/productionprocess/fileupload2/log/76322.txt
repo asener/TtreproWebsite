@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76322","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d5379690-cac0-4cb6-8a60-cc077317000d\/file\/76322-ttrepro-6002-d5379690-cac0-4cb6-8a60-cc077317000d.eps\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d5379690-cac0-4cb6-8a60-cc077317000d\/thumbnail\/76322-ttrepro-6002-d5379690-cac0-4cb6-8a60-cc077317000d.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo_BVD_BV_DEF.eps<\/a>\",\"li_size\":\"<a>Size : 2.09MB<\/a>\",\"li_width\":\"<a>Width : 0cm<\/a>\",\"li_height\":\"<a>Height : 0cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

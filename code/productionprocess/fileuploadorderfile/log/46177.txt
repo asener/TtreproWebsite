@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46177\/81fe616e-7cfe-4e45-9547-de71a6e9af43.tif\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/81fe616e-7cfe-4e45-9547-de71a6e9af43.jpg\",\"size\":\"92.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Witamy.tif<\/a>\",\"li_size\":\"<a>Size : 88.57MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

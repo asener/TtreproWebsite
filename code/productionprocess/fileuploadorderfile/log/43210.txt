@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43210","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10456\/43210\/f1abc978-6186-41b8-9173-483c235dfec7.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f1abc978-6186-41b8-9173-483c235dfec7\/f1abc978-6186-41b8-9173-483c235dfec7.jpg\",\"size\":\"6.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FDM 5 mei Spandoek Bouwhek .pdf<\/a>\",\"li_size\":\"<a>Size : 6.2MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

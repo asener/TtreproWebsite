@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34759","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/49447269-fbd8-4da4-9c83-bb6933f568b0\/file\/34759-snellermedia-3540-49447269-fbd8-4da4-9c83-bb6933f568b0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/49447269-fbd8-4da4-9c83-bb6933f568b0\/thumbnail\/34759-snellermedia-3540-49447269-fbd8-4da4-9c83-bb6933f568b0_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"PMS c 172\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KYDEN SPANDOEK 930 CM X 110 CM - CMYK-C C0-M80-Y90-K0.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 96.2cm<\/a>\",\"li_height\":\"<a>Height : 14.18cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

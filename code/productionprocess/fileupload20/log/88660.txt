@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/88660\/93775086-24d3-412f-aa17-cf9fee496725.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/93775086-24d3-412f-aa17-cf9fee496725\/93775086-24d3-412f-aa17-cf9fee496725.jpg\",\"size\":\"24.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex.pdf<\/a>\",\"li_size\":\"<a>Size : 23.57MB<\/a>\",\"li_width\":\"<a>Width : 1670cm<\/a>\",\"li_height\":\"<a>Height : 233cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

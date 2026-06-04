@@ -1,0 +1,15 @@
+-----------------
+{"qid":"34746","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/file\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/thumbnail\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.jpg\",\"size\":\"69.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek ontwerp zonder snijlijnen.pdf<\/a>\",\"li_size\":\"<a>Size : 66.2MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34746","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/file\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/thumbnail\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.jpg\",\"size\":\"69.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek ontwerp zonder snijlijnen.pdf<\/a>\",\"li_size\":\"<a>Size : 66.2MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34746","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/file\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8252b091-99f2-4f80-921f-522423e7183b\/thumbnail\/34746-snellermedia-0-8252b091-99f2-4f80-921f-522423e7183b_0.jpg\",\"size\":\"72.8 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek ontwerp zonder snijlijnen.pdf<\/a>\",\"li_size\":\"<a>Size : 66.2MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

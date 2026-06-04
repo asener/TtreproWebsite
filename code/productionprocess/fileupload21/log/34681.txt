@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34681","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d4f66206-36ee-4016-9295-b83f4bda8b6c\/file\/34681-snellermedia-3540-d4f66206-36ee-4016-9295-b83f4bda8b6c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d4f66206-36ee-4016-9295-b83f4bda8b6c\/thumbnail\/34681-snellermedia-3540-d4f66206-36ee-4016-9295-b83f4bda8b6c_0.jpg\",\"size\":\"5.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : x10003401 150x100 advertentie spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 4.94MB<\/a>\",\"li_width\":\"<a>Width : 285.01cm<\/a>\",\"li_height\":\"<a>Height : 185cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

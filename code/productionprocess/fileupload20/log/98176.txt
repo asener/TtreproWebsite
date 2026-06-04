@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98176","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/98176\/044a5a57-7aa1-4ca5-a23f-f71e1a1c9187.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/044a5a57-7aa1-4ca5-a23f-f71e1a1c9187\/044a5a57-7aa1-4ca5-a23f-f71e1a1c9187.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF_Geveldoek 2026 (6000x2420).pdf<\/a>\",\"li_size\":\"<a>Size : 2.55MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 242cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92612","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/92612\/c381805b-44aa-4e0c-9d95-937207260727.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c381805b-44aa-4e0c-9d95-937207260727\/c381805b-44aa-4e0c-9d95-937207260727.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : food and drinks.pdf<\/a>\",\"li_size\":\"<a>Size : 1.34MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

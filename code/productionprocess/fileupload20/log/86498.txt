@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86498","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/86498\/4f7a372e-b427-42da-934e-fe5213c682f6.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4f7a372e-b427-42da-934e-fe5213c682f6.jpg\",\"size\":\"18.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_15174_Collage_Kantoor_WP_210x110cm_hr.jpg<\/a>\",\"li_size\":\"<a>Size : 18.01MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

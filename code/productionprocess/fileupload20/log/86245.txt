@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8970\/86245\/0fe63ae6-86a2-4ce8-9029-1f3ceb409db5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0fe63ae6-86a2-4ce8-9029-1f3ceb409db5\/0fe63ae6-86a2-4ce8-9029-1f3ceb409db5.jpg\",\"size\":\"1.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TSL Fire Point.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

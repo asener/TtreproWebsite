@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93349","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93349\/bc4ee041-d235-4dfa-a737-5b9bff9e43cb.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/bc4ee041-d235-4dfa-a737-5b9bff9e43cb.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Prinses la Vie banner 300x200cm 2025 (1).jpg<\/a>\",\"li_size\":\"<a>Size : 361.2MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

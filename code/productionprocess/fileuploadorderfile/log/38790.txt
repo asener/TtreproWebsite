@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38790","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/ae172bba-d5cb-496c-aa5e-040379eac9eb\/file\/ae172bba-d5cb-496c-aa5e-040379eac9eb.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/ae172bba-d5cb-496c-aa5e-040379eac9eb\/thumbnail\/ae172bba-d5cb-496c-aa5e-040379eac9eb.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : huishoek winter klein huis. (lokaal a_b).png<\/a>\",\"li_size\":\"<a>Size : 1.36MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 34.14<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

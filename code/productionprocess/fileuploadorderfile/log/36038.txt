@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36038","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2678d9c8-cf60-4659-96ae-13762adceb3b\/file\/36038-snellermedia-0-2678d9c8-cf60-4659-96ae-13762adceb3b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2678d9c8-cf60-4659-96ae-13762adceb3b\/thumbnail\/36038-snellermedia-0-2678d9c8-cf60-4659-96ae-13762adceb3b.jpg\",\"size\":\"11.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner design planetpod v6.jpg<\/a>\",\"li_size\":\"<a>Size : 11.35MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 419.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 112.06<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36038","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2678d9c8-cf60-4659-96ae-13762adceb3b\/file\/36038-snellermedia-0-2678d9c8-cf60-4659-96ae-13762adceb3b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2678d9c8-cf60-4659-96ae-13762adceb3b\/thumbnail\/36038-snellermedia-0-2678d9c8-cf60-4659-96ae-13762adceb3b.jpg\",\"size\":\"12.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner design planetpod v6.jpg<\/a>\",\"li_size\":\"<a>Size : 11.35MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 419.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 112.06<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

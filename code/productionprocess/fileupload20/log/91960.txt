@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91960","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9035\/91960\/31d9cc82-5ddd-471b-9854-bab0439c7044.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/31d9cc82-5ddd-471b-9854-bab0439c7044.jpg\",\"size\":\"27.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Plaat_02_Bieb_PRINT.png<\/a>\",\"li_size\":\"<a>Size : 25.94MB<\/a>\",\"li_width\":\"<a>Width : 264cm<\/a>\",\"li_height\":\"<a>Height : 208cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

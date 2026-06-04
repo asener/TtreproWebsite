@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35369","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1b74ddbc-3f54-415a-86ae-1e18c035b537\/file\/35369-snellermedia-4598-1b74ddbc-3f54-415a-86ae-1e18c035b537.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1b74ddbc-3f54-415a-86ae-1e18c035b537\/thumbnail\/35369-snellermedia-4598-1b74ddbc-3f54-415a-86ae-1e18c035b537.jpg\",\"size\":\"9.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aalsmeer_Puntvlag_1.jpg<\/a>\",\"li_size\":\"<a>Size : 9.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 104.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 139.85<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

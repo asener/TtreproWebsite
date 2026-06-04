@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82619","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82619\/60ae4a84-9208-4f0f-abc8-a6abf65c298b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/60ae4a84-9208-4f0f-abc8-a6abf65c298b\/60ae4a84-9208-4f0f-abc8-a6abf65c298b.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x_Freshtival2024_hekwerkbannerproductiekantoor.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

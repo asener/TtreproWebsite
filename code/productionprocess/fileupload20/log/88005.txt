@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88005","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6172\/88005\/43851cd3-0f00-40bd-982c-40623a4ce4f7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/43851cd3-0f00-40bd-982c-40623a4ce4f7\/43851cd3-0f00-40bd-982c-40623a4ce4f7.jpg\",\"size\":\"1.8 MB\",\"qty\":\"7\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : opmaak banier jubileum.pdf<\/a>\",\"li_size\":\"<a>Size : 1.73MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

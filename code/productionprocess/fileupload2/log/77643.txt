@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/354241b5-4b3f-404c-a123-81eaebd48c09\/file\/77643-ttrepro-5800-354241b5-4b3f-404c-a123-81eaebd48c09_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/354241b5-4b3f-404c-a123-81eaebd48c09\/thumbnail\/77643-ttrepro-5800-354241b5-4b3f-404c-a123-81eaebd48c09_0.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HB-850x3000-GREEN-CORRECTIE-2509.pdf<\/a>\",\"li_size\":\"<a>Size : 1.61MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

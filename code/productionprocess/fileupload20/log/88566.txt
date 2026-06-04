@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88566","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/88566\/c9ab93c8-0543-4ed3-9123-796807ea2d9a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c9ab93c8-0543-4ed3-9123-796807ea2d9a\/c9ab93c8-0543-4ed3-9123-796807ea2d9a.jpg\",\"size\":\"3.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BvdK roll up Sparen doe je zo-C.pdf<\/a>\",\"li_size\":\"<a>Size : 2.95MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

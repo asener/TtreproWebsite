@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/77728f41-6e09-4d70-9a1d-f08ecd2c3926\/file\/78831-ttrepro-6154-77728f41-6e09-4d70-9a1d-f08ecd2c3926_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/77728f41-6e09-4d70-9a1d-f08ecd2c3926\/thumbnail\/78831-ttrepro-6154-77728f41-6e09-4d70-9a1d-f08ecd2c3926_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges bouwhekdoek kerst 335x175.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 337.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

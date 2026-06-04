@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42352\/67089655-d69f-4272-9f8d-b3e390f525ca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/67089655-d69f-4272-9f8d-b3e390f525ca\/67089655-d69f-4272-9f8d-b3e390f525ca.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollupbanner 85x200kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 140.79MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

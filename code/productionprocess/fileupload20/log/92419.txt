@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92419","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5632\/92419\/d3f454d5-d6d7-4361-a895-142b6f5de8d5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3f454d5-d6d7-4361-a895-142b6f5de8d5\/d3f454d5-d6d7-4361-a895-142b6f5de8d5.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KABAZ_Rollupbanners-Luxury-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 10.26MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95685","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95685\/065425a7-a935-4f46-ad81-8b26f7b2b122.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/065425a7-a935-4f46-ad81-8b26f7b2b122\/065425a7-a935-4f46-ad81-8b26f7b2b122.jpg\",\"size\":\"12.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : epc_afloop_Banner - Sint Maarten 60 jaar 350x75 afl HR.pdf<\/a>\",\"li_size\":\"<a>Size : 12.32MB<\/a>\",\"li_width\":\"<a>Width : 351cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

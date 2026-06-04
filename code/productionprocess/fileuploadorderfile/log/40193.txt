@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40193","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5088\/40193\/9ae298c8-c521-42b8-a1d9-b999f14e29e0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9ae298c8-c521-42b8-a1d9-b999f14e29e0\/9ae298c8-c521-42b8-a1d9-b999f14e29e0.jpg\",\"size\":\"35.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Samsung Tosca Doek Onder.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 284cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

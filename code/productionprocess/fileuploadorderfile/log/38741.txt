@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38741","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32999ef6-ee60-43e5-be9f-97840ad8016b\/file\/32999ef6-ee60-43e5-be9f-97840ad8016b.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/32999ef6-ee60-43e5-be9f-97840ad8016b\/thumbnail\/32999ef6-ee60-43e5-be9f-97840ad8016b.jpg\",\"size\":\"1.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name :  25 jaar ervaring.png<\/a>\",\"li_size\":\"<a>Size : 1.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 73.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 38.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

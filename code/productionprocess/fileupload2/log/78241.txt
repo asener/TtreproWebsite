@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78241","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a47a9cb9-8788-4539-ac89-732180392a4b\/file\/78241-ttrepro-5901-a47a9cb9-8788-4539-ac89-732180392a4b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a47a9cb9-8788-4539-ac89-732180392a4b\/thumbnail\/78241-ttrepro-5901-a47a9cb9-8788-4539-ac89-732180392a4b_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Uitslag_wand_272x662cm_fietsenberging_MBB10%.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 66.22cm<\/a>\",\"li_height\":\"<a>Height : 27.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

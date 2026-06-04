@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78631","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3c695213-981c-4e5f-bfd8-e1c7f3524355\/file\/78631-ttrepro-5592-3c695213-981c-4e5f-bfd8-e1c7f3524355_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3c695213-981c-4e5f-bfd8-e1c7f3524355\/thumbnail\/78631-ttrepro-5592-3c695213-981c-4e5f-bfd8-e1c7f3524355_0.jpg\",\"size\":\"10.3 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : atlas bayrak siyah X3   ( 90 cm x 400 cm ).pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 90.17cm<\/a>\",\"li_height\":\"<a>Height : 400.16cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

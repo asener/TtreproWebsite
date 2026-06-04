@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44060","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5088\/44060\/2614f521-df98-4219-b5f3-1b72342e2330.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2614f521-df98-4219-b5f3-1b72342e2330\/2614f521-df98-4219-b5f3-1b72342e2330.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NEUR-IPO-Partner-Tour_Banner_2x1m_rev.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87282","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/87282\/2ce9581c-40c4-4a6d-b8e9-7999f647ac1b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2ce9581c-40c4-4a6d-b8e9-7999f647ac1b\/2ce9581c-40c4-4a6d-b8e9-7999f647ac1b.jpg\",\"size\":\"18.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LIJNDEN-150-50.pdf<\/a>\",\"li_size\":\"<a>Size : 17.83MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

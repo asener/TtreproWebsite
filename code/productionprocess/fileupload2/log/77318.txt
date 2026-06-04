@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77318","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d15da9e1-4c1a-48ad-b181-ea5deee2e8fe\/file\/77318-ttrepro-6003-d15da9e1-4c1a-48ad-b181-ea5deee2e8fe_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d15da9e1-4c1a-48ad-b181-ea5deee2e8fe\/thumbnail\/77318-ttrepro-6003-d15da9e1-4c1a-48ad-b181-ea5deee2e8fe_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KidsLodge Banier 100 x300cm - PMS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

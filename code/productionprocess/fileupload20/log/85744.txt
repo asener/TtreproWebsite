@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5964\/85744\/dcbdbf05-f108-40f9-9dab-ba9216e4b7c2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dcbdbf05-f108-40f9-9dab-ba9216e4b7c2\/dcbdbf05-f108-40f9-9dab-ba9216e4b7c2.jpg\",\"size\":\"1.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tiroler oktfest HUISREGELS doek groot.pdf<\/a>\",\"li_size\":\"<a>Size : 1.84MB<\/a>\",\"li_width\":\"<a>Width : 123cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76225","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3930d9b2-44c6-4f50-ad7a-29c2e7388ec9\/file\/76225-ttrepro-6336-3930d9b2-44c6-4f50-ad7a-29c2e7388ec9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3930d9b2-44c6-4f50-ad7a-29c2e7388ec9\/thumbnail\/76225-ttrepro-6336-3930d9b2-44c6-4f50-ad7a-29c2e7388ec9_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230728_TTRepro_Happynezz_Beachflag_80x220cm_1op1_6x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.86MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 229.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

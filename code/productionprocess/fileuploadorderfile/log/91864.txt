@@ -1,0 +1,10 @@
+-----------------
+{"qid":"91864","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5958\/91864\/7a196ddd-4f86-44f6-9458-380c422c939b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7a196ddd-4f86-44f6-9458-380c422c939b\/7a196ddd-4f86-44f6-9458-380c422c939b.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 250408_Rixax_Geveldoek_1900x1870_c1_DW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.6MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 187cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"91864","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5958\/91864\/d645875c-6411-494e-a825-4f62d5a73002.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d645875c-6411-494e-a825-4f62d5a73002\/d645875c-6411-494e-a825-4f62d5a73002.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 250408_Rixax_Geveldoek_1900x1870_c1_DW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.6MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 187cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76929","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/947ebcad-1d2d-4bde-9e75-8f733e9c2209\/file\/76929-ttrepro-5276-947ebcad-1d2d-4bde-9e75-8f733e9c2209_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/947ebcad-1d2d-4bde-9e75-8f733e9c2209\/thumbnail\/76929-ttrepro-5276-947ebcad-1d2d-4bde-9e75-8f733e9c2209_0.jpg\",\"size\":\"27.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230711-Spandoek deuvels-200x150 cm-zonder afloop-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 25.8MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

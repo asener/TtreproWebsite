@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45938","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7922\/45938\/e7f34d42-128b-448a-81be-cc9fb40bb9c4.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e7f34d42-128b-448a-81be-cc9fb40bb9c4\/e7f34d42-128b-448a-81be-cc9fb40bb9c4.jpg\",\"size\":\"41.6 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tafellaken_booth_20240611_02.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

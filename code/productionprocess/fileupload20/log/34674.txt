@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34674","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/187f6506-f5bd-4e73-9f6c-c7a917f8fd2e\/file\/34674-snellermedia-0-187f6506-f5bd-4e73-9f6c-c7a917f8fd2e.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/187f6506-f5bd-4e73-9f6c-c7a917f8fd2e\/thumbnail\/34674-snellermedia-0-187f6506-f5bd-4e73-9f6c-c7a917f8fd2e.jpg\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : hugo vlag.jpg<\/a>\",\"li_size\":\"<a>Size : 10.22MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

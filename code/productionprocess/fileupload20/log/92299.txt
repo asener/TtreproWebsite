@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92299","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/92299\/78336b57-b26c-4371-b5bf-730cf2a93a06.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/78336b57-b26c-4371-b5bf-730cf2a93a06\/78336b57-b26c-4371-b5bf-730cf2a93a06.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2507071327-Legends-beachflag-80x220mm - CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.31MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

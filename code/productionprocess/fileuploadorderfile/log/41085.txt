@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41085\/58ffab1d-55a8-46eb-9052-d29191ca577a.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/58ffab1d-55a8-46eb-9052-d29191ca577a.jpg\",\"size\":\"70 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : katten.jpg<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 2.5cm<\/a>\",\"li_height\":\"<a>Height : 3cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

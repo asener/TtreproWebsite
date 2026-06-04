@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35835","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/45cef403-bb89-422f-b712-64c26ca94af4\/file\/35835-snellermedia-0-45cef403-bb89-422f-b712-64c26ca94af4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/45cef403-bb89-422f-b712-64c26ca94af4\/thumbnail\/35835-snellermedia-0-45cef403-bb89-422f-b712-64c26ca94af4.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GO2A9819.jpg<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 240.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 59.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

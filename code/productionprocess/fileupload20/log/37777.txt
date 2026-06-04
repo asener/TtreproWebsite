@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37777","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d50ce1a5-cd53-4997-9768-e35062cccc4b\/file\/37777-snellermedia-6103-d50ce1a5-cd53-4997-9768-e35062cccc4b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d50ce1a5-cd53-4997-9768-e35062cccc4b\/thumbnail\/37777-snellermedia-6103-d50ce1a5-cd53-4997-9768-e35062cccc4b_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 242snack.pdf<\/a>\",\"li_size\":\"<a>Size : 125.11MB<\/a>\",\"li_width\":\"<a>Width : 242.08cm<\/a>\",\"li_height\":\"<a>Height : 242.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

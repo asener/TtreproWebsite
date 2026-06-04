@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41306","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8659\/41306\/2bfc7c2a-9220-4abb-9029-a64eec18ade1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2bfc7c2a-9220-4abb-9029-a64eec18ade1\/2bfc7c2a-9220-4abb-9029-a64eec18ade1.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Interviewbord-PANNA-def.pdf<\/a>\",\"li_size\":\"<a>Size : 1.12MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

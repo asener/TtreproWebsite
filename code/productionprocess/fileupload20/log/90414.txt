@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90414","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6165\/90414\/6d79397f-eb33-4596-bc14-3c1bfa79be71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d79397f-eb33-4596-bc14-3c1bfa79be71\/6d79397f-eb33-4596-bc14-3c1bfa79be71.jpg\",\"size\":\"4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRESS-PDF_KWI_frameposter 1805 x 2790_Midzomernachtsdroom.pdf<\/a>\",\"li_size\":\"<a>Size : 3.82MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 279cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

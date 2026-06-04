@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84240","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8906\/84240\/5142f551-d804-414e-9445-0719fe93ead3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5142f551-d804-414e-9445-0719fe93ead3\/5142f551-d804-414e-9445-0719fe93ead3.jpg\",\"size\":\"26.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2 x mesh wiezo 130x700 podium.pdf<\/a>\",\"li_size\":\"<a>Size : 25.45MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 700cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

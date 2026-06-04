@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79517","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/79517\/ed4b8ffa-6755-4ad9-bab8-1c53e6b98d9f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ed4b8ffa-6755-4ad9-bab8-1c53e6b98d9f\/ed4b8ffa-6755-4ad9-bab8-1c53e6b98d9f.jpg\",\"size\":\"0.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier VVIJV 300x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

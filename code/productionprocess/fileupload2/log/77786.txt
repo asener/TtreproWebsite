@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77786","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/35a478fa-d818-4aaa-ab4a-1a73a958e623\/file\/77786-ttrepro-5776-35a478fa-d818-4aaa-ab4a-1a73a958e623_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/35a478fa-d818-4aaa-ab4a-1a73a958e623\/thumbnail\/77786-ttrepro-5776-35a478fa-d818-4aaa-ab4a-1a73a958e623_0.jpg\",\"size\":\"12.3 MB\",\"qty\":\"36\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAGNEETBORD 2 (36x) - Santa's bakery - 199x96cm.pdf<\/a>\",\"li_size\":\"<a>Size : 11.72MB<\/a>\",\"li_width\":\"<a>Width : 199cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

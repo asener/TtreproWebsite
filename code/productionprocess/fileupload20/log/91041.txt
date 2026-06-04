@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/91041\/77984ce7-8e2a-4055-85a0-cb83dcb5bd48.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/77984ce7-8e2a-4055-85a0-cb83dcb5bd48\/77984ce7-8e2a-4055-85a0-cb83dcb5bd48.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 2 x 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

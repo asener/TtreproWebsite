@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84065","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/84065\/79c46b66-7584-4387-a676-ec82c89ebf9e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/79c46b66-7584-4387-a676-ec82c89ebf9e\/79c46b66-7584-4387-a676-ec82c89ebf9e.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek zaterdag 31 augustus.pdf<\/a>\",\"li_size\":\"<a>Size : 0.64MB<\/a>\",\"li_width\":\"<a>Width : 296cm<\/a>\",\"li_height\":\"<a>Height : 69cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86240","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/86240\/ab1766ad-845a-439b-b466-524fd572606a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ab1766ad-845a-439b-b466-524fd572606a\/ab1766ad-845a-439b-b466-524fd572606a.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : blacksea elektro spandoek 200x100 spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.92MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

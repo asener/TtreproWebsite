@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78144","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cf69d16-f97e-4d35-8ecf-aa7ba1000fac\/file\/78144-ttrepro-6165-0cf69d16-f97e-4d35-8ecf-aa7ba1000fac_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cf69d16-f97e-4d35-8ecf-aa7ba1000fac\/thumbnail\/78144-ttrepro-6165-0cf69d16-f97e-4d35-8ecf-aa7ba1000fac_0.jpg\",\"size\":\"4.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT-PDF_KWI_frameposter 1805 x 2790_SINT2023.pdf<\/a>\",\"li_size\":\"<a>Size : 4.35MB<\/a>\",\"li_width\":\"<a>Width : 179.99cm<\/a>\",\"li_height\":\"<a>Height : 279.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

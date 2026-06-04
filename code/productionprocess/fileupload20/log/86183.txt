@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/86183\/bc61c709-1e2e-438c-8ea0-b5e3360917f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bc61c709-1e2e-438c-8ea0-b5e3360917f6\/bc61c709-1e2e-438c-8ea0-b5e3360917f6.jpg\",\"size\":\"7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 200x250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.63MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

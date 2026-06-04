@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95846","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/95846\/1dcd6fe6-bd5f-489c-8a40-9f63d32a8d02.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1dcd6fe6-bd5f-489c-8a40-9f63d32a8d02\/1dcd6fe6-bd5f-489c-8a40-9f63d32a8d02.jpg\",\"size\":\"22.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-LIEF.pdf<\/a>\",\"li_size\":\"<a>Size : 21.07MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

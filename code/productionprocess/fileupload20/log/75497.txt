@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75497","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1508d0f-1a86-46ea-9c88-92dc9b419e7c\/file\/75497-ttrepro-5526-a1508d0f-1a86-46ea-9c88-92dc9b419e7c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1508d0f-1a86-46ea-9c88-92dc9b419e7c\/thumbnail\/75497-ttrepro-5526-a1508d0f-1a86-46ea-9c88-92dc9b419e7c_0.jpg\",\"size\":\"3.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 JM-JER 12,5 jaar_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 3.17MB<\/a>\",\"li_width\":\"<a>Width : 44.49cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

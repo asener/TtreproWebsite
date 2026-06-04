@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91372","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/91372\/5e9462b9-59eb-4d04-bfb9-963cb62a7012.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e9462b9-59eb-4d04-bfb9-963cb62a7012\/5e9462b9-59eb-4d04-bfb9-963cb62a7012.jpg\",\"size\":\"28.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4 x 4 metre spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 27.42MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

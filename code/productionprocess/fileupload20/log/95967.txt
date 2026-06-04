@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/95967\/1d02a0fc-f24f-4fb5-9c82-f8305cae313c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d02a0fc-f24f-4fb5-9c82-f8305cae313c\/1d02a0fc-f24f-4fb5-9c82-f8305cae313c.jpg\",\"size\":\"54.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : pano NLTS v2.pdf<\/a>\",\"li_size\":\"<a>Size : 52.17MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

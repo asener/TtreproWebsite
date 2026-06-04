@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94917","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/94917\/a9fa5448-6958-4475-87b4-86f45ac3e9de.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a9fa5448-6958-4475-87b4-86f45ac3e9de\/a9fa5448-6958-4475-87b4-86f45ac3e9de.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KuzeyHollanda Daimi rollup200x85 dersgrubu.pdf<\/a>\",\"li_size\":\"<a>Size : 2.19MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

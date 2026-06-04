@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6072\/93355\/83476e64-a10e-4f03-9a3a-2879b12866c3.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/83476e64-a10e-4f03-9a3a-2879b12866c3.jpg\",\"size\":\"21.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner gepaste maat x2 - 465cm x 50 cm.jpg<\/a>\",\"li_size\":\"<a>Size : 20.11MB<\/a>\",\"li_width\":\"<a>Width : 465cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

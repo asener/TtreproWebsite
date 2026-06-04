@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91437","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9029\/91437\/323bc9c2-4ef3-49d8-97a3-dbb660ed8a2f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/323bc9c2-4ef3-49d8-97a3-dbb660ed8a2f.jpg\",\"size\":\"1.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x315cm_Links.jpg<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

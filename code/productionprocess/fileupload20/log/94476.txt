@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94476","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/94476\/82b7482e-3f54-4708-a5e6-144a0bacac78.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/82b7482e-3f54-4708-a5e6-144a0bacac78\/82b7482e-3f54-4708-a5e6-144a0bacac78.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek podium_600x270.pdf<\/a>\",\"li_size\":\"<a>Size : 0.49MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

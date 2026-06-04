@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80521","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/80521\/2aff29a4-ea4b-4d8d-a174-36e765f8476f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2aff29a4-ea4b-4d8d-a174-36e765f8476f\/2aff29a4-ea4b-4d8d-a174-36e765f8476f.jpg\",\"size\":\"16.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek francois 190x131.pdf<\/a>\",\"li_size\":\"<a>Size : 15.6MB<\/a>\",\"li_width\":\"<a>Width : 131cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

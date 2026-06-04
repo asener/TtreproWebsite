@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40877","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5019\/40877\/db2b3524-d0d7-4470-af0c-f4c38b496232.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/db2b3524-d0d7-4470-af0c-f4c38b496232\/db2b3524-d0d7-4470-af0c-f4c38b496232.jpg\",\"size\":\"54.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : flightcase.pdf<\/a>\",\"li_size\":\"<a>Size : 52.27MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

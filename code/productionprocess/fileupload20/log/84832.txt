@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84832","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8807\/84832\/3f0e5589-f9aa-4160-88d3-ee899648bf6a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3f0e5589-f9aa-4160-88d3-ee899648bf6a\/3f0e5589-f9aa-4160-88d3-ee899648bf6a.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag Yaro.pdf<\/a>\",\"li_size\":\"<a>Size : 0.24MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90240","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/90240\/3b10f6d6-fc29-4b6d-83f0-d5daa55761b3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3b10f6d6-fc29-4b6d-83f0-d5daa55761b3\/3b10f6d6-fc29-4b6d-83f0-d5daa55761b3.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vinke.pdf<\/a>\",\"li_size\":\"<a>Size : 1.29MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

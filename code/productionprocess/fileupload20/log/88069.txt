@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88069","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/88069\/f4f749c6-dd16-428a-bbfb-a61cad4b9b9b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f4f749c6-dd16-428a-bbfb-a61cad4b9b9b\/f4f749c6-dd16-428a-bbfb-a61cad4b9b9b.jpg\",\"size\":\"15.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Voorkant2 3000x1400mm_def tt repro.pdf<\/a>\",\"li_size\":\"<a>Size : 14.47MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86731","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/86731\/c1985434-bbf0-401a-ac13-a06fe502edc2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c1985434-bbf0-401a-ac13-a06fe502edc2\/c1985434-bbf0-401a-ac13-a06fe502edc2.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : New-Me doek 2024 met sticker v4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.45MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

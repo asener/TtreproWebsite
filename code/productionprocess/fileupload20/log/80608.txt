@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80608","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/80608\/3c9ea2c9-dc4c-4ee6-9bbc-c3c87fb01e81.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3c9ea2c9-dc4c-4ee6-9bbc-c3c87fb01e81\/3c9ea2c9-dc4c-4ee6-9bbc-c3c87fb01e81.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bestel spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.91MB<\/a>\",\"li_width\":\"<a>Width : 790cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80523","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5190\/80523\/d1c62f22-aa05-406e-af27-f97420e2f4f9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d1c62f22-aa05-406e-af27-f97420e2f4f9\/d1c62f22-aa05-406e-af27-f97420e2f4f9.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HARRY.pdf<\/a>\",\"li_size\":\"<a>Size : 173.99MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

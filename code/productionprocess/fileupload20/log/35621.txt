@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c62eb5ca-1702-4645-8b46-9747375805aa\/file\/35621-snellermedia-0-c62eb5ca-1702-4645-8b46-9747375805aa.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c62eb5ca-1702-4645-8b46-9747375805aa\/thumbnail\/35621-snellermedia-0-c62eb5ca-1702-4645-8b46-9747375805aa.jpg\",\"size\":\"21.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sunsdown_stageBG_print_DK.jpg<\/a>\",\"li_size\":\"<a>Size : 20.59MB<\/a>\",\"li_width\":\"<a>Width : 230cm<\/a>\",\"li_height\":\"<a>Height : 184cm<\/a>\",\"li_dpi\":\"<a>Dpi : 165.65<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

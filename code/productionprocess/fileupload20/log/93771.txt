@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93771","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6693\/93771\/fcb4bdc7-7bbf-4df7-b244-acc6b2c031f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fcb4bdc7-7bbf-4df7-b244-acc6b2c031f5\/fcb4bdc7-7bbf-4df7-b244-acc6b2c031f5.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ElektroRail banner 2025 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.7MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

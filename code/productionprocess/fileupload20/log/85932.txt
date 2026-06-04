@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85932","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/85932\/fb9b6b37-51c6-4b0f-840a-417106dd5622.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb9b6b37-51c6-4b0f-840a-417106dd5622\/fb9b6b37-51c6-4b0f-840a-417106dd5622.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vocking_Spandoek 3770x1800mm wintervoordeelweken 2024-25 HR2.pdf<\/a>\",\"li_size\":\"<a>Size : 6.97MB<\/a>\",\"li_width\":\"<a>Width : 377cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

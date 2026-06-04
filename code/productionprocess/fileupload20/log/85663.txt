@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85663","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/85663\/5dfcdb7d-0199-4228-9b4a-25ea762b68b0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5dfcdb7d-0199-4228-9b4a-25ea762b68b0\/5dfcdb7d-0199-4228-9b4a-25ea762b68b0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-up banner_850x2050mm_ADE-2024_v1-1.pdf<\/a>\",\"li_size\":\"<a>Size : 2.32MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

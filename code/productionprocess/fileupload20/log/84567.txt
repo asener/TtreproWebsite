@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84567","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6240\/84567\/6bfa75fc-406f-4f91-b684-96064bd2dbeb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6bfa75fc-406f-4f91-b684-96064bd2dbeb\/6bfa75fc-406f-4f91-b684-96064bd2dbeb.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ODB_DREAMVILLAGE_PROMO_BANNER.pdf<\/a>\",\"li_size\":\"<a>Size : 118.3MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

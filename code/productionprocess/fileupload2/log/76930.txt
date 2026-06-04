@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76930","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/44073c7e-172e-434a-9983-264f51851532\/file\/76930-ttrepro-5276-44073c7e-172e-434a-9983-264f51851532_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/44073c7e-172e-434a-9983-264f51851532\/thumbnail\/76930-ttrepro-5276-44073c7e-172e-434a-9983-264f51851532_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230711-Spandoek foto lasser-300x200 cm-zonder afloop-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 100.05MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

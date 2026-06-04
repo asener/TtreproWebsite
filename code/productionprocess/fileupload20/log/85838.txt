@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85838","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/85838\/54551b9f-6ca3-4108-905c-73c3d59c29a1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/54551b9f-6ca3-4108-905c-73c3d59c29a1\/54551b9f-6ca3-4108-905c-73c3d59c29a1.jpg\",\"size\":\"96.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Druten.pdf<\/a>\",\"li_size\":\"<a>Size : 91.64MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

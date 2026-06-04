@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77249","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fabd0020-f0a6-470a-afa9-87a6b789083a\/file\/77249-ttrepro-6367-fabd0020-f0a6-470a-afa9-87a6b789083a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fabd0020-f0a6-470a-afa9-87a6b789083a\/thumbnail\/77249-ttrepro-6367-fabd0020-f0a6-470a-afa9-87a6b789083a_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BLADE_240x200_Banner_110923.pdf<\/a>\",\"li_size\":\"<a>Size : 133.71MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 239.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

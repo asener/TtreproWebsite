@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82707","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/82707\/c0226938-e9c7-4692-a4fb-8b8c13a7c97a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c0226938-e9c7-4692-a4fb-8b8c13a7c97a\/c0226938-e9c7-4692-a4fb-8b8c13a7c97a.jpg\",\"size\":\"1.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2242229 ZS_mastvlag 1 x3 meter.pdf<\/a>\",\"li_size\":\"<a>Size : 1.78MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

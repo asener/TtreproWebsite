@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98109","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5751\/98109\/79338f13-0db1-4988-a3fb-6a47661f89bb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/79338f13-0db1-4988-a3fb-6a47661f89bb\/79338f13-0db1-4988-a3fb-6a47661f89bb.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BY INGO LOGO 150 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.25MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

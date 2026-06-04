@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/98310\/4c36ffe2-df21-4bab-9d48-724f6903f044.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4c36ffe2-df21-4bab-9d48-724f6903f044\/4c36ffe2-df21-4bab-9d48-724f6903f044.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TRESPA-HELLEVOETSLUIS-LOGO-215CMx80CM.pdf<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

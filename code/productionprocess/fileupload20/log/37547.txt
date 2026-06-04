@@ -1,0 +1,30 @@
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/file\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/thumbnail\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UC2022XXXXX EE ISPAD Congress 2023 Stage Roll-Up Banners 850x2000mm CYMK V3 LW FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/file\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_1.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/thumbnail\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 88.05<\/a>\",\"li_height\":\"<a>Height : 203.06<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/file\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4f30201c-7c31-4b3c-aff8-ca98535024a1\/thumbnail\/37547-snellermedia-0-4f30201c-7c31-4b3c-aff8-ca98535024a1_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UC2022XXXXX EE ISPAD Congress 2023 Stage Roll-Up Banners 850x2000mm CYMK V3 LW FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/file\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/thumbnail\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Page 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/file\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/thumbnail\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Page 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/file\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/thumbnail\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Page 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/file\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0e5dfd1-bd12-4bad-8162-c82a022bd503\/thumbnail\/37547-snellermedia-0-c0e5dfd1-bd12-4bad-8162-c82a022bd503_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Page 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 88.05cm<\/a>\",\"li_height\":\"<a>Height : 203.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

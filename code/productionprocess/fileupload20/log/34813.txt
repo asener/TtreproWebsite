@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34813","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18ecaaf0-ef9d-409b-a4d2-965c794344db\/file\/34813-snellermedia-3540-18ecaaf0-ef9d-409b-a4d2-965c794344db_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18ecaaf0-ef9d-409b-a4d2-965c794344db\/thumbnail\/34813-snellermedia-3540-18ecaaf0-ef9d-409b-a4d2-965c794344db_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Allaart - de Kraker logo PMS alleen logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.24MB<\/a>\",\"li_width\":\"<a>Width : 16.02cm<\/a>\",\"li_height\":\"<a>Height : 11.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

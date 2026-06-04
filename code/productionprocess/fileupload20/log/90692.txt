@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6701\/90692\/d59b6f7a-c6eb-4570-a176-a08fd8ffa604.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d59b6f7a-c6eb-4570-a176-a08fd8ffa604\/d59b6f7a-c6eb-4570-a176-a08fd8ffa604.jpg\",\"size\":\"85.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : May Jah Jah - Beachvlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

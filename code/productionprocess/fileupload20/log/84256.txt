@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/84256\/5e09204a-6e19-4605-ad22-a9a012be1100.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e09204a-6e19-4605-ad22-a9a012be1100\/5e09204a-6e19-4605-ad22-a9a012be1100.jpg\",\"size\":\"9.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Qravel Vlag 100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 9.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

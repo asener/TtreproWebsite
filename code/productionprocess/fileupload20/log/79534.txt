@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79534","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/79534\/08a81574-edc4-4284-ba92-1e332b3accbd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/08a81574-edc4-4284-ba92-1e332b3accbd\/08a81574-edc4-4284-ba92-1e332b3accbd.jpg\",\"size\":\"82.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 388x200 Rijnpintersdoek_2024_2.pdf<\/a>\",\"li_size\":\"<a>Size : 78.7MB<\/a>\",\"li_width\":\"<a>Width : 388cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

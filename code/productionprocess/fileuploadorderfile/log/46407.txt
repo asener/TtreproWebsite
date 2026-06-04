@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46407","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5217\/46407\/9f33cc64-1f57-4701-b048-a9dbe45e8fd2.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9f33cc64-1f57-4701-b048-a9dbe45e8fd2.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : achtergrond 3_2.png<\/a>\",\"li_size\":\"<a>Size : 1.6MB<\/a>\",\"li_width\":\"<a>Width : 196cm<\/a>\",\"li_height\":\"<a>Height : 116cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

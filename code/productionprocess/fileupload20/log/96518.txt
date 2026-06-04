@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96518","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/96518\/8ad66443-1867-4f92-a7be-1a62ecc75db2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ad66443-1867-4f92-a7be-1a62ecc75db2\/8ad66443-1867-4f92-a7be-1a62ecc75db2.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_17239_Reclamedoek_DBK_Hamme_3400x1700_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.37MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

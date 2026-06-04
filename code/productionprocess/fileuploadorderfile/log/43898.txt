@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43898","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43898\/01687e57-984f-4432-9b19-9dac8b624406.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/01687e57-984f-4432-9b19-9dac8b624406.jpg\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-Up Banners - LOODS_26.png<\/a>\",\"li_size\":\"<a>Size : 10.22MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,21 @@
+<form class="form form-discount order-reference-form">
+    <div class="payment-option-inner">
+        <div class="field">
+            <label class="label">
+                <span data-bind="i18n: 'Enter Reference'"></span>
+            </label>
+            <div class="control">
+                <textarea class="um-order-reference input-text order-reference order-reference-input" name="reference-code" rows="4" 
+                    data-bind="value: reference,valueUpdate: 'afterkeydown',attr:{placeholder: $t('Enter your reference...')} " ></textarea>
+                <p data-bind="if: hasMaxReferenceLength()">
+                    <span class="um-remaining-chars">
+                        <span class="chars-value" data-bind="text: remainingCharacters"></span>
+                        <span class="chars-label">
+                        <!-- ko i18n: 'remaining characters'--><!-- /ko -->
+                        </span> 
+                    </span>                         
+                </p>                        
+            </div>
+        </div>
+    </div>
+</form>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95462","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95462\/91127fec-f1a9-441c-8359-cd468ee1e0b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/91127fec-f1a9-441c-8359-cd468ee1e0b1\/91127fec-f1a9-441c-8359-cd468ee1e0b1.jpg\",\"size\":\"9.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp_bannerUnitas'30_Print_590x122cm.pdf<\/a>\",\"li_size\":\"<a>Size : 8.94MB<\/a>\",\"li_width\":\"<a>Width : 590cm<\/a>\",\"li_height\":\"<a>Height : 122cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82868","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5344\/82868\/a0634afb-5f4a-4177-a88d-ab0df1da47a9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a0634afb-5f4a-4177-a88d-ab0df1da47a9\/a0634afb-5f4a-4177-a88d-ab0df1da47a9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : pre banner-01.pdf<\/a>\",\"li_size\":\"<a>Size : 124.98MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

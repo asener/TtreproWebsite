@@ -1,0 +1,10 @@
+-----------------
+{"qid":"93246","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8850\/93246\/03318e70-27ce-414d-a787-b11e8e823749.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/03318e70-27ce-414d-a787-b11e8e823749\/03318e70-27ce-414d-a787-b11e8e823749.jpg\",\"size\":\"0.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DTP_banner 4 m x 100 cm_Athalia 2025_def HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"93246","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8850\/93246\/03318e70-27ce-414d-a787-b11e8e823749.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/03318e70-27ce-414d-a787-b11e8e823749\/03318e70-27ce-414d-a787-b11e8e823749.jpg\",\"size\":\"0.6 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DTP_banner 4 m x 100 cm_Athalia 2025_def HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34697","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2a84905a-e63f-4998-9041-71cc2338f64a\/file\/34697-snellermedia-0-2a84905a-e63f-4998-9041-71cc2338f64a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2a84905a-e63f-4998-9041-71cc2338f64a\/thumbnail\/34697-snellermedia-0-2a84905a-e63f-4998-9041-71cc2338f64a_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Timo 50 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 279.32MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 118cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

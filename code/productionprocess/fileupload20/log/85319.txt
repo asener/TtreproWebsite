@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8827\/85319\/fc5d60c3-d478-4518-8fe7-4acd69067ff9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc5d60c3-d478-4518-8fe7-4acd69067ff9\/fc5d60c3-d478-4518-8fe7-4acd69067ff9.jpg\",\"size\":\"88.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR DVW01896 Achterwand Beurs 600x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 84.5MB<\/a>\",\"li_width\":\"<a>Width : 620cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

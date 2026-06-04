@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6165\/85406\/afd6a2f3-8d90-4096-9042-883502e4f5ef.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/afd6a2f3-8d90-4096-9042-883502e4f5ef\/afd6a2f3-8d90-4096-9042-883502e4f5ef.jpg\",\"size\":\"25.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRESS-PDF_KWI_frameposter 1805 x 2790_Sint.pdf<\/a>\",\"li_size\":\"<a>Size : 23.93MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 279cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

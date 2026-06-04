@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88428","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/88428\/77f10e7f-caa2-4fb3-ba66-244534c836fd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/77f10e7f-caa2-4fb3-ba66-244534c836fd\/77f10e7f-caa2-4fb3-ba66-244534c836fd.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BUUREN VAN banner voetbal Odijk 480x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.46MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

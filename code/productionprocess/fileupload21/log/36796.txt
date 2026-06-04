@@ -1,0 +1,15 @@
+-----------------
+{"qid":"36796","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/file\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.tif\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/thumbnail\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.jpg\",\"size\":\"1.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner def tiff.tif<\/a>\",\"li_size\":\"<a>Size : 1662.96MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 34.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 304<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36796","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/file\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.tif\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/thumbnail\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.jpg\",\"size\":\"1.7 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner def tiff.tif<\/a>\",\"li_size\":\"<a>Size : 1662.96MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 34.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 304<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36796","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/file\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.tif\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/35352f2b-d7f9-400a-acae-c72603fda7ad\/thumbnail\/36796-snellermedia-0-35352f2b-d7f9-400a-acae-c72603fda7ad.jpg\",\"size\":\"1.8 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner def tiff.tif<\/a>\",\"li_size\":\"<a>Size : 1662.96MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 34.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 304<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

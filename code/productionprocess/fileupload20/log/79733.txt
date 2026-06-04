@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79733","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/79733\/b6368c85-106c-44e6-896e-e7e3ac56da2b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b6368c85-106c-44e6-896e-e7e3ac56da2b\/b6368c85-106c-44e6-896e-e7e3ac56da2b.jpg\",\"size\":\"9.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Trench Desoto Backlight 1400x2400 Lightbox.pdf<\/a>\",\"li_size\":\"<a>Size : 9.2MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

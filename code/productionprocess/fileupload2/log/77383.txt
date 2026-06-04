@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77383","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9ccd2690-7e72-46ca-8e3d-791d1a23b52d\/file\/77383-ttrepro-5800-9ccd2690-7e72-46ca-8e3d-791d1a23b52d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9ccd2690-7e72-46ca-8e3d-791d1a23b52d\/thumbnail\/77383-ttrepro-5800-9ccd2690-7e72-46ca-8e3d-791d1a23b52d_0.jpg\",\"size\":\"34.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BLOKKENSCHEMA-DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

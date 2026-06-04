@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6172\/94379\/6ed0fae1-a6e0-40b5-99e5-5ac75173fc91.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6ed0fae1-a6e0-40b5-99e5-5ac75173fc91\/6ed0fae1-a6e0-40b5-99e5-5ac75173fc91.jpg\",\"size\":\"1.6 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KERN-0016_Bouwhek_3370x1750mm_BLAUW_09_HRDEF-4.pdf<\/a>\",\"li_size\":\"<a>Size : 1.53MB<\/a>\",\"li_width\":\"<a>Width : 337cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

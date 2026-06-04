@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91114","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/91114\/82d9fb78-d79d-4933-a514-e119273a0320.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/82d9fb78-d79d-4933-a514-e119273a0320\/82d9fb78-d79d-4933-a514-e119273a0320.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ailir beachflags.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

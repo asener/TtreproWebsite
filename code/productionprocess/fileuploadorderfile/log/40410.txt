@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40410","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40410\/46b62717-6e5a-4c06-bb2a-90e48e1a7e34.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/46b62717-6e5a-4c06-bb2a-90e48e1a7e34.jpg\",\"size\":\"18 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek nar.jpg<\/a>\",\"li_size\":\"<a>Size : 17.2MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

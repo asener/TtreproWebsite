@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92763","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/92763\/2b6f0632-05cf-4b33-a670-074f5ce23348.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2b6f0632-05cf-4b33-a670-074f5ce23348\/2b6f0632-05cf-4b33-a670-074f5ce23348.jpg\",\"size\":\"37.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANG_FEST_2025_HEKB_HUISREGELS (1).pdf<\/a>\",\"li_size\":\"<a>Size : 35.7MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

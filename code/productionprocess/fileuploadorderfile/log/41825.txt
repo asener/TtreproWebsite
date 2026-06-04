@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41825","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41825\/d82a9f9b-6b60-4719-8722-90e697688214.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d82a9f9b-6b60-4719-8722-90e697688214\/d82a9f9b-6b60-4719-8722-90e697688214.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1711_08_VGH_Banier_1000x3000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.77MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

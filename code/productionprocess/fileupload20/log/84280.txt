@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84280","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84280\/65be773d-ed1c-48d7-b73c-4292bfe3e2cd.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/65be773d-ed1c-48d7-b73c-4292bfe3e2cd.jpg\",\"size\":\"4.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tilburgvlag100x75g4stuks.jpg<\/a>\",\"li_size\":\"<a>Size : 4.12MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

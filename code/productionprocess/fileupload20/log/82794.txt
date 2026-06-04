@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82794","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/82794\/3c06cd59-76d5-4120-9cbe-7ee3029de1a0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3c06cd59-76d5-4120-9cbe-7ee3029de1a0\/3c06cd59-76d5-4120-9cbe-7ee3029de1a0.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HennySchilder.pdf<\/a>\",\"li_size\":\"<a>Size : 1.1MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

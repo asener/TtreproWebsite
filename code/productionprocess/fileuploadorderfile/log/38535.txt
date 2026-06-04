@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38535","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/482086b0-9f7d-4614-bd51-8ccde4d9fe46\/file\/482086b0-9f7d-4614-bd51-8ccde4d9fe46_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/482086b0-9f7d-4614-bd51-8ccde4d9fe46\/thumbnail\/482086b0-9f7d-4614-bd51-8ccde4d9fe46_0.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rolbanner GAAF orthodontie 85x206 Feline.pdf<\/a>\",\"li_size\":\"<a>Size : 2.96MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 205.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

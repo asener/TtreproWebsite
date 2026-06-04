@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97955","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/97955\/aed3aa5e-41e1-4d55-be67-7063dcba94db.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/aed3aa5e-41e1-4d55-be67-7063dcba94db.jpg\",\"size\":\"19.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_17278_Bouwhekdoek_Steenbergen_335X174_HS_hr.jpg<\/a>\",\"li_size\":\"<a>Size : 18.43MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

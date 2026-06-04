@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90257","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90257\/8db8ad1c-e1fc-4808-bcf1-ae1ce85c91f2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8db8ad1c-e1fc-4808-bcf1-ae1ce85c91f2\/8db8ad1c-e1fc-4808-bcf1-ae1ce85c91f2.jpg\",\"size\":\"4.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D4L2025_FRONTLIT_3380x1740_bouwhekbanner_floorplan_zomen_en_ringen_3x.pdf<\/a>\",\"li_size\":\"<a>Size : 4.16MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

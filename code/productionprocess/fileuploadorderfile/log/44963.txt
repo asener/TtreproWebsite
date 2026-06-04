@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44963","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44963\/e68fa339-7821-4cf4-8f4f-e41dccc5f3fd.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e68fa339-7821-4cf4-8f4f-e41dccc5f3fd\/e68fa339-7821-4cf4-8f4f-e41dccc5f3fd.jpg\",\"size\":\"22.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hoera_Een_Meisje_Vlag_1_150x225cm.pdf<\/a>\",\"li_size\":\"<a>Size : 21.07MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83530\/3e90a90c-67c3-49b3-bc06-a01a3eca0191.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/3e90a90c-67c3-49b3-bc06-a01a3eca0191.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Meshbanner 2 - 130x385cm.jpg<\/a>\",\"li_size\":\"<a>Size : 2.62MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

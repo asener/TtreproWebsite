@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42336","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42336\/69d66af4-940f-4f74-a663-923f69a9806e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/69d66af4-940f-4f74-a663-923f69a9806e\/69d66af4-940f-4f74-a663-923f69a9806e.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lucia's Hairstudio_Logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

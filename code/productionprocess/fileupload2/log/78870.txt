@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78870","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/14028b73-3682-43e9-bd7f-1ce4f28f46da\/file\/78870-ttrepro-5967-14028b73-3682-43e9-bd7f-1ce4f28f46da.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/14028b73-3682-43e9-bd7f-1ce4f28f46da\/thumbnail\/78870-ttrepro-5967-14028b73-3682-43e9-bd7f-1ce4f28f46da.jpg\",\"size\":\"64 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OC - Doek 1950x3550mm - v2.ai<\/a>\",\"li_size\":\"<a>Size : 61.02MB<\/a>\",\"li_width\":\"<a>Width : 35.49cm<\/a>\",\"li_height\":\"<a>Height : 19.51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

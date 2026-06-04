@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43354","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10644\/43354\/5c29d690-5a14-47f1-a8cc-0cd165e31ec4.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5c29d690-5a14-47f1-a8cc-0cd165e31ec4\/5c29d690-5a14-47f1-a8cc-0cd165e31ec4.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Part2_V4 LC - DACH_DSAG_RollUpBanner_2024_SAP.pdf<\/a>\",\"li_size\":\"<a>Size : 1.44MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

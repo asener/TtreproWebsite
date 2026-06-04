@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41765","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41765\/283082a8-fb20-4c6b-ab02-94d762b2ec77.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/283082a8-fb20-4c6b-ab02-94d762b2ec77\/283082a8-fb20-4c6b-ab02-94d762b2ec77.jpg\",\"size\":\"24.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 120x200 banner Riverlake (1).pdf<\/a>\",\"li_size\":\"<a>Size : 23.24MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41765","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41765\/283082a8-fb20-4c6b-ab02-94d762b2ec77.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/283082a8-fb20-4c6b-ab02-94d762b2ec77\/283082a8-fb20-4c6b-ab02-94d762b2ec77.jpg\",\"size\":\"25.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 120x200 banner Riverlake (1).pdf<\/a>\",\"li_size\":\"<a>Size : 23.24MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

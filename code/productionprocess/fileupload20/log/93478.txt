@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93478","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5799\/93478\/07c3be61-c86d-4f7e-b098-c513b229d037.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/07c3be61-c86d-4f7e-b098-c513b229d037\/07c3be61-c86d-4f7e-b098-c513b229d037.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek-225x320cm-Omzoomd-RingenElke50cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.55MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

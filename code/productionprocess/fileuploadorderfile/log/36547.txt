@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36547","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea72a10a-ecf0-4a7a-9ed8-7fbf59930fcc\/file\/36547-snellermedia-5803-ea72a10a-ecf0-4a7a-9ed8-7fbf59930fcc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea72a10a-ecf0-4a7a-9ed8-7fbf59930fcc\/thumbnail\/36547-snellermedia-5803-ea72a10a-ecf0-4a7a-9ed8-7fbf59930fcc_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tomikBeach2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 68.05cm<\/a>\",\"li_height\":\"<a>Height : 315.03cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

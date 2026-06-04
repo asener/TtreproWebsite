@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82409","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8907\/82409\/282e7c30-a26d-4bfe-8a63-7977bd0be09f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/282e7c30-a26d-4bfe-8a63-7977bd0be09f\/282e7c30-a26d-4bfe-8a63-7977bd0be09f.jpg\",\"size\":\"15.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1000x400_giris_1.pdf<\/a>\",\"li_size\":\"<a>Size : 15.13MB<\/a>\",\"li_width\":\"<a>Width : 1000cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

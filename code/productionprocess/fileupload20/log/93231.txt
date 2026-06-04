@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93231","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/93231\/238668c0-58dc-4cfc-8e64-395e69a0f41a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/238668c0-58dc-4cfc-8e64-395e69a0f41a\/238668c0-58dc-4cfc-8e64-395e69a0f41a.jpg\",\"size\":\"9.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 IS Modeshow SEPTEMBER 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 9.09MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

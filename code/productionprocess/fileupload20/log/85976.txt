@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85976","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/85976\/13818ba5-dcbe-42e1-8277-d331c75eb935.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/13818ba5-dcbe-42e1-8277-d331c75eb935\/13818ba5-dcbe-42e1-8277-d331c75eb935.jpg\",\"size\":\"5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ISFA tafelkleed 300x240.pdf<\/a>\",\"li_size\":\"<a>Size : 4.75MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80109","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80109\/3a0bbe67-81dc-4dd7-a412-b4150b0b20a5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3a0bbe67-81dc-4dd7-a412-b4150b0b20a5\/3a0bbe67-81dc-4dd7-a412-b4150b0b20a5.jpg\",\"size\":\"69.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : G Bord Tractor.pdf<\/a>\",\"li_size\":\"<a>Size : 66.7MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

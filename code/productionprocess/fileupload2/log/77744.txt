@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4623669e-2b87-44a7-bbd6-f6fdd2d1c668\/file\/77744-ttrepro-5776-4623669e-2b87-44a7-bbd6-f6fdd2d1c668_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4623669e-2b87-44a7-bbd6-f6fdd2d1c668\/thumbnail\/77744-ttrepro-5776-4623669e-2b87-44a7-bbd6-f6fdd2d1c668_0.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ZWOLLE  SPANDOEK KERST 1194x264cm met 5cm omslag rondom.pdf<\/a>\",\"li_size\":\"<a>Size : 10.04MB<\/a>\",\"li_width\":\"<a>Width : 1217.3cm<\/a>\",\"li_height\":\"<a>Height : 287.27cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

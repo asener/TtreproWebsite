@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81493","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/81493\/0490c889-7657-4006-9218-119cb0832a82.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0490c889-7657-4006-9218-119cb0832a82\/0490c889-7657-4006-9218-119cb0832a82.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek bij midgetgolfbaan.pdf<\/a>\",\"li_size\":\"<a>Size : 1.6MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

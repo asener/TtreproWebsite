@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98420","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6637\/98420\/f412d02b-c089-46f2-9bc6-7ff3db5705e3.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f412d02b-c089-46f2-9bc6-7ff3db5705e3.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beachvlag_1Vision365_Aanleveren.ai<\/a>\",\"li_size\":\"<a>Size : 2.26MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

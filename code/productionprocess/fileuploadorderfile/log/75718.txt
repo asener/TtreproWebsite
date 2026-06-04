@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75718","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/442dc453-6cd4-4a64-8d23-764c2e82604a\/file\/75718-ttrepro-5836-442dc453-6cd4-4a64-8d23-764c2e82604a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/442dc453-6cd4-4a64-8d23-764c2e82604a\/thumbnail\/75718-ttrepro-5836-442dc453-6cd4-4a64-8d23-764c2e82604a_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1315x430mm_4daagse.pdf<\/a>\",\"li_size\":\"<a>Size : 0.89MB<\/a>\",\"li_width\":\"<a>Width : 131.52cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

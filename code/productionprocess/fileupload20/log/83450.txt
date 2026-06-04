@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83450","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6688\/83450\/ad9cac42-f983-4708-b27b-43c3cbcea3e4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ad9cac42-f983-4708-b27b-43c3cbcea3e4\/ad9cac42-f983-4708-b27b-43c3cbcea3e4.jpg\",\"size\":\"7.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OBO Bord DGC 120x58cm.pdf<\/a>\",\"li_size\":\"<a>Size : 7.04MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 58cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

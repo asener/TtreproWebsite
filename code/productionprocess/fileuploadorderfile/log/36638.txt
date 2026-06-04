@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/06b486f5-334b-42de-9bcd-a5d7f23c5f07\/file\/36638-snellermedia-3540-06b486f5-334b-42de-9bcd-a5d7f23c5f07_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/06b486f5-334b-42de-9bcd-a5d7f23c5f07\/thumbnail\/36638-snellermedia-3540-06b486f5-334b-42de-9bcd-a5d7f23c5f07_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LOVELY LADY.pdf<\/a>\",\"li_size\":\"<a>Size : 2.21MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 325.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

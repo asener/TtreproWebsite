@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84663","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84663\/d3ed9fb1-dbf0-469e-a4a0-fffb61ab8471.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3ed9fb1-dbf0-469e-a4a0-fffb61ab8471\/d3ed9fb1-dbf0-469e-a4a0-fffb61ab8471.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EK softball Veld 4 (1150x85) - Doek linkerkant deel 1 van 40,4.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 1150cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

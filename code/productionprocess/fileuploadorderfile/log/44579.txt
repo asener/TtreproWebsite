@@ -1,0 +1,10 @@
+-----------------
+{"qid":"44579","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44579\/9cfcca3b-de40-453c-9d89-1ce823cde6fc.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9cfcca3b-de40-453c-9d89-1ce823cde6fc.jpg\",\"size\":\"10.8 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : countus-steenwijk-fotografie-roadshow-collega-27.jpg<\/a>\",\"li_size\":\"<a>Size : 10.33MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44579","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44579\/9cfcca3b-de40-453c-9d89-1ce823cde6fc.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9cfcca3b-de40-453c-9d89-1ce823cde6fc.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : countus-steenwijk-fotografie-roadshow-collega-27.jpg<\/a>\",\"li_size\":\"<a>Size : 10.33MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

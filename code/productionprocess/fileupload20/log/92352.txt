@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/92352\/02c25ef2-63d1-448f-8d2e-448c9f6548b0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/02c25ef2-63d1-448f-8d2e-448c9f6548b0\/02c25ef2-63d1-448f-8d2e-448c9f6548b0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_mastvlag 90x140FCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.43MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

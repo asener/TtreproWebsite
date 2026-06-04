@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85117","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/85117\/36184346-3e0d-4b34-9935-faa8fd25444d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/36184346-3e0d-4b34-9935-faa8fd25444d\/36184346-3e0d-4b34-9935-faa8fd25444d.jpg\",\"size\":\"18 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Den Haag acilis Rollup 85x200_6adet.pdf<\/a>\",\"li_size\":\"<a>Size : 17.16MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

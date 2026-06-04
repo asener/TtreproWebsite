@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91387","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91387\/2ef85f2a-caa2-4bb2-919a-434041fce99e.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2ef85f2a-caa2-4bb2-919a-434041fce99e.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Solas cover 6 pers.png<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 54cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

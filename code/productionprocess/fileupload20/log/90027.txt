@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90027","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90027\/12099a54-da57-48e6-a226-d139a26f7323.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/12099a54-da57-48e6-a226-d139a26f7323\/12099a54-da57-48e6-a226-d139a26f7323.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M8-C - SP - 1952X10380.pdf<\/a>\",\"li_size\":\"<a>Size : 108.44MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 1038cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

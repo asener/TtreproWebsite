@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0edee69b-e33b-48e2-8e87-2da2eb8c5668\/file\/36611-snellermedia-5621-0edee69b-e33b-48e2-8e87-2da2eb8c5668_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0edee69b-e33b-48e2-8e87-2da2eb8c5668\/thumbnail\/36611-snellermedia-5621-0edee69b-e33b-48e2-8e87-2da2eb8c5668_0.jpg\",\"size\":\"0.8 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FV-wanddoek2.pdf<\/a>\",\"li_size\":\"<a>Size : 784.86MB<\/a>\",\"li_width\":\"<a>Width : 1006.02cm<\/a>\",\"li_height\":\"<a>Height : 126.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

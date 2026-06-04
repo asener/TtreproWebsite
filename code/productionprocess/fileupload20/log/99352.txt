@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/99352\/538d47aa-406a-4ab1-a4a1-6df6a7a69fa2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/538d47aa-406a-4ab1-a4a1-6df6a7a69fa2\/538d47aa-406a-4ab1-a4a1-6df6a7a69fa2.jpg\",\"size\":\"0.6 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : excedion-bannerstand-regional-85cmx205cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

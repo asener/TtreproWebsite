@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38098","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/030b27c5-d453-4ce0-91fa-2e6e353c2525\/file\/38098-snellermedia-0-030b27c5-d453-4ce0-91fa-2e6e353c2525_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/030b27c5-d453-4ce0-91fa-2e6e353c2525\/thumbnail\/38098-snellermedia-0-030b27c5-d453-4ce0-91fa-2e6e353c2525_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollups Bitsight  - print.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 87.98cm<\/a>\",\"li_height\":\"<a>Height : 208cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

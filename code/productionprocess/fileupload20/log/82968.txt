@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82968","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6264\/82968\/f360f572-3dae-4c4e-a792-aa67b42fe1cb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f360f572-3dae-4c4e-a792-aa67b42fe1cb\/f360f572-3dae-4c4e-a792-aa67b42fe1cb.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_Hoofdveld_Rood-Wit.pdf<\/a>\",\"li_size\":\"<a>Size : 132.49MB<\/a>\",\"li_width\":\"<a>Width : 883cm<\/a>\",\"li_height\":\"<a>Height : 183cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

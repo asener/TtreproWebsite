@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92334","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5721\/92334\/f7607255-a23d-471f-a5a2-ad4f36f4aca8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f7607255-a23d-471f-a5a2-ad4f36f4aca8\/f7607255-a23d-471f-a5a2-ad4f36f4aca8.jpg\",\"size\":\"29.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BIDDINGHUIZEN DOEK 31 AUGUSTUS.pdf<\/a>\",\"li_size\":\"<a>Size : 28.08MB<\/a>\",\"li_width\":\"<a>Width : 315cm<\/a>\",\"li_height\":\"<a>Height : 146cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

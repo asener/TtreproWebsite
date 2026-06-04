@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94689","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9077\/94689\/b47ca7ae-80cf-41d7-851a-8ee030354eda.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b47ca7ae-80cf-41d7-851a-8ee030354eda\/b47ca7ae-80cf-41d7-851a-8ee030354eda.jpg\",\"size\":\"3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : menu plexi a5.pdf<\/a>\",\"li_size\":\"<a>Size : 2.82MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

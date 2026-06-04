@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/93744\/92d78634-6376-426f-98d1-51e64371ab71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/92d78634-6376-426f-98d1-51e64371ab71\/92d78634-6376-426f-98d1-51e64371ab71.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3380x1740mm Bouwdoek Kom speeddaten (DRUK).pdf<\/a>\",\"li_size\":\"<a>Size : 8.76MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80413","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6216\/80413\/2220ad88-b700-4721-9e1c-4bb365c1533a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2220ad88-b700-4721-9e1c-4bb365c1533a\/2220ad88-b700-4721-9e1c-4bb365c1533a.jpg\",\"size\":\"11.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024019 Hekdoek 't Luweland HR.pdf<\/a>\",\"li_size\":\"<a>Size : 10.98MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

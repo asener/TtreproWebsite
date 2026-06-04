@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37992","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/20a0c344-566a-464b-b8c4-7ad95c6eb566\/file\/37992-snellermedia-3540-20a0c344-566a-464b-b8c4-7ad95c6eb566_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/20a0c344-566a-464b-b8c4-7ad95c6eb566\/thumbnail\/37992-snellermedia-3540-20a0c344-566a-464b-b8c4-7ad95c6eb566_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Xummer Vlag 02.pdf<\/a>\",\"li_size\":\"<a>Size : 261.05MB<\/a>\",\"li_width\":\"<a>Width : 179.99cm<\/a>\",\"li_height\":\"<a>Height : 120.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"99039","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/0\/99039\/8cd18336-2696-4207-9405-ff28cee8adbd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8cd18336-2696-4207-9405-ff28cee8adbd\/8cd18336-2696-4207-9405-ff28cee8adbd.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Hilversum Brede Brugklas 330x85cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.53MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"99039","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/0\/99039\/8cd18336-2696-4207-9405-ff28cee8adbd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8cd18336-2696-4207-9405-ff28cee8adbd\/8cd18336-2696-4207-9405-ff28cee8adbd.jpg\",\"size\":\"0.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Hilversum Brede Brugklas 330x85cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.53MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

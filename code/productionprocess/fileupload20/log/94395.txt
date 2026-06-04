@@ -1,0 +1,10 @@
+-----------------
+{"qid":"94395","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/94395\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50HERTZ - Club Train - Banner Flag Material- 50cm width - 100cm height (2 Rings top <\/a>\",\"li_size\":\"<a>Size : 103.05MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94395","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/94395\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb\/6d52b460-d1c8-46e6-bb71-54fe1b7c53fb.jpg\",\"size\":\"0.1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50HERTZ - Club Train - Banner Flag Material- 50cm width - 100cm height (2 Rings top <\/a>\",\"li_size\":\"<a>Size : 103.05MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

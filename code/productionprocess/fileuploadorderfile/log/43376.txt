@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43376","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10007\/43376\/de2f66d3-6fa1-4e04-9fdb-67638852f11f.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/de2f66d3-6fa1-4e04-9fdb-67638852f11f.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GBCU_Bomenballogo_kleur.png<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 292cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

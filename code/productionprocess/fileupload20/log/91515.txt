@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91515","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/91515\/8f7a34c3-84e3-4451-ad81-09ddcaa622be.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f7a34c3-84e3-4451-ad81-09ddcaa622be\/8f7a34c3-84e3-4451-ad81-09ddcaa622be.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MK90021368 - Spandoek - 180 x 80 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.38MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

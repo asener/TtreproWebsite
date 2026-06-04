@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84351","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6307\/84351\/1b9c54a6-5184-4b7c-b592-675835e3ace1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1b9c54a6-5184-4b7c-b592-675835e3ace1\/1b9c54a6-5184-4b7c-b592-675835e3ace1.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek met deur Omgezoomd met ringen 3280x558 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 101.25MB<\/a>\",\"li_width\":\"<a>Width : 3280cm<\/a>\",\"li_height\":\"<a>Height : 558cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

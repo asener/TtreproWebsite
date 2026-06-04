@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86124","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8955\/86124\/dd3dbdc5-8558-4b0b-85cf-73be20d89c7e.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/dd3dbdc5-8558-4b0b-85cf-73be20d89c7e.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Final Stand Pickuo 130.png<\/a>\",\"li_size\":\"<a>Size : 0.9MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

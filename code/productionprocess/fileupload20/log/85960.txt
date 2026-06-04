@@ -1,0 +1,10 @@
+-----------------
+{"qid":"85960","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6158\/85960\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4.jpg\",\"size\":\"7.3 MB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LENF24003 Baniervlag 100x300cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.95MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85960","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6158\/85960\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4\/a0f2ca03-a432-4f01-b3c0-b8f13263dba4.jpg\",\"size\":\"7.7 MB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LENF24003 Baniervlag 100x300cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.95MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/99348\/be60a204-d743-4112-989f-a6266ecf7fc9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/be60a204-d743-4112-989f-a6266ecf7fc9\/be60a204-d743-4112-989f-a6266ecf7fc9.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Shabeng banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

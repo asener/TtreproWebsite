@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80578","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8885\/80578\/cfba614a-133c-4d29-a3e6-267d078a094d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/cfba614a-133c-4d29-a3e6-267d078a094d.jpg\",\"size\":\"7.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Panorama HR plas.jpg<\/a>\",\"li_size\":\"<a>Size : 7.31MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

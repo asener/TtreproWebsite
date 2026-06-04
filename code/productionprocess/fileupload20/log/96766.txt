@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96766","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5296\/96766\/657b5719-259c-4eca-a8f9-38d36b3508ae.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/657b5719-259c-4eca-a8f9-38d36b3508ae.jpg\",\"size\":\"9.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner-ingang-650x50cm.jpg<\/a>\",\"li_size\":\"<a>Size : 8.84MB<\/a>\",\"li_width\":\"<a>Width : 650cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

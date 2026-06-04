@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91951","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/91951\/7e7851fc-49b8-4bd3-88cd-26515c7c4af8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7e7851fc-49b8-4bd3-88cd-26515c7c4af8\/7e7851fc-49b8-4bd3-88cd-26515c7c4af8.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Logodoek 1 -  335x175 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

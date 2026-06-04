@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cf070d82-bc67-442c-8150-822078ab3d1d\/file\/36552-snellermedia-5804-cf070d82-bc67-442c-8150-822078ab3d1d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cf070d82-bc67-442c-8150-822078ab3d1d\/thumbnail\/36552-snellermedia-5804-cf070d82-bc67-442c-8150-822078ab3d1d_0.jpg\",\"size\":\"20.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 230921_rollup85x200cm_HP.pdf<\/a>\",\"li_size\":\"<a>Size : 19.07MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 210.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37258","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b7a882c9-5498-4b7b-b3c5-ecfb136f9813\/file\/37258-snellermedia-0-b7a882c9-5498-4b7b-b3c5-ecfb136f9813_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b7a882c9-5498-4b7b-b3c5-ecfb136f9813\/thumbnail\/37258-snellermedia-0-b7a882c9-5498-4b7b-b3c5-ecfb136f9813_0.jpg\",\"size\":\"44.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banners - V3.pdf<\/a>\",\"li_size\":\"<a>Size : 41.52MB<\/a>\",\"li_width\":\"<a>Width : 87cm<\/a>\",\"li_height\":\"<a>Height : 208cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

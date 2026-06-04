@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77504","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3d1c9e3b-3ec0-4f10-b5e9-aaf1e59a4f4e\/file\/77504-ttrepro-5701-3d1c9e3b-3ec0-4f10-b5e9-aaf1e59a4f4e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3d1c9e3b-3ec0-4f10-b5e9-aaf1e59a4f4e\/thumbnail\/77504-ttrepro-5701-3d1c9e3b-3ec0-4f10-b5e9-aaf1e59a4f4e_0.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50_PVC_4250x3600-secondhome-invest.pdf<\/a>\",\"li_size\":\"<a>Size : 6.45MB<\/a>\",\"li_width\":\"<a>Width : 43.99cm<\/a>\",\"li_height\":\"<a>Height : 37.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

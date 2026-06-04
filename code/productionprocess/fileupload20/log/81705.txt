@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81705","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/81705\/1716caf1-8053-464a-8b4d-16ef1c47a00a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1716caf1-8053-464a-8b4d-16ef1c47a00a\/1716caf1-8053-464a-8b4d-16ef1c47a00a.jpg\",\"size\":\"1.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek 2x1 meter 2024 versie 2.pdf<\/a>\",\"li_size\":\"<a>Size : 1.59MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

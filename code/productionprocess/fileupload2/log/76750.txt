@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76750","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce0ca3a7-f9a1-4492-a2ce-3b5a3ee5f4f9\/file\/76750-ttrepro-6387-ce0ca3a7-f9a1-4492-a2ce-3b5a3ee5f4f9.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ce0ca3a7-f9a1-4492-a2ce-3b5a3ee5f4f9\/thumbnail\/76750-ttrepro-6387-ce0ca3a7-f9a1-4492-a2ce-3b5a3ee5f4f9.jpg\",\"size\":\"9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rotterdam_stad_vlag_thumbnail.jpg<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 333cm<\/a>\",\"li_height\":\"<a>Height : 74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 4.58<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

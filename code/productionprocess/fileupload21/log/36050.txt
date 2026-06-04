@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36050","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f47778d3-adc2-4658-9e09-572a4f9743b0\/file\/36050-snellermedia-3540-f47778d3-adc2-4658-9e09-572a4f9743b0.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f47778d3-adc2-4658-9e09-572a4f9743b0\/thumbnail\/36050-snellermedia-3540-f47778d3-adc2-4658-9e09-572a4f9743b0.jpg\",\"size\":\"6.5 MB\",\"qty\":\"24\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BB VLAG.eps<\/a>\",\"li_size\":\"<a>Size : 6.16MB<\/a>\",\"li_width\":\"<a>Width : 0cm<\/a>\",\"li_height\":\"<a>Height : 0cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34975","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ce54dc0-51e6-4089-bf6b-16b12f7a0f7c\/file\/34975-snellermedia-5566-6ce54dc0-51e6-4089-bf6b-16b12f7a0f7c.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ce54dc0-51e6-4089-bf6b-16b12f7a0f7c\/thumbnail\/34975-snellermedia-5566-6ce54dc0-51e6-4089-bf6b-16b12f7a0f7c.jpg\",\"size\":\"4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Schminken.png<\/a>\",\"li_size\":\"<a>Size : 3.77MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 103.27<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

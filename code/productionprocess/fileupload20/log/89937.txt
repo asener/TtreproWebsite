@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89937","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/89937\/ec729565-7458-4ff0-8c68-8e0cc5bf286b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ec729565-7458-4ff0-8c68-8e0cc5bf286b.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 25x25 logo op 1 vel 1m2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.97MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

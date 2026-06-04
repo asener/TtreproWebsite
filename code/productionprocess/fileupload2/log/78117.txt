@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78117","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e07d87bc-7a31-42bf-8f9e-9153d30c725c\/file\/78117-ttrepro-5608-e07d87bc-7a31-42bf-8f9e-9153d30c725c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e07d87bc-7a31-42bf-8f9e-9153d30c725c\/thumbnail\/78117-ttrepro-5608-e07d87bc-7a31-42bf-8f9e-9153d30c725c_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : allen zorg 350x200 met ring v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 349.99cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

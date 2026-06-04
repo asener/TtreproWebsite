@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93356","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6072\/93356\/78b00f6a-74a4-4c17-9cae-c9335a8247ca.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/78b00f6a-74a4-4c17-9cae-c9335a8247ca\/78b00f6a-74a4-4c17-9cae-c9335a8247ca.jpg\",\"size\":\"80.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bar Menu x3 A1 - op foambord.pdf<\/a>\",\"li_size\":\"<a>Size : 76.49MB<\/a>\",\"li_width\":\"<a>Width : 59cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

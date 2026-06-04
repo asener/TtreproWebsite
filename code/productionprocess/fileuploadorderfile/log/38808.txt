@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38808","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/6e902934-34ba-4a7c-84da-8c22a8c81ae9\/file\/6e902934-34ba-4a7c-84da-8c22a8c81ae9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/6e902934-34ba-4a7c-84da-8c22a8c81ae9\/thumbnail\/6e902934-34ba-4a7c-84da-8c22a8c81ae9_0.jpg\",\"size\":\"26.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quality Slogan Event Banner.pdf<\/a>\",\"li_size\":\"<a>Size : 25.24MB<\/a>\",\"li_width\":\"<a>Width : 81cm<\/a>\",\"li_height\":\"<a>Height : 201.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

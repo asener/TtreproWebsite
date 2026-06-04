@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/96001\/37156c74-9f8b-435a-9e06-1219b83d4272.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/37156c74-9f8b-435a-9e06-1219b83d4272\/37156c74-9f8b-435a-9e06-1219b83d4272.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : opmaak C_1x H270cmxB155cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.95MB<\/a>\",\"li_width\":\"<a>Width : 155cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

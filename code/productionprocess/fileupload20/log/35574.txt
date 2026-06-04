@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35574","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57f2caa7-fd7a-4f61-8fe5-9232eb7f28a9\/file\/35574-snellermedia-5088-57f2caa7-fd7a-4f61-8fe5-9232eb7f28a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57f2caa7-fd7a-4f61-8fe5-9232eb7f28a9\/thumbnail\/35574-snellermedia-5088-57f2caa7-fd7a-4f61-8fe5-9232eb7f28a9_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Toettie banner achter (62x82 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 62.51cm<\/a>\",\"li_height\":\"<a>Height : 81.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

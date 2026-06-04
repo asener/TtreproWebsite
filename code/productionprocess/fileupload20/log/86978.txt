@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/86978\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd.jpg\",\"size\":\"2.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VRIJ_LIJF_A3_LOCATIE_DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 2.33MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/86978\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd\/a5f2fe94-f4bc-4aa6-bb95-74a7d89f9dbd.jpg\",\"size\":\"2.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VRIJ_LIJF_A3_LOCATIE_DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 2.33MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

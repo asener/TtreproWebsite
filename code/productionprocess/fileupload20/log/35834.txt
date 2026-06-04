@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35834","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cf8e322a-c8fc-443b-be70-5a82c7f64b6c\/file\/35834-snellermedia-0-cf8e322a-c8fc-443b-be70-5a82c7f64b6c.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cf8e322a-c8fc-443b-be70-5a82c7f64b6c\/thumbnail\/35834-snellermedia-0-cf8e322a-c8fc-443b-be70-5a82c7f64b6c.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Erry.jpg<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 240.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 59.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

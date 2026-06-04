@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84322","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/84322\/dad5b601-4281-48e9-b4da-94f05b6c945b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dad5b601-4281-48e9-b4da-94f05b6c945b\/dad5b601-4281-48e9-b4da-94f05b6c945b.jpg\",\"size\":\"29.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Frontlit Doek - DEZE 1x - 490cmX76cm.pdf<\/a>\",\"li_size\":\"<a>Size : 27.94MB<\/a>\",\"li_width\":\"<a>Width : 490cm<\/a>\",\"li_height\":\"<a>Height : 76cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

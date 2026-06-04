@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96564","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/96564\/2bf218ad-53d4-4e4d-a09b-c381d72e8c5f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2bf218ad-53d4-4e4d-a09b-c381d72e8c5f\/2bf218ad-53d4-4e4d-a09b-c381d72e8c5f.jpg\",\"size\":\"1.6 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel1-2 Print hoezen Cijfers 15 cm kleine finish   okser Nedlandic.pdf<\/a>\",\"li_size\":\"<a>Size : 1.51MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 166cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

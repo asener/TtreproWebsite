@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85737","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/85737\/91bf4a60-02ac-4b31-9a3c-8a0291294aff.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/91bf4a60-02ac-4b31-9a3c-8a0291294aff\/91bf4a60-02ac-4b31-9a3c-8a0291294aff.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_Tolweg_585x200_LC.pdf<\/a>\",\"li_size\":\"<a>Size : 0.81MB<\/a>\",\"li_width\":\"<a>Width : 585cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

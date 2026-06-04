@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81367","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81367\/3554912e-69a4-411d-a482-33c59294d604.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3554912e-69a4-411d-a482-33c59294d604\/3554912e-69a4-411d-a482-33c59294d604.jpg\",\"size\":\"0.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3 x frontlit Banner Boerenmarkt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.37MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

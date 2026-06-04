@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96004","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/96004\/93b5e024-38b6-4c2d-ac9d-95418e6d4b8e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/93b5e024-38b6-4c2d-ac9d-95418e6d4b8e\/93b5e024-38b6-4c2d-ac9d-95418e6d4b8e.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : opmaak F_1x H270cmxB208,5cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.94MB<\/a>\",\"li_width\":\"<a>Width : 208.5cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94571","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/94571\/f13ac386-0338-44a9-85e5-d07a3b3ce94f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f13ac386-0338-44a9-85e5-d07a3b3ce94f\/f13ac386-0338-44a9-85e5-d07a3b3ce94f.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Wand DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 131.8MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 272cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

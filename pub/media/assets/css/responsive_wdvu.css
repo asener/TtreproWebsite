@@ -1,0 +1,424 @@
+
+
+
+
+
+@media screen and (min-width: 765px) and (max-width:1199px){
+	.containerCon .topBoxLeft:before{
+		content: " " !important;
+		width: 180px !important;
+		height: 6px !important;
+		background-color: #f287b7 !important;
+		position: absolute !important;
+		right: -178px !important;
+		top: 0 !important;
+	}
+}
+@media screen and (min-width: 1200px) {
+	.containerCon .topBoxLeft:before{
+		content: " " !important;
+		width: 180px !important;
+		height: 6px !important;
+		background-color: #f287b7 !important;
+		position: absolute !important;
+		right: -178px !important;
+		top: 0 !important;
+	}
+}
+
+@media screen and (max-width: 765px){
+	.containerCon .topBoxLeft .countPage{
+		top: -222px !important;
+		right: -73px !important;
+    	font-size: 56vw !important;
+	}
+	.containerCon .topBoxLeft{
+		border-bottom-left-radius: 0px !important;
+		border-bottom-right-radius: 0px !important;
+	}
+	.containerCon .topBoxRithtTop article label{
+		font-size: 9vw !important;
+	}
+	.containerCon .topBoxRithtTopImg{
+		width: 100% !important;
+		display: flex !important;
+		justify-content: flex-end !important;
+	}
+	.containerCon .resB{
+		background-color: #fef1f6 !important;
+		padding: 20px 20px 0 20px !important;
+		margin-bottom: -25px !important;
+		border-bottom-left-radius: 10px !important;
+		border-bottom-right-radius: 10px !important;
+	}
+	.containerCon .resB div{
+		padding: 0 20px !important;
+		padding-right: 8px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -123px !important;
+		top: -255px !important;
+    	right: -44px !important;
+    	font-size: 46vw !important;
+	}
+	.containerCon .bottomBoxLeft label{
+		font-size: 7vw !important;
+	}
+	.containerCon .bottomBoxRithtTop label{
+		font-size: 12vw !important;
+	}
+	.containerCon .bottomBoxRithtTop label{
+		font-size: 7vw !important;
+	}
+	.containerCon .topBoxLeft, .bottomBoxLeft{
+		border-radius: 10px !important;
+	}
+	.containerCon .bottomBoxRithtTop{
+		background-color: rgba(97,164,188, 0.3) !important;
+		margin-top: 20px !important;
+		border-radius: 10px !important;
+		-webkit-border-radius: 10px !important;
+	}
+	.containerCon .bottomBoxRithtTop article{
+		padding: 20px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    font-size: 46vw !important;
+	    right: -35px !important;
+	    top: -233px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		height: 4px !important;
+		bottom: 0 !important;
+	}
+	.containerCon .bottomBoxRithtTop label{
+		margin-top: 0 !important;
+	}
+	.containerCon .bottomBoxRithtTop span{
+		font-size: 15px !important;
+		padding: 20px !important;
+		display: block !important;
+	}
+	.containerCon .topBoxRithtBottom{
+		border-top: 4px solid #f287b7 !important;
+		font-size: 15px !important;
+		width: 90% !important;
+		margin: 20px auto !important;
+		padding: 0 !important;
+	}
+	.containerCon .bottomBoxLeft article:before{
+		height: 4px !important;
+	}
+	.containerCon .topBoxRithtBottom article{
+		padding: 20px 0 !important;
+	}
+	.containerCon .bottomBoxLeft label{
+		line-height: 42px !important;
+	}
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -60px !important;
+	}
+	.containerCon .bottomBoxLeft article{
+		font-size: 15px !important;
+	}
+	.containerCon .bottomBoxRithtTop label{
+		line-height: 42px !important;
+	}
+	.containerCon .bottomBoxLeft article{
+		padding-top: 25px !important;
+		margin-top: 20px !important;
+	}
+	.containerCon .bottomBoxRithtTop span{
+		margin: -50px 0 -50px 0 !important;
+	}
+	.containerCon footer{
+		flex-wrap: wrap !important;
+		justify-content: center !important;
+	}
+	.containerCon footer p{
+		flex: 100% !important;
+		font-size: 5vw !important;
+		padding-left: 11px !important;
+	}
+	.containerCon footer span{
+		width: 11vw !important;
+		margin-right: 10px !important;
+	}
+	.containerCon footer a, .containerCon footer a:hover{
+		font-size: 6vw !important;
+	}
+	.containerCon .topBoxRithtTop article label{
+		line-height: 42px !important;
+	}
+	.containerCon .topBoxRithtTop article label{
+		line-height: 80px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -136px !important;
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: -111px !important;
+	}
+	.containerCon .topBoxLeft .countPage {
+	    top: -153px !important;
+	    right: -41px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -172px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    right: -24px !important;
+	    top: -148px !important;
+	}
+	.containerCon .topBoxRithtTopImg img{
+		max-width: 200px !important;
+	}
+	.containerCon .topBoxRithtBottom, .containerCon .bottomBoxRithtTop span, .containerCon .bottomBoxLeft article{
+		font-size: 25px !important;
+	}
+}
+@media screen and (max-width: 1100px){
+	.containerCon .topBoxRithtBottom, .containerCon .bottomBoxRithtTop span, .containerCon .bottomBoxLeft article{
+		font-size: 2vw !important;
+	}
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		line-height: 40px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage, .containerCon .bottomBoxRithtTop p{
+		top: -117px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		bottom: -10px !important;
+	}
+	.containerCon .bottomBoxRithtTop label{
+		margin-top: -5px !important;
+	}
+}
+
+@media screen and (max-width: 915px){
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -70px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage, .containerCon .bottomBoxRithtTop p {
+	    top: -85px !important;
+	}
+	.containerCon .topBoxLeft .countPage{
+		top: -50px !important
+	}
+	.containerCon .bottomBoxRithtTop span{
+		margin-top: 10px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		width: 112% !important;
+	}
+	.containerCon .bottomBoxLeft article, .containerCon .topBoxRithtBottom{
+		padding-top: 28px !important;
+		margin-top: 28px !important;
+	}
+	.containerCon .mrg{
+		margin-bottom: -5px !important
+	}
+}
+@media screen and (max-width: 820px){
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -125px !important;
+	}
+}
+@media screen and (max-width: 768px){
+	.containerCon .bottomBoxLeft img {
+	    margin-bottom: -74px !important;
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: -75px !important;
+	}
+}
+@media screen and (max-width: 820px){
+	.containerCon .bottomBoxRithtTop p{
+		top: -75px !important;
+	}
+}
+@media screen and (max-width: 650px){
+	.containerCon .topBoxLeft .countPage {
+	    top: -123px !important;
+	    right: -41px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -139px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    right: -24px !important;
+	    top: -118px !important;
+	}
+	.containerCon .topBoxLeft .countPage {
+	    top: -81px !important;
+	    right: -16px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -107px !important;
+		right: -13px !important;
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: -83px !important
+	}
+}
+@media screen and (max-width: 550px){
+	.containerCon .topBoxLeft .countPage {
+	    top: -123px !important;
+	    right: -41px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -117px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    right: -15px !important;
+	    top: -97px !important;
+	}
+	.containerCon .topBoxRithtTop article label{
+		line-height: normal !important;
+		font-size: 7vw !important;
+	}
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -150px !important;
+	}
+	.containerCon .topBoxRithtBottom, .containerCon .bottomBoxRithtTop span, .containerCon .bottomBoxLeft article{
+		font-size: 16px !important
+	}
+}
+@media screen and (max-width: 450px){
+	.containerCon .topBoxLeft .countPage {
+	    top: -65px !important;
+	    right: -9px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -72px !important;
+   		right: -14px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    right: -13px !important;
+    	top: -38px !important;
+	}
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		line-height: 50px !important
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -81px !important;
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: -60px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		bottom: 5px !important;
+	}
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -50px !important;
+	}
+}
+@media screen and (max-width: 414px){
+	.containerCon .topBoxLeft .countPage {
+	    top: -65px !important;
+	    right: -9px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -77px !important;
+   		right: -14px !important;
+	}
+	.containerCon .bottomBoxRithtTop p {
+	    right: -13px !important;
+    	top: -55px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		width: 111% !important;
+	}
+	.containerCon .topBoxLeft .countPage{
+		top: -75px !important;
+	}
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -60px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		bottom: -7px !important
+	}
+	.containerCon .bottomBoxRithtTop span{
+		margin-top: -32px !important;
+	}
+}
+
+@media screen and (min-height: 1368px){
+	.containerCon .bottomBoxLeft img {
+	    margin-bottom: -145px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage, .containerCon .bottomBoxRithtTop p{
+		top: -100px !important
+	}
+}
+
+@media screen and (max-width: 1024px){
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		line-height: 35px !important;
+	}
+	.containerCon .topBoxRithtBottom{
+		padding-top: 37px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		bottom: -22px !important;
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: 0px !important;
+	}
+}
+
+@media screen and (min-width: 1200px){
+	.containerCon .bottomBoxRithtTop p{
+		top: -107px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -130px; !important;
+	}
+}
+@media screen and (min-width: 1200px) {
+	.containerCon .bottomBoxRithtTop p{
+		top: -107px !important;
+	}
+	.containerCon .bottomBoxLeft .countPage{
+		top: -130px !important;
+	}
+}
+
+
+@media screen and (max-width: 360px){
+	.containerCon .bottomBoxLeft .countPage, .containerCon .topBoxLeft .countPage{
+		top: -71px !important
+	}
+	.containerCon .bottomBoxRithtTop p{
+		top: -50px !important
+	}
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		line-height: 40px !important;
+	}
+	.containerCon .bottomBoxLeft img{
+		margin-bottom: -75px !important;
+	}
+	.containerCon .bottomBoxRithtTop span{
+		margin-top: -30px !important;
+	}
+	.containerCon .bottomBoxLeft article, .containerCon .topBoxRithtBottom{
+		margin-top: 18px !important;
+	}
+	.containerCon .bottomBoxRithtTop label:before{
+		bottom: -8px !important;
+	}
+}
+
+@media (min-width:768px) and (max-width:1199px)
+{
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		font-size:3.5vw !important;
+	}
+}
+@media (min-width:1200px)
+{
+	.containerCon .topBoxRithtTop article label, .containerCon .bottomBoxRithtTop label, .containerCon .bottomBoxLeft label{
+		font-size:20px;
+	}
+}
+

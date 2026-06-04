@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95944","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/95944\/1239cea5-654e-47f5-bf35-d254c71c8fe4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1239cea5-654e-47f5-bf35-d254c71c8fe4\/1239cea5-654e-47f5-bf35-d254c71c8fe4.jpg\",\"size\":\"91.6 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blanco briefpapier TPA Cleaning Services BV.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

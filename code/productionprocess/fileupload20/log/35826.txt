@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35826","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4833db85-ac7a-45d8-aa72-8cbccdf45a3b\/file\/35826-snellermedia-5699-4833db85-ac7a-45d8-aa72-8cbccdf45a3b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4833db85-ac7a-45d8-aa72-8cbccdf45a3b\/thumbnail\/35826-snellermedia-5699-4833db85-ac7a-45d8-aa72-8cbccdf45a3b_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : World_Steak_Challenge_logos_banner_200x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 201.47cm<\/a>\",\"li_height\":\"<a>Height : 201.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

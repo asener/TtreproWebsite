@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/90522\/1ac8433e-f449-4d08-8c99-6b1a1d168bdd.tif\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1ac8433e-f449-4d08-8c99-6b1a1d168bdd.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : schets markt2 test kleuren.tif<\/a>\",\"li_size\":\"<a>Size : 113.54MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

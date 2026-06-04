@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37848","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c94dd8b1-4c80-4925-b862-720195feee7a\/file\/37848-snellermedia-0-c94dd8b1-4c80-4925-b862-720195feee7a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c94dd8b1-4c80-4925-b862-720195feee7a\/thumbnail\/37848-snellermedia-0-c94dd8b1-4c80-4925-b862-720195feee7a_0.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ATL vlaggen[5238].pdf<\/a>\",\"li_size\":\"<a>Size : 1.82MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200.03cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

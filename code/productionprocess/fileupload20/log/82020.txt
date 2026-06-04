@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82020","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8812\/82020\/053a8904-c379-4204-a27c-0b24838ab831.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/053a8904-c379-4204-a27c-0b24838ab831\/053a8904-c379-4204-a27c-0b24838ab831.jpg\",\"size\":\"46.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK_hfrst-GHtuin (1)-part-1.pdf<\/a>\",\"li_size\":\"<a>Size : 44.11MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

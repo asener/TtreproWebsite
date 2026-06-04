@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79637","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/79637\/d636a703-d833-4464-9531-0a1bf9cd0bad.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d636a703-d833-4464-9531-0a1bf9cd0bad\/d636a703-d833-4464-9531-0a1bf9cd0bad.jpg\",\"size\":\"26.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Proefstuk 70x140cm.pdf<\/a>\",\"li_size\":\"<a>Size : 25.01MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

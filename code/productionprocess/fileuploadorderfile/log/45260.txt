@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45260\/f2ab82b0-7068-4436-ba13-55a0a4661d49.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f2ab82b0-7068-4436-ba13-55a0a4661d49.jpg\",\"size\":\"13.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : A Bibble a day makes sure you slay.png<\/a>\",\"li_size\":\"<a>Size : 13.28MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

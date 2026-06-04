@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96194","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8880\/96194\/e6b124c7-1ef0-4404-b5e8-94cb73649abc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e6b124c7-1ef0-4404-b5e8-94cb73649abc\/e6b124c7-1ef0-4404-b5e8-94cb73649abc.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BKO26-29735 Straightflag_90x430cm_LinksDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.24MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

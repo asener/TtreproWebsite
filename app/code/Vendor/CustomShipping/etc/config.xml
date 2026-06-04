@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+            <customshipping>
+                <active>0</active>
+                <title>Custom Shipping Title</title>
+                <name>Custom Shipping Method Name</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Customshipping</model>
+            </customshipping>
+          <transmission2>
+                <active>0</active>
+                <title>Transmission 2</title>
+                <name>Transmission 2</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Transmission2</model>
+            </transmission2>
+            <transmission3>
+                <active>0</active>
+                <title>Transmission 3</title>
+                <name>Transmission 3</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Transmission3</model>
+            </transmission3>
+                <transmission4>
+                <active>0</active>
+                <title>Transmission 4</title>
+                <name>Transmission 4</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Transmission4</model>
+            </transmission4>
+            <transmission5>
+                <active>0</active>
+                <title>Transmission 5</title>
+                <name>Transmission 5</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Transmission5</model>
+            </transmission5>
+            <pickup>
+                <active>0</active>
+                <title>Pickup</title>
+                <name>Pickup</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Pickup</model>
+            </pickup>
+            <onbezorg>
+                <active>0</active>
+                <title>On bezorg</title>
+                <name>On bezorg</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\Onbezorg</model>
+            </onbezorg>
+            <shippingdhl>
+                <active>0</active>
+                <title>Dhl</title>
+                <name>Dhl</name>
+                <shipping_cost>10</shipping_cost>
+                <sallowspecific>0</sallowspecific>
+                <sort_order>15</sort_order>
+                <model>Vendor\CustomShipping\Model\Carrier\ShippingDhl</model>
+            </shippingdhl>
+        </carriers>
+    </default>
+</config>

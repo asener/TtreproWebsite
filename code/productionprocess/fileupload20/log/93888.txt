@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93888","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93888\/50486817-4cc5-4791-b3f4-beb0a4e15376.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/50486817-4cc5-4791-b3f4-beb0a4e15376\/50486817-4cc5-4791-b3f4-beb0a4e15376.jpg\",\"size\":\"49.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drukbestand_fantastikidz_banner_kinderdagverblijf_383x195cm (1).pdf<\/a>\",\"li_size\":\"<a>Size : 46.8MB<\/a>\",\"li_width\":\"<a>Width : 383cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

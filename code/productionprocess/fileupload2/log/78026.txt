@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78026","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/76620ca5-d94f-4b88-9660-01fd1c7de783\/file\/78026-ttrepro-6073-76620ca5-d94f-4b88-9660-01fd1c7de783_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/76620ca5-d94f-4b88-9660-01fd1c7de783\/thumbnail\/78026-ttrepro-6073-76620ca5-d94f-4b88-9660-01fd1c7de783_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJbooth banner_2000x500mm_v1_2023_House-Techno 2x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.52MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

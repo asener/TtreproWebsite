@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99551","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99551\/2c8ca6da-a391-4617-a47b-651ca3d2ea3e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2c8ca6da-a391-4617-a47b-651ca3d2ea3e\/2c8ca6da-a391-4617-a47b-651ca3d2ea3e.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2031 Beach Flag 80x220 white - 10 st.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

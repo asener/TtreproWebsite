@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77806","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/41889412-3407-4314-a097-cf61fe61dc90\/file\/77806-ttrepro-6354-41889412-3407-4314-a097-cf61fe61dc90.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/41889412-3407-4314-a097-cf61fe61dc90\/thumbnail\/77806-ttrepro-6354-41889412-3407-4314-a097-cf61fe61dc90.jpg\",\"size\":\"10.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : puntjanvenlo1.jpg<\/a>\",\"li_size\":\"<a>Size : 10.12MB<\/a>\",\"li_width\":\"<a>Width : 529cm<\/a>\",\"li_height\":\"<a>Height : 57.89cm<\/a>\",\"li_dpi\":\"<a>Dpi : 100<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

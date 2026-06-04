@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41070","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41070\/9e1cd430-cc14-4673-bd0d-161b0ba10eb8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9e1cd430-cc14-4673-bd0d-161b0ba10eb8\/9e1cd430-cc14-4673-bd0d-161b0ba10eb8.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : div_vlaggen_NUX.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

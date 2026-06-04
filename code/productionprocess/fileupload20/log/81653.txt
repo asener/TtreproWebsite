@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81653","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81653\/a342d237-5de0-4daa-879a-5499bcdb732c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a342d237-5de0-4daa-879a-5499bcdb732c\/a342d237-5de0-4daa-879a-5499bcdb732c.jpg\",\"size\":\"84.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : T.B.L3.1 4024X4360 C .pdf<\/a>\",\"li_size\":\"<a>Size : 80.62MB<\/a>\",\"li_width\":\"<a>Width : 402.4cm<\/a>\",\"li_height\":\"<a>Height : 436cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

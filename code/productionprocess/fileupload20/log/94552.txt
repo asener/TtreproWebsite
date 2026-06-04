@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5799\/94552\/dbf52ed5-921c-4948-9713-9d12c7eca993.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dbf52ed5-921c-4948-9713-9d12c7eca993\/dbf52ed5-921c-4948-9713-9d12c7eca993.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xSpandoekHira230x150cm-Omzoomd-GatenElke30cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 230cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

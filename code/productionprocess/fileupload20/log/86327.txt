@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86327","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8927\/86327\/a53f8319-fbd8-439b-b0b1-3f4f94fd8891.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a53f8319-fbd8-439b-b0b1-3f4f94fd8891\/a53f8319-fbd8-439b-b0b1-3f4f94fd8891.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek structio projects.pdf<\/a>\",\"li_size\":\"<a>Size : 0.5MB<\/a>\",\"li_width\":\"<a>Width : 346cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

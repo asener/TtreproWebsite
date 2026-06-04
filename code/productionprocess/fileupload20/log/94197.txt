@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94197","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/94197\/814aedb2-9ee6-44d5-9f33-7b7bba159b48.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/814aedb2-9ee6-44d5-9f33-7b7bba159b48\/814aedb2-9ee6-44d5-9f33-7b7bba159b48.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Stefan.pdf<\/a>\",\"li_size\":\"<a>Size : 10.27MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

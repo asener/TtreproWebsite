@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82700","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5564\/82700\/5c66ea02-03af-4190-bc03-4e11a44a4603.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5c66ea02-03af-4190-bc03-4e11a44a4603\/5c66ea02-03af-4190-bc03-4e11a44a4603.jpg\",\"size\":\"14.5 MB\",\"qty\":\"21\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1-Milli Gorus -- NOORD-NEDERLAND-1.pdf<\/a>\",\"li_size\":\"<a>Size : 13.87MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41364","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41364\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9.jpg\",\"size\":\"51.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van LOGO NETBANNERS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41364","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41364\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9\/e96e12f3-641d-4042-96b5-ab41ec7b6ca9.jpg\",\"size\":\"51.9 KB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van LOGO NETBANNERS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

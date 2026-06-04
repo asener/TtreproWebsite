@@ -1,0 +1,12 @@
+# Klasör listelemesini kapat
+Options -Indexes
+
+# Tüm erişimleri reddet
+Require all denied
+
+# Eski Apache sürümleri için (2.2)
+#Order deny,allow
+#Deny from all
+
+# İsteğe bağlı: Hata kodunu özellikle 403 olarak belirt
+ErrorDocument 403 /index.php

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/42457392-1a70-48b3-9020-8a53565a5b41\/file\/34530-snellermedia-0-42457392-1a70-48b3-9020-8a53565a5b41.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/42457392-1a70-48b3-9020-8a53565a5b41\/thumbnail\/34530-snellermedia-0-42457392-1a70-48b3-9020-8a53565a5b41.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Robert Mannaert plechtige communie.jpg<\/a>\",\"li_size\":\"<a>Size : 1.9MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 216.22cm<\/a>\",\"li_dpi\":\"<a>Dpi : 75.95<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/42457392-1a70-48b3-9020-8a53565a5b41\/file\/34530-snellermedia-0-42457392-1a70-48b3-9020-8a53565a5b41.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/42457392-1a70-48b3-9020-8a53565a5b41\/thumbnail\/34530-snellermedia-0-42457392-1a70-48b3-9020-8a53565a5b41.jpg\",\"size\":\"2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Robert Mannaert plechtige communie.jpg<\/a>\",\"li_size\":\"<a>Size : 1.9MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 216.22cm<\/a>\",\"li_dpi\":\"<a>Dpi : 75.95<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

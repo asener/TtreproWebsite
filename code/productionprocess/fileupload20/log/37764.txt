@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37764","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/37ceb9bc-01f4-4469-9fb2-4ce59cdbc4fd\/file\/37764-snellermedia-6091-37ceb9bc-01f4-4469-9fb2-4ce59cdbc4fd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/37ceb9bc-01f4-4469-9fb2-4ce59cdbc4fd\/thumbnail\/37764-snellermedia-6091-37ceb9bc-01f4-4469-9fb2-4ce59cdbc4fd_0.jpg\",\"size\":\"1.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Untitled_design-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 60.01cm<\/a>\",\"li_height\":\"<a>Height : 26cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

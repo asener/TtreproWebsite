@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91846","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91846\/96b94906-a192-46ee-b425-163d7760c439.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/96b94906-a192-46ee-b425-163d7760c439.jpg\",\"size\":\"2.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Imo png.png<\/a>\",\"li_size\":\"<a>Size : 2.52MB<\/a>\",\"li_width\":\"<a>Width : 103cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

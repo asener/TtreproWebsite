@@ -1,0 +1,15 @@
+-----------------
+{"qid":"95683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/95683\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"size\":\"25.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek-Wagen 300x70cm (150dpi).jpg<\/a>\",\"li_size\":\"<a>Size : 24.69MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/95683\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"size\":\"25.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek-Wagen 300x70cm (150dpi).jpg<\/a>\",\"li_size\":\"<a>Size : 24.69MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/95683\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/de8ef7b9-f40b-409b-a8fd-8f18180a0f7b.jpg\",\"size\":\"27.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek-Wagen 300x70cm (150dpi).jpg<\/a>\",\"li_size\":\"<a>Size : 24.69MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

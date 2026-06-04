@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89990","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/89990\/0f279c34-1dfd-424e-9857-eef8d82db0d8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f279c34-1dfd-424e-9857-eef8d82db0d8\/0f279c34-1dfd-424e-9857-eef8d82db0d8.jpg\",\"size\":\"13.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2025 03 THERMO In-Cosmetics 2.9x2.5.pdf<\/a>\",\"li_size\":\"<a>Size : 13.25MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

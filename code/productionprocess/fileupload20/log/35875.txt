@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35875","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2f85c454-ffdd-4497-bbd8-5c9ec602da61\/file\/35875-snellermedia-0-2f85c454-ffdd-4497-bbd8-5c9ec602da61.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2f85c454-ffdd-4497-bbd8-5c9ec602da61\/thumbnail\/35875-snellermedia-0-2f85c454-ffdd-4497-bbd8-5c9ec602da61.jpg\",\"size\":\"71.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner150.jpg<\/a>\",\"li_size\":\"<a>Size : 67.99MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 64.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

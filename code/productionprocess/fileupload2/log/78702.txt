@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78702","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3618beaf-e1c3-4ff0-ad18-c1d9154e7ac6\/file\/78702-ttrepro-6354-3618beaf-e1c3-4ff0-ad18-c1d9154e7ac6.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3618beaf-e1c3-4ff0-ad18-c1d9154e7ac6\/thumbnail\/78702-ttrepro-6354-3618beaf-e1c3-4ff0-ad18-c1d9154e7ac6.jpg\",\"size\":\"11.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 250x100straatjeemma.jpg<\/a>\",\"li_size\":\"<a>Size : 10.82MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87372","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/87372\/6b084e06-157a-497f-8bd9-6e17fd59a330.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6b084e06-157a-497f-8bd9-6e17fd59a330\/6b084e06-157a-497f-8bd9-6e17fd59a330.jpg\",\"size\":\"56.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek schoonzus 338x174 1op1.pdf<\/a>\",\"li_size\":\"<a>Size : 53.85MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

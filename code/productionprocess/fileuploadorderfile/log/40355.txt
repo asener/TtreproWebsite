@@ -1,0 +1,15 @@
+-----------------
+{"qid":"40355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2e06541f-a726-45e8-ad19-7dd892421e86\/2e06541f-a726-45e8-ad19-7dd892421e86_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2e06541f-a726-45e8-ad19-7dd892421e86\/2e06541f-a726-45e8-ad19-7dd892421e86_0.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afvalbordjes 7h.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 45<\/a>\",\"li_height\":\"<a>Height : 30<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2e06541f-a726-45e8-ad19-7dd892421e86\/2e06541f-a726-45e8-ad19-7dd892421e86_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2e06541f-a726-45e8-ad19-7dd892421e86\/2e06541f-a726-45e8-ad19-7dd892421e86_0.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afvalbordjes 7h.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 45<\/a>\",\"li_height\":\"<a>Height : 30<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"40355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/40355\/9366fe7d-2575-4c8b-a736-05e0994f5065.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9366fe7d-2575-4c8b-a736-05e0994f5065\/9366fe7d-2575-4c8b-a736-05e0994f5065.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afvalbordjes 7h-pages-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 45cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

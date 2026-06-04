@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7c78e3b0-753e-4fa4-888c-643997861ef6\/file\/7c78e3b0-753e-4fa4-888c-643997861ef6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7c78e3b0-753e-4fa4-888c-643997861ef6\/thumbnail\/7c78e3b0-753e-4fa4-888c-643997861ef6_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAPC_logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 67.73cm<\/a>\",\"li_height\":\"<a>Height : 22.58cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

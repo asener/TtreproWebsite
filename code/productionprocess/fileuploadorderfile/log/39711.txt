@@ -1,0 +1,5 @@
+-----------------
+{"qid":"39711","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/39711\/e8d5b3dd-8c55-4f99-a7c8-4d19e0b2590d.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e8d5b3dd-8c55-4f99-a7c8-4d19e0b2590d\/e8d5b3dd-8c55-4f99-a7c8-4d19e0b2590d.jpg\",\"size\":\"91.5 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Almbouw-banniervlaggen-2019-V3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

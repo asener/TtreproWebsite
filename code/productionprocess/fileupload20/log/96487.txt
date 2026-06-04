@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96487","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/96487\/e284482d-b199-49c8-8448-37df1606e61b.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e284482d-b199-49c8-8448-37df1606e61b.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Firebird solas cover MY.png<\/a>\",\"li_size\":\"<a>Size : 1.62MB<\/a>\",\"li_width\":\"<a>Width : 96cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

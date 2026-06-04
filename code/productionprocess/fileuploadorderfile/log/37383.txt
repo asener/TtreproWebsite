@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37383","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df803c9f-ed76-48e7-8a08-1bd9306e8d4c\/file\/37383-snellermedia-0-df803c9f-ed76-48e7-8a08-1bd9306e8d4c.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df803c9f-ed76-48e7-8a08-1bd9306e8d4c\/thumbnail\/37383-snellermedia-0-df803c9f-ed76-48e7-8a08-1bd9306e8d4c.jpg\",\"size\":\"21.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo_expatica_Logo_Expatica_02 (1).png<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 20.32<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

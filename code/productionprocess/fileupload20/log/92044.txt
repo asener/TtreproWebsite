@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92044","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/92044\/92c2fa56-286b-4c60-a42d-6c9d8cd5b103.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/92c2fa56-286b-4c60-a42d-6c9d8cd5b103\/92c2fa56-286b-4c60-a42d-6c9d8cd5b103.jpg\",\"size\":\"22.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2252841_Bouwhekdoek TT Regels_3380x1740mm_003.pdf<\/a>\",\"li_size\":\"<a>Size : 21.6MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

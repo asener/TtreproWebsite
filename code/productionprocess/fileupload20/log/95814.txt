@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95814","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/95814\/64092d60-a896-40d5-b882-345f2e498d90.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/64092d60-a896-40d5-b882-345f2e498d90\/64092d60-a896-40d5-b882-345f2e498d90.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek tribune.pdf<\/a>\",\"li_size\":\"<a>Size : 399.51MB<\/a>\",\"li_width\":\"<a>Width : 1170cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

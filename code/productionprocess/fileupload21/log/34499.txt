@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34499","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc35b860-02de-4b1d-baac-14ac2296e557\/file\/34499-snellermedia-0-cc35b860-02de-4b1d-baac-14ac2296e557.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc35b860-02de-4b1d-baac-14ac2296e557\/thumbnail\/34499-snellermedia-0-cc35b860-02de-4b1d-baac-14ac2296e557.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Roy 1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 52.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 16.65<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

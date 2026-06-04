@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42962","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42962\/0428b89c-9fc2-4e9b-a7ca-391a7d6844a5.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/0428b89c-9fc2-4e9b-a7ca-391a7d6844a5.jpg\",\"size\":\"14.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jouw alineatekst.png<\/a>\",\"li_size\":\"<a>Size : 14.06MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

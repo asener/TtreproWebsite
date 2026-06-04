@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75699","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2b8883f3-14c3-407b-b894-c731576fac82\/file\/75699-ttrepro-6321-2b8883f3-14c3-407b-b894-c731576fac82_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2b8883f3-14c3-407b-b894-c731576fac82\/thumbnail\/75699-ttrepro-6321-2b8883f3-14c3-407b-b894-c731576fac82_0.jpg\",\"size\":\"37.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR 2023-0056-37 LW1916 banner Ripening.pdf<\/a>\",\"li_size\":\"<a>Size : 35.8MB<\/a>\",\"li_width\":\"<a>Width : 380.01cm<\/a>\",\"li_height\":\"<a>Height : 380.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

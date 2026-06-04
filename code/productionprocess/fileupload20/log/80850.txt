@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80850","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80850\/8f25bc26-0aa4-41fc-90ad-f80e152b613e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f25bc26-0aa4-41fc-90ad-f80e152b613e\/8f25bc26-0aa4-41fc-90ad-f80e152b613e.jpg\",\"size\":\"11.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 725-360 - Immo Portugal.pdf<\/a>\",\"li_size\":\"<a>Size : 10.62MB<\/a>\",\"li_width\":\"<a>Width : 725cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

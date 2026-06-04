@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37516","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6dd3222b-9abd-4050-8d54-5888ed62040e\/file\/37516-snellermedia-5914-6dd3222b-9abd-4050-8d54-5888ed62040e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6dd3222b-9abd-4050-8d54-5888ed62040e\/thumbnail\/37516-snellermedia-5914-6dd3222b-9abd-4050-8d54-5888ed62040e_0.jpg\",\"size\":\"3.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-MiCOM-p40-PullUp-banner-33x80-HRWC.pdf<\/a>\",\"li_size\":\"<a>Size : 2.91MB<\/a>\",\"li_width\":\"<a>Width : 87.84cm<\/a>\",\"li_height\":\"<a>Height : 207.22cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

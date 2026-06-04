@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75702","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/46e4d54f-e366-4e04-8fba-46870b93bcfe\/file\/75702-ttrepro-5943-46e4d54f-e366-4e04-8fba-46870b93bcfe_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/46e4d54f-e366-4e04-8fba-46870b93bcfe\/thumbnail\/75702-ttrepro-5943-46e4d54f-e366-4e04-8fba-46870b93bcfe_0.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Booth_Side 509x2105mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.86MB<\/a>\",\"li_width\":\"<a>Width : 50.91cm<\/a>\",\"li_height\":\"<a>Height : 210.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

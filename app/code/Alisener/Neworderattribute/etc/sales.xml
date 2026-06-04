@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Sales:etc/sales.xsd">
+    <section name="quote">
+        <group name="totals">
+
+            <item name="softwarepms" instance="Alisener\Neworderattribute\Model\Quote\Total\Softwarepms" sort_order="150"/>
+	
+            <item name="hardwarepms" instance="Alisener\Neworderattribute\Model\Quote\Total\Hardwarepms" sort_order="150"/>
+	
+            <item name="extrafee" instance="Alisener\Neworderattribute\Model\Quote\Total\Extrafee" sort_order="150"/>
+	
+        </group>
+    </section>
+ <section name="order_invoice">
+        <group name="totals">
+
+            <item name="softwarepms" instance="Alisener\Neworderattribute\Model\Invoice\Total\Softwarepms" sort_order="160"/>
+	
+            <item name="hardwarepms" instance="Alisener\Neworderattribute\Model\Invoice\Total\Hardwarepms" sort_order="160"/>
+	
+            <item name="extrafee" instance="Alisener\Neworderattribute\Model\Invoice\Total\Extrafee" sort_order="160"/>
+	
+        </group>
+    </section>
+ <section name="order_creditmemo">
+        <group name="totals">
+
+            <item name="softwarepms" instance="Alisener\Neworderattribute\Model\Creditmemo\Total\Softwarepms" sort_order="160"/>
+	
+            <item name="hardwarepms" instance="Alisener\Neworderattribute\Model\Creditmemo\Total\Hardwarepms" sort_order="160"/>
+	
+            <item name="extrafee" instance="Alisener\Neworderattribute\Model\Creditmemo\Total\Extrafee" sort_order="160"/>
+	
+        </group>
+    </section>
+</config>

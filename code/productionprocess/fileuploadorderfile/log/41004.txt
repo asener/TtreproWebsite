@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41004","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12837fc7-f984-4f02-9fae-4fff48095c3a\/12837fc7-f984-4f02-9fae-4fff48095c3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/12837fc7-f984-4f02-9fae-4fff48095c3a\/12837fc7-f984-4f02-9fae-4fff48095c3a_0.jpg\",\"size\":\"91.1 MB\",\"qty\":\"1000\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak A5 flyer Sparkling drink.pdf<\/a>\",\"li_size\":\"<a>Size : 43.43MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

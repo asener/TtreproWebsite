@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94608","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/94608\/d11929b7-adda-43a8-b055-9ab7fa228665.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d11929b7-adda-43a8-b055-9ab7fa228665\/d11929b7-adda-43a8-b055-9ab7fa228665.jpg\",\"size\":\"17 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16759_Poster_Open_Dagen_De_Meern_2025.pdf<\/a>\",\"li_size\":\"<a>Size : 16.24MB<\/a>\",\"li_width\":\"<a>Width : 59.4cm<\/a>\",\"li_height\":\"<a>Height : 84.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37336","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a05490ba-29ec-4fc9-9b8b-0ca97da18692\/file\/37336-snellermedia-3540-a05490ba-29ec-4fc9-9b8b-0ca97da18692_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a05490ba-29ec-4fc9-9b8b-0ca97da18692\/thumbnail\/37336-snellermedia-3540-a05490ba-29ec-4fc9-9b8b-0ca97da18692_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"zemin pms 268 harfler beyaz olacak\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Volt.pdf<\/a>\",\"li_size\":\"<a>Size : 1.3MB<\/a>\",\"li_width\":\"<a>Width : 12.74cm<\/a>\",\"li_height\":\"<a>Height : 5.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

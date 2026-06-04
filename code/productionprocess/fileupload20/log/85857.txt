@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85857","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5451\/85857\/23c24cf4-2d1e-4318-96e1-a32ed3165652.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/23c24cf4-2d1e-4318-96e1-a32ed3165652\/23c24cf4-2d1e-4318-96e1-a32ed3165652.jpg\",\"size\":\"10.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : buiten spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 9.74MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 289cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91748","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/91748\/a2bbca1e-6fe6-4a78-bba6-be3b25c67fdb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a2bbca1e-6fe6-4a78-bba6-be3b25c67fdb\/a2bbca1e-6fe6-4a78-bba6-be3b25c67fdb.jpg\",\"size\":\"1.5 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PEKA24-0080_Vlaggenmast banier_01_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.41MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

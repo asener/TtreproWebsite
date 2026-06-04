@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34652","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7451facf-3ae4-4b9c-b31b-d5e5fc3c63c0\/file\/34652-snellermedia-3540-7451facf-3ae4-4b9c-b31b-d5e5fc3c63c0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7451facf-3ae4-4b9c-b31b-d5e5fc3c63c0\/thumbnail\/34652-snellermedia-3540-7451facf-3ae4-4b9c-b31b-d5e5fc3c63c0_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0008855344064-verhaeg ontwerp 1.pdf<\/a>\",\"li_size\":\"<a>Size : 2.68MB<\/a>\",\"li_width\":\"<a>Width : 59.27cm<\/a>\",\"li_height\":\"<a>Height : 253.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

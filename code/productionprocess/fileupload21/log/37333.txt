@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0394ad5-52ae-4d92-a1d2-dc0d49089255\/file\/37333-snellermedia-0-c0394ad5-52ae-4d92-a1d2-dc0d49089255_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0394ad5-52ae-4d92-a1d2-dc0d49089255\/thumbnail\/37333-snellermedia-0-c0394ad5-52ae-4d92-a1d2-dc0d49089255_0.jpg\",\"size\":\"4.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Studio Sanne Fotografie.pdf<\/a>\",\"li_size\":\"<a>Size : 3.94MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

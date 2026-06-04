@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90567","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9016\/90567\/6bf6039d-e370-4ef2-ac10-1b3425826ed3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6bf6039d-e370-4ef2-ac10-1b3425826ed3\/6bf6039d-e370-4ef2-ac10-1b3425826ed3.jpg\",\"size\":\"0.7 MB\",\"qty\":\"7\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 250699_Woonwaard_bouwdoek_3380x1740.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

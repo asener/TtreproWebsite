@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86769","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6161\/86769\/d8b6e1e5-3c67-46f4-9d65-bd6a5f8dc193.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d8b6e1e5-3c67-46f4-9d65-bd6a5f8dc193\/d8b6e1e5-3c67-46f4-9d65-bd6a5f8dc193.jpg\",\"size\":\"1.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2xSpandoek-200x200cm-Omzoomd-4GatenBoven-4GatenOnder.pdf<\/a>\",\"li_size\":\"<a>Size : 1.71MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

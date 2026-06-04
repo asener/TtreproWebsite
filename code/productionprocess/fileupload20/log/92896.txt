@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92896","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/92896\/bd7e01b0-d69a-4354-a6fb-9c29593bb0f1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bd7e01b0-d69a-4354-a6fb-9c29593bb0f1\/bd7e01b0-d69a-4354-a6fb-9c29593bb0f1.jpg\",\"size\":\"0.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TCS_Vlag_150x100CM_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

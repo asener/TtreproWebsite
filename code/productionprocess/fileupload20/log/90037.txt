@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90037","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90037\/514a95e8-f2be-4e27-a75b-bda8da1e3e54.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/514a95e8-f2be-4e27-a75b-bda8da1e3e54\/514a95e8-f2be-4e27-a75b-bda8da1e3e54.jpg\",\"size\":\"31.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M1-D - SP - 260X19364 .pdf<\/a>\",\"li_size\":\"<a>Size : 30.37MB<\/a>\",\"li_width\":\"<a>Width : 26cm<\/a>\",\"li_height\":\"<a>Height : 1936.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

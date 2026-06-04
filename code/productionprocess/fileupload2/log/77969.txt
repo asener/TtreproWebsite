@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77969","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/86b6488c-6f42-4a7a-bbed-56becd0f01b7\/file\/77969-ttrepro-5967-86b6488c-6f42-4a7a-bbed-56becd0f01b7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/86b6488c-6f42-4a7a-bbed-56becd0f01b7\/thumbnail\/77969-ttrepro-5967-86b6488c-6f42-4a7a-bbed-56becd0f01b7_0.jpg\",\"size\":\"6.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Inritdoek 380x70 - Aircoservice [PRINT   SNIJTEKENS].pdf<\/a>\",\"li_size\":\"<a>Size : 5.85MB<\/a>\",\"li_width\":\"<a>Width : 40.5cm<\/a>\",\"li_height\":\"<a>Height : 9.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

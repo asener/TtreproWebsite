@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/01f304a5-a523-428b-b903-2cd54fc88a45\/file\/78507-ttrepro-5921-01f304a5-a523-428b-b903-2cd54fc88a45_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/01f304a5-a523-428b-b903-2cd54fc88a45\/thumbnail\/78507-ttrepro-5921-01f304a5-a523-428b-b903-2cd54fc88a45_0.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SLUIZ ENTRANCE SIGNAL 298X250.pdf<\/a>\",\"li_size\":\"<a>Size : 3.7MB<\/a>\",\"li_width\":\"<a>Width : 306cm<\/a>\",\"li_height\":\"<a>Height : 257.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

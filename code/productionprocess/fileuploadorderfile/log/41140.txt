@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41140","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41140\/b0ce345a-5905-48dc-a444-3efb3b0d7d8b.jpeg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/b0ce345a-5905-48dc-a444-3efb3b0d7d8b.jpg\",\"size\":\"34.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2024-02-15 at 14.50.25.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

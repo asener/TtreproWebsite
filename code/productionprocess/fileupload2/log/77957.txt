@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77957","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b1e191d2-0031-4474-ad48-51e09ed05484\/file\/77957-ttrepro-5877-b1e191d2-0031-4474-ad48-51e09ed05484_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b1e191d2-0031-4474-ad48-51e09ed05484\/thumbnail\/77957-ttrepro-5877-b1e191d2-0031-4474-ad48-51e09ed05484_0.jpg\",\"size\":\"6.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DVO doek aantal prefab t_m 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 5.36MB<\/a>\",\"li_width\":\"<a>Width : 150.6cm<\/a>\",\"li_height\":\"<a>Height : 150.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

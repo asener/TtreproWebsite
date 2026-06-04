@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79374","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/79374\/eb74b470-57d3-40d2-9ec1-98fa2ca96672.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/eb74b470-57d3-40d2-9ec1-98fa2ca96672\/eb74b470-57d3-40d2-9ec1-98fa2ca96672.jpg\",\"size\":\"2.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BCU Balanceren Montage.pdf<\/a>\",\"li_size\":\"<a>Size : 2.59MB<\/a>\",\"li_width\":\"<a>Width : 295cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

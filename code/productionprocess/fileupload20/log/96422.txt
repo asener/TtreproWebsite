@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96422","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/96422\/ad88f2d9-e8c5-4bab-b720-b086b41ac223.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ad88f2d9-e8c5-4bab-b720-b086b41ac223\/ad88f2d9-e8c5-4bab-b720-b086b41ac223.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KerkadLek Spandoek Pasen 200x150_V2 LC_DEF SN.pdf<\/a>\",\"li_size\":\"<a>Size : 3.11MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

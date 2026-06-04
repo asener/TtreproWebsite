@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90680","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9018\/90680\/2d8db23d-51bc-4186-928f-b6eea942ec9a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2d8db23d-51bc-4186-928f-b6eea942ec9a\/2d8db23d-51bc-4186-928f-b6eea942ec9a.jpg\",\"size\":\"7.4 MB\",\"qty\":\"16\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1. Beachflag ringaanduiding rechts 80x315cm kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 7.05MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

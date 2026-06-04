@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84193","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8932\/84193\/d0b1c090-6d75-4e41-bd3c-1e7f6d60aa84.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d0b1c090-6d75-4e41-bd3c-1e7f6d60aa84.jpg\",\"size\":\"1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner_municipal_spotify.jpg<\/a>\",\"li_size\":\"<a>Size : 968.51MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84193","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8932\/84193\/d0b1c090-6d75-4e41-bd3c-1e7f6d60aa84.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d0b1c090-6d75-4e41-bd3c-1e7f6d60aa84.jpg\",\"size\":\"1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner_municipal_spotify.jpg<\/a>\",\"li_size\":\"<a>Size : 968.51MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

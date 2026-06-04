@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77055","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8753cf57-3a65-4cb0-8e77-bda45544622c\/file\/77055-ttrepro-6028-8753cf57-3a65-4cb0-8e77-bda45544622c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8753cf57-3a65-4cb0-8e77-bda45544622c\/thumbnail\/77055-ttrepro-6028-8753cf57-3a65-4cb0-8e77-bda45544622c_0.jpg\",\"size\":\"6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : __BANNER - 200x100-djbooth - 2x.pdf<\/a>\",\"li_size\":\"<a>Size : 5.71MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

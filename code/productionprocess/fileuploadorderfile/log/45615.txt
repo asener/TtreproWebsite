@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45615","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12629\/45615\/9598c842-782c-44a5-8d71-67cbfc62ce8d.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9598c842-782c-44a5-8d71-67cbfc62ce8d.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll up banner photo.png<\/a>\",\"li_size\":\"<a>Size : 2.39MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

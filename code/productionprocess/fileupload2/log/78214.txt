@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78214","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dd5b9c69-b5ae-4251-8b75-894702505532\/file\/78214-ttrepro-6299-dd5b9c69-b5ae-4251-8b75-894702505532.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dd5b9c69-b5ae-4251-8b75-894702505532\/thumbnail\/78214-ttrepro-6299-dd5b9c69-b5ae-4251-8b75-894702505532.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Peesdoek_130x80.ai<\/a>\",\"li_size\":\"<a>Size : 199.82MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 80.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

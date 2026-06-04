@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/85310\/75ce2406-9745-4c81-b9ca-59e2d724a825.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/75ce2406-9745-4c81-b9ca-59e2d724a825\/75ce2406-9745-4c81-b9ca-59e2d724a825.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK KLEIN( 387CM X 383 .pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 383cm<\/a>\",\"li_height\":\"<a>Height : 387cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

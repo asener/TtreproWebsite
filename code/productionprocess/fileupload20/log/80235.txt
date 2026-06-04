@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80235","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/80235\/624bfe74-bc0e-4399-961b-5c6f6cd3159f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/624bfe74-bc0e-4399-961b-5c6f6cd3159f\/624bfe74-bc0e-4399-961b-5c6f6cd3159f.jpg\",\"size\":\"2.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BORD BOVENKANT.pdf<\/a>\",\"li_size\":\"<a>Size : 2.77MB<\/a>\",\"li_width\":\"<a>Width : 54cm<\/a>\",\"li_height\":\"<a>Height : 19.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

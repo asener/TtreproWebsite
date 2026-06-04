@@ -1,0 +1,10 @@
+-----------------
+{"qid":"95749","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5445\/95749\/f1d813d0-bbb4-4115-97ce-0fee873fbc94.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f1d813d0-bbb4-4115-97ce-0fee873fbc94\/f1d813d0-bbb4-4115-97ce-0fee873fbc94.jpg\",\"size\":\"30.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fotos raam etna  links 100 cm x 222 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 28.99MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 222cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95749","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5445\/95749\/f1d813d0-bbb4-4115-97ce-0fee873fbc94.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f1d813d0-bbb4-4115-97ce-0fee873fbc94\/f1d813d0-bbb4-4115-97ce-0fee873fbc94.jpg\",\"size\":\"31.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fotos raam etna  links 100 cm x 222 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 28.99MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 222cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

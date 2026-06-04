@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2106ce91-b1f9-482a-940c-5ce42a427f54\/file\/78173-ttrepro-5701-2106ce91-b1f9-482a-940c-5ce42a427f54_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2106ce91-b1f9-482a-940c-5ce42a427f54\/thumbnail\/78173-ttrepro-5701-2106ce91-b1f9-482a-940c-5ce42a427f54_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wasstraat_1900x1480mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 192.33cm<\/a>\",\"li_height\":\"<a>Height : 150.32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

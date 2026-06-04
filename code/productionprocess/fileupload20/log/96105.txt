@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96105","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/96105\/892c360e-1f7a-42ae-86c5-27d046b7aada.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/892c360e-1f7a-42ae-86c5-27d046b7aada\/892c360e-1f7a-42ae-86c5-27d046b7aada.jpg\",\"size\":\"0.1 MB\",\"qty\":\"7\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ITH spandoek 220x135cm PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

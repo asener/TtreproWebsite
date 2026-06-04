@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80513","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/d0d8327f-f3ee-4925-9dd8-6372f5c0c671\/d0d8327f-f3ee-4925-9dd8-6372f5c0c671_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d0d8327f-f3ee-4925-9dd8-6372f5c0c671\/d0d8327f-f3ee-4925-9dd8-6372f5c0c671_0.jpg\",\"size\":\"96 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EPC_vlag 1x3mtr.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

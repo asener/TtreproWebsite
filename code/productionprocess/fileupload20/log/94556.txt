@@ -1,0 +1,15 @@
+-----------------
+{"qid":"94556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94556\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c.jpg\",\"size\":\"17.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print_Hekwerkbanner_AANGEPAST.pdf<\/a>\",\"li_size\":\"<a>Size : 16.27MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94556\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c\/e604af84-24fd-4bcb-9ca6-8bc6a45f355c.jpg\",\"size\":\"17.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print_Hekwerkbanner_AANGEPAST.pdf<\/a>\",\"li_size\":\"<a>Size : 16.27MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94556\/1c40f717-fc36-4a3a-8796-deb3c23e918f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1c40f717-fc36-4a3a-8796-deb3c23e918f\/1c40f717-fc36-4a3a-8796-deb3c23e918f.jpg\",\"size\":\"17.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print_Hekwerkbanner_AANGEPAST.pdf<\/a>\",\"li_size\":\"<a>Size : 16.27MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

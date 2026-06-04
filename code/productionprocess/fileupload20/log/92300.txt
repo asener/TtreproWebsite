@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92300","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/92300\/9da64de4-290c-4050-96ef-0533cecf5736.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9da64de4-290c-4050-96ef-0533cecf5736\/9da64de4-290c-4050-96ef-0533cecf5736.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : epc-2507071327-backdrop-legends-v5 - CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

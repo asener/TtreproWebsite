@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46237","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46237\/32fc5cec-59ed-46c3-b5b4-e8a9f70ed2db.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/32fc5cec-59ed-46c3-b5b4-e8a9f70ed2db.jpg\",\"size\":\"15.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Afvallen zonder honger.png<\/a>\",\"li_size\":\"<a>Size : 14.62MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79710","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/79710\/69e31217-13be-462b-aca7-7a307de617a2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/69e31217-13be-462b-aca7-7a307de617a2\/69e31217-13be-462b-aca7-7a307de617a2.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ernst-Luim_PosterA3_v03_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.91MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

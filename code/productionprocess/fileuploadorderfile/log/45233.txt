@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5829\/45233\/0dd614e2-59f7-4fc6-9441-02806baff461.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0dd614e2-59f7-4fc6-9441-02806baff461\/0dd614e2-59f7-4fc6-9441-02806baff461.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AGS Paris_200x200cm Print File.pdf<\/a>\",\"li_size\":\"<a>Size : 3.03MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5829\/45233\/0dd614e2-59f7-4fc6-9441-02806baff461.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0dd614e2-59f7-4fc6-9441-02806baff461\/0dd614e2-59f7-4fc6-9441-02806baff461.jpg\",\"size\":\"3.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AGS Paris_200x200cm Print File.pdf<\/a>\",\"li_size\":\"<a>Size : 3.03MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43014","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9506\/43014\/17f45a1a-04cc-4309-8ec7-0b9b87f51a07.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/17f45a1a-04cc-4309-8ec7-0b9b87f51a07\/17f45a1a-04cc-4309-8ec7-0b9b87f51a07.jpg\",\"size\":\"8.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Buitenbord Belgi\u00eb (10 x dibond plaat).pdf<\/a>\",\"li_size\":\"<a>Size : 7.88MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

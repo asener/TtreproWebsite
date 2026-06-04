@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81613","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81613\/8c7b8902-7b99-4819-bfa9-5128b0733074.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8c7b8902-7b99-4819-bfa9-5128b0733074\/8c7b8902-7b99-4819-bfa9-5128b0733074.jpg\",\"size\":\"59.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : H.B.VT.2 1950X690 4X.pdf<\/a>\",\"li_size\":\"<a>Size : 57.15MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 690cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90498","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/90498\/da6964ea-ed78-46f7-af41-1f7f8b8e4c10.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/da6964ea-ed78-46f7-af41-1f7f8b8e4c10\/da6964ea-ed78-46f7-af41-1f7f8b8e4c10.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : eve banner 1038x70 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 173.21MB<\/a>\",\"li_width\":\"<a>Width : 1038cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

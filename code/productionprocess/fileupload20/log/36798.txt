@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36798","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab880dd8-497c-41ba-b200-eeb258b983c8\/file\/36798-snellermedia-0-ab880dd8-497c-41ba-b200-eeb258b983c8.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab880dd8-497c-41ba-b200-eeb258b983c8\/thumbnail\/36798-snellermedia-0-ab880dd8-497c-41ba-b200-eeb258b983c8.jpg\",\"size\":\"3.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MicrosoftTeams-image.png<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 33.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 8.43<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36798","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab880dd8-497c-41ba-b200-eeb258b983c8\/file\/36798-snellermedia-0-ab880dd8-497c-41ba-b200-eeb258b983c8.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab880dd8-497c-41ba-b200-eeb258b983c8\/thumbnail\/36798-snellermedia-0-ab880dd8-497c-41ba-b200-eeb258b983c8.jpg\",\"size\":\"3.8 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MicrosoftTeams-image.png<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 33.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 8.43<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

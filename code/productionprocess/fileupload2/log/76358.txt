@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76358","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5930d61-505b-4eb8-aacd-d11067765d67\/file\/76358-ttrepro-5711-f5930d61-505b-4eb8-aacd-d11067765d67_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5930d61-505b-4eb8-aacd-d11067765d67\/thumbnail\/76358-ttrepro-5711-f5930d61-505b-4eb8-aacd-d11067765d67_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AOD_Pagode-Banner_4670x490mm_Deel1_FTF_3x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 470.01cm<\/a>\",\"li_height\":\"<a>Height : 52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

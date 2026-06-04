@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45849","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45849\/f7cda249-e75e-4b52-8d69-dfc221fefb7d.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f7cda249-e75e-4b52-8d69-dfc221fefb7d.jpg\",\"size\":\"2.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DECOR BOERDERIJ3.png<\/a>\",\"li_size\":\"<a>Size : 2.47MB<\/a>\",\"li_width\":\"<a>Width : 740cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

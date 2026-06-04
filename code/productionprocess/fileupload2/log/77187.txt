@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77187","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/09075dec-5b73-4ced-b9f6-436ca1695cce\/file\/77187-ttrepro-6348-09075dec-5b73-4ced-b9f6-436ca1695cce_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/09075dec-5b73-4ced-b9f6-436ca1695cce\/thumbnail\/77187-ttrepro-6348-09075dec-5b73-4ced-b9f6-436ca1695cce_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen royal aware driven by taste1500x1000 mm en 2250x1500 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 150.99cm<\/a>\",\"li_height\":\"<a>Height : 101cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

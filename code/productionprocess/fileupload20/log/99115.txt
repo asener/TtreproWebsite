@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99115","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/99115\/e63eb93c-19c5-4fcb-bc9f-c9defc340ef5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e63eb93c-19c5-4fcb-bc9f-c9defc340ef5\/e63eb93c-19c5-4fcb-bc9f-c9defc340ef5.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0297 - EU banner print_v1_Ultima omics_050726.pdf<\/a>\",\"li_size\":\"<a>Size : 1.66MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

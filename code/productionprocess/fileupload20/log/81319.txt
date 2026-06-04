@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81319\/8d726199-ecca-4df5-b355-27d267a2e210.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8d726199-ecca-4df5-b355-27d267a2e210\/8d726199-ecca-4df5-b355-27d267a2e210.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 240325_Muurbloem_Signage_Management Drivers 1923_spandoek_100x240cm_4logo's.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

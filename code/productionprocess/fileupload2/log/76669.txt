@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76669","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ddecd827-21f8-4463-b937-f111707ff202\/file\/76669-ttrepro-5597-ddecd827-21f8-4463-b937-f111707ff202_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ddecd827-21f8-4463-b937-f111707ff202\/thumbnail\/76669-ttrepro-5597-ddecd827-21f8-4463-b937-f111707ff202_0.jpg\",\"size\":\"78.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pandemonium2023_Hekbanner_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 74.67MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

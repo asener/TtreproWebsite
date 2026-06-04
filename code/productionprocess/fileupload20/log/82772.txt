@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82772","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/82772\/6f5fdd56-8ead-47b7-a274-37f5eedef6c7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6f5fdd56-8ead-47b7-a274-37f5eedef6c7\/6f5fdd56-8ead-47b7-a274-37f5eedef6c7.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Camlicakitap vlag 350x100.pdf<\/a>\",\"li_size\":\"<a>Size : 1.42MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

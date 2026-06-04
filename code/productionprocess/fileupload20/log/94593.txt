@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94593","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/94593\/e6f863e8-58ba-4ec5-b3ed-af3dd2293c3f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e6f863e8-58ba-4ec5-b3ed-af3dd2293c3f.jpg\",\"size\":\"57.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Talebe Temin Poster Final.jpg<\/a>\",\"li_size\":\"<a>Size : 54.42MB<\/a>\",\"li_width\":\"<a>Width : 59cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

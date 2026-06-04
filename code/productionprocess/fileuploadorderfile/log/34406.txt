@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/25ce51f6-8af1-47c8-b73c-71b9407f3e19\/file\/34406-snellermedia-0-25ce51f6-8af1-47c8-b73c-71b9407f3e19.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/25ce51f6-8af1-47c8-b73c-71b9407f3e19\/thumbnail\/34406-snellermedia-0-25ce51f6-8af1-47c8-b73c-71b9407f3e19.jpg\",\"size\":\"67.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner 5 m groen.jpg<\/a>\",\"li_size\":\"<a>Size : 64.01MB<\/a>\",\"li_width\":\"<a>Width : 530cm<\/a>\",\"li_height\":\"<a>Height : 18.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

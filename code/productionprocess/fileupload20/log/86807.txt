@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86807","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/86807\/7c49e65f-68de-49f7-b1c4-ddb1cba72f11.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c49e65f-68de-49f7-b1c4-ddb1cba72f11\/7c49e65f-68de-49f7-b1c4-ddb1cba72f11.jpg\",\"size\":\"2.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Derko_baniervlag_120x300.pdf<\/a>\",\"li_size\":\"<a>Size : 2.36MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

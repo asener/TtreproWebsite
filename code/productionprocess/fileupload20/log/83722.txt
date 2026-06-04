@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83722","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/83722\/b4d2de25-2d54-4800-a907-4395f884b821.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4d2de25-2d54-4800-a907-4395f884b821\/b4d2de25-2d54-4800-a907-4395f884b821.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"dikkat ust ve alta 30 tane ring gelecek\\nsag ve sol tarafa da 13tane gelecek\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK GROOT MAAT ZIJKANT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 665cm<\/a>\",\"li_height\":\"<a>Height : 284cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

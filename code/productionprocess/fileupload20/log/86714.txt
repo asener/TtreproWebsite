@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5881\/86714\/e1b1206e-d812-4183-9ffe-cf39b8ffd142.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e1b1206e-d812-4183-9ffe-cf39b8ffd142\/e1b1206e-d812-4183-9ffe-cf39b8ffd142.jpg\",\"size\":\"18.9 KB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2020001339_2___banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

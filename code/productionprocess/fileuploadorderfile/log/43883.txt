@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43883\/5b9fd09e-0ab0-484e-89ad-cdd56eef9a9b.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/5b9fd09e-0ab0-484e-89ad-cdd56eef9a9b.jpg\",\"size\":\"17.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HSE-27-09-2022-4744.jpg<\/a>\",\"li_size\":\"<a>Size : 16.67MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

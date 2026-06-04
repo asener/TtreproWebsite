@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6627\/98177\/08c2b400-bd5c-4be6-9e6b-75aaa7d38700.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/08c2b400-bd5c-4be6-9e6b-75aaa7d38700\/08c2b400-bd5c-4be6-9e6b-75aaa7d38700.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 025 - Hekwerkbanner - 3.pdf<\/a>\",\"li_size\":\"<a>Size : 106.93MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

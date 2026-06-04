@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84340","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/84340\/d7a44231-399c-4a71-b504-f4c03f717d7c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d7a44231-399c-4a71-b504-f4c03f717d7c\/d7a44231-399c-4a71-b504-f4c03f717d7c.jpg\",\"size\":\"6.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ENTRANCE WE MUST.pdf<\/a>\",\"li_size\":\"<a>Size : 6.49MB<\/a>\",\"li_width\":\"<a>Width : 440cm<\/a>\",\"li_height\":\"<a>Height : 280cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

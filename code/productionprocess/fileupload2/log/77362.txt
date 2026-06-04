@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77362","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4200956e-abe1-4fe9-8035-f39133c79924\/file\/77362-ttrepro-5866-4200956e-abe1-4fe9-8035-f39133c79924_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4200956e-abe1-4fe9-8035-f39133c79924\/thumbnail\/77362-ttrepro-5866-4200956e-abe1-4fe9-8035-f39133c79924_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_mastvlag 90x140FCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 152.05cm<\/a>\",\"li_height\":\"<a>Height : 92.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85305","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8830\/85305\/54159cdd-5e95-4ae9-b0e0-0faf51b2c4c7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/54159cdd-5e95-4ae9-b0e0-0faf51b2c4c7\/54159cdd-5e95-4ae9-b0e0-0faf51b2c4c7.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SWZ_Lenferink.pdf<\/a>\",\"li_size\":\"<a>Size : 0.92MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

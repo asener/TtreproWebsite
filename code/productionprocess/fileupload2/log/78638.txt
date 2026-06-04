@@ -1,0 +1,15 @@
+-----------------
+{"qid":"78638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/file\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/thumbnail\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINTBESTAND_300x100cm 216.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/file\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/thumbnail\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINTBESTAND_300x100cm 216.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/file\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da03ed34-0a9e-4895-a842-5eb3222cee3a\/thumbnail\/78638-ttrepro-6299-da03ed34-0a9e-4895-a842-5eb3222cee3a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINTBESTAND_300x100cm 216.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

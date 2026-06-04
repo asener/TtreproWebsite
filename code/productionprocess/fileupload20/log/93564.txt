@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93564","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/93564\/e52dcc3c-9637-4f62-b3d3-58d37b646ac1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e52dcc3c-9637-4f62-b3d3-58d37b646ac1\/e52dcc3c-9637-4f62-b3d3-58d37b646ac1.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Board-logo's-500x200-zonderafloop.pdf<\/a>\",\"li_size\":\"<a>Size : 0.87MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

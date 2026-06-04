@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81511","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81511\/94a2f021-39f5-4f9e-be09-81cd77dcffbb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/94a2f021-39f5-4f9e-be09-81cd77dcffbb\/94a2f021-39f5-4f9e-be09-81cd77dcffbb.jpg\",\"size\":\"13.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : B.C7 9 - 1050X4750 2X .pdf<\/a>\",\"li_size\":\"<a>Size : 12.73MB<\/a>\",\"li_width\":\"<a>Width : 105cm<\/a>\",\"li_height\":\"<a>Height : 475cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

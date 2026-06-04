@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81328","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5833\/81328\/504599e5-3044-436a-9bd0-7e65916a0b70.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/504599e5-3044-436a-9bd0-7e65916a0b70\/504599e5-3044-436a-9bd0-7e65916a0b70.jpg\",\"size\":\"6.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ipa-spandoek-black-495x95cm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.01MB<\/a>\",\"li_width\":\"<a>Width : 495cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

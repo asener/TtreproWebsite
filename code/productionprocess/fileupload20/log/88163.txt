@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88163","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88163\/9319160b-be57-40f0-a924-380d6e811b36.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9319160b-be57-40f0-a924-380d6e811b36\/9319160b-be57-40f0-a924-380d6e811b36.jpg\",\"size\":\"86.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RaboPersCo_Entreewand_03_100x250cm_DEF_2xDRUKKEN .pdf<\/a>\",\"li_size\":\"<a>Size : 82.29MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88163","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88163\/25d4ef69-9f67-4d41-8dcb-b05cea2278c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/25d4ef69-9f67-4d41-8dcb-b05cea2278c6\/25d4ef69-9f67-4d41-8dcb-b05cea2278c6.jpg\",\"size\":\"86.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RaboPersCo_Entreewand_03_100x250cm_DEF_2xDRUKKEN .pdf<\/a>\",\"li_size\":\"<a>Size : 82.29MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

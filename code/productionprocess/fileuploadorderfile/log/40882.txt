@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40882","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40882\/8d9bc4f8-1250-4b25-b141-49f8ecc100db.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/8d9bc4f8-1250-4b25-b141-49f8ecc100db\/8d9bc4f8-1250-4b25-b141-49f8ecc100db.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Shadow Growth 6x3m wallpaper print.pdf<\/a>\",\"li_size\":\"<a>Size : 2.1MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

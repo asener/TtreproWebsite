@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90591","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5998\/90591\/cab3283a-bb3f-4349-b007-fd4ed4acf776.jpeg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/cab3283a-bb3f-4349-b007-fd4ed4acf776.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2025-04-29 at 06.31.42 (1).jpeg<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : 880cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

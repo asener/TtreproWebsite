@@ -1,0 +1,5 @@
+-----------------
+{"qid":"811","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/vlaggenactie.ams3.digitaloceanspaces.com\/files\/vlaggenactie\/14100\/46836\/9c97e870-ed1b-4c89-bee2-da79dff9168b.pdf\",\"thumbnail_file_location\":\"https:\/\/vlaggenactie.ams3.digitaloceanspaces.com\/thumbnail\/vlaggenactie\/9c97e870-ed1b-4c89-bee2-da79dff9168b\/9c97e870-ed1b-4c89-bee2-da79dff9168b.jpg\",\"size\":\"26.6 MB\",\"qty\":\"90\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : emma.pdf<\/a>\",\"li_size\":\"<a>Size : 24.21MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

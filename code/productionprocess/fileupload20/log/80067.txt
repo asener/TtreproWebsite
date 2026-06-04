@@ -1,0 +1,10 @@
+-----------------
+{"qid":"80067","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80067\/a037c88c-4170-4476-bcb7-3ee94f62c3ba.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a037c88c-4170-4476-bcb7-3ee94f62c3ba\/a037c88c-4170-4476-bcb7-3ee94f62c3ba.jpg\",\"size\":\"37.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banners carnaval-4.pdf<\/a>\",\"li_size\":\"<a>Size : 36.0MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"80067","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80067\/a037c88c-4170-4476-bcb7-3ee94f62c3ba.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a037c88c-4170-4476-bcb7-3ee94f62c3ba\/a037c88c-4170-4476-bcb7-3ee94f62c3ba.jpg\",\"size\":\"37.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banners carnaval-4.pdf<\/a>\",\"li_size\":\"<a>Size : 36.0MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

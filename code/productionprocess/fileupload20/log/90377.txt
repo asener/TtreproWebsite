@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90377","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/90377\/859a14d8-b2ab-48ba-b9a4-ad24804d5e67.crdownload\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/859a14d8-b2ab-48ba-b9a4-ad24804d5e67.jpg\",\"size\":\"1.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Arrow Kidslodge Start.pdf.crdownload<\/a>\",\"li_size\":\"<a>Size : 1.49MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

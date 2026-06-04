@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43529","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/43529\/663c4e14-9d62-4099-987f-050a4dec9f0d.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/663c4e14-9d62-4099-987f-050a4dec9f0d\/663c4e14-9d62-4099-987f-050a4dec9f0d.jpg\",\"size\":\"78.6 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Breng natuurlijke pracht tot jouw evenement.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

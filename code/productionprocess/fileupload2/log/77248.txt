@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77248","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/318353b1-d318-4baa-a0a0-f6572b972f93\/file\/77248-ttrepro-5608-318353b1-d318-4baa-a0a0-f6572b972f93_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/318353b1-d318-4baa-a0a0-f6572b972f93\/thumbnail\/77248-ttrepro-5608-318353b1-d318-4baa-a0a0-f6572b972f93_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"9\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bellona_baniervlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

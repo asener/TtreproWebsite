@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/90887\/1d4ef59a-fe06-4f7e-961f-ef38db56a463.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d4ef59a-fe06-4f7e-961f-ef38db56a463\/1d4ef59a-fe06-4f7e-961f-ef38db56a463.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baokk rollup up 200x85 welkom.pdf<\/a>\",\"li_size\":\"<a>Size : 3.12MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

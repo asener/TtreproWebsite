@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86430","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/86430\/1e03760e-f74b-47a0-a152-d168e8f73eda.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1e03760e-f74b-47a0-a152-d168e8f73eda.jpg\",\"size\":\"19.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2stukszeil100x450nr2.jpg<\/a>\",\"li_size\":\"<a>Size : 18.89MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

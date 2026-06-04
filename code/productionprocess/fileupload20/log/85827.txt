@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85827","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/85827\/6a182aad-ee94-49a2-8895-82876fd7f116.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6a182aad-ee94-49a2-8895-82876fd7f116\/6a182aad-ee94-49a2-8895-82876fd7f116.jpg\",\"size\":\"6.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen nieuw geveldoek 4960x1720 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 6.41MB<\/a>\",\"li_width\":\"<a>Width : 496cm<\/a>\",\"li_height\":\"<a>Height : 172cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

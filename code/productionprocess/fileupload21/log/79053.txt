@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/60facd10-6746-4fb8-8a59-ab3b0d49c7c6\/file\/60facd10-6746-4fb8-8a59-ab3b0d49c7c6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/60facd10-6746-4fb8-8a59-ab3b0d49c7c6\/thumbnail\/60facd10-6746-4fb8-8a59-ab3b0d49c7c6_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen geveldoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 72cm<\/a>\",\"li_height\":\"<a>Height : 156cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

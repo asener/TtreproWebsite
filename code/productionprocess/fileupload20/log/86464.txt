@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86464","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/86464\/3dcb6a41-30d5-4d9e-a80e-0914186ac50e.jpeg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/3dcb6a41-30d5-4d9e-a80e-0914186ac50e.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2024-11-29 at 16.45.28.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 2000cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86464","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/86464\/b61a980f-575a-43e5-9e2b-ad2cb5737a90.jpeg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b61a980f-575a-43e5-9e2b-ad2cb5737a90.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2024-11-29 at 16.53.27.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 2000cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

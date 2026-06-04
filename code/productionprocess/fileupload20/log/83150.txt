@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83150","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/83150\/974965a3-8024-4b4b-8e94-93fef7686429.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/974965a3-8024-4b4b-8e94-93fef7686429\/974965a3-8024-4b4b-8e94-93fef7686429.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK GROOT MAAT ZIJKANT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 665cm<\/a>\",\"li_height\":\"<a>Height : 284cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

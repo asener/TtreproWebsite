@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34431","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b7b635ef-cc90-405b-9a01-3ac4db53acd9\/file\/34431-snellermedia-0-b7b635ef-cc90-405b-9a01-3ac4db53acd9.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b7b635ef-cc90-405b-9a01-3ac4db53acd9\/thumbnail\/34431-snellermedia-0-b7b635ef-cc90-405b-9a01-3ac4db53acd9.jpg\",\"size\":\"14.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spice monkey verhuur banner Nieuw twee.png<\/a>\",\"li_size\":\"<a>Size : 13.6MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 127<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

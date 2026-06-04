@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80095","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/80095\/e3d31d39-3740-414f-ab8b-667c16e394f6.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e3d31d39-3740-414f-ab8b-667c16e394f6.jpg\",\"size\":\"18.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Achterkant 3800x700mm.ai<\/a>\",\"li_size\":\"<a>Size : 17.76MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

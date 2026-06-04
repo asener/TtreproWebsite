@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+	
+        <toeslag_customfee>
+            <toeslag_customfee>
+                <toeslag_status>1</toeslag_status>
+            </toeslag_customfee>
+        </toeslag_customfee>
+        <toeslag_customfee>
+            <toeslag_customfee>
+                <toeslag_name>Toeslag</toeslag_name>
+            </toeslag_customfee>
+        </toeslag_customfee>
+        <toeslag_customfee>
+            <toeslag_customfee>
+                <toeslag_customfeeamount>0.01</toeslag_customfeeamount>
+            </toeslag_customfee>
+        </toeslag_customfee>
+        <toeslag_customfee>
+            <toeslag_customfee>
+                <toeslag_minimumorderamount>0.01</toeslag_minimumorderamount>
+            </toeslag_customfee>
+        </toeslag_customfee>
+	
+    </default>
+</config>
+			

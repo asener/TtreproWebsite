@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79084","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/8c2b0174-273f-49bd-b962-b4807b59359e\/file\/8c2b0174-273f-49bd-b962-b4807b59359e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/8c2b0174-273f-49bd-b962-b4807b59359e\/thumbnail\/8c2b0174-273f-49bd-b962-b4807b59359e_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOUMA CV SPANDOEK STEIGER.pdf<\/a>\",\"li_size\":\"<a>Size : 0.37MB<\/a>\",\"li_width\":\"<a>Width : 234.99cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

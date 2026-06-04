@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94784","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/94784\/31a14a18-8bf9-4dbf-ac18-5d4c18d3c98f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/31a14a18-8bf9-4dbf-ac18-5d4c18d3c98f\/31a14a18-8bf9-4dbf-ac18-5d4c18d3c98f.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek tennishal binnen_2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.89MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

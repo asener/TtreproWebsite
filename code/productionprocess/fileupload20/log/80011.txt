@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80011","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6ac7af5f-6414-4178-b8f2-2784f7eca691\/6ac7af5f-6414-4178-b8f2-2784f7eca691_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6ac7af5f-6414-4178-b8f2-2784f7eca691\/6ac7af5f-6414-4178-b8f2-2784f7eca691_0.jpg\",\"size\":\"6.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : __KF_Doek Scratch print.pdf<\/a>\",\"li_size\":\"<a>Size : 5.59MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

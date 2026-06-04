@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98066","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/98066\/bbb82bd6-c4ff-4beb-99f5-112f60d4bc1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bbb82bd6-c4ff-4beb-99f5-112f60d4bc1d\/bbb82bd6-c4ff-4beb-99f5-112f60d4bc1d.jpg\",\"size\":\"4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PBSoccer Spandoek 2.pdf<\/a>\",\"li_size\":\"<a>Size : 3.77MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

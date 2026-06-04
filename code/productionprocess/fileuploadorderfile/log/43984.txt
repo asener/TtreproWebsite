@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43984","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7252\/43984\/90936c2b-255d-4906-823f-4ce34bef6939.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/90936c2b-255d-4906-823f-4ce34bef6939\/90936c2b-255d-4906-823f-4ce34bef6939.jpg\",\"size\":\"2 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huismerk beachvlag-gecomprimeerd.pdf<\/a>\",\"li_size\":\"<a>Size : 1.92MB<\/a>\",\"li_width\":\"<a>Width : 34cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

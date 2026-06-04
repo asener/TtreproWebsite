@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82840","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/82840\/f2ce7d75-6a4d-45a8-8768-dce8402f3c2f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f2ce7d75-6a4d-45a8-8768-dce8402f3c2f\/f2ce7d75-6a4d-45a8-8768-dce8402f3c2f.jpg\",\"size\":\"38.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 279X182.pdf<\/a>\",\"li_size\":\"<a>Size : 37.0MB<\/a>\",\"li_width\":\"<a>Width : 279cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

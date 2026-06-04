@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93350","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/93350\/e083127d-24b5-411c-83e0-60eae2495b8d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e083127d-24b5-411c-83e0-60eae2495b8d\/e083127d-24b5-411c-83e0-60eae2495b8d.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foto charlotte 100x100 cm def.pdf<\/a>\",\"li_size\":\"<a>Size : 3.72MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

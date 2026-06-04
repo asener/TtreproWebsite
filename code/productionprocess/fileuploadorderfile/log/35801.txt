@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35801","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/11ce987f-dae6-488f-9118-5aacdb5ff953\/file\/35801-snellermedia-3862-11ce987f-dae6-488f-9118-5aacdb5ff953.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/11ce987f-dae6-488f-9118-5aacdb5ff953\/thumbnail\/35801-snellermedia-3862-11ce987f-dae6-488f-9118-5aacdb5ff953.jpg\",\"size\":\"13.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ttrepro_Multiplex 9 mm .jpg<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 111cm<\/a>\",\"li_height\":\"<a>Height : 7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 10.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

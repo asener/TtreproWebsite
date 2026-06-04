@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="quote_item_option" resource="default" engine="innodb" comment="Quote Item Option Table">
+        <column xsi:type="text" name="value2" nullable="true" length="16777216" comment="Value 2"/>
+    </table>
+</schema>

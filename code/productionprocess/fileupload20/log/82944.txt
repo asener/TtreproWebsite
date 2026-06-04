@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82944","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5711\/82944\/b70230c0-6095-46b0-ad45-fc88c1b0cd69.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b70230c0-6095-46b0-ad45-fc88c1b0cd69\/b70230c0-6095-46b0-ad45-fc88c1b0cd69.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Toppers_Coca Cola_16_3113x1300mm_10pct_TT_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.59MB<\/a>\",\"li_width\":\"<a>Width : 311cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

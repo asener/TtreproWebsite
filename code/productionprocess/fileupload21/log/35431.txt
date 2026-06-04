@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35431","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d88cb380-9d03-4420-977b-8f705265af5e\/file\/35431-snellermedia-0-d88cb380-9d03-4420-977b-8f705265af5e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d88cb380-9d03-4420-977b-8f705265af5e\/thumbnail\/35431-snellermedia-0-d88cb380-9d03-4420-977b-8f705265af5e_0.jpg\",\"size\":\"64.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 85x205-rollupbanner-small-v2-pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 61.79MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 214.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

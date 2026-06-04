@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81741","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6627\/81741\/1c0f7ae3-a924-40cf-a699-108c499be949.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1c0f7ae3-a924-40cf-a699-108c499be949\/1c0f7ae3-a924-40cf-a699-108c499be949.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UltraSonicFestival2024_Hekbanner_LineupReblCity.pdf<\/a>\",\"li_size\":\"<a>Size : 99.58MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

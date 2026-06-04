@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88598","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/88598\/fc28d04a-fdc4-4df0-93cc-7d6073b289cf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc28d04a-fdc4-4df0-93cc-7d6073b289cf\/fc28d04a-fdc4-4df0-93cc-7d6073b289cf.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VI_7B SCHOVENHORST 280x480 vlinders.pdf<\/a>\",\"li_size\":\"<a>Size : 408.34MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 480cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

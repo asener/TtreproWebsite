@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4586d1f2-1e9d-4b11-b92e-f05de8e86874\/file\/34373-snellermedia-3862-4586d1f2-1e9d-4b11-b92e-f05de8e86874.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4586d1f2-1e9d-4b11-b92e-f05de8e86874\/thumbnail\/34373-snellermedia-3862-4586d1f2-1e9d-4b11-b92e-f05de8e86874.jpg\",\"size\":\"30.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mastvlaggen_1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 166.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 15.24<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

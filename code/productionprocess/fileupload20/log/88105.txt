@@ -1,0 +1,10 @@
+-----------------
+{"qid":"88105","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/88105\/22348f00-4fd0-41fb-bdcf-74ecf440e12e.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/22348f00-4fd0-41fb-bdcf-74ecf440e12e.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airdex doek  contoursnijden 64cmx264cm Totaal\uff1a2stuks.jpg<\/a>\",\"li_size\":\"<a>Size : 4.16MB<\/a>\",\"li_width\":\"<a>Width : 64cm<\/a>\",\"li_height\":\"<a>Height : 264cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"88105","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/88105\/22348f00-4fd0-41fb-bdcf-74ecf440e12e.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/22348f00-4fd0-41fb-bdcf-74ecf440e12e.jpg\",\"size\":\"4.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airdex doek  contoursnijden 64cmx264cm Totaal\uff1a2stuks.jpg<\/a>\",\"li_size\":\"<a>Size : 4.16MB<\/a>\",\"li_width\":\"<a>Width : 64cm<\/a>\",\"li_height\":\"<a>Height : 264cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

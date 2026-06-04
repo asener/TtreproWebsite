@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36816","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/364daccd-0ce0-44e8-9ad8-610b708a2794\/file\/36816-snellermedia-3540-364daccd-0ce0-44e8-9ad8-610b708a2794.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/364daccd-0ce0-44e8-9ad8-610b708a2794\/thumbnail\/36816-snellermedia-3540-364daccd-0ce0-44e8-9ad8-610b708a2794.jpg\",\"size\":\"1.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beyond_Energy_logo.eps<\/a>\",\"li_size\":\"<a>Size : 1.85MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

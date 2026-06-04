@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35337","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c879695e-cc08-4f2c-ae85-adaebc554961\/file\/35337-snellermedia-3862-c879695e-cc08-4f2c-ae85-adaebc554961.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c879695e-cc08-4f2c-ae85-adaebc554961\/thumbnail\/35337-snellermedia-3862-c879695e-cc08-4f2c-ae85-adaebc554961.jpg\",\"size\":\"54.1 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll_up_banner_1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 47.81<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

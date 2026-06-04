@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a5bd481-dc88-4dc8-85b6-cc1f82acace1\/file\/76931-ttrepro-5276-4a5bd481-dc88-4dc8-85b6-cc1f82acace1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a5bd481-dc88-4dc8-85b6-cc1f82acace1\/thumbnail\/76931-ttrepro-5276-4a5bd481-dc88-4dc8-85b6-cc1f82acace1_0.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230711-Spandoek M12 bout-200x150 cm-zonder afloop-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 23.34MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

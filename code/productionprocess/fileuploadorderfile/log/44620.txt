@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44620","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12071\/44620\/2015e750-bd1b-4764-9793-821c1e1dab10.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2015e750-bd1b-4764-9793-821c1e1dab10\/2015e750-bd1b-4764-9793-821c1e1dab10.jpg\",\"size\":\"33.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll-up banner v2.pdf<\/a>\",\"li_size\":\"<a>Size : 32.03MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

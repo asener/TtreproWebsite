@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96093","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/96093\/d3393e28-2b0b-4ead-a626-c04489548efc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3393e28-2b0b-4ead-a626-c04489548efc\/d3393e28-2b0b-4ead-a626-c04489548efc.jpg\",\"size\":\"6.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 43160 Montenegro Spandoek 250x100cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.48MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

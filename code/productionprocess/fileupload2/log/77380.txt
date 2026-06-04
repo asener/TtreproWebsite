@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77380","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7ff3c95-633d-4fef-ac94-ad4c4372aa26\/file\/77380-ttrepro-5800-a7ff3c95-633d-4fef-ac94-ad4c4372aa26_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7ff3c95-633d-4fef-ac94-ad4c4372aa26\/thumbnail\/77380-ttrepro-5800-a7ff3c95-633d-4fef-ac94-ad4c4372aa26_0.jpg\",\"size\":\"14.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HB-85X300-GREEN.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82673","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/82673\/f709cc2d-144c-43b3-b4ce-95d077a66f71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f709cc2d-144c-43b3-b4ce-95d077a66f71\/f709cc2d-144c-43b3-b4ce-95d077a66f71.jpg\",\"size\":\"20.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jaarmarkt 2024 Concordia Spandoek 3x2meter HR.pdf<\/a>\",\"li_size\":\"<a>Size : 19.26MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

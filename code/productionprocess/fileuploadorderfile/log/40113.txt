@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40113","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7721\/40113\/94635104-564a-473a-9bf7-7de62bc8a4bc.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/94635104-564a-473a-9bf7-7de62bc8a4bc.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ACHTERWAND 510x310-jpeg.jpg<\/a>\",\"li_size\":\"<a>Size : 3.36MB<\/a>\",\"li_width\":\"<a>Width : 510cm<\/a>\",\"li_height\":\"<a>Height : 310cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

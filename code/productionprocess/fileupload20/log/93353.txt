@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93353","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6072\/93353\/0fcc5893-4c3e-4fbc-a223-59f137ce5db5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0fcc5893-4c3e-4fbc-a223-59f137ce5db5\/0fcc5893-4c3e-4fbc-a223-59f137ce5db5.jpg\",\"size\":\"19.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AOT Dranghek Banner x 4 - 215cmx73cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.01MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

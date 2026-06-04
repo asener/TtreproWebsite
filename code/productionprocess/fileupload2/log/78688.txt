@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78688","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/963624ab-9d3b-40ba-92df-31afe8f343d4\/file\/78688-ttrepro-5655-963624ab-9d3b-40ba-92df-31afe8f343d4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/963624ab-9d3b-40ba-92df-31afe8f343d4\/thumbnail\/78688-ttrepro-5655-963624ab-9d3b-40ba-92df-31afe8f343d4_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cobbenhage-Mastvlag-100x450-Genscript.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 450cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

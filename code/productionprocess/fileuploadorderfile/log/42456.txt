@@ -1,0 +1,10 @@
+-----------------
+{"qid":"42456","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42456\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : APS poster CKD 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 102cm<\/a>\",\"li_height\":\"<a>Height : 51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42456\/5724e47c-4fa7-465c-aa54-95df3ce65d67.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5724e47c-4fa7-465c-aa54-95df3ce65d67\/5724e47c-4fa7-465c-aa54-95df3ce65d67.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : APS poster EHT 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 1.19MB<\/a>\",\"li_width\":\"<a>Width : 102cm<\/a>\",\"li_height\":\"<a>Height : 51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42456","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42456\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0\/0db8b1f1-0c05-4a87-9037-583c0b9c2af0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : APS poster CKD 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 102cm<\/a>\",\"li_height\":\"<a>Height : 51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

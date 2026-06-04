@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc63c778-b6bf-4219-ae15-769f3e4e0b9e\/file\/78606-ttrepro-6242-fc63c778-b6bf-4219-ae15-769f3e4e0b9e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc63c778-b6bf-4219-ae15-769f3e4e0b9e\/thumbnail\/78606-ttrepro-6242-fc63c778-b6bf-4219-ae15-769f3e4e0b9e_0.jpg\",\"size\":\"18 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_deSteeg.pdf<\/a>\",\"li_size\":\"<a>Size : 17.13MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

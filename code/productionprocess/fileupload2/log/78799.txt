@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78799","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d6e29077-f0ea-44ee-9d35-8fee8d6cf71f\/file\/78799-ttrepro-6308-d6e29077-f0ea-44ee-9d35-8fee8d6cf71f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d6e29077-f0ea-44ee-9d35-8fee8d6cf71f\/thumbnail\/78799-ttrepro-6308-d6e29077-f0ea-44ee-9d35-8fee8d6cf71f_0.jpg\",\"size\":\"27.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PvdD Vos rolbanner 200 x 250 cm druk 3.pdf<\/a>\",\"li_size\":\"<a>Size : 25.87MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 251.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

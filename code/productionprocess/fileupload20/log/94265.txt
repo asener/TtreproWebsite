@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94265","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8830\/94265\/3c5ba0de-9091-40ab-a8cf-6d0acfed5673.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3c5ba0de-9091-40ab-a8cf-6d0acfed5673\/3c5ba0de-9091-40ab-a8cf-6d0acfed5673.jpg\",\"size\":\"77.3 MB\",\"qty\":\"30\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Herfst-hedera  L.pdf<\/a>\",\"li_size\":\"<a>Size : 73.76MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

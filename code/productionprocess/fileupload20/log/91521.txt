@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91521","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/91521\/6a5d5bfd-d5f6-4653-8ecf-7e364b2a18fa.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/6a5d5bfd-d5f6-4653-8ecf-7e364b2a18fa.jpg\",\"size\":\"2.6 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2022_UCI_BMX_RC_WCup_Papendal_CMYK.eps<\/a>\",\"li_size\":\"<a>Size : 2.44MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

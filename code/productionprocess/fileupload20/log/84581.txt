@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84581","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8946\/84581\/cda5beaa-be71-4a7c-8ff9-a5846da1d08b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cda5beaa-be71-4a7c-8ff9-a5846da1d08b\/cda5beaa-be71-4a7c-8ff9-a5846da1d08b.jpg\",\"size\":\"2.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AGL infra.pdf<\/a>\",\"li_size\":\"<a>Size : 2.81MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

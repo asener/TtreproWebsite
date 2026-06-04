@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="csrf-token" content="<?= csrf_token() ?>">
+ 
+        <title>Dropzone Uploader Example</title>
+        <link rel="stylesheet" href="<?= asset('css/app.css') ?>">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/dropzone/5.4.0/min/dropzone.min.js"></script>
+        <script type="text/javascript">
+            // Make AJAX POST requests work with laravel. See https://stackoverflow.com/a/47806189
+            $.ajaxSetup({
+                beforeSend: function(xhr, type) {
+                    if (!type.crossDomain) {
+                        xhr.setRequestHeader('X-CSRF-Token', $('meta[name="csrf-token"]').attr('content'));
+                    }
+                },
+            });
+ 
+            jQuery(document).ready(function($) {
+                var uploader = new Dropzone('#s3dropzone', {
+                    url: $('#s3dropzone').attr('action'),
+                    method: "post",
+                    autoProcessQueue: true,
+                    maxfiles: 5,
+                    timeout: null,
+                    parallelUploads: 3,
+                    maxThumbnailFilesize: 8, // 3MB
+                    thumbnailWidth: 150,
+                    thumbnailHeight: 150,
+                    /**
+                     *
+                     * @param object   file https://developer.mozilla.org/en-US/docs/Web/API/File
+                     * @param function done Use done('my error string') to return an error
+                     */
+                    accept: function(file, done) {
+                        file.postData = [];
+                        $.ajax({
+                            url: "<?= route('request-s3-file-signature') ?>",
+                            data: {
+                                filename: file.name
+                            },
+                            type: 'POST',
+                            dataType: 'json',
+                            success: function(response) {
+                                if ( !response.success )
+                                    done(response.message);
+ 
+                                delete response.success;
+                                file.custom_status = 'ready';
+                                file.postData = response;
+                                file.s3 = response.key;
+                                $(file.previewTemplate).addClass('uploading');
+                                done();
+                            },
+                            error: function(response) {
+                                file.custom_status = 'rejected';
+                                if (response.responseText) {
+                                    response = JSON.parse(response.responseText);
+                                }
+                                if (response.message) {
+                                    done(response.message);
+                                    return;
+                                }
+                                done('error preparing the upload');
+                            }
+                        });
+                    },
+                    /**
+                     * Called just before each file is sent.
+                     * @param object   file https://developer.mozilla.org/en-US/docs/Web/API/File
+                     * @param object   xhr
+                     * @param object   formData https://developer.mozilla.org/en-US/docs/Web/API/FormData
+                     */
+                    sending: function(file, xhr, formData) {
+                        $.each(file.postData, function(k, v) {
+                            formData.append(k, v);
+                        });
+                        formData.append('Content-type', 'application/octet-stream');
+                        // formData.append('Content-length', '');
+                        formData.append('acl', 'public-read');
+                        formData.append('success_action_status', '200');
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <!-- URL taken from https://stackoverflow.com/a/14061033 -->
+        <form action="https://s3-<?= $AWS_REGION ?>.amazonaws.com/<?= $AWS_S3_BUCKET ?>/" id="s3dropzone">
+            <div class="fallback">
+                <input name="file" type="file" multiple />
+            </div>
+        </form>
+    </body>
+</html>

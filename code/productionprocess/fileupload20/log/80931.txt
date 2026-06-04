@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6693\/80931\/eede691e-80ea-45af-ba39-63f058b28b5c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/eede691e-80ea-45af-ba39-63f058b28b5c\/eede691e-80ea-45af-ba39-63f058b28b5c.jpg\",\"size\":\"1.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blockflag_S_74x160 cm_links.pdf<\/a>\",\"li_size\":\"<a>Size : 1.48MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

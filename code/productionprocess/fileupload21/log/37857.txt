@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37857","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ed922eca-fca5-4fc5-b11d-8934dc6c58d3\/file\/37857-snellermedia-0-ed922eca-fca5-4fc5-b11d-8934dc6c58d3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ed922eca-fca5-4fc5-b11d-8934dc6c58d3\/thumbnail\/37857-snellermedia-0-ed922eca-fca5-4fc5-b11d-8934dc6c58d3_0.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pacific-CoconutMilkRun.pdf<\/a>\",\"li_size\":\"<a>Size : 3.76MB<\/a>\",\"li_width\":\"<a>Width : 150.21cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,96 @@
+
+
+
+<div class="block-authentication"
+     data-bind="afterRender: setAjaxModelElement, blockLoader: isLoading"
+     style="display: none">
+
+    <div class="block block-new-customer"
+         data-bind="attr: {'data-label': $t('or')}">
+        <div class="block-title">
+            <strong id="block-new-customer-heading"
+                    role="heading"
+                    aria-level="2"
+                    data-bind="i18n: 'Create an Account'"></strong>
+        </div>
+        <div class="block-content" aria-labelledby="block-new-customer-heading">
+            <p data-bind="i18n: 'Het maken van een account brengt veel voordelen met zicht mee:'"></p>
+            <ul>
+                <li data-bind="i18n: 'Zo kun jij je order zien en volgen'"></li>
+                <li data-bind="i18n: 'Volg order geschiedenis'"></li>
+                <li data-bind="i18n: 'En makkelijker afrekene'"></li>
+            </ul>
+            <div class="actions-toolbar">
+                <div class="primary btn_login">
+                    <button type="button" onclick="create_an_account(this)" class="btn-login2" id="customer_register_button" data-bind="attr: {href: registerUrl}">
+                        <span data-bind="i18n: 'Maak een account'"></span>
+                    </button>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="block block-customer-login"
+         data-bind="attr: {'data-label': $t('or')}">
+        <div class="block-title">
+            <strong id="block-customer-ajaxlogin-heading"
+                    role="heading"
+                    aria-level="2"
+                    data-bind="i18n: 'Login'"></strong>
+        </div>
+        <!-- ko foreach: getRegion('messages') -->
+        <!-- ko template: getTemplate() --><!-- /ko -->
+        <!--/ko-->
+        <!-- ko foreach: getRegion('before') -->
+        <!-- ko template: getTemplate() --><!-- /ko -->
+        <!-- /ko -->
+        <div class="block-content" aria-labelledby="block-customer-login-heading">
+            <form class="form form-login"
+                  method="post"
+                  data-bind="event: {submit: login }"
+                  id="ajaxlogin-form">
+                <div class="fieldset login" data-bind="attr: {'data-hasrequired': $t('* Required Fields')}">
+                    <div class="field email required">
+                        <label class="label" for="ajaxlogin-email"><span style="font-weight:400" data-bind="i18n: 'E-mail adres'"></span></label>
+                        <div class="control">
+                            <input name="username"
+                                   id="ajaxlogin-email"
+                                   type="email"
+                                   class="input-text"
+                                   data-bind="attr: {autocomplete: autocomplete}"
+                                   data-validate="{required:true, 'validate-email':true}">
+                        </div>
+                    </div>
+                    <div class="field password required">
+                        <label for="ajaxlogin-pass" class="label" ><span data-bind="i18n: 'Wachtwoord'" style="font-weight:400"></span></label>
+                        <div class="control">
+                            <input name="password"
+                                   type="password"
+                                   class="input-text"
+                                   id="ajaxlogin-pass"
+                                   data-bind="attr: {autocomplete: autocomplete}"
+                                   data-validate="{required:true}">
+                        </div>
+                    </div>
+                    <!-- ko foreach: getRegion('additional-login-form-fields') -->
+                    <!-- ko template: getTemplate() --><!-- /ko -->
+                    <!-- /ko -->
+                    
+                    <div class="actions-toolbar">
+                        <div class="secondary">
+                            <a class="action" onclick="forget_mail(this)" style="cursor:pointer" data-bind="attr: {link_href: forgotPasswordUrl}">
+                                <span data-bind="i18n: 'Wachtwoord vergeten?'" style="font-size:1.3rem;text-decoration:underline"></span>
+                            </a>
+                        </div>
+                        <div class="primary btn_login">
+                            <button type="submit" class="btn-login2" name="send" id="ajaxlogin-send">
+                                <span data-bind="i18n: 'Inloggen'"></span>
+                            </button>
+                        </div>
+                        
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94191","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94191\/4bf85fac-e643-42b4-8437-b6e23d21dc10.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4bf85fac-e643-42b4-8437-b6e23d21dc10\/4bf85fac-e643-42b4-8437-b6e23d21dc10.jpg\",\"size\":\"52.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BIM.pdf<\/a>\",\"li_size\":\"<a>Size : 50.03MB<\/a>\",\"li_width\":\"<a>Width : 229cm<\/a>\",\"li_height\":\"<a>Height : 149cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

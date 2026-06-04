@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78850","im":"[{\"side\":\"single\",\"file_location\":null,\"thumbnail_file_location\":null,\"size\":\"17 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"\",\"li_size\":\"\",\"li_width\":\"\",\"li_height\":\"\",\"li_dpi\":\"\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78850","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2313eb2a-1d3f-4927-aa07-acec869dcaae\/file\/78850-ttrepro-6327-2313eb2a-1d3f-4927-aa07-acec869dcaae_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2313eb2a-1d3f-4927-aa07-acec869dcaae\/thumbnail\/78850-ttrepro-6327-2313eb2a-1d3f-4927-aa07-acec869dcaae_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 235x185cm.pdf<\/a>\",\"li_size\":\"<a>Size : 149.27MB<\/a>\",\"li_width\":\"<a>Width : 234.99cm<\/a>\",\"li_height\":\"<a>Height : 185cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95674","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/95674\/ed94f184-e620-4ad0-bff8-72163fc59ddd.PNG\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ed94f184-e620-4ad0-bff8-72163fc59ddd.jpg\",\"size\":\"3.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Suki.PNG<\/a>\",\"li_size\":\"<a>Size : 3.48MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

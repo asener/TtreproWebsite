@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83543","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/83543\/a8950976-458e-45e0-912b-6ce061324409.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a8950976-458e-45e0-912b-6ce061324409\/a8950976-458e-45e0-912b-6ce061324409.jpg\",\"size\":\"2.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_ReguliereSponsors_Spandoek756x60cm_10%_ZonderAfloop.pdf<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 756cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

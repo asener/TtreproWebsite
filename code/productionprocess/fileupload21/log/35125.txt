@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35125","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1ce9925b-9c88-4894-a546-1cd38d7c1750\/file\/35125-snellermedia-0-1ce9925b-9c88-4894-a546-1cd38d7c1750.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1ce9925b-9c88-4894-a546-1cd38d7c1750\/thumbnail\/35125-snellermedia-0-1ce9925b-9c88-4894-a546-1cd38d7c1750.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_FBC-03.ai<\/a>\",\"li_size\":\"<a>Size : 9.31MB<\/a>\",\"li_width\":\"<a>Width : 289.98cm<\/a>\",\"li_height\":\"<a>Height : 230.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

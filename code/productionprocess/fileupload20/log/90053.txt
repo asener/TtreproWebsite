@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90053\/a9c55436-e3a6-4aa9-b39e-524bf821f9fa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a9c55436-e3a6-4aa9-b39e-524bf821f9fa\/a9c55436-e3a6-4aa9-b39e-524bf821f9fa.jpg\",\"size\":\"12.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M4-D - SP - 160X14140.pdf<\/a>\",\"li_size\":\"<a>Size : 12.24MB<\/a>\",\"li_width\":\"<a>Width : 16cm<\/a>\",\"li_height\":\"<a>Height : 1414cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

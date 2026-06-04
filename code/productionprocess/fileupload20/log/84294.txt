@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84294","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8938\/84294\/8ae8c358-66f2-4e13-bcdd-6fbbd7daa49e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ae8c358-66f2-4e13-bcdd-6fbbd7daa49e\/8ae8c358-66f2-4e13-bcdd-6fbbd7daa49e.jpg\",\"size\":\"50.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Plattegrond3.pdf<\/a>\",\"li_size\":\"<a>Size : 48.49MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

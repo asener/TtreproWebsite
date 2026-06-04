@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38317","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f4a220a9-f5b9-4263-81ad-14c0382ca479\/file\/38317-snellermedia-0-f4a220a9-f5b9-4263-81ad-14c0382ca479.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f4a220a9-f5b9-4263-81ad-14c0382ca479\/thumbnail\/38317-snellermedia-0-f4a220a9-f5b9-4263-81ad-14c0382ca479.jpg\",\"size\":\"11.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Web_2240-Belfort-Groenerei-Brugge-GettyImages-1193279469_(1)_upscaled.jpg<\/a>\",\"li_size\":\"<a>Size : 11.24MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 56.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 101.6<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

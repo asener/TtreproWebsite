@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42588","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42588\/ee3aff91-f53e-4558-a6ee-34b0ef0c047b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ee3aff91-f53e-4558-a6ee-34b0ef0c047b\/ee3aff91-f53e-4558-a6ee-34b0ef0c047b.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AGRO_banier_100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

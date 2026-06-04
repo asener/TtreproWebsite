@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95806","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/95806\/ca3aa224-3a2c-45d6-a785-cebb5775d6f2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ca3aa224-3a2c-45d6-a785-cebb5775d6f2\/ca3aa224-3a2c-45d6-a785-cebb5775d6f2.jpg\",\"size\":\"56.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ZZ Macron (Sponsor)banner - 100x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 53.51MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35813","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/eafa203e-e0eb-4697-8c28-1f2be4cad0b4\/file\/35813-snellermedia-0-eafa203e-e0eb-4697-8c28-1f2be4cad0b4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/eafa203e-e0eb-4697-8c28-1f2be4cad0b4\/thumbnail\/35813-snellermedia-0-eafa203e-e0eb-4697-8c28-1f2be4cad0b4_0.jpg\",\"size\":\"15.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dagmar.pdf<\/a>\",\"li_size\":\"<a>Size : 14.74MB<\/a>\",\"li_width\":\"<a>Width : 202.07cm<\/a>\",\"li_height\":\"<a>Height : 102.09cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

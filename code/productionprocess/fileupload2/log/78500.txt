@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78500","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ecbb871a-3ce4-44be-a307-652c5d41c7e9\/file\/78500-ttrepro-5821-ecbb871a-3ce4-44be-a307-652c5d41c7e9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ecbb871a-3ce4-44be-a307-652c5d41c7e9\/thumbnail\/78500-ttrepro-5821-ecbb871a-3ce4-44be-a307-652c5d41c7e9_0.jpg\",\"size\":\"4.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek 3 1000x2000.pdf<\/a>\",\"li_size\":\"<a>Size : 3.82MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

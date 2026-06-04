@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89813","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/89813\/7a44ff1a-4c10-4f37-8440-a900bfc961ca.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7a44ff1a-4c10-4f37-8440-a900bfc961ca\/7a44ff1a-4c10-4f37-8440-a900bfc961ca.jpg\",\"size\":\"15 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Den Haag borc kampanya Rollup.pdf<\/a>\",\"li_size\":\"<a>Size : 14.28MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

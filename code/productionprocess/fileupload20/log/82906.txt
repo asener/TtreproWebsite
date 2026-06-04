@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82906","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/82906\/ae914efd-78a8-49c8-a8ee-9f7982f19cc7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ae914efd-78a8-49c8-a8ee-9f7982f19cc7\/ae914efd-78a8-49c8-a8ee-9f7982f19cc7.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FRONT RIGHT 01 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 196.23MB<\/a>\",\"li_width\":\"<a>Width : 765cm<\/a>\",\"li_height\":\"<a>Height : 480cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

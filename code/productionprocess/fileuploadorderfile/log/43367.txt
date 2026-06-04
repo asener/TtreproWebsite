@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43367","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43367\/9fafaabb-1753-4a00-aa9e-2f7860efa128.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9fafaabb-1753-4a00-aa9e-2f7860efa128.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Workout Tips Retractable Banner (Intrekbare banners).png<\/a>\",\"li_size\":\"<a>Size : 8.79MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36226","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c07ee153-46be-4616-9d48-a286f42a9d23\/file\/36226-snellermedia-5778-c07ee153-46be-4616-9d48-a286f42a9d23_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c07ee153-46be-4616-9d48-a286f42a9d23\/thumbnail\/36226-snellermedia-5778-c07ee153-46be-4616-9d48-a286f42a9d23_0.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CE4RT banner.pdf<\/a>\",\"li_size\":\"<a>Size : 4.16MB<\/a>\",\"li_width\":\"<a>Width : 85.09cm<\/a>\",\"li_height\":\"<a>Height : 199.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

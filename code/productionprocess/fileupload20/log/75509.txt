@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8ffe235e-5a1a-4c62-90e2-d1494bd98705\/file\/75509-ttrepro-6239-8ffe235e-5a1a-4c62-90e2-d1494bd98705.png\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8ffe235e-5a1a-4c62-90e2-d1494bd98705\/thumbnail\/75509-ttrepro-6239-8ffe235e-5a1a-4c62-90e2-d1494bd98705.jpg\",\"size\":\"17.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner HHH-V3.png<\/a>\",\"li_size\":\"<a>Size : 16.94MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 199.18cm<\/a>\",\"li_dpi\":\"<a>Dpi : 40.84<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

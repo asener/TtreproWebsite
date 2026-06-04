@@ -1,0 +1,10 @@
+-----------------
+{"qid":"82624","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82624\/b1d7eb86-f321-4698-b040-6b27848278c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b1d7eb86-f321-4698-b040-6b27848278c4\/b1d7eb86-f321-4698-b040-6b27848278c4.jpg\",\"size\":\"0.3 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3x_Freshtival2024_338x262_hekwerkbanner opzet _promo2025.pdf<\/a>\",\"li_size\":\"<a>Size : 297.92MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"82624","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82624\/b1d7eb86-f321-4698-b040-6b27848278c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b1d7eb86-f321-4698-b040-6b27848278c4\/b1d7eb86-f321-4698-b040-6b27848278c4.jpg\",\"size\":\"0.3 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3x_Freshtival2024_338x262_hekwerkbanner opzet _promo2025.pdf<\/a>\",\"li_size\":\"<a>Size : 297.92MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

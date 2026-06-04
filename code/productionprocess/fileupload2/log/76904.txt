@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76904","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1086c84d-a30b-4b19-b43a-b36c7050bb9d\/file\/76904-ttrepro-5552-1086c84d-a30b-4b19-b43a-b36c7050bb9d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1086c84d-a30b-4b19-b43a-b36c7050bb9d\/thumbnail\/76904-ttrepro-5552-1086c84d-a30b-4b19-b43a-b36c7050bb9d_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflags.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 65.02cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

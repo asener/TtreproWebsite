@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37687","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0e5559d-0535-4aa4-beb7-67e6236b238e\/file\/37687-snellermedia-0-b0e5559d-0535-4aa4-beb7-67e6236b238e.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0e5559d-0535-4aa4-beb7-67e6236b238e\/thumbnail\/37687-snellermedia-0-b0e5559d-0535-4aa4-beb7-67e6236b238e.jpg\",\"size\":\"15.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KRAK_naam_logo (2).jpg<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 39.77cm<\/a>\",\"li_dpi\":\"<a>Dpi : 8.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

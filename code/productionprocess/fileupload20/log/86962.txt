@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86962","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/86962\/7bfeb597-8c01-41c6-bc07-69332ca84072.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7bfeb597-8c01-41c6-bc07-69332ca84072\/7bfeb597-8c01-41c6-bc07-69332ca84072.jpg\",\"size\":\"96 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kids Lodge banner 900 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

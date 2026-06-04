@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93991","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/93991\/70c3dd30-ae6a-4a83-a65a-38fb7a01d7b4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/70c3dd30-ae6a-4a83-a65a-38fb7a01d7b4\/70c3dd30-ae6a-4a83-a65a-38fb7a01d7b4.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Like_a_bosch[1].pdf<\/a>\",\"li_size\":\"<a>Size : 127.08MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

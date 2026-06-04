@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92546","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9051\/92546\/ba3c2787-b29b-4542-9024-64baa8d35451.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ba3c2787-b29b-4542-9024-64baa8d35451\/ba3c2787-b29b-4542-9024-64baa8d35451.jpg\",\"size\":\"17.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 58_RZ_Banner_Aussen_250806_B_1_ (4).pdf<\/a>\",\"li_size\":\"<a>Size : 16.88MB<\/a>\",\"li_width\":\"<a>Width : 1170cm<\/a>\",\"li_height\":\"<a>Height : 565cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

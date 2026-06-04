@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42586","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42586\/82ab0e38-115a-4bc3-bf43-665e6a7f766b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/82ab0e38-115a-4bc3-bf43-665e6a7f766b\/82ab0e38-115a-4bc3-bf43-665e6a7f766b.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DYKA_banier_100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

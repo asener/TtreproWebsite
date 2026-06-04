@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82417","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5721\/82417\/a4c54b8a-5c25-4f5b-8990-6354f6480624.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a4c54b8a-5c25-4f5b-8990-6354f6480624\/a4c54b8a-5c25-4f5b-8990-6354f6480624.jpg\",\"size\":\"22.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aanhanger Alkmaar 9 JUNI 2024 190x290.pdf<\/a>\",\"li_size\":\"<a>Size : 21.71MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

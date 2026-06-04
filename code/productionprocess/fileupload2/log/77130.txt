@@ -1,0 +1,15 @@
+-----------------
+{"qid":"77130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d8b0f73f-6429-4da3-9891-8a8a89b14135\/file\/77130-ttrepro-6355-d8b0f73f-6429-4da3-9891-8a8a89b14135_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d8b0f73f-6429-4da3-9891-8a8a89b14135\/thumbnail\/77130-ttrepro-6355-d8b0f73f-6429-4da3-9891-8a8a89b14135_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Digitale proefdruk Maag Lever Darm Stichting (MLDS) (Beachvlaggen, Beachvlaggen, 202309884, 07-2023).pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 49.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/22921218-ea9c-4a77-ab94-33f07c4a3b76\/file\/77130-ttrepro-6355-22921218-ea9c-4a77-ab94-33f07c4a3b76_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/22921218-ea9c-4a77-ab94-33f07c4a3b76\/thumbnail\/77130-ttrepro-6355-22921218-ea9c-4a77-ab94-33f07c4a3b76_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Digitale proefdruk Maag Lever Darm Stichting (MLDS) (Beachvlaggen, Beachvlaggen, 202309884, 07-2023).pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 49.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/194adc26-ff81-4112-8758-240a0cbf6634\/file\/77130-ttrepro-6355-194adc26-ff81-4112-8758-240a0cbf6634_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/194adc26-ff81-4112-8758-240a0cbf6634\/thumbnail\/77130-ttrepro-6355-194adc26-ff81-4112-8758-240a0cbf6634_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 49.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

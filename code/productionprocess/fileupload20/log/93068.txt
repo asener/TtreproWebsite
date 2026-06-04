@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93068","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93068\/a8cfe01c-316d-46d9-91f3-c3248b214b15.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a8cfe01c-316d-46d9-91f3-c3248b214b15\/a8cfe01c-316d-46d9-91f3-c3248b214b15.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DU beachflag_80x315cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.04MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

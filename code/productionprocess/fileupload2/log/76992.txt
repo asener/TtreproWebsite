@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76992","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f8a3f3a-4dc3-44b4-986e-bdef1b321c45\/file\/76992-ttrepro-5592-1f8a3f3a-4dc3-44b4-986e-bdef1b321c45_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f8a3f3a-4dc3-44b4-986e-bdef1b321c45\/thumbnail\/76992-ttrepro-5592-1f8a3f3a-4dc3-44b4-986e-bdef1b321c45_0.jpg\",\"size\":\"19.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CarwashOvervecht_SPANDOEK.pdf<\/a>\",\"li_size\":\"<a>Size : 18.21MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 265.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93952","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/93952\/bac40ac6-1549-408e-bc97-e85b838bef40.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/bac40ac6-1549-408e-bc97-e85b838bef40.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT_kantine_zijkant-02.eps<\/a>\",\"li_size\":\"<a>Size : 0.57MB<\/a>\",\"li_width\":\"<a>Width : 189cm<\/a>\",\"li_height\":\"<a>Height : 103cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

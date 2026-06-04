@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84282","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84282\/f5bbf5c1-ffc7-47d4-8730-54b438d668d2.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f5bbf5c1-ffc7-47d4-8730-54b438d668d2.jpg\",\"size\":\"7.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xpvcfrontlit270x50.jpg<\/a>\",\"li_size\":\"<a>Size : 7.01MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

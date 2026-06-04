@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89815","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/89815\/97547aa7-3d0a-4813-b1fb-ccdf4212d1a8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/97547aa7-3d0a-4813-b1fb-ccdf4212d1a8\/97547aa7-3d0a-4813-b1fb-ccdf4212d1a8.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LED panel AMIS 03-2025 drukbestand.pdf<\/a>\",\"li_size\":\"<a>Size : 1.8MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

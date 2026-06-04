@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82997","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/82997\/e15f493f-c7cf-4304-a993-a4ba61e2366a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e15f493f-c7cf-4304-a993-a4ba61e2366a\/e15f493f-c7cf-4304-a993-a4ba61e2366a.jpg\",\"size\":\"1.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ETC Alphe Duez finish doek 1x40m DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 1.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 4000cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

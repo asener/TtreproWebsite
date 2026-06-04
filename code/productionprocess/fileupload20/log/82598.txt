@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82598","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8907\/82598\/a6313224-47bc-4cda-a37d-7dd4e436be67.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a6313224-47bc-4cda-a37d-7dd4e436be67\/a6313224-47bc-4cda-a37d-7dd4e436be67.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1000x400_hasene_99travels_1.pdf<\/a>\",\"li_size\":\"<a>Size : 7.68MB<\/a>\",\"li_width\":\"<a>Width : 1000cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

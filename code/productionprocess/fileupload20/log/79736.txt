@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79736","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8874\/79736\/6b93ce9c-f271-432f-9e50-c9183c80e31c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6b93ce9c-f271-432f-9e50-c9183c80e31c\/6b93ce9c-f271-432f-9e50-c9183c80e31c.jpg\",\"size\":\"5.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x315cm_Links-2 (6).pdf<\/a>\",\"li_size\":\"<a>Size : 5.63MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

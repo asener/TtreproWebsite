@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90446","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5550\/90446\/51c639e1-677e-4fa3-906c-2d1c2b4c79be.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/51c639e1-677e-4fa3-906c-2d1c2b4c79be\/51c639e1-677e-4fa3-906c-2d1c2b4c79be.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4stuks_spandoek_kai.pdf<\/a>\",\"li_size\":\"<a>Size : 0.71MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

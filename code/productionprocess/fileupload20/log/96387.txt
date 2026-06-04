@@ -1,0 +1,10 @@
+-----------------
+{"qid":"96387","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/96387\/05e81629-120a-4026-a9d5-c43cf3b8f99a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/05e81629-120a-4026-a9d5-c43cf3b8f99a\/05e81629-120a-4026-a9d5-c43cf3b8f99a.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banniervlag vanLosenoord 1x3m.pdf<\/a>\",\"li_size\":\"<a>Size : 0.58MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"96387","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/96387\/05e81629-120a-4026-a9d5-c43cf3b8f99a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/05e81629-120a-4026-a9d5-c43cf3b8f99a\/05e81629-120a-4026-a9d5-c43cf3b8f99a.jpg\",\"size\":\"0.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banniervlag vanLosenoord 1x3m.pdf<\/a>\",\"li_size\":\"<a>Size : 0.58MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

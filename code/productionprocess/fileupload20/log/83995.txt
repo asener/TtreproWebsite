@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83995","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/83995\/d2b6fdc4-883a-434e-b8eb-7180c4689bea.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d2b6fdc4-883a-434e-b8eb-7180c4689bea\/d2b6fdc4-883a-434e-b8eb-7180c4689bea.jpg\",\"size\":\"52.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De Boer - Noordwest Ziekenhuis - Behang Radiologie 310x255cm.pdf<\/a>\",\"li_size\":\"<a>Size : 49.82MB<\/a>\",\"li_width\":\"<a>Width : 310cm<\/a>\",\"li_height\":\"<a>Height : 255cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

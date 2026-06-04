@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77563","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/19779042-a331-460d-a304-035d2f216887\/file\/77563-ttrepro-5821-19779042-a331-460d-a304-035d2f216887_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/19779042-a331-460d-a304-035d2f216887\/thumbnail\/77563-ttrepro-5821-19779042-a331-460d-a304-035d2f216887_0.jpg\",\"size\":\"27 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 900x280cm 50procent.pdf<\/a>\",\"li_size\":\"<a>Size : 25.03MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 104cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84782","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/84782\/4ac48d92-b81f-4553-be5d-57e06b4ffb8a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4ac48d92-b81f-4553-be5d-57e06b4ffb8a\/4ac48d92-b81f-4553-be5d-57e06b4ffb8a.jpg\",\"size\":\"24.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ML campingstore 2024 DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 23.0MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

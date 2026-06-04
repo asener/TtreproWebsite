@@ -1,0 +1,15 @@
+-----------------
+{"qid":"77223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/63ebeb30-5804-4b50-87f6-6a252cf2af57\/file\/77223-ttrepro-6203-63ebeb30-5804-4b50-87f6-6a252cf2af57_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/63ebeb30-5804-4b50-87f6-6a252cf2af57\/thumbnail\/77223-ttrepro-6203-63ebeb30-5804-4b50-87f6-6a252cf2af57_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amersfoort  Boya_kampanya130_250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 210.81MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/63ebeb30-5804-4b50-87f6-6a252cf2af57\/file\/77223-ttrepro-6203-63ebeb30-5804-4b50-87f6-6a252cf2af57_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/63ebeb30-5804-4b50-87f6-6a252cf2af57\/thumbnail\/77223-ttrepro-6203-63ebeb30-5804-4b50-87f6-6a252cf2af57_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amersfoort  Boya_kampanya130_250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 210.81MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c9195f0e-df2a-4bb2-a78a-4229507d5aac\/file\/77223-ttrepro-6203-c9195f0e-df2a-4bb2-a78a-4229507d5aac_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c9195f0e-df2a-4bb2-a78a-4229507d5aac\/thumbnail\/77223-ttrepro-6203-c9195f0e-df2a-4bb2-a78a-4229507d5aac_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amersfoort  Boya_kampanya130_250cm.pdf<\/a>\",\"li_size\":\"<a>Size : 210.81MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

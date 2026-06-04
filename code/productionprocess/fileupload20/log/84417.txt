@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84417","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/84417\/71cc57c3-f0d8-4a7f-b134-f0166b5b6330.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/71cc57c3-f0d8-4a7f-b134-f0166b5b6330\/71cc57c3-f0d8-4a7f-b134-f0166b5b6330.jpg\",\"size\":\"53.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BLDMRK_spandoek-de-maat_900x540cm_v1_def.pdf<\/a>\",\"li_size\":\"<a>Size : 51.23MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

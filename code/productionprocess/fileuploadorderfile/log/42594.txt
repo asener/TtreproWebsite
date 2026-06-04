@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42594","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3740\/42594\/a494750b-45b7-4819-bf97-9e280d608fc3.svg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/a494750b-45b7-4819-bf97-9e280d608fc3.jpg\",\"size\":\"20.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mondial Movers VSN logo 2024.svg<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 422cm<\/a>\",\"li_height\":\"<a>Height : 112cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

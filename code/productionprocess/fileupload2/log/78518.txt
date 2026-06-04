@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78518","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/afd37fa9-e94f-4947-9222-2350ca691320\/file\/78518-ttrepro-6135-afd37fa9-e94f-4947-9222-2350ca691320_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/afd37fa9-e94f-4947-9222-2350ca691320\/thumbnail\/78518-ttrepro-6135-afd37fa9-e94f-4947-9222-2350ca691320_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MVOI_logo_PMS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.72MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80317","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8878\/80317\/b2ebf928-132a-4a06-8ea9-1f383f7bb5d5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b2ebf928-132a-4a06-8ea9-1f383f7bb5d5\/b2ebf928-132a-4a06-8ea9-1f383f7bb5d5.jpg\",\"size\":\"0.2 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sincap.pdf<\/a>\",\"li_size\":\"<a>Size : 188.8MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

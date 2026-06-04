@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86950","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8903\/86950\/59d7769a-8983-436a-8053-9f16496c133b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59d7769a-8983-436a-8053-9f16496c133b\/59d7769a-8983-436a-8053-9f16496c133b.jpg\",\"size\":\"1.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoeken.pdf<\/a>\",\"li_size\":\"<a>Size : 1.82MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

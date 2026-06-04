@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82045","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8892\/82045\/b7d70f8e-286a-456e-b7c7-8eccd9b7da6e.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b7d70f8e-286a-456e-b7c7-8eccd9b7da6e.jpg\",\"size\":\"0.8 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Welkom.eps<\/a>\",\"li_size\":\"<a>Size : 747.7MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

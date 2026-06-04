@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85058","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5830\/85058\/5e5b90fa-6f12-4caa-9b5e-3706947513d3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e5b90fa-6f12-4caa-9b5e-3706947513d3\/5e5b90fa-6f12-4caa-9b5e-3706947513d3.jpg\",\"size\":\"18.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Links 345,57 x170 cm ft club.pdf<\/a>\",\"li_size\":\"<a>Size : 17.75MB<\/a>\",\"li_width\":\"<a>Width : 345.57cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

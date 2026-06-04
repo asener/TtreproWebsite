@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82621\/da3a53be-0087-4d4a-96e2-8e33d3cd45ad.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/da3a53be-0087-4d4a-96e2-8e33d3cd45ad\/da3a53be-0087-4d4a-96e2-8e33d3cd45ad.jpg\",\"size\":\"0.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x FRONLIT_FR2024_HEKWERK_CampingAndEntertainmentAreas-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.71MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

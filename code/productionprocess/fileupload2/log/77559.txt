@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77559","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/60650193-a552-490a-bc71-527dcc161f8a\/file\/77559-ttrepro-5701-60650193-a552-490a-bc71-527dcc161f8a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/60650193-a552-490a-bc71-527dcc161f8a\/thumbnail\/77559-ttrepro-5701-60650193-a552-490a-bc71-527dcc161f8a_0.jpg\",\"size\":\"44.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 23132-01_Banner_Zagen_geeft_vragen.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 162.07cm<\/a>\",\"li_height\":\"<a>Height : 82.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

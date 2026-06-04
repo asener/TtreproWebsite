@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81325","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6042\/81325\/ba76b7e0-7c8a-42f1-b951-7d123a80c7f3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ba76b7e0-7c8a-42f1-b951-7d123a80c7f3\/ba76b7e0-7c8a-42f1-b951-7d123a80c7f3.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20180423-opm banier vmt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.72MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

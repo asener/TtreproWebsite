@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34845","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cdee2cec-60dc-4baf-ad34-e8f71d5be581\/file\/34845-snellermedia-0-cdee2cec-60dc-4baf-ad34-e8f71d5be581_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cdee2cec-60dc-4baf-ad34-e8f71d5be581\/thumbnail\/34845-snellermedia-0-cdee2cec-60dc-4baf-ad34-e8f71d5be581_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Braad food80x220cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 229.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

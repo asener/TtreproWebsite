@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35400","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/be0276f0-94aa-479e-aedc-9d16424ce455\/file\/35400-snellermedia-5088-be0276f0-94aa-479e-aedc-9d16424ce455_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/be0276f0-94aa-479e-aedc-9d16424ce455\/thumbnail\/35400-snellermedia-5088-be0276f0-94aa-479e-aedc-9d16424ce455_0.jpg\",\"size\":\"92.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOOD (132 x 32 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 132.01cm<\/a>\",\"li_height\":\"<a>Height : 32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

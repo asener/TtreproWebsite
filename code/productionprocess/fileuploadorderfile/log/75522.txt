@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ccd99214-6f7c-4385-9116-1cfe15595553\/file\/75522-ttrepro-5945-ccd99214-6f7c-4385-9116-1cfe15595553_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ccd99214-6f7c-4385-9116-1cfe15595553\/thumbnail\/75522-ttrepro-5945-ccd99214-6f7c-4385-9116-1cfe15595553_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sccheffer 2 .pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 257.1cm<\/a>\",\"li_height\":\"<a>Height : 69.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

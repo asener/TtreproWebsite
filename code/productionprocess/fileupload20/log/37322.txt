@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37322","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/file\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/thumbnail\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Felicia 30.pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37322","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/file\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/thumbnail\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Felicia 30.pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37322","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/file\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee\/thumbnail\/37322-snellermedia-0-c7e5577e-f5b3-4ff0-8e16-e5f14ec5dcee_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Felicia 30.pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

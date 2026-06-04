@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90428","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/90428\/4abc8483-99cb-46c6-b5b4-38cf59691c5d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4abc8483-99cb-46c6-b5b4-38cf59691c5d\/4abc8483-99cb-46c6-b5b4-38cf59691c5d.jpg\",\"size\":\"82.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bord ingang (130x60) 150dpi.pdf<\/a>\",\"li_size\":\"<a>Size : 78.93MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

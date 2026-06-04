@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78124","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4c2d280d-5a20-44c3-afce-688f3e4d90c1\/file\/78124-ttrepro-5407-4c2d280d-5a20-44c3-afce-688f3e4d90c1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4c2d280d-5a20-44c3-afce-688f3e4d90c1\/thumbnail\/78124-ttrepro-5407-4c2d280d-5a20-44c3-afce-688f3e4d90c1_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Narrenbord-3-1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 329.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81261","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/81261\/bfe768dc-5f46-432f-9bd6-86b36e53ecb4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bfe768dc-5f46-432f-9bd6-86b36e53ecb4\/bfe768dc-5f46-432f-9bd6-86b36e53ecb4.jpg\",\"size\":\"84.6 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek-PeekV3-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

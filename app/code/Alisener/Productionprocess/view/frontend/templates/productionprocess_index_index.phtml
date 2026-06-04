@@ -1,0 +1,220 @@
+<style>
+    .format_account
+    {
+        font-size:14px;
+        margin-bottom:10px;
+        font-family:Helvetica
+    }
+    .format_account2
+    {
+        font-size:14px;
+        margin-bottom:10px;
+        font-weight:bold;
+        font-family:Helvetica
+    }
+    .validation-advice
+    {
+        color:red;
+    }
+    #advice-required-entry-company
+    {
+        display:none;
+    }
+    #advice-required-entry-firstname
+    {
+        display:none;
+    }
+    #advice-required-entry-lastname
+    {
+        display:none;
+    }
+    #advice-required-entry-job
+    {
+        display:none;
+    }
+   
+    #advice-required-entry-email
+    {
+        display:none;
+    }
+    #advice-required-entry-email-validation
+    {
+        display:none;
+    }
+    
+    #advice-required-entry-telephone
+    {
+        display:none;
+    }
+</style>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+          
+<form id="brochureform" method="post" action="https://ttrepro.nl/account/index/saveaccount">
+    <div class="container">
+    <ul class="fieldset col-lg-6 col-md-6 col-sm-6 col-xs-6" style="margin-left:auto;margin-right:auto">
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="company" class="required"><em>*</em>Bedrijf</label>
+            <div class="input-box">
+                <input type="text" name="company" id="company" value="" title="Bedrijf" class="input-text required-entry form-control">
+                <div class="validation-advice" id="advice-required-entry-company" style="">Dit is een verplicht veld.</div>
+
+            </div></li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="firstname" class="required"><em>*</em>Voornaam</label>
+            <div class="input-box">
+                <input type="text" name="firstname" id="firstname" value="" title="Voornaam" class="input-text required-entry form-control">
+                <div class="validation-advice" id="advice-required-entry-firstname" style="">Dit is een verplicht veld.</div>
+            </div>
+        </li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="lastname" class="required"><em>*</em>Achternaam</label>
+            <div class="input-box">
+                <input type="text" name="lastname" id="lastname" value="" title="Achternaam" class="input-text required-entry form-control">
+                <div class="validation-advice" id="advice-required-entry-lastname" style="">Dit is een verplicht veld.</div>
+            </div>
+        </li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="job" class="required"><em>*</em>Jouw functie</label>
+            <div class="input-box">
+                <input type="text" name="job" id="job" value="" title="Jouw functie" class="input-text required-entry form-control"></div>
+                <div class="validation-advice" id="advice-required-entry-job" style="">Dit is een verplicht veld.</div>
+        </li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="email" class="required"><em>*</em>E-mailadres</label>
+            <div class="input-box">
+                <input type="text" name="email" id="email" value="" title="E-mailadres" class="input-text validate-email required-entry form-control">
+                <div class="validation-advice" id="advice-required-entry-email" style="">Dit is een verplicht veld.</div>
+                <div class="validation-advice" id="advice-required-entry-email-validation" style="">Ongeldig e-mail.</div>
+            </div>
+        </li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12 format_account">
+            <label for="telephone" class="required"><em>*</em>Telefoonnummer</label>
+            <div class="input-box">
+                <input type="text" name="telephone" id="telephone" value="" title="Telefoonnummer" class="input-text required-entry form-control">
+                <div class="validation-advice" id="advice-required-entry-telephone" style="">Dit is een verplicht veld.</div>
+            </div>
+        </li>
+        <li class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <button class="btn btn-success" style="float:right;margin-top:20px" type="button" onclick="saveaccount(this)">Nu aanvragen</button>
+        </li>
+    </ul>
+</div></form>
+<script>
+    function saveaccount(obj)
+    {
+        var company     = document.getElementById("company").value.trim();
+        var firstname   = document.getElementById("firstname").value.trim();
+        var lastname    = document.getElementById("lastname").value.trim();
+        var job         = document.getElementById("job").value.trim();
+        var email       = document.getElementById("email").value.trim();
+        var telephone   = document.getElementById("telephone").value.trim();
+        
+        var error_count = 0;
+        if (company.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-company").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-company").style.display = "none";
+        }
+         if (firstname.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-firstname").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-firstname").style.display = "none";
+        }
+          if (lastname.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-lastname").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-lastname").style.display = "none";
+        }
+          if (job.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-job").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-job").style.display = "none";
+        }
+        if (email.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-email").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-email").style.display = "none";
+        }
+        if (telephone.length == 0)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-telephone").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-telephone").style.display = "none";
+        }
+        var email_validation = ValidateEmail(email);
+        if (email_validation == false)
+        {
+            error_count = error_count + 1;
+            document.getElementById("advice-required-entry-email-validation").style.display = "block";
+        }
+        else
+        {
+            document.getElementById("advice-required-entry-email-validation").style.display = "none";
+        }
+        
+        if (error_count == 0)
+        {
+           var  formData = "m=createnewaccount&company="+ company +"&firstname=" + firstname + "&lastname=" + lastname + "&job=" + job + "&email=" + email + "&telephone=" + telephone;
+           var link = location.protocol + '//' + location.host  + '/code/productionprocess/getdat.php';
+           
+           jQuery.ajax({
+                url : link,
+                type: "POST",
+                data : formData,
+                success: function(data, textStatus, jqXHR)
+                {
+                    if (data)
+                    {
+                        var json = JSON.parse(data);
+                        var stat = json.status;
+                        if (stat == "ok")
+                        {
+                            alert("we hebben uw verzoek ontvangen. We nemen zo snel mogelijk contact met u op!");
+                            obj.disabled = true;
+                        }
+                    }
+                   
+                    //data - response from server
+                },
+                error: function (jqXHR, textStatus, errorThrown)
+                {
+             
+                }
+            }); 
+        }
+    }
+    function ValidateEmail(mail) 
+    {
+     if (/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/.test(mail))
+      {
+        return true;
+      }
+        
+        return false;
+    }
+</script>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77237","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0a545f42-c8cf-47e2-9b23-cd483be22d68\/file\/77237-ttrepro-6242-0a545f42-c8cf-47e2-9b23-cd483be22d68_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0a545f42-c8cf-47e2-9b23-cd483be22d68\/thumbnail\/77237-ttrepro-6242-0a545f42-c8cf-47e2-9b23-cd483be22d68_0.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner  Haorsteegse DorpsKwis 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 7.49MB<\/a>\",\"li_width\":\"<a>Width : 41.98cm<\/a>\",\"li_height\":\"<a>Height : 59.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

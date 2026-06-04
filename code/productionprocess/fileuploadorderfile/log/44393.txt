@@ -1,0 +1,10 @@
+-----------------
+{"qid":"44393","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44393\/c4c0ef3b-564d-40ee-b098-c34a84199785.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c4c0ef3b-564d-40ee-b098-c34a84199785\/c4c0ef3b-564d-40ee-b098-c34a84199785.jpg\",\"size\":\"8.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kayali.pdf<\/a>\",\"li_size\":\"<a>Size : 8.53MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44393","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44393\/c4c0ef3b-564d-40ee-b098-c34a84199785.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c4c0ef3b-564d-40ee-b098-c34a84199785\/c4c0ef3b-564d-40ee-b098-c34a84199785.jpg\",\"size\":\"9.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kayali.pdf<\/a>\",\"li_size\":\"<a>Size : 8.53MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

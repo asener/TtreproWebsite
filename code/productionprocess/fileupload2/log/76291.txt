@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76291","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a001f70a-a43c-4adb-a5f0-7d18f06b7a31\/file\/76291-ttrepro-5277-a001f70a-a43c-4adb-a5f0-7d18f06b7a31_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a001f70a-a43c-4adb-a5f0-7d18f06b7a31\/thumbnail\/76291-ttrepro-5277-a001f70a-a43c-4adb-a5f0-7d18f06b7a31_0.jpg\",\"size\":\"35.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : samen vogido banier 1.pdf<\/a>\",\"li_size\":\"<a>Size : 34.17MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

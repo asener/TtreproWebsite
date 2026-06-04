@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/88001\/798b5304-5b68-46f4-8ec1-0df31c46890b.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/798b5304-5b68-46f4-8ec1-0df31c46890b.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen foto 3 4400x750.eps<\/a>\",\"li_size\":\"<a>Size : 156.56MB<\/a>\",\"li_width\":\"<a>Width : 440cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

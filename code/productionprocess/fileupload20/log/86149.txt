@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86149","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5842\/86149\/bdc0edb7-2482-4456-a7f1-0b7c541cdf17.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bdc0edb7-2482-4456-a7f1-0b7c541cdf17\/bdc0edb7-2482-4456-a7f1-0b7c541cdf17.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0811 Mediq Klinion WCS Achterwand_Cert_V2.pdf<\/a>\",\"li_size\":\"<a>Size : 23.87MB<\/a>\",\"li_width\":\"<a>Width : 875cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

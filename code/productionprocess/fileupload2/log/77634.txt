@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77634","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b9375419-49b0-4771-b8c0-11709cfcd3fc\/file\/77634-ttrepro-5701-b9375419-49b0-4771-b8c0-11709cfcd3fc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b9375419-49b0-4771-b8c0-11709cfcd3fc\/thumbnail\/77634-ttrepro-5701-b9375419-49b0-4771-b8c0-11709cfcd3fc_0.jpg\",\"size\":\"9.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 43_PVC_7250-3600--masa.pdf<\/a>\",\"li_size\":\"<a>Size : 8.5MB<\/a>\",\"li_width\":\"<a>Width : 72.99cm<\/a>\",\"li_height\":\"<a>Height : 37.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

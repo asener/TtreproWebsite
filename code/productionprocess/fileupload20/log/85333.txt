@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/85333\/5ccf45f3-3e87-4cab-9405-9119fd73e1e8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5ccf45f3-3e87-4cab-9405-9119fd73e1e8\/5ccf45f3-3e87-4cab-9405-9119fd73e1e8.jpg\",\"size\":\"20.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Den Haag acilis spandoek Hoofdingang 305x325.pdf<\/a>\",\"li_size\":\"<a>Size : 19.55MB<\/a>\",\"li_width\":\"<a>Width : 305cm<\/a>\",\"li_height\":\"<a>Height : 325cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

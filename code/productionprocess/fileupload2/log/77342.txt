@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1eb1bb57-18a3-44fb-babf-e332e926b1c8\/file\/77342-ttrepro-8822-1eb1bb57-18a3-44fb-babf-e332e926b1c8.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1eb1bb57-18a3-44fb-babf-e332e926b1c8\/thumbnail\/77342-ttrepro-8822-1eb1bb57-18a3-44fb-babf-e332e926b1c8.jpg\",\"size\":\"8.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.jpg<\/a>\",\"li_size\":\"<a>Size : 8.39MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 133.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 134.47<\/a>\"}]","ac":"0"}
+-----------------
+ 
+ 

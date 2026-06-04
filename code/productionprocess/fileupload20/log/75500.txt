@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75500","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/928a955c-90a4-409f-a460-76bfe6c1881e\/file\/75500-ttrepro-5711-928a955c-90a4-409f-a460-76bfe6c1881e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/928a955c-90a4-409f-a460-76bfe6c1881e\/thumbnail\/75500-ttrepro-5711-928a955c-90a4-409f-a460-76bfe6c1881e_0.jpg\",\"size\":\"52.9 KB\",\"qty\":\"18\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AJAX-Golf-Trophy-Golfhole-vlag-470x330mm_Deel2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 48.01cm<\/a>\",\"li_height\":\"<a>Height : 34.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

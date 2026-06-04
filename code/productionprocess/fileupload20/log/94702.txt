@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94702","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6320\/94702\/290c9f42-7ae6-424b-b87a-f1eaf2eada2e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/290c9f42-7ae6-424b-b87a-f1eaf2eada2e\/290c9f42-7ae6-424b-b87a-f1eaf2eada2e.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Monkey Town 255x150cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 255cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/94522\/47013b5d-1036-457d-9809-9d3824be96b8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/47013b5d-1036-457d-9809-9d3824be96b8\/47013b5d-1036-457d-9809-9d3824be96b8.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tante jose zeiltje 600x600mm.pdf<\/a>\",\"li_size\":\"<a>Size : 106.08MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

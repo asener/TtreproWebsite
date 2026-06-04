@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97881","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9116\/97881\/bb432b72-53a4-468b-bf21-e7a68b65c6ef.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/bb432b72-53a4-468b-bf21-e7a68b65c6ef.jpg\",\"size\":\"10.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-1_Rally-2026_5ftx2ft.jpg<\/a>\",\"li_size\":\"<a>Size : 10.06MB<\/a>\",\"li_width\":\"<a>Width : 153cm<\/a>\",\"li_height\":\"<a>Height : 61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

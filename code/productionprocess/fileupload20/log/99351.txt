@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99351","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/99351\/dc47b49a-49ce-4153-9416-c0b3ed273e69.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dc47b49a-49ce-4153-9416-c0b3ed273e69\/dc47b49a-49ce-4153-9416-c0b3ed273e69.jpg\",\"size\":\"40.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Zomervoordeel 2026 Spandoek 3770x1800mm.pdf<\/a>\",\"li_size\":\"<a>Size : 38.21MB<\/a>\",\"li_width\":\"<a>Width : 377cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

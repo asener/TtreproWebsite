@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/file\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/thumbnail\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpg\",\"size\":\"1 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : photo-output.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.95MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/file\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/thumbnail\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpg\",\"size\":\"1 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : photo-output.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.95MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/file\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/216c2667-3ff1-4022-882d-83ec392d9d49\/thumbnail\/37931-snellermedia-0-216c2667-3ff1-4022-882d-83ec392d9d49.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : photo-output.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.95MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

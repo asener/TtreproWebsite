@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88025","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/88025\/0e2dc472-5e7f-4acc-8ac5-56ec1d63fd6a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0e2dc472-5e7f-4acc-8ac5-56ec1d63fd6a\/0e2dc472-5e7f-4acc-8ac5-56ec1d63fd6a.jpg\",\"size\":\"11.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 11 x 1,88 m design.pdf<\/a>\",\"li_size\":\"<a>Size : 10.91MB<\/a>\",\"li_width\":\"<a>Width : 1100cm<\/a>\",\"li_height\":\"<a>Height : 188cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

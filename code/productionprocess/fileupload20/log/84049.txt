@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84049","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5830\/84049\/21d74f24-0adc-4301-acf2-dbef1e39a463.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/21d74f24-0adc-4301-acf2-dbef1e39a463\/21d74f24-0adc-4301-acf2-dbef1e39a463.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UU 240701 DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 183.88MB<\/a>\",\"li_width\":\"<a>Width : 1411.6cm<\/a>\",\"li_height\":\"<a>Height : 729.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

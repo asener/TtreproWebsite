@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90401","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/90401\/6d112540-1ef0-4f32-9269-3a132ae6ecd4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d112540-1ef0-4f32-9269-3a132ae6ecd4\/6d112540-1ef0-4f32-9269-3a132ae6ecd4.jpg\",\"size\":\"3.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PVCV - Plus 1000x3000mm Baniervlag- v1.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

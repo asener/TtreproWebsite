@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95089","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/95089\/f49bed64-8b00-4cdf-8343-e8fcd08c6a14.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f49bed64-8b00-4cdf-8343-e8fcd08c6a14\/f49bed64-8b00-4cdf-8343-e8fcd08c6a14.jpg\",\"size\":\"14.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x220cm_Rechts.pdf<\/a>\",\"li_size\":\"<a>Size : 13.5MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

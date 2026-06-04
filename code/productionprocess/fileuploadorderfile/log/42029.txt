@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42029","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42029\/c243f281-cc05-47c0-91be-f72cfb2b769b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c243f281-cc05-47c0-91be-f72cfb2b769b\/c243f281-cc05-47c0-91be-f72cfb2b769b.jpg\",\"size\":\"4.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SGH 225 x 150 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.94MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

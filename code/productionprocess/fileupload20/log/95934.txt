@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95934","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5445\/95934\/e8e92ab9-84fc-47ec-a161-29649becdc41.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e8e92ab9-84fc-47ec-a161-29649becdc41\/e8e92ab9-84fc-47ec-a161-29649becdc41.jpg\",\"size\":\"59.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foto muur zaal 225 cm x 170 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 56.47MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

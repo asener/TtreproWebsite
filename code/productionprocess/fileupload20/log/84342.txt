@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/84342\/255b3b5e-5a81-43fe-9beb-f14162132836.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/255b3b5e-5a81-43fe-9beb-f14162132836\/255b3b5e-5a81-43fe-9beb-f14162132836.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FENCES LOCATION.pdf<\/a>\",\"li_size\":\"<a>Size : 2.25MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84342","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/84342\/255b3b5e-5a81-43fe-9beb-f14162132836.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/255b3b5e-5a81-43fe-9beb-f14162132836\/255b3b5e-5a81-43fe-9beb-f14162132836.jpg\",\"size\":\"2.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FENCES LOCATION.pdf<\/a>\",\"li_size\":\"<a>Size : 2.25MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

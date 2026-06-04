@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82318","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/82318\/d0eacbdc-1c36-467d-9e0c-651351f10ff5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d0eacbdc-1c36-467d-9e0c-651351f10ff5\/d0eacbdc-1c36-467d-9e0c-651351f10ff5.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek HB familietoernooi PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85016","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/85016\/8fb865ea-77e3-48b4-97c0-80f384bb30f9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8fb865ea-77e3-48b4-97c0-80f384bb30f9\/8fb865ea-77e3-48b4-97c0-80f384bb30f9.jpg\",\"size\":\"2.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Central Events Papendorpse Run Dranghekdoeken 210x75cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.37MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

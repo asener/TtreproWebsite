@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77772","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a392b3ce-405f-4897-a353-c1e6cd1eb2e2\/file\/77772-ttrepro-5943-a392b3ce-405f-4897-a353-c1e6cd1eb2e2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a392b3ce-405f-4897-a353-c1e6cd1eb2e2\/thumbnail\/77772-ttrepro-5943-a392b3ce-405f-4897-a353-c1e6cd1eb2e2_0.jpg\",\"size\":\"17.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 338x174cm NERC - Bot Bouw - Catharinatoren.pdf<\/a>\",\"li_size\":\"<a>Size : 16.63MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

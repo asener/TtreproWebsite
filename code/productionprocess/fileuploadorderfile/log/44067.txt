@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44067","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44067\/9f51c27c-34d7-40cf-8b9e-105beebd768f.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9f51c27c-34d7-40cf-8b9e-105beebd768f\/9f51c27c-34d7-40cf-8b9e-105beebd768f.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner_question_85x200.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

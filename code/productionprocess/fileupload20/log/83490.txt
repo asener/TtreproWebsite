@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83490","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/83490\/a8587d86-3ff6-4343-8b13-862f6cdd1ae8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a8587d86-3ff6-4343-8b13-862f6cdd1ae8\/a8587d86-3ff6-4343-8b13-862f6cdd1ae8.jpg\",\"size\":\"6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MIVA-BUREN-338x84.pdf<\/a>\",\"li_size\":\"<a>Size : 5.69MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

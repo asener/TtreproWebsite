@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75704","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4f67bfca-f2d3-45d0-8686-f5c54fc1e7cf\/file\/75704-ttrepro-5608-4f67bfca-f2d3-45d0-8686-f5c54fc1e7cf_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4f67bfca-f2d3-45d0-8686-f5c54fc1e7cf\/thumbnail\/75704-ttrepro-5608-4f67bfca-f2d3-45d0-8686-f5c54fc1e7cf_0.jpg\",\"size\":\"10.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup ibs.pdf<\/a>\",\"li_size\":\"<a>Size : 9.75MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

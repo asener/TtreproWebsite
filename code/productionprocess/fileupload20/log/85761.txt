@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85761","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5913\/85761\/cbd2b16d-d16a-4bb5-8be9-700597f6f41e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cbd2b16d-d16a-4bb5-8be9-700597f6f41e\/cbd2b16d-d16a-4bb5-8be9-700597f6f41e.jpg\",\"size\":\"1.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll up banner 85x200 VanGogh DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 1.15MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

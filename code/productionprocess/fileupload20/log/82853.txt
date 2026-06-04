@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82853","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/82853\/86b1c50f-66b3-410c-8ad9-2d0c70bb9bbc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/86b1c50f-66b3-410c-8ad9-2d0c70bb9bbc\/86b1c50f-66b3-410c-8ad9-2d0c70bb9bbc.jpg\",\"size\":\"12.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CONC-2024 mei banner pand 215x243 HR.pdf<\/a>\",\"li_size\":\"<a>Size : 11.6MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 243cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

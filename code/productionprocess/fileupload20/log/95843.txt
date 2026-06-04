@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95843","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/95843\/1cad3b7f-d5c7-45f4-9f87-90ed9ae1235f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1cad3b7f-d5c7-45f4-9f87-90ed9ae1235f\/1cad3b7f-d5c7-45f4-9f87-90ed9ae1235f.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_17132_Beachflags_illu_Huur<\/a>\",\"li_size\":\"<a>Size : 0.66MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

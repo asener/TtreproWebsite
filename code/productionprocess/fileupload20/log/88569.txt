@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88569","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/88569\/e0793742-1963-4399-9e5a-5cb70a4d3e5e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e0793742-1963-4399-9e5a-5cb70a4d3e5e\/e0793742-1963-4399-9e5a-5cb70a4d3e5e.jpg\",\"size\":\"14.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BouwhekSpandoekBenschopBarstLos.pdf<\/a>\",\"li_size\":\"<a>Size : 13.52MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

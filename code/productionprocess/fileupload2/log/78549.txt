@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78549","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f85cb28-f3c7-4dbf-81b8-3e892e54981f\/file\/78549-ttrepro-6056-1f85cb28-f3c7-4dbf-81b8-3e892e54981f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f85cb28-f3c7-4dbf-81b8-3e892e54981f\/thumbnail\/78549-ttrepro-6056-1f85cb28-f3c7-4dbf-81b8-3e892e54981f_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : beachflag_straightS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 97.54cm<\/a>\",\"li_height\":\"<a>Height : 232.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

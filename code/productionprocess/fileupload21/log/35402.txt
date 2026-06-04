@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35402","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f21ece79-1b8b-4c87-8d6a-039079b4748a\/file\/35402-snellermedia-3540-f21ece79-1b8b-4c87-8d6a-039079b4748a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f21ece79-1b8b-4c87-8d6a-039079b4748a\/thumbnail\/35402-snellermedia-3540-f21ece79-1b8b-4c87-8d6a-039079b4748a_0.jpg\",\"size\":\"99.8 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sankofa Archives Logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 13.23cm<\/a>\",\"li_height\":\"<a>Height : 13.23cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

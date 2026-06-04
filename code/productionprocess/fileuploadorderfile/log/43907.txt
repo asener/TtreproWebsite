@@ -1,0 +1,10 @@
+-----------------
+{"qid":"43907","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43907\/f6df515f-2264-4dd3-bd79-f0f468534705.tif\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f6df515f-2264-4dd3-bd79-f0f468534705.jpg\",\"size\":\"1.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DURS BANNER KERK_170X1360CM 25\ufffd.tif<\/a>\",\"li_size\":\"<a>Size : 1390.45MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 1360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43907","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43907\/f6df515f-2264-4dd3-bd79-f0f468534705.tif\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f6df515f-2264-4dd3-bd79-f0f468534705.jpg\",\"size\":\"1.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DURS BANNER KERK_170X1360CM 25.tif<\/a>\",\"li_size\":\"<a>Size : 1390.45MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 1360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

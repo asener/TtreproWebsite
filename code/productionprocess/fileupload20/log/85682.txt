@@ -1,0 +1,10 @@
+-----------------
+{"qid":"85682","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5809\/85682\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989.jpg\",\"size\":\"16.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Decade vlag 100x70.pdf<\/a>\",\"li_size\":\"<a>Size : 15.83MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"85682","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5809\/85682\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989\/09ed2eb5-f5e4-4b71-aa7f-c60632e2c989.jpg\",\"size\":\"16.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Decade vlag 100x70.pdf<\/a>\",\"li_size\":\"<a>Size : 15.83MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

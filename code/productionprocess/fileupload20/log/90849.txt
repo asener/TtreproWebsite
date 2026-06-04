@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90849","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/90849\/f3feda78-f80f-41d8-b1fe-5f6ac30b7cd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f3feda78-f80f-41d8-b1fe-5f6ac30b7cd6\/f3feda78-f80f-41d8-b1fe-5f6ac30b7cd6.jpg\",\"size\":\"76.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 250204_HIER_Spanframedoek_280x206_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 73.13MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 206cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

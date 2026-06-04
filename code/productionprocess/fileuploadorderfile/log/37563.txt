@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37563","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/db7ca6d9-0447-4004-b404-5eac307047f2\/file\/37563-snellermedia-0-db7ca6d9-0447-4004-b404-5eac307047f2.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/db7ca6d9-0447-4004-b404-5eac307047f2\/thumbnail\/37563-snellermedia-0-db7ca6d9-0447-4004-b404-5eac307047f2.jpg\",\"size\":\"19.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 220704- Diploma-uitreiking - 6Va 131.jpg<\/a>\",\"li_size\":\"<a>Size : 18.6MB<\/a>\",\"li_width\":\"<a>Width : 56cm<\/a>\",\"li_height\":\"<a>Height : 37.36cm<\/a>\",\"li_dpi\":\"<a>Dpi : 310.61<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

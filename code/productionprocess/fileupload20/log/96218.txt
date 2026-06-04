@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96218","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/96218\/90e883bd-17d2-4e42-9131-20d0134506e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/90e883bd-17d2-4e42-9131-20d0134506e2\/90e883bd-17d2-4e42-9131-20d0134506e2.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek pand 2026.pdf<\/a>\",\"li_size\":\"<a>Size : 3.16MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

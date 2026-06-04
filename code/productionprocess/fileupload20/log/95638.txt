@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95638","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/95638\/dcbf9909-ba7c-46f2-97e8-6ea5e4d02b27.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dcbf9909-ba7c-46f2-97e8-6ea5e4d02b27\/dcbf9909-ba7c-46f2-97e8-6ea5e4d02b27.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 2026 Concordia.pdf<\/a>\",\"li_size\":\"<a>Size : 0.57MB<\/a>\",\"li_width\":\"<a>Width : 398cm<\/a>\",\"li_height\":\"<a>Height : 495cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

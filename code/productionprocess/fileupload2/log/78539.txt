@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78539","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/72b9cf31-d5b1-4b72-b0c3-f7a6e42d2805\/file\/78539-ttrepro-6304-72b9cf31-d5b1-4b72-b0c3-f7a6e42d2805_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/72b9cf31-d5b1-4b72-b0c3-f7a6e42d2805\/thumbnail\/78539-ttrepro-6304-72b9cf31-d5b1-4b72-b0c3-f7a6e42d2805_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sda steiger spandoek print 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 234.99cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87666","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6688\/87666\/34868f04-188e-4962-83a0-9011a7da5903.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34868f04-188e-4962-83a0-9011a7da5903\/34868f04-188e-4962-83a0-9011a7da5903.jpg\",\"size\":\"22.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Goud en Zilver rolbanner 200x85 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 21.23MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81276","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81276\/7ca66f53-b685-4f48-879f-d0a73ca3628e.tif\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/7ca66f53-b685-4f48-879f-d0a73ca3628e.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roldeurzjide_585cmx340-links.tif<\/a>\",\"li_size\":\"<a>Size : 151.18MB<\/a>\",\"li_width\":\"<a>Width : 585cm<\/a>\",\"li_height\":\"<a>Height : 340cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

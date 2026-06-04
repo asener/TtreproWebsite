@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90935cf8-d38d-4612-a389-dc7872cf8879\/file\/76177-ttrepro-5866-90935cf8-d38d-4612-a389-dc7872cf8879_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90935cf8-d38d-4612-a389-dc7872cf8879\/thumbnail\/76177-ttrepro-5866-90935cf8-d38d-4612-a389-dc7872cf8879_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drukbestand Beachvlag Grand-Cafe-Alleman.pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 324.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

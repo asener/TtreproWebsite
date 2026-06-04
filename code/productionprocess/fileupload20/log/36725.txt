@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36725","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d8c59c85-2c45-4480-9aec-c9bbfaff0164\/file\/36725-snellermedia-0-d8c59c85-2c45-4480-9aec-c9bbfaff0164_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d8c59c85-2c45-4480-9aec-c9bbfaff0164\/thumbnail\/36725-snellermedia-0-d8c59c85-2c45-4480-9aec-c9bbfaff0164_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 020_23006_TTK Vlag 007-DRUK 5mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 150.99cm<\/a>\",\"li_height\":\"<a>Height : 101cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

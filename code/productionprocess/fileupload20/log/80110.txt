@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80110","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6355\/80110\/69db2d58-2927-4802-8aa7-e4e0189fc298.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/69db2d58-2927-4802-8aa7-e4e0189fc298\/69db2d58-2927-4802-8aa7-e4e0189fc298.jpg\",\"size\":\"0.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Digitale proefdruk Maag Lever Darm Stichting (MLDS) (Beachvlaggen, Beachvlaggen, 202309884, 07-2023).pdf<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

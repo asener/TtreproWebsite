@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5252\/84610\/15433bab-0c26-45de-b3c7-2c7e961b3bd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/15433bab-0c26-45de-b3c7-2c7e961b3bd6\/15433bab-0c26-45de-b3c7-2c7e961b3bd6.jpg\",\"size\":\"12.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek C van Mechelen.pdf<\/a>\",\"li_size\":\"<a>Size : 11.58MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

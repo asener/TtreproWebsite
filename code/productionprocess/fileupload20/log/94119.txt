@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94119","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/94119\/1e60169a-1609-4bf8-a5f7-e6642a9ba7b7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e60169a-1609-4bf8-a5f7-e6642a9ba7b7\/1e60169a-1609-4bf8-a5f7-e6642a9ba7b7.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekbanner_334x174_FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 9.9MB<\/a>\",\"li_width\":\"<a>Width : 334cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

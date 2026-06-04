@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36013","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5ac1aaea-7701-4f75-9439-716117cd31a1\/file\/36013-snellermedia-0-5ac1aaea-7701-4f75-9439-716117cd31a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5ac1aaea-7701-4f75-9439-716117cd31a1\/thumbnail\/36013-snellermedia-0-5ac1aaea-7701-4f75-9439-716117cd31a1_0.jpg\",\"size\":\"30.2 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quooker werking v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 15.24cm<\/a>\",\"li_height\":\"<a>Height : 15.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

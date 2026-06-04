@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76347","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9461c738-3aa3-4135-b26b-3d3e5c495df1\/file\/76347-ttrepro-8800-9461c738-3aa3-4135-b26b-3d3e5c495df1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9461c738-3aa3-4135-b26b-3d3e5c495df1\/thumbnail\/76347-ttrepro-8800-9461c738-3aa3-4135-b26b-3d3e5c495df1_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT (MY CORNER) NIEUW.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 326cm<\/a>\",\"li_height\":\"<a>Height : 98.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

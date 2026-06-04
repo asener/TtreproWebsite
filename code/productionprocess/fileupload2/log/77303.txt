@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77303","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6bb78b53-bda0-466f-8c02-c48bfffe91a1\/file\/77303-ttrepro-5701-6bb78b53-bda0-466f-8c02-c48bfffe91a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6bb78b53-bda0-466f-8c02-c48bfffe91a1\/thumbnail\/77303-ttrepro-5701-6bb78b53-bda0-466f-8c02-c48bfffe91a1_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 24_ PVC 6150x4600.pdf<\/a>\",\"li_size\":\"<a>Size : 278.79MB<\/a>\",\"li_width\":\"<a>Width : 635cm<\/a>\",\"li_height\":\"<a>Height : 479.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

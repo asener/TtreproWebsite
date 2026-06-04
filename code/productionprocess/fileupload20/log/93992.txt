@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93992","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/93992\/21621d33-70a8-47e8-b073-1622ea433f48.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/21621d33-70a8-47e8-b073-1622ea433f48\/21621d33-70a8-47e8-b073-1622ea433f48.jpg\",\"size\":\"2.9 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024-10-16 Jyske bouwhekdoeken - v1.pdf<\/a>\",\"li_size\":\"<a>Size : 2.72MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

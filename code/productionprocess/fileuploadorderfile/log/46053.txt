@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46053\/7243dab2-1325-4357-8afc-76654bd2ec07.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/7243dab2-1325-4357-8afc-76654bd2ec07.jpg\",\"size\":\"76.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De full service oplossing voor gebruikte medische goederen.png<\/a>\",\"li_size\":\"<a>Size : 73.05MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

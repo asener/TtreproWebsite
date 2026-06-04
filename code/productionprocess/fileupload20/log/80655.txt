@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80655","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/80655\/6f7a73ef-ff6e-427a-8ce8-c071b2e4e421.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6f7a73ef-ff6e-427a-8ce8-c071b2e4e421\/6f7a73ef-ff6e-427a-8ce8-c071b2e4e421.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Delifrance-Slagersmes_Straightflag_80x315.pdf<\/a>\",\"li_size\":\"<a>Size : 1.28MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"79556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/79556\/2ae704ed-6a43-49a7-8c33-1a346ff00e1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2ae704ed-6a43-49a7-8c33-1a346ff00e1d\/2ae704ed-6a43-49a7-8c33-1a346ff00e1d.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wand midden 4900x3000 230000-Citrina-stand-1E34 IPM Essen 2024 -V3D h300cm - 3-1-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 510cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/79556\/a1150ce5-bac7-4d1a-af4b-48ae5f7d6f0f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a1150ce5-bac7-4d1a-af4b-48ae5f7d6f0f\/a1150ce5-bac7-4d1a-af4b-48ae5f7d6f0f.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wand midden 4900x3000 230000-Citrina-stand-1E34 IPM Essen 2024 -V3D h300cm - 3-1-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 510cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/79556\/6333b364-9074-4845-823e-1e9e31dac3fd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6333b364-9074-4845-823e-1e9e31dac3fd\/6333b364-9074-4845-823e-1e9e31dac3fd.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wand midden 4900x3000 230000-Citrina-stand-1E34 IPM Essen 2024 -V3D h300cm - 3-1-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 510cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91235","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91235\/5d3b8c9a-7dc5-4e7b-a5e5-0f241011d0d4.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/5d3b8c9a-7dc5-4e7b-a5e5-0f241011d0d4.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Lady S solas cover 6 pers.png<\/a>\",\"li_size\":\"<a>Size : 1.59MB<\/a>\",\"li_width\":\"<a>Width : 54cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

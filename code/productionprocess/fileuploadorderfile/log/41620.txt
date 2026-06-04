@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41620","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8907\/41620\/829bbbbc-66bb-4b48-962d-cfb3a8ec8228.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/829bbbbc-66bb-4b48-962d-cfb3a8ec8228\/829bbbbc-66bb-4b48-962d-cfb3a8ec8228.jpg\",\"size\":\"0.2 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Damplein.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 30cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

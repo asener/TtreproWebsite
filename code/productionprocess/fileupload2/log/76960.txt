@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76960","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bc4f9ab-04db-44fd-878e-d4c40a406462\/file\/76960-ttrepro-6299-0bc4f9ab-04db-44fd-878e-d4c40a406462_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bc4f9ab-04db-44fd-878e-d4c40a406462\/thumbnail\/76960-ttrepro-6299-0bc4f9ab-04db-44fd-878e-d4c40a406462_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 9060.152 JevoTech spanframe 5770x2670mm pand-SCHAAL-1-10-4-C_.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 57.89cm<\/a>\",\"li_height\":\"<a>Height : 26.92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

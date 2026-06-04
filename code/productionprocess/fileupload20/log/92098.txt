@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92098","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/92098\/f146ad7f-273a-43e1-a6cf-5cb8c971bcff.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f146ad7f-273a-43e1-a6cf-5cb8c971bcff\/f146ad7f-273a-43e1-a6cf-5cb8c971bcff.jpg\",\"size\":\"18.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sport<\/a>\",\"li_size\":\"<a>Size : 18.07MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

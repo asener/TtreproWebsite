@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8948\/84683\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c.jpg\",\"size\":\"32.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2198_NUOVO-spandoeken-nieuwjaars-HIRES.pdf<\/a>\",\"li_size\":\"<a>Size : 30.61MB<\/a>\",\"li_width\":\"<a>Width : 252cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8948\/84683\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c\/2e1d5363-bf49-4fff-9f92-0fc0b7e8967c.jpg\",\"size\":\"33.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2198_NUOVO-spandoeken-nieuwjaars-HIRES.pdf<\/a>\",\"li_size\":\"<a>Size : 30.61MB<\/a>\",\"li_width\":\"<a>Width : 252cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

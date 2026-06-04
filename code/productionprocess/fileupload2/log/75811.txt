@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75811","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c3dc5d83-bf52-4944-a10e-69cbaf46e63b\/file\/75811-ttrepro-5851-c3dc5d83-bf52-4944-a10e-69cbaf46e63b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c3dc5d83-bf52-4944-a10e-69cbaf46e63b\/thumbnail\/75811-ttrepro-5851-c3dc5d83-bf52-4944-a10e-69cbaf46e63b_0.jpg\",\"size\":\"90.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner VG Accuraat Automonteur.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 302.33cm<\/a>\",\"li_height\":\"<a>Height : 42.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

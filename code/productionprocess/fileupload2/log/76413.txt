@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76413","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7329fb1-6d8a-42f3-b14a-e1c495187c1c\/file\/76413-ttrepro-5711-b7329fb1-6d8a-42f3-b14a-e1c495187c1c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7329fb1-6d8a-42f3-b14a-e1c495187c1c\/thumbnail\/76413-ttrepro-5711-b7329fb1-6d8a-42f3-b14a-e1c495187c1c_0.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gatendoel_ADD_Minigoal_1700x1250mm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.2MB<\/a>\",\"li_width\":\"<a>Width : 175.01cm<\/a>\",\"li_height\":\"<a>Height : 124.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37817","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/73348394-3491-43b4-b39e-c8dffcb789df\/file\/37817-snellermedia-0-73348394-3491-43b4-b39e-c8dffcb789df.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/73348394-3491-43b4-b39e-c8dffcb789df\/thumbnail\/37817-snellermedia-0-73348394-3491-43b4-b39e-c8dffcb789df.jpg\",\"size\":\"95.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : D\u00fcnyan\u0131n En \u00c7arp\u0131c\u0131 14 Mimari Yap\u0131s\u0131 _ PeyzaX.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 54.35cm<\/a>\",\"li_dpi\":\"<a>Dpi : 6.23<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

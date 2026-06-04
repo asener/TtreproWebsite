@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5835\/80441\/807e74ff-1de9-4ca5-962d-b8ba50352367.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/807e74ff-1de9-4ca5-962d-b8ba50352367\/807e74ff-1de9-4ca5-962d-b8ba50352367.jpg\",\"size\":\"0.8 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HWBGIC24.pdf<\/a>\",\"li_size\":\"<a>Size : 729.09MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

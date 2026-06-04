@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82857","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5842\/82857\/4afe15c3-f50a-4d3d-be40-17c4f3866ef1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4afe15c3-f50a-4d3d-be40-17c4f3866ef1\/4afe15c3-f50a-4d3d-be40-17c4f3866ef1.jpg\",\"size\":\"11.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek contouren.pdf<\/a>\",\"li_size\":\"<a>Size : 10.83MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

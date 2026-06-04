@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/96379\/57e0aad2-f142-442c-88d5-5bf510b585d8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/57e0aad2-f142-442c-88d5-5bf510b585d8\/57e0aad2-f142-442c-88d5-5bf510b585d8.jpg\",\"size\":\"95.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag DSI ATLAS 225x150cm 2.pdf<\/a>\",\"li_size\":\"<a>Size : 91.15MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

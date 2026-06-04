@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37253","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/252ded38-fc1a-4a0b-b0b4-e9a89cb12733\/file\/37253-snellermedia-5777-252ded38-fc1a-4a0b-b0b4-e9a89cb12733.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/252ded38-fc1a-4a0b-b0b4-e9a89cb12733\/thumbnail\/37253-snellermedia-5777-252ded38-fc1a-4a0b-b0b4-e9a89cb12733.jpg\",\"size\":\"70.5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp_zonder_titel_(4).png<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

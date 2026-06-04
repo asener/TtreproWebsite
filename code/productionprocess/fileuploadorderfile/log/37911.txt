@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37911","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7d563d56-07a1-44d6-9214-17f796dcecb7\/file\/37911-snellermedia-3540-7d563d56-07a1-44d6-9214-17f796dcecb7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7d563d56-07a1-44d6-9214-17f796dcecb7\/thumbnail\/37911-snellermedia-3540-7d563d56-07a1-44d6-9214-17f796dcecb7_0.jpg\",\"size\":\"40.9 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tuinmaterialen.nl- banier  vlaggen - 100x2500 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

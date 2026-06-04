@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79486","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6161\/79486\/264ea064-6fea-456d-895b-eb354a78dd99.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/264ea064-6fea-456d-895b-eb354a78dd99\/264ea064-6fea-456d-895b-eb354a78dd99.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xSpandoek1776x976mm-GatenElke30cm-Omzoomd.pdf<\/a>\",\"li_size\":\"<a>Size : 1.12MB<\/a>\",\"li_width\":\"<a>Width : 177.6cm<\/a>\",\"li_height\":\"<a>Height : 97.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85376","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/85376\/47a3e60f-b7f8-4738-8092-4975c04bb1d3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/47a3e60f-b7f8-4738-8092-4975c04bb1d3\/47a3e60f-b7f8-4738-8092-4975c04bb1d3.jpg\",\"size\":\"43.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 IS Modeshow Okt. 2024_720x535.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 72cm<\/a>\",\"li_height\":\"<a>Height : 53.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

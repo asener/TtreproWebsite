@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34782","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c9909b47-293d-4ac1-9d3b-5ea44ad199e5\/file\/34782-snellermedia-0-c9909b47-293d-4ac1-9d3b-5ea44ad199e5.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c9909b47-293d-4ac1-9d3b-5ea44ad199e5\/thumbnail\/34782-snellermedia-0-c9909b47-293d-4ac1-9d3b-5ea44ad199e5.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : geel.jpg<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 213.36cm<\/a>\",\"li_dpi\":\"<a>Dpi : 37.38<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

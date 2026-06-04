@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86802","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6367\/86802\/db0a6306-7849-4c66-9889-a305493210a6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/db0a6306-7849-4c66-9889-a305493210a6\/db0a6306-7849-4c66-9889-a305493210a6.jpg\",\"size\":\"87 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TEXELS_24532_Beursdoek_Horecava_Skuumkoppe_00_360x260cm_HR_1cm_afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 82.97MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

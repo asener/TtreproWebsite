@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37430","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3e8c5d0-6161-4415-ae23-40fd09c76f28\/file\/37430-snellermedia-0-b3e8c5d0-6161-4415-ae23-40fd09c76f28_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3e8c5d0-6161-4415-ae23-40fd09c76f28\/thumbnail\/37430-snellermedia-0-b3e8c5d0-6161-4415-ae23-40fd09c76f28_0.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK 100X80 1LAAG.pdf<\/a>\",\"li_size\":\"<a>Size : 1.66MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 80.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37430","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3e8c5d0-6161-4415-ae23-40fd09c76f28\/file\/37430-snellermedia-0-b3e8c5d0-6161-4415-ae23-40fd09c76f28_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3e8c5d0-6161-4415-ae23-40fd09c76f28\/thumbnail\/37430-snellermedia-0-b3e8c5d0-6161-4415-ae23-40fd09c76f28_0.jpg\",\"size\":\"1.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK 100X80 1LAAG.pdf<\/a>\",\"li_size\":\"<a>Size : 1.66MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 80.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

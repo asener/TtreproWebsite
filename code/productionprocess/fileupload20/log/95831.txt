@@ -1,0 +1,15 @@
+-----------------
+{"qid":"95831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95831\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.jpg\",\"size\":\"2.3 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2601271549 - A1 Poster werksessie-met-snijtekens-5mm-afloop-CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.2MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95831\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.jpg\",\"size\":\"2.3 MB\",\"qty\":\"01\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2601271549 - A1 Poster werksessie-met-snijtekens-5mm-afloop-CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.2MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95831\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21\/3a9ca574-c3da-4485-9d7f-ad30e65f1a21.jpg\",\"size\":\"2.4 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2601271549 - A1 Poster werksessie-met-snijtekens-5mm-afloop-CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.2MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

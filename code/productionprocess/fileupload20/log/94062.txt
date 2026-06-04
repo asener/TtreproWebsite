@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94062","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/94062\/a03df111-76d8-42a5-b935-e9e1587c572a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a03df111-76d8-42a5-b935-e9e1587c572a\/a03df111-76d8-42a5-b935-e9e1587c572a.jpg\",\"size\":\"14.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HRFST_BANNERS_a_ 1x2M.pdf<\/a>\",\"li_size\":\"<a>Size : 13.97MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

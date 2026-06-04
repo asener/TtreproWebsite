@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80701","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/80701\/099561fa-6431-415d-a96d-d1e574e144ee.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/099561fa-6431-415d-a96d-d1e574e144ee.jpg\",\"size\":\"35.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek dirk.jpg<\/a>\",\"li_size\":\"<a>Size : 34.09MB<\/a>\",\"li_width\":\"<a>Width : 265cm<\/a>\",\"li_height\":\"<a>Height : 106cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

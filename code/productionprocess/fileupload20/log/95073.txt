@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95073","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5697\/95073\/28f162be-d28d-499b-8d4d-769fa73b02e8.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/28f162be-d28d-499b-8d4d-769fa73b02e8.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : OZkozijnen-logo.eps<\/a>\",\"li_size\":\"<a>Size : 0.78MB<\/a>\",\"li_width\":\"<a>Width : 1470cm<\/a>\",\"li_height\":\"<a>Height : 280cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

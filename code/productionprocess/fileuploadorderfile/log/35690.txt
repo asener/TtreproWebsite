@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35690","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cbefe5-14cb-4d1f-ad59-fbc1284a53c3\/file\/35690-snellermedia-0-66cbefe5-14cb-4d1f-ad59-fbc1284a53c3.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cbefe5-14cb-4d1f-ad59-fbc1284a53c3\/thumbnail\/35690-snellermedia-0-66cbefe5-14cb-4d1f-ad59-fbc1284a53c3.jpg\",\"size\":\"73.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : order backdrops 2.png<\/a>\",\"li_size\":\"<a>Size : 70.14MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 112.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.51<\/a>\"},{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5d83aa5c-4902-47bb-a97b-337a24f3b3e7\/file\/35690-snellermedia-0-5d83aa5c-4902-47bb-a97b-337a24f3b3e7.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5d83aa5c-4902-47bb-a97b-337a24f3b3e7\/thumbnail\/35690-snellermedia-0-5d83aa5c-4902-47bb-a97b-337a24f3b3e7.jpg\",\"size\":\"16.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : order backdrops.jpg<\/a>\",\"li_size\":\"<a>Size : 15.32MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 112.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 73.15<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35690","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cbefe5-14cb-4d1f-ad59-fbc1284a53c3\/file\/35690-snellermedia-0-66cbefe5-14cb-4d1f-ad59-fbc1284a53c3.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cbefe5-14cb-4d1f-ad59-fbc1284a53c3\/thumbnail\/35690-snellermedia-0-66cbefe5-14cb-4d1f-ad59-fbc1284a53c3.jpg\",\"size\":\"73.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : order backdrops 2.png<\/a>\",\"li_size\":\"<a>Size : 70.14MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 112.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.51<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35690","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4c8cb60d-c9ba-44a7-99ae-2f1203154382\/file\/35690-snellermedia-0-4c8cb60d-c9ba-44a7-99ae-2f1203154382.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4c8cb60d-c9ba-44a7-99ae-2f1203154382\/thumbnail\/35690-snellermedia-0-4c8cb60d-c9ba-44a7-99ae-2f1203154382.jpg\",\"size\":\"72.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : order backdrops 2.png<\/a>\",\"li_size\":\"<a>Size : 69.04MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 114.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

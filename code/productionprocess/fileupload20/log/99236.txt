@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99236","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/99236\/d2968d2d-4afb-401f-8070-d416a0bda2d8.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d2968d2d-4afb-401f-8070-d416a0bda2d8.jpg\",\"size\":\"1.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SCH'44  - Passavoetbal doek 1000x3550mm - v3.ai<\/a>\",\"li_size\":\"<a>Size : 1.73MB<\/a>\",\"li_width\":\"<a>Width : 355cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

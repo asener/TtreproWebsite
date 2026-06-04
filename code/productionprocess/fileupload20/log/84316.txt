@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84316","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/84316\/c646cfcb-277e-4d75-b9f8-36fc5cb58f4a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c646cfcb-277e-4d75-b9f8-36fc5cb58f4a\/c646cfcb-277e-4d75-b9f8-36fc5cb58f4a.jpg\",\"size\":\"43.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner DJ Booth backside_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 41.15MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

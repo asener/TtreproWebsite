@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/995666dd-cf52-45b9-9546-199f28d9716f\/file\/34920-snellermedia-0-995666dd-cf52-45b9-9546-199f28d9716f.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/995666dd-cf52-45b9-9546-199f28d9716f\/thumbnail\/34920-snellermedia-0-995666dd-cf52-45b9-9546-199f28d9716f.jpg\",\"size\":\"20.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Back tshirt Banner.ai<\/a>\",\"li_size\":\"<a>Size : 19.3MB<\/a>\",\"li_width\":\"<a>Width : 31.57cm<\/a>\",\"li_height\":\"<a>Height : 54.43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

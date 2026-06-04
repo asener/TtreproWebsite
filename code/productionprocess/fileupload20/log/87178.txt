@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87178","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5833\/87178\/1508c318-44af-4a95-9ef7-a269b3c2de24.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1508c318-44af-4a95-9ef7-a269b3c2de24\/1508c318-44af-4a95-9ef7-a269b3c2de24.jpg\",\"size\":\"3.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x-IPA-CDC-Kooi-La-Chickeria.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"41611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8845\/41611\/93880d7c-8c30-4240-8f16-350614593358.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/93880d7c-8c30-4240-8f16-350614593358\/93880d7c-8c30-4240-8f16-350614593358.jpg\",\"size\":\"30.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Black and Yellow Modern Food Menu Poster (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 28.84MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8845\/41611\/93880d7c-8c30-4240-8f16-350614593358.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/93880d7c-8c30-4240-8f16-350614593358\/93880d7c-8c30-4240-8f16-350614593358.jpg\",\"size\":\"31.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Black and Yellow Modern Food Menu Poster (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 28.84MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8845\/41611\/93880d7c-8c30-4240-8f16-350614593358.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/93880d7c-8c30-4240-8f16-350614593358\/93880d7c-8c30-4240-8f16-350614593358.jpg\",\"size\":\"33.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Black and Yellow Modern Food Menu Poster (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 28.84MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

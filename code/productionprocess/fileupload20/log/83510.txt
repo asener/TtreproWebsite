@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83510","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/83510\/e08333a6-30b1-446a-93e7-1e1d5fbe4bd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e08333a6-30b1-446a-93e7-1e1d5fbe4bd6\/e08333a6-30b1-446a-93e7-1e1d5fbe4bd6.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sander.pdf<\/a>\",\"li_size\":\"<a>Size : 115.02MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

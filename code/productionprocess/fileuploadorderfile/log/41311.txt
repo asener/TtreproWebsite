@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41311","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8394\/41311\/db8a7d66-aff5-40c1-b68d-73be829f3333.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/db8a7d66-aff5-40c1-b68d-73be829f3333.jpg\",\"size\":\"5.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : struik2 kopie_aspratio-hr.jpg<\/a>\",\"li_size\":\"<a>Size : 5.33MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 122cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

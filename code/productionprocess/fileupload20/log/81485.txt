@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81485","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81485\/97223772-3953-4056-a04d-887a09d904d9.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/97223772-3953-4056-a04d-887a09d904d9.jpg\",\"size\":\"70.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ibkamer-270x240.jpg<\/a>\",\"li_size\":\"<a>Size : 66.81MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

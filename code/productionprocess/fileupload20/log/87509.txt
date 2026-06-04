@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5776\/87509\/41c0e96f-7088-4e3a-9b10-853766c02064.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/41c0e96f-7088-4e3a-9b10-853766c02064\/41c0e96f-7088-4e3a-9b10-853766c02064.jpg\",\"size\":\"28.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek-tim-ware-grootte.pdf<\/a>\",\"li_size\":\"<a>Size : 27.41MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

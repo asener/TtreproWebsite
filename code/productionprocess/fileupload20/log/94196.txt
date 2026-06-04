@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94196","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/94196\/fb952199-a53c-421c-b6ea-bec601058cfc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fb952199-a53c-421c-b6ea-bec601058cfc\/fb952199-a53c-421c-b6ea-bec601058cfc.jpg\",\"size\":\"0.2 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwdoek veiligheid - Fietsers en wandelaars 338x174.pdf<\/a>\",\"li_size\":\"<a>Size : 190.61MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

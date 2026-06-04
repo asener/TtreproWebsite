@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96719","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/96719\/0b50e1e8-6d8b-4c6e-8ac5-844dba3eedfa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0b50e1e8-6d8b-4c6e-8ac5-844dba3eedfa\/0b50e1e8-6d8b-4c6e-8ac5-844dba3eedfa.jpg\",\"size\":\"0.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DANSBATTLE 7 X 2,5 CM.pdf<\/a>\",\"li_size\":\"<a>Size : 0.68MB<\/a>\",\"li_width\":\"<a>Width : 7cm<\/a>\",\"li_height\":\"<a>Height : 2.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

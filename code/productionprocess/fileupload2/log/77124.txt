@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77124","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ee124366-6a0e-45c8-a54b-88c59e0b2f35\/file\/77124-ttrepro-5526-ee124366-6a0e-45c8-a54b-88c59e0b2f35_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ee124366-6a0e-45c8-a54b-88c59e0b2f35\/thumbnail\/77124-ttrepro-5526-ee124366-6a0e-45c8-a54b-88c59e0b2f35_0.jpg\",\"size\":\"34 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 iL Sogno Poster Buitenbord_092023 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 32.42MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

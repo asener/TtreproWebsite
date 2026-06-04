@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90903","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/90903\/33325ce3-70f1-4589-850b-eff12f23e1b3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/33325ce3-70f1-4589-850b-eff12f23e1b3\/33325ce3-70f1-4589-850b-eff12f23e1b3.jpg\",\"size\":\"4.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag Bomecon_65x315cm_Links DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 4.06MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

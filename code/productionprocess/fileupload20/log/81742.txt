@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81742","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8838\/81742\/9b96d0d8-77b2-4a46-8274-409552e0d826.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9b96d0d8-77b2-4a46-8274-409552e0d826\/9b96d0d8-77b2-4a46-8274-409552e0d826.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek huisregels en munten.pdf<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

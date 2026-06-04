@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93271","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93271\/656a8da7-2c7a-46f2-a711-f95e0343c94a.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/656a8da7-2c7a-46f2-a711-f95e0343c94a.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Welcome Disney 2025.jpg<\/a>\",\"li_size\":\"<a>Size : 190.37MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

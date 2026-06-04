@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/86429\/d79a5aed-4b3d-42bd-b35a-e5de4e472786.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d79a5aed-4b3d-42bd-b35a-e5de4e472786.jpg\",\"size\":\"18.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1stukzeil100x450nr1.jpg<\/a>\",\"li_size\":\"<a>Size : 17.96MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

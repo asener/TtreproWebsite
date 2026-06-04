@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80277","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/80277\/ae5d52e1-3ed8-4336-8472-0a52a5aee2f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ae5d52e1-3ed8-4336-8472-0a52a5aee2f6\/ae5d52e1-3ed8-4336-8472-0a52a5aee2f6.jpg\",\"size\":\"39 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NWZ - De Boer - Wand 2 - 670x140cm - met afloop 680x145cm.pdf<\/a>\",\"li_size\":\"<a>Size : 37.22MB<\/a>\",\"li_width\":\"<a>Width : 680cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

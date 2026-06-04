@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94480","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/94480\/a8cb7227-686d-4e92-a722-dc4d1331bde2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a8cb7227-686d-4e92-a722-dc4d1331bde2\/a8cb7227-686d-4e92-a722-dc4d1331bde2.jpg\",\"size\":\"11 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Acond_spandoek_275x275.pdf<\/a>\",\"li_size\":\"<a>Size : 10.46MB<\/a>\",\"li_width\":\"<a>Width : 275cm<\/a>\",\"li_height\":\"<a>Height : 275cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

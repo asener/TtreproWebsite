@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/79494\/ee31332d-ff29-4d1d-9042-94110805ae5a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ee31332d-ff29-4d1d-9042-94110805ae5a\/ee31332d-ff29-4d1d-9042-94110805ae5a.jpg\",\"size\":\"4.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mat - cirkel Staal spelling groep 6 goed.pdf<\/a>\",\"li_size\":\"<a>Size : 4.01MB<\/a>\",\"li_width\":\"<a>Width : 125cm<\/a>\",\"li_height\":\"<a>Height : 125cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/79494\/ee31332d-ff29-4d1d-9042-94110805ae5a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ee31332d-ff29-4d1d-9042-94110805ae5a\/ee31332d-ff29-4d1d-9042-94110805ae5a.jpg\",\"size\":\"4.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mat - cirkel Staal spelling groep 6 goed.pdf<\/a>\",\"li_size\":\"<a>Size : 4.01MB<\/a>\",\"li_width\":\"<a>Width : 125cm<\/a>\",\"li_height\":\"<a>Height : 125cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

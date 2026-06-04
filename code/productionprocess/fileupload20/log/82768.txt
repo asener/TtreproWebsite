@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82768","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8911\/82768\/238353a3-349d-4d56-9214-426c1bc40bcb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/238353a3-349d-4d56-9214-426c1bc40bcb\/238353a3-349d-4d56-9214-426c1bc40bcb.jpg\",\"size\":\"84.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : A1-SR4-7.pdf<\/a>\",\"li_size\":\"<a>Size : 80.17MB<\/a>\",\"li_width\":\"<a>Width : 192cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

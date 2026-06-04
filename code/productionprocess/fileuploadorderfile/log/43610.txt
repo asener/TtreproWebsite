@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10651\/43610\/f776fed7-37c5-4da5-b076-3d2c5ca92626.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f776fed7-37c5-4da5-b076-3d2c5ca92626\/f776fed7-37c5-4da5-b076-3d2c5ca92626.jpg\",\"size\":\"11 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aardbeien  Wafels Aardbeien met chocolade 6 heerlijke aardbeien in chocolade gedipt Wafel met aardbeien Een wafel met aardbeien en poedersuiker Wafel met Banaan Een wafel met banaan, chocolade en .pdf<\/a>\",\"li_size\":\"<a>Size : 10.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

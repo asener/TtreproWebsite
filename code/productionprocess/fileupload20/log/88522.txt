@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5190\/88522\/12ac383f-4000-439d-bacb-b95da567c20d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/12ac383f-4000-439d-bacb-b95da567c20d\/12ac383f-4000-439d-bacb-b95da567c20d.jpg\",\"size\":\"1.8 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2457054 Geveke - Bouwhekdoek 3350x1750.pdf<\/a>\",\"li_size\":\"<a>Size : 1.75MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8807\/81441\/1bddb23e-ee5d-45b8-b3a3-e1465e0c7db9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1bddb23e-ee5d-45b8-b3a3-e1465e0c7db9\/1bddb23e-ee5d-45b8-b3a3-e1465e0c7db9.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Siem-Alphasup.pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

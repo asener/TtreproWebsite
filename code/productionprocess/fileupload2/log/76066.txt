@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76066","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6ef86a02-29f7-4a57-b700-f56e67d42571\/file\/76066-ttrepro-5556-6ef86a02-29f7-4a57-b700-f56e67d42571_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6ef86a02-29f7-4a57-b700-f56e67d42571\/thumbnail\/76066-ttrepro-5556-6ef86a02-29f7-4a57-b700-f56e67d42571_0.jpg\",\"size\":\"48.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek vacature.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

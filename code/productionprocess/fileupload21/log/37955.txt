@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37955","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1941edcd-ba44-49b3-a643-e3734541c755\/file\/37955-snellermedia-6303-1941edcd-ba44-49b3-a643-e3734541c755_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1941edcd-ba44-49b3-a643-e3734541c755\/thumbnail\/37955-snellermedia-6303-1941edcd-ba44-49b3-a643-e3734541c755_0.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wand_440x420.pdf<\/a>\",\"li_size\":\"<a>Size : 1.18MB<\/a>\",\"li_width\":\"<a>Width : 442cm<\/a>\",\"li_height\":\"<a>Height : 421.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

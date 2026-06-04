@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84292","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8937\/84292\/c0521235-f7e9-4751-9a47-f52fe88f3f6c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c0521235-f7e9-4751-9a47-f52fe88f3f6c\/c0521235-f7e9-4751-9a47-f52fe88f3f6c.jpg\",\"size\":\"17.3 KB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4_extracted_OPZET 2 TOF Vlaggen 225x150.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

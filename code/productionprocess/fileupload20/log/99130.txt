@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99130\/9930832e-082c-47a8-84ba-91647a375afa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9930832e-082c-47a8-84ba-91647a375afa\/9930832e-082c-47a8-84ba-91647a375afa.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hoogwerkerdoek_Sample sale.pdf<\/a>\",\"li_size\":\"<a>Size : 0.52MB<\/a>\",\"li_width\":\"<a>Width : 509cm<\/a>\",\"li_height\":\"<a>Height : 241cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

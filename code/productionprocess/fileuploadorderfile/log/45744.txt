@@ -1,0 +1,15 @@
+-----------------
+{"qid":"45744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45744\/c055900b-50e6-469b-9952-b77c309a9c9e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c055900b-50e6-469b-9952-b77c309a9c9e\/c055900b-50e6-469b-9952-b77c309a9c9e.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024.06.07-Plakat SANDER 50.pdf<\/a>\",\"li_size\":\"<a>Size : 0.61MB<\/a>\",\"li_width\":\"<a>Width : 113cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45744\/c055900b-50e6-469b-9952-b77c309a9c9e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c055900b-50e6-469b-9952-b77c309a9c9e\/c055900b-50e6-469b-9952-b77c309a9c9e.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024.06.07-Plakat SANDER 50.pdf<\/a>\",\"li_size\":\"<a>Size : 0.61MB<\/a>\",\"li_width\":\"<a>Width : 113cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45744\/c055900b-50e6-469b-9952-b77c309a9c9e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c055900b-50e6-469b-9952-b77c309a9c9e\/c055900b-50e6-469b-9952-b77c309a9c9e.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024.06.07-Plakat SANDER 50.pdf<\/a>\",\"li_size\":\"<a>Size : 0.61MB<\/a>\",\"li_width\":\"<a>Width : 113cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84346","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6307\/84346\/6f3bfd57-a965-4c63-a997-f8ad9f318684.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6f3bfd57-a965-4c63-a997-f8ad9f318684\/6f3bfd57-a965-4c63-a997-f8ad9f318684.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Omgezoomd met ringen 1178x477 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 1178cm<\/a>\",\"li_height\":\"<a>Height : 477cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

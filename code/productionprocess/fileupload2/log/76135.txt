@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76135","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e72e26f6-4e4e-4642-bb2e-ddb438b83a84\/file\/76135-ttrepro-6348-e72e26f6-4e4e-4642-bb2e-ddb438b83a84_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e72e26f6-4e4e-4642-bb2e-ddb438b83a84\/thumbnail\/76135-ttrepro-6348-e72e26f6-4e4e-4642-bb2e-ddb438b83a84_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen doek kraan.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 150.6cm<\/a>\",\"li_height\":\"<a>Height : 100.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

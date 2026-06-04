@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90044","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90044\/dc725e67-2a69-4b0c-8454-eec5363f5023.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dc725e67-2a69-4b0c-8454-eec5363f5023\/dc725e67-2a69-4b0c-8454-eec5363f5023.jpg\",\"size\":\"27.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M2-D - 260X18735.pdf<\/a>\",\"li_size\":\"<a>Size : 26.62MB<\/a>\",\"li_width\":\"<a>Width : 26cm<\/a>\",\"li_height\":\"<a>Height : 1873.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

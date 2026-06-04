@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35508","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4e69b0a9-7e7d-4c33-b29f-0b225f776e6c\/file\/35508-snellermedia-0-4e69b0a9-7e7d-4c33-b29f-0b225f776e6c.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4e69b0a9-7e7d-4c33-b29f-0b225f776e6c\/thumbnail\/35508-snellermedia-0-4e69b0a9-7e7d-4c33-b29f-0b225f776e6c.jpg\",\"size\":\"27.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kamal CPI  11.jpg<\/a>\",\"li_size\":\"<a>Size : 25.8MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 166.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300.02<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

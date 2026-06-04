@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87797","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/87797\/59649768-5b9e-48db-8b80-bb53135c97f1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59649768-5b9e-48db-8b80-bb53135c97f1\/59649768-5b9e-48db-8b80-bb53135c97f1.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NDenHeetenBouwbedrijf_Spandoek_180x280cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.95MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 280cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

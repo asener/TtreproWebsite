@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78243","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc88fafc-2a43-420c-b3ca-3439183a183e\/file\/78243-ttrepro-6313-fc88fafc-2a43-420c-b3ca-3439183a183e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fc88fafc-2a43-420c-b3ca-3439183a183e\/thumbnail\/78243-ttrepro-6313-fc88fafc-2a43-420c-b3ca-3439183a183e_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ivo.pdf<\/a>\",\"li_size\":\"<a>Size : 1.9MB<\/a>\",\"li_width\":\"<a>Width : 122.06cm<\/a>\",\"li_height\":\"<a>Height : 92.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

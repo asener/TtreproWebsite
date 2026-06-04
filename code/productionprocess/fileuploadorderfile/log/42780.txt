@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42780","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42780\/5cb3e5d9-25c7-4f72-af1b-05184a5173ca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5cb3e5d9-25c7-4f72-af1b-05184a5173ca\/5cb3e5d9-25c7-4f72-af1b-05184a5173ca.jpg\",\"size\":\"78.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : www.irislobregt.nl (1).pdf<\/a>\",\"li_size\":\"<a>Size : 75.13MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

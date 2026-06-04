@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6373\/81883\/465b6249-91d5-455b-b477-8e04e1e6053c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/465b6249-91d5-455b-b477-8e04e1e6053c\/465b6249-91d5-455b-b477-8e04e1e6053c.jpg\",\"size\":\"41 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CSC24_hek.pdf<\/a>\",\"li_size\":\"<a>Size : 39.14MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

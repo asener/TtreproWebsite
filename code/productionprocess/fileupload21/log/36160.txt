@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36160","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/77ebf37b-4adf-43c6-8520-0552c74edb1d\/file\/36160-snellermedia-0-77ebf37b-4adf-43c6-8520-0552c74edb1d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/77ebf37b-4adf-43c6-8520-0552c74edb1d\/thumbnail\/36160-snellermedia-0-77ebf37b-4adf-43c6-8520-0552c74edb1d_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

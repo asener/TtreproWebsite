@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45107","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45107\/47c05168-1dcc-49bb-a1cd-1e23f0dbc473.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/47c05168-1dcc-49bb-a1cd-1e23f0dbc473\/47c05168-1dcc-49bb-a1cd-1e23f0dbc473.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Patrick.pdf<\/a>\",\"li_size\":\"<a>Size : 222.81MB<\/a>\",\"li_width\":\"<a>Width : 260cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

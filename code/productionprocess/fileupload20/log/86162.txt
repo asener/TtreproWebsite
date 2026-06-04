@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86162","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/86162\/4a57fe54-ee9a-4950-af75-a1ef2a8bfad9.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4a57fe54-ee9a-4950-af75-a1ef2a8bfad9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 25 x 13 Mainstage banner.png<\/a>\",\"li_size\":\"<a>Size : 101.53MB<\/a>\",\"li_width\":\"<a>Width : 2500cm<\/a>\",\"li_height\":\"<a>Height : 1300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78125","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/38a68e29-71e8-4c09-908e-175f5c93da94\/file\/78125-ttrepro-5407-38a68e29-71e8-4c09-908e-175f5c93da94_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/38a68e29-71e8-4c09-908e-175f5c93da94\/thumbnail\/78125-ttrepro-5407-38a68e29-71e8-4c09-908e-175f5c93da94_0.jpg\",\"size\":\"5.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek podium_600x270.pdf<\/a>\",\"li_size\":\"<a>Size : 4.6MB<\/a>\",\"li_width\":\"<a>Width : 60.01cm<\/a>\",\"li_height\":\"<a>Height : 26.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

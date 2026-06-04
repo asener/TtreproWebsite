@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/2837d3e1-d04d-459f-a7e4-e0b4e0086b47\/2837d3e1-d04d-459f-a7e4-e0b4e0086b47_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2837d3e1-d04d-459f-a7e4-e0b4e0086b47\/2837d3e1-d04d-459f-a7e4-e0b4e0086b47_0.jpg\",\"size\":\"7.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : All Be Clean.pdf<\/a>\",\"li_size\":\"<a>Size : 4.61MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

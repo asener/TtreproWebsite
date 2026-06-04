@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37793","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/03262aec-bfb1-462a-be01-b8068fa69b44\/file\/37793-snellermedia-0-03262aec-bfb1-462a-be01-b8068fa69b44_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/03262aec-bfb1-462a-be01-b8068fa69b44\/thumbnail\/37793-snellermedia-0-03262aec-bfb1-462a-be01-b8068fa69b44_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Connie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37793","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/03262aec-bfb1-462a-be01-b8068fa69b44\/file\/37793-snellermedia-0-03262aec-bfb1-462a-be01-b8068fa69b44_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/03262aec-bfb1-462a-be01-b8068fa69b44\/thumbnail\/37793-snellermedia-0-03262aec-bfb1-462a-be01-b8068fa69b44_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Connie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84973","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8953\/84973\/3515d682-85bf-439e-8eb8-f8d8aac7ddf6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3515d682-85bf-439e-8eb8-f8d8aac7ddf6\/3515d682-85bf-439e-8eb8-f8d8aac7ddf6.jpg\",\"size\":\"0.9 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner_HouseFeelings_v2.pdf<\/a>\",\"li_size\":\"<a>Size : 885.53MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

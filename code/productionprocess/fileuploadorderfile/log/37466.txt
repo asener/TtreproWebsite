@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37466","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8def9437-9a68-4677-8f5f-3611e0b0d719\/file\/37466-snellermedia-0-8def9437-9a68-4677-8f5f-3611e0b0d719.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8def9437-9a68-4677-8f5f-3611e0b0d719\/thumbnail\/37466-snellermedia-0-8def9437-9a68-4677-8f5f-3611e0b0d719.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ZOC_VECTOR 2.png<\/a>\",\"li_size\":\"<a>Size : 23.86MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 100<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

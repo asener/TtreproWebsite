@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80079","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6391\/80079\/6ea4f6c2-ec4a-4f48-a8c7-076e336ce74f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6ea4f6c2-ec4a-4f48-a8c7-076e336ce74f\/6ea4f6c2-ec4a-4f48-a8c7-076e336ce74f.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 8fd46425-9ec8-42c5-bcb3-9c6ebf222a06.pdf<\/a>\",\"li_size\":\"<a>Size : 0.52MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 155cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

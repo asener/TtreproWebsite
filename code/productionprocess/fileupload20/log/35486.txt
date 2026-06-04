@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35486","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d6a605-ad08-4563-8a05-8fdbb969d879\/file\/35486-snellermedia-5315-71d6a605-ad08-4563-8a05-8fdbb969d879_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d6a605-ad08-4563-8a05-8fdbb969d879\/thumbnail\/35486-snellermedia-5315-71d6a605-ad08-4563-8a05-8fdbb969d879_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek danielle def.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

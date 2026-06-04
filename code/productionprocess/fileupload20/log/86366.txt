@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86366","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/86366\/f9f60c07-92a9-46d3-a3c7-8b4b63bb3e86.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f9f60c07-92a9-46d3-a3c7-8b4b63bb3e86\/f9f60c07-92a9-46d3-a3c7-8b4b63bb3e86.jpg\",\"size\":\"14.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag_Ondermijning_Congres.pdf<\/a>\",\"li_size\":\"<a>Size : 13.53MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

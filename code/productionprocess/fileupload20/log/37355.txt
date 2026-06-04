@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37355","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/28cfccab-2684-428d-be36-41e52c49660b\/file\/37355-snellermedia-5399-28cfccab-2684-428d-be36-41e52c49660b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/28cfccab-2684-428d-be36-41e52c49660b\/thumbnail\/37355-snellermedia-5399-28cfccab-2684-428d-be36-41e52c49660b_0.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amsterdam.pdf<\/a>\",\"li_size\":\"<a>Size : 7.48MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

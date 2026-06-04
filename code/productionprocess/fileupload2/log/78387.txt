@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78387","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1759f3a0-6938-4af9-9a2d-99c04932cab7\/file\/78387-ttrepro-5967-1759f3a0-6938-4af9-9a2d-99c04932cab7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1759f3a0-6938-4af9-9a2d-99c04932cab7\/thumbnail\/78387-ttrepro-5967-1759f3a0-6938-4af9-9a2d-99c04932cab7_0.jpg\",\"size\":\"2.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rhino Baniervlag 3000x1000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.37MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

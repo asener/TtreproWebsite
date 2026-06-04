@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90354","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/90354\/9bc90283-d5ee-4087-aeb8-72b69bdf52f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9bc90283-d5ee-4087-aeb8-72b69bdf52f6\/9bc90283-d5ee-4087-aeb8-72b69bdf52f6.jpg\",\"size\":\"14.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : black-ford-mustang-with-word-ford-front.pdf<\/a>\",\"li_size\":\"<a>Size : 13.53MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 325cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

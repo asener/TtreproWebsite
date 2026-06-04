@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6267\/95887\/45d34447-35d6-4719-8f1f-4386fafc5f12.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/45d34447-35d6-4719-8f1f-4386fafc5f12\/45d34447-35d6-4719-8f1f-4386fafc5f12.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sapa-vlagB1-150-350-24-10-2024def-3xconfectierechts-1xconfectielinks.pdf<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

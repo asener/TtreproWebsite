@@ -1,0 +1,75 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<tr class="row"
+    click="element.selectShippingMethod">
+    <td class="col-method shipping_col1">
+        <input style="display: none;"  type="radio"
+               class="radio"
+               ifnot="method.error_message"
+               ko-checked="element.isSelected"
+               ko-value="method.carrier_code + '_' + method.method_code"
+               attr="'aria-labelledby': 'label_method_' + method.method_code + '_' + method.carrier_code + ' ' + 'label_carrier_' + method.method_code + '_' + method.carrier_code,
+                    'checked': element.rates().length == 1 || element.isSelected" />
+        <div attr="'value' : method.method_code, 'id': 'div_icon_' + method.method_code"></div>            
+    </td>
+  
+    <td class="col-method shipping_col2"
+        attr="'id': 'label_method_' + method.method_code + '_' + method.carrier_code"
+        text="method.method_title" />
+
+    <td class="col col-price shipping_col3" style="padding-left:0px !important">
+        
+        <div class="div_shipping_left">
+            <div class="div_shipping_tooltip" style="width:22px;margin-right:11px" title="Tooltip on top">
+		        <div class="div_shipping_left1">
+		            <img src="/pub/media/icon/i.svg" />
+		        </div>
+		        
+		        
+		        
+		        
+	         </div>
+	         
+	         
+            <div  class="div_shipping_left_1">
+		            <div class="div_price1">
+		                <span class="price"></span>
+		            </div>
+		            <div class="div_price2">
+		                <span class="packaging_price"></span>
+		            </div>
+		     </div> 
+        </div>
+     
+     
+            <div style="float: right;" class="div_shipping_right">
+                <span class="checkmark shippingCheck"></span>
+            </div>
+            
+        
+        
+        
+        
+        
+        
+    </td>
+    <td class="col-carrier"
+        attr="'id': 'label_carrier_' + method.method_code + '_' + method.carrier_code"
+        text="method.carrier_title" />
+</tr>
+<tr class="row row-error"
+    if="method.error_message">
+    <td class="col col-error" colspan="4">
+        <div role="alert" class="message error">
+            <div text="method.error_message"></div>
+        </div>
+        <span class="no-display">
+            <input type="radio"
+                   attr="'value' : method.method_code, 'id': 's_method_' + method.method_code" />
+        </span>
+    </td>
+</tr>

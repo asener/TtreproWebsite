@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94441\/0f98b1ef-ed02-47ef-bdf5-596bd1ba9735.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f98b1ef-ed02-47ef-bdf5-596bd1ba9735\/0f98b1ef-ed02-47ef-bdf5-596bd1ba9735.jpg\",\"size\":\"5.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Printbestand_Peesdoek_deKraan_680x250,5cm_1op10.pdf<\/a>\",\"li_size\":\"<a>Size : 5.49MB<\/a>\",\"li_width\":\"<a>Width : 680cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

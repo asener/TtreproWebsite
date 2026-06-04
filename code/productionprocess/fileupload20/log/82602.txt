@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82602","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8907\/82602\/ea661d10-8b7f-4276-af94-386d1edc5f41.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ea661d10-8b7f-4276-af94-386d1edc5f41\/ea661d10-8b7f-4276-af94-386d1edc5f41.jpg\",\"size\":\"14.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sahnealti_38mt_1.5_1.pdf<\/a>\",\"li_size\":\"<a>Size : 13.73MB<\/a>\",\"li_width\":\"<a>Width : 3800cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

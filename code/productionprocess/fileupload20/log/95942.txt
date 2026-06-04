@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95942","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95942\/3949630c-a069-4de0-a967-acc03b74c5fb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3949630c-a069-4de0-a967-acc03b74c5fb\/3949630c-a069-4de0-a967-acc03b74c5fb.jpg\",\"size\":\"6.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Markt48A-B_spandoek10%_.pdf<\/a>\",\"li_size\":\"<a>Size : 6.13MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

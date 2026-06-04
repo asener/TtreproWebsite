@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37451","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1058a366-f5b8-43e1-9fc4-652eecf68c85\/file\/37451-snellermedia-0-1058a366-f5b8-43e1-9fc4-652eecf68c85_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1058a366-f5b8-43e1-9fc4-652eecf68c85\/thumbnail\/37451-snellermedia-0-1058a366-f5b8-43e1-9fc4-652eecf68c85_0.jpg\",\"size\":\"5.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Niels-Escape-Abri-Final.pdf<\/a>\",\"li_size\":\"<a>Size : 5.14MB<\/a>\",\"li_width\":\"<a>Width : 118.5cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

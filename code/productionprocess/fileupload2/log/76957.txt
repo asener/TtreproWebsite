@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76957","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/738aaea2-2e11-4e93-81d5-e3540dd92b26\/file\/76957-ttrepro-5553-738aaea2-2e11-4e93-81d5-e3540dd92b26_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/738aaea2-2e11-4e93-81d5-e3540dd92b26\/thumbnail\/76957-ttrepro-5553-738aaea2-2e11-4e93-81d5-e3540dd92b26_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_1406-10745_HSB_Bouwhekdoeken_Calamiteiten 3380x1760mm_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 79.53cm<\/a>\",\"li_height\":\"<a>Height : 39.38cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93148","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/93148\/fc05bf6a-68ea-4cea-a6f8-8a84f63a7671.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc05bf6a-68ea-4cea-a6f8-8a84f63a7671\/fc05bf6a-68ea-4cea-a6f8-8a84f63a7671.jpg\",\"size\":\"7.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3325_01 Bouwdoek Amstelwijck_3380x1740-03_concept 2.pdf<\/a>\",\"li_size\":\"<a>Size : 6.77MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

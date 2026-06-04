@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75716","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bbd1610-a3ec-4237-9d58-0d6eec60fec4\/file\/75716-ttrepro-6073-0bbd1610-a3ec-4237-9d58-0d6eec60fec4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bbd1610-a3ec-4237-9d58-0d6eec60fec4\/thumbnail\/75716-ttrepro-6073-0bbd1610-a3ec-4237-9d58-0d6eec60fec4_0.jpg\",\"size\":\"11.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drifters2023_Wildeburg Promo Banner_1000x500mm_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 10.39MB<\/a>\",\"li_width\":\"<a>Width : 104cm<\/a>\",\"li_height\":\"<a>Height : 54.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

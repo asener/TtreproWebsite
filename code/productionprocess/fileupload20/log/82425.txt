@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82425","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8907\/82425\/71b20db3-13d5-4b33-b692-79c3e6315413.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/71b20db3-13d5-4b33-b692-79c3e6315413\/71b20db3-13d5-4b33-b692-79c3e6315413.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 300x600_flag_IGMG_beyaz_2.pdf<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 600cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

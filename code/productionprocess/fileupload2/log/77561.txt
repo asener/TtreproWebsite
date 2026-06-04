@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77561","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4ada0d4d-478b-4cb2-9f13-9b6e540f8860\/file\/77561-ttrepro-5821-4ada0d4d-478b-4cb2-9f13-9b6e540f8860_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4ada0d4d-478b-4cb2-9f13-9b6e540f8860\/thumbnail\/77561-ttrepro-5821-4ada0d4d-478b-4cb2-9f13-9b6e540f8860_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 1400x180cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 140.02cm<\/a>\",\"li_height\":\"<a>Height : 17.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

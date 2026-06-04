@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37170","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/263a968a-7034-491d-bffc-138921203000\/file\/37170-snellermedia-5836-263a968a-7034-491d-bffc-138921203000_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/263a968a-7034-491d-bffc-138921203000\/thumbnail\/37170-snellermedia-5836-263a968a-7034-491d-bffc-138921203000_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SOUL BASE_Banner 100x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 122.96MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

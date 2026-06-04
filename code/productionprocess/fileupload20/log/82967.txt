@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6264\/82967\/9f5696eb-7fea-491e-bbb9-d120da3e6d74.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9f5696eb-7fea-491e-bbb9-d120da3e6d74\/9f5696eb-7fea-491e-bbb9-d120da3e6d74.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Funzone U10_8000x5500mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.41MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 550cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

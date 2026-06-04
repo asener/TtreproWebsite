@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85656","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/85656\/bcc4074f-f75a-4043-b43e-de39f1afee58.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bcc4074f-f75a-4043-b43e-de39f1afee58\/bcc4074f-f75a-4043-b43e-de39f1afee58.jpg\",\"size\":\"6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PrinsenDoek.pdf<\/a>\",\"li_size\":\"<a>Size : 5.74MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

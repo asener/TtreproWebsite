@@ -1,0 +1,10 @@
+-----------------
+{"qid":"75429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a868de35-eb19-46cd-b58f-e024e4afce3a\/file\/75429-ttrepro-5592-a868de35-eb19-46cd-b58f-e024e4afce3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a868de35-eb19-46cd-b58f-e024e4afce3a\/thumbnail\/75429-ttrepro-5592-a868de35-eb19-46cd-b58f-e024e4afce3a_0.jpg\",\"size\":\"83.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : davut print 444 cm X 100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 79.24MB<\/a>\",\"li_width\":\"<a>Width : 223.27cm<\/a>\",\"li_height\":\"<a>Height : 50.8cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"75429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a868de35-eb19-46cd-b58f-e024e4afce3a\/file\/75429-ttrepro-5592-a868de35-eb19-46cd-b58f-e024e4afce3a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a868de35-eb19-46cd-b58f-e024e4afce3a\/thumbnail\/75429-ttrepro-5592-a868de35-eb19-46cd-b58f-e024e4afce3a_0.jpg\",\"size\":\"87.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : davut print 444 cm X 100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 79.24MB<\/a>\",\"li_width\":\"<a>Width : 223.27cm<\/a>\",\"li_height\":\"<a>Height : 50.8cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

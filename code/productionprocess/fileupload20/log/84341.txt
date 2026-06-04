@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84341","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/84341\/cff79cfa-6c97-4a35-a3b6-2ed7ce9b866a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cff79cfa-6c97-4a35-a3b6-2ed7ce9b866a\/cff79cfa-6c97-4a35-a3b6-2ed7ce9b866a.jpg\",\"size\":\"29.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FRONT right JULY.pdf<\/a>\",\"li_size\":\"<a>Size : 28.47MB<\/a>\",\"li_width\":\"<a>Width : 765cm<\/a>\",\"li_height\":\"<a>Height : 480cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

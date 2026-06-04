@@ -1,0 +1,161 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<!-- ko foreach: getRegion('authentication') -->
+<!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->
+
+<!-- ko foreach: getRegion('progressBar') -->
+<!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->
+
+<!-- ko foreach: getRegion('estimation') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->
+
+<!-- ko foreach: getRegion('messages') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->
+<div class="opc-wrapper">
+    <ol class="opc" id="checkoutSteps">
+    <!-- ko foreach: getRegion('steps') -->
+        <!-- ko template: getTemplate() --><!-- /ko -->
+    <!--/ko-->
+    </ol>
+</div>
+
+<div id="checkout_side_bar">
+<div class="checkout_summary_cards">
+    <div class="card card_inline card_small first" id="summary_card_1">
+    <div class="card_icon">
+        <img src="/pub/media/icon/ontvager_small.svg">
+    </div>
+    <div class="card_main">
+        Ontvanger
+        <span class="card_content">
+            <span>
+                <span id="card_recipient">Nog niet gekozen</span>
+            </span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small" id="summary_card_2">
+    <div class="card_icon">
+        <img src="/pub/media/icon/afhaal_of_bezorgdatum_small.svg">
+    </div>
+    <div class="card_main">
+        Afhaal- of bezorgdatum
+        <span class="card_content">
+            <span class="card_content _has-price">
+                <span class="card_content_date" id="card_date">Nog niet gekozen</span>
+                <span id="card_extra_fee"></span>
+            </span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small" id="summary_card_3">
+    <div class="card_icon">
+        <img src="/pub/media/icon/vervoerder_of_afhaallocatie_small.svg">
+    </div>
+    <div class="card_main">
+        Vervoerder of afhaallocatie
+        <span class="card_content _has-price">
+            <span id="card_shipping_text">Nog niet gekozen</span>
+            <span id="card_shipping_price"></span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small" id="summary_card_4">
+    <div class="card_icon">
+        <img src="/pub/media/icon/betaalmeth_small.svg">
+    </div>
+    <div class="card_main">
+        Betaalmethode
+        <span class="card_content">
+            <span class="card_content_novalue">Nog niet gekozen</span>
+        </span>
+    </div>
+</div>
+<div class="paneltable">
+    <div class="tfooter tfooter_pricing tfooter_totals">
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright" style="text-align: center;margin: 12px;">
+                <span class="tcontent tcontent_calculation-label">Totaal producten</span>
+                <span class="tcontent tcontent_calculation-price" id="total_producten">€ 10.14</span>
+            </div>
+        </div>
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright" style="text-align:center;margin:-10px;margin-top:-22px">
+                <span class="tcontent tcontent_calculation-label-big ">Totaal excl. btw</span>
+                <span class="tcontent tcontent_calculation-price-big" id="total_producten_excl">€ 10.14</span>
+            </div>
+        </div>
+        <div class="trow trow_product _can-not-hover">
+            <div class="tcell tcell_pushright" style="text-align:center">
+                <span class="tcontent tcontent_calculation-label ">Totaal incl. btw</span>
+                <span class="tcontent tcontent_calculation-price" id="total_producten_incl">€ 12.27</span>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="" style="margin-top: 16px; display: none;">
+     <span class="msg _is-orange">
+              <span><span>Je kunt mogelijk een nóg scherpere prijs krijgen voor deze bestelling.</span>
+                <a href="#">Klik hier om een offerte aan te vragen.</a></span>
+            </span>
+</div>
+
+<div class="card_footer card_footer_actions">
+    <button id="btn-placeOrder" class="btn btn-default" style=" width:100%;
+    margin-top:10px;
+    border-radius:10px;
+    text-transform:capitalize;" disabled="">
+        <span id="span_doorgaan">Doorgaan Met Betalen</span>
+    </button>
+</div>
+
+
+<div id="checkout_actions" style="display: block;margin-top: 10px;" class="card_footer card_footer_actions centered">
+    <a class="link">Winkelwagen legen</a>
+    <span class="devider"></span>
+    <a class="link" onclick="bewaren_voor_later()">Bewaren voor later</a>
+</div>
+
+<div class="card card_inline card_small mt-3" style="border-top: 1px solid rgba(0,65,97, .130)de !important;" id="summary_card_5">
+    <div class="card_icon">
+        <img src="/pub/media/icon/headspeaker_small.svg" style="width: 35px;">
+    </div>
+    <div class="card_main">
+        <span class="link--gray">Heb je een vraag?</span>
+        <span class="card_content">
+            <span class="card_content_novalue"><a>+31 (0) 30 666 49 64</a></span>
+        </span>
+    </div>
+</div>
+<div class="card card_inline card_small" id="summary_card_6">
+    <div class="card_icon">
+        <img src="/pub/media/icon/chat_small.svg" style="width: 35px;">
+    </div>
+    <div class="card_main">
+        <span class="link--gray">Chat</span>
+        <span class="card_content">
+            <span class="card_content_novalue"><a>Klik hier</a></span>
+        </span>
+    </div>
+</div>
+
+<div id="div_checkout_error_message"><a style="color:red;display:block;font-size:11px">upload uw bestand</a></div>
+
+
+</div></div>
+
+<!-- ko foreach: getRegion('newsidebar') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->
+
+<!-- ko foreach: getRegion('sidebar') -->
+    <!-- ko template: getTemplate() --><!-- /ko -->
+<!--/ko-->

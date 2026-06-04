@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76420","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/327e1d24-3f2b-4de1-9def-d0a57dc431a9\/file\/76420-ttrepro-6023-327e1d24-3f2b-4de1-9def-d0a57dc431a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/327e1d24-3f2b-4de1-9def-d0a57dc431a9\/thumbnail\/76420-ttrepro-6023-327e1d24-3f2b-4de1-9def-d0a57dc431a9_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14071_Jean_Heybroek_Golfkarren_Beachflag_60x310_illu_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 60.01cm<\/a>\",\"li_height\":\"<a>Height : 309.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93381","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/93381\/42050bfe-7f7b-4de0-87e6-363afbe2a9da.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/42050bfe-7f7b-4de0-87e6-363afbe2a9da\/42050bfe-7f7b-4de0-87e6-363afbe2a9da.jpg\",\"size\":\"20.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ebro valves vlag 2025 print.pdf<\/a>\",\"li_size\":\"<a>Size : 19.68MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

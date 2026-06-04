@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78007","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1a434ef7-c6c4-42ca-88f7-54b37c77c271\/file\/78007-ttrepro-5851-1a434ef7-c6c4-42ca-88f7-54b37c77c271_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1a434ef7-c6c4-42ca-88f7-54b37c77c271\/thumbnail\/78007-ttrepro-5851-1a434ef7-c6c4-42ca-88f7-54b37c77c271_0.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VE_banner_superacties_2023_with-bleed.pdf<\/a>\",\"li_size\":\"<a>Size : 1.82MB<\/a>\",\"li_width\":\"<a>Width : 332.42cm<\/a>\",\"li_height\":\"<a>Height : 152.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

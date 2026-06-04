@@ -1,0 +1,2139 @@
+<?php
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
+
+include("/www/wwwroot/ttrepro.nl/vendor/autoload.php");
+use SpacesAPI\Spaces;
+$api_key = "QLMFQU53WRCEIERACVRX";
+$api_secret = "BLWfAKrPwFU1hTHjNoWRPs52FVUcnvLoOgCkjnaVoCE";
+$space_name = "otherspaces";
+
+
+// Connect to a space
+$spaces = new Spaces($api_key, $api_secret);
+$space = $spaces->space($space_name);
+
+?>
+<style>
+    .col-lg-3
+    {
+        float:left;
+    }
+    .optie_menu_div
+    {
+        float:left;
+        margin:10px;
+        width:210px;
+        text-align:center;
+        height:150px;
+        
+        -webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+        box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+        border-radius: 10px !important;
+        -webkit-border-radius:10px;
+       
+
+    }
+    #table_order_content td{line-height:22px;}
+
+.checkout__packing--dropzone-field
+{
+    display:none;
+}
+    .checkout__packing--dropzone {
+border: .2rem dashed rgb(255,128,35);
+background-color: #FBFBFB;
+margin-top: 10px;
+display: block !important;
+text-align: center;
+height: 100px;
+}
+.checkout__packing--dropzone-label {
+line-height: 100px;
+color: rgb(0,65,97);
+display: block;
+flex-direction: column;
+align-items: center;
+font-weight: 500;
+width: 100%;
+cursor: pointer;
+text-align: center;
+}
+    
+    #myModal_klach1 .modal-content
+    {
+        padding: 10px;
+        border-radius: 10px;-webkit-border-radius:10px
+    }
+     #myModal_klach1 .modal-header
+    {
+        display: block;
+        text-align: center;
+        
+    }
+     #myModal_klach1 h3{
+         
+        font-weight: 600;
+        font-size: 22px;
+     }
+    #myModal_klach2 .modal-content
+    {
+        padding: 10px;
+        border-radius: 10px;-webkit-border-radius:10px
+    }
+    
+    #myModal_klach1 .modal-title
+    {
+       position:relative;
+    }
+
+    #myModal_klach1 .close
+    {
+        color: rgb(0 65 97) !important;
+        font-size: 20px !important;
+        z-index:9999999999;
+    }
+    #myModal_klach2 .close
+    {
+        color: rgb(0 65 97) !important;
+        font-size: 20px !important;
+        z-index:99999999999;
+    }
+    #myModal_klach2 .modal-header
+    {
+        display:block;
+        text-align:center;
+    }
+    #myModal_klach2 .modal-title
+    {
+        position:relative;
+    }
+    #myModal_klach2 textarea
+    {
+        -webkit-box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+        box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+        border-radius: 5px;
+        -webkit-border-radius:5px;
+        border:none;
+    }
+    #myModal_optie .close
+    {
+        color: rgb(0 65 97) !important;
+        font-size: 20px !important;
+    }
+    .optie_menu_div:hover
+    {
+        border:1px solid #ddd;
+    }
+    .optie_menu_div img
+    {
+        height:50px;
+        margin-top:20px;
+        margin-bottom:10px;
+    }
+    .optie_menu_div a
+    {
+        cursor:pointer;
+        display:block;
+        height:150px;
+    }
+    .optie_menu_div span
+    {
+        color:#f60;
+        font-size:16px;
+    }
+</style>
+<!-- edit sales address begin -->
+<button type="button" class="btn btn-info btn-lg" data-toggle="modal" style="display:none" data-target="#myModalcustomer_sales_edit_address" 
+ id="myModalcustomer_sales_edit_address_btn"></button>
+
+  <div class="modal fade show" id="myModalcustomer_sales_edit_address" role="dialog" style="padding-right: 15px;">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <div><h4 class="modal-title">Edit Adress</h4></div>
+          <div>
+            <button type="button" data-dismiss="modal" id="myModalcustomer_sales_edit_address_close_btn" class="close">×</button></div>
+          
+          
+        </div>
+        <div class="modal-body">
+          <div class="  mb-4">
+    
+    
+      <div class="card-body">
+        <form>
+        
+           <div class="form-outline mb-4" style="display: flex; flex-direction: column">
+            <label class="form-label" for="sales_edit_item_country_id">Land</label>
+            <input id="sales_edit_countryPhone" class="countryPhone12 w-100 country" name="telefon" type="tel" onkeyup="return false;" onkeydown="return false;" />
+            
+          </div> 
+          
+          <div class="form-outline mb-4" id="sales_edit_div_item_street" style="display:none">
+            <label class="form-label" for="sales_edit_item_street">Straatnaam</label>
+            <input type="text" id="sales_edit_item_street" class="form-control">
+          </div>
+          
+         
+         <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0; padding: 0 5px 0 0" id="sales_edit_div_item_postalcode">
+            <label class="form-label" for="sales_edit_item_postalcode">Postcode</label>
+            <input type="text" id="sales_edit_item_postalcode" onkeyup="get_address_by_post_code_(11)" class="form-control" autocomplete="off" />
+          </div> 
+          
+          
+          
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0; padding: 0 5px 0 0" id="sales_edit_div_item_housenumber">
+            <label class="form-label" for="sales_edit_item_housenumber" style="float:left;margin-left:0; padding: 0 0 0 0">Huisnummer</label>
+            <input type="text" id="sales_edit_item_housenumber" class="form-control" onkeyup="get_address_by_post_code_(11)" autocomplete="off" />
+          </div>
+          
+          <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0; padding: 0 0 0 0" id="sales_edit_div_item_toevoeging">
+            <label class="form-label" for="sales_edit_item_toevoeging" style="float:left;margin-left:0">Toevoeging</label>
+            <input type="text" id="sales_edit_item_toevoeging" class="form-control">
+          </div>
+          
+           <div class="form-outline mb-4 col-md-4" style="float:left;margin-left:0;display:none" id="sales_edit_div_item_city">
+            <label class="form-label" for="sales_edit_item_city" style="float:left;margin-left:0">Plaatsnaam</label>
+            <input type="text" id="sales_edit_item_city" class="form-control">
+          </div>
+      
+            <div style="text-align:center;clear:both;color: rgb(255,128,35)">
+                  <a id="sales_edit_a_address" style="padding: 6px 20px; border-radius:5px;box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%); 
+                  -webkit-box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%);"></a> <br>
+           
+                <a style="display:none;text-decoration:underline;cursor:pointer; color: rgb(255,128,35); font-weight: 400 !important;" onclick="show_other_area(11)" 
+                id="sales_edit_div_handmatig">Address handmatig invoeren</a></div>
+          
+              <!-- Text input -->
+          <div class="form-outline mb-4" style="clear:both">
+           <label class="form-label" for="sales_edit_item_company">Bedrijfsnaam</label>
+            <input type="text" id="sales_edit_item_company" class="form-control">
+           
+          </div>
+          
+          <!-- 2 column grid layout with text inputs for the first and last names -->
+          <div class="row mb-4">
+            <div class="col" style="padding: 0 0 0 16px;">
+              <div class="form-outline">
+              <label class="form-label" for="sales_edit_item_firstname">Voornaam</label>
+                <input type="text" id="sales_edit_item_firstname" class="form-control">
+                
+              </div>
+            </div>
+            <div class="col" style="padding: 0 17px 0 5px;">
+              <div class="form-outline">
+              <label class="form-label" for="sales_edit_item_lastname">Achternaam</label>
+                <input type="text" id="sales_edit_item_lastname" class="form-control">
+                
+              </div>
+            </div>
+          </div>
+
+          
+  
+
+          <!-- Number input -->
+          <div class="form-outline mb-4">
+            <label class="form-label d-flex" for="sales_edit_item_phone">Telefoonnummer <div style="width:22px;margin-left: 10px;">
+                    <img src="https://ttrepro.nl/pub/media/icon/i.svg" title="Tooltip on top"></div></label>
+            <input type="number" id="sales_edit_item_phone" class="form-control">
+            
+          </div>
+          
+      
+          
+          
+
+        </form>
+      </div>
+
+
+        </div>
+        
+        
+        
+        <div class="modal-footer" style="margin-top: 5px">
+          <button type="button" class="btn btn-success btn-block" onclick="sales_edit_save_address()" style="width:100%; background-color: rgb(255,128,35)">Opslaan</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+  
+</div>
+
+
+
+
+
+
+<!-- edit sales address end-->
+
+
+
+
+<!-- order cancel control begin -->
+ <button type="button" style="display:none" class="btn btn-info btn-lg" data-toggle="modal" 
+ id="myModal_order_cancel_control_btn" data-target="#myModal_order_cancel_control"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal_order_cancel_control" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" id="myModal_order_cancel_control_close_btn" data-dismiss="modal">&times;</button>
+          <h3 class="modal-title page_color">Weet je zeker dat je de order wilt annuleren?</h3>
+        </div>
+        <div class="modal-body">
+         
+        </div>
+        <div class="modal-footer">
+            <button type="button" onclick="close_order_control()" class="btn" style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#fff;color: rgb(0,65,97) !important;width: 50%;float: left;font-weight:600">Nee</button>        
+          <button type="button" onclick="cancel_order()" class="btn" 
+          style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; 
+          box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#f60;
+          color: #fff !important;width: 50%;float: left;font-weight:600">Ja</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+    
+
+
+
+<!-- order cancel control end -->
+
+<!-- klacht modal1 begin-->
+ <button type="button" style="display:none" class="btn btn-info btn-lg" data-toggle="modal" id="myModal_klach1_btn" data-target="#myModal_klach1"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal_klach1" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" id="myModal_klach1_close_btn" data-dismiss="modal">&times;</button>
+          <h3 class="modal-title page_color">Klacht melden</h3>
+        </div>
+        <div class="modal-body">
+          <p style="font-size:16px;font-weight:500;text-align:center">
+              <a>Vervelend dat je niet tevreden bent!</a>
+              <br>
+              <a>We gaan er alles aan doen om het met je op te </a>
+              <br>
+              <a>lossen. Als het een zichtbare klacht is, zoals een </a>
+              <br>
+              <a>beschadiging maak dan altijd een aantal foto’s </a>
+              <br>
+              <a>van het product en de verpakking.</a></p>
+        </div>
+        <div class="modal-footer">
+            <button type="button" onclick="close_klach1()" class="btn" style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#fff;color: rgb(0,65,97) !important;width: 50%;float: left;font-weight:600">Terug</button>        
+          <button type="button" onclick="open_klach2()" class="btn" style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#f60;color: #fff !important;width: 50%;float: left;font-weight:600" data-dismiss="modal">Beginnen</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!-- klacht modal1 end -->
+
+<!-- klacht modal2 begin-->
+
+ <button type="button" style="display:none" class="btn btn-info btn-lg" data-toggle="modal" id="myModal_klach2_btn" 
+ data-target="#myModal_klach2"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal_klach2" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" id="myModal_klach2_close_btn" data-dismiss="modal">&times;</button>
+          <h3 class="modal-title page_color" style="font-weight:600">Beschrijving van de klacht</h3>
+          
+          <a style="font-size:15px;font-weight:500">Om je zo goed mogelijk te kunnen helpen willen we</a>
+          <br>
+          <a style="font-size:15px;font-weight:500">graag een beschrijving van de klacht.</a>
+        </div>
+        <div class="modal-body">
+          <p>
+              <label>Ik heb een klacht over</label>
+              <br>
+              <select id="order_customer_subject">
+                  <option value="0">Maak je keuze</option>
+                  <option value="1">Transport- en/of verpakkingsschade</option>
+                  <option value="2">Bestelling is beschadigd</option>
+                  <option value="3">Bestelling is niet compleet</option>
+                  <option value="4">Bestelling is vertraagd</option>
+                  <option value="5">Print is niet scherp of heeft strepen</option>
+                  <option value="6">Kleur wijkt af van ontwerp</option>
+                  <option value="7">Witte inkt is niet goed geprint</option>
+                  <option value="8">Overig</option>
+              </select>
+              <br>
+   
+            
+              <label>Wat is je klacht?</label>
+              <br>
+              <textarea id="order_customer_content" placeholder="Geef een duidelijke omschrijving van de klacht." style="height:130px"></textarea>
+                 <br>
+                            <div id="div_upload" class="selected" style="margin-top: 0px; display: block;">
+            <div class="checkout__packing--dropzone" style="display: flex;">
+        <label class="checkout__packing--dropzone-label" for="file">
+            <i class="icon icon__upload checkout__packing--upload">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="20">
+                    <g fill="none" fill-rule="evenodd" transform="translate(-4 -2)">
+                        <path fill="#b6b6b6" id="upload-a" d="M11 6.415v9.586h2V6.415l3.293 3.293 1.414-1.414L12 2.587 6.293 8.294l1.414 1.414L11 6.415zm7 11.586v2H6v-2H4v2c0 1.102.896 2 2 2h12c1.104 0 2-.898 2-2v-2h-2z"></path>
+                    </g>
+                </svg>
+            </i>
+            <span class="checkout__packing--info">upload een photo</span>
+            
+        </label>
+        <input class="checkout__packing--dropzone-field" id="file" accept=".jpg,.png,.bmp" onchange="upload_order_file()" type="file" name="packingslip">
+        
+    </div>
+
+                
+                
+
+            </div>
+            <div id="div_file_result"></div>
+            <br>
+            
+            
+               <label>Is de klacht van toepassing op alle producten uit deze bestelling?</label>
+               <br>
+               
+                 <input type="radio" id="order_chk_1" name="order_chk">
+                 <label for="order_chk_1">Ja, voor alle producten</label>
+                  
+                 <input type="radio" id="order_chk_2" name="order_chk">
+                 <label for="order_chk_2">Nee, voor een of meerdere producten</label>
+          </p>
+        </div>
+        <div class="modal-footer">
+            <button type="button" onclick="close_klach2()" class="btn" style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#fff;color: rgb(0,65,97) !important;width: 50%;float: left;font-weight:600">Terug</button>        
+            <button type="button" onclick="open_ticket()" class="btn" 
+            style="text-transform:none;font-size: 15px !important;-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 5px !important; -webkit-border-radius:5px;background:#f60;color: #fff !important;width: 50%;float: left;font-weight:600">Doorgan</button>
+        
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!-- klacht modal2 end -->
+
+
+
+
+
+<!-- optiemenu popup begin -->
+<?php $base_url = "https://ttrepro.nl" ?>
+ <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal_optie" id="myModal_optie_btn" style="display:none"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal_optie" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content" style="padding: 10px;
+border-radius: 10px;-webkit-border-radius:10px">
+        <div class="modal-header" style="display:block">
+          <button type="button" class="close" id="myModal_optie_close_btn" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title page_color">Wat wil je doen?</h4>
+          <br>
+          <h5>Kies een van de volgende opties om door te gaan.</h5>
+        </div>
+        <div class="modal-body">
+         <?php $bid = $_GET["id"];
+               
+                
+                $bid = (int)$bid;
+                
+                if ($bid > 13562){ 
+                
+                
+                
+                ?>
+          <div class="optie_menu_div">
+              <a onclick="reorder(<?= $_GET["id"] ?>)">
+                  <img src="<?= $base_url ?>/pub/media/icon/optie_1.png"  />
+                  <br>
+                  <span>Opnieuw</span>
+                  <br>
+                  <span>bestellen</span>
+              </a>
+          </div>
+         <?php } ?>
+         
+          
+          <?php $order_id = $_GET["id"];
+                $post_data = "m=shipcontrol&oid=".$order_id;
+                
+                $link = "https://ttrepro.nl/code/productionprocess/getdat.php?rnd=".rand(10,100000);
+                
+                $post_result = post_data($link,$post_data);
+                
+               
+                if ($post_result)
+                {
+                  $post_result_array = json_decode($post_result,true);
+                  
+                  if (array_key_exists("shippable", $post_result_array))
+                  {
+                    $shippable = $post_result_array["shippable"];
+                    if ($shippable == "true")
+                    {
+                
+          
+          
+          
+          ?>
+          
+          
+          
+          
+          <div class="optie_menu_div">
+            <a onclick="change_shipping_address()">
+                <img src="<?= $base_url ?>/pub/media/icon/optie_2.png" " />
+                <br>
+                  <span>Bezorgadres</span>
+                  <br>
+                  <span>wijzigen</span>
+            </a>
+          </div>
+          
+          
+          <?php }}} ?>
+          
+          
+          
+          <?php $order_id = $_GET["id"];
+            
+               
+                
+                
+                $post_data = "m=cancelcontrol&oid=".$order_id;
+                $link = "https://ttrepro.nl/code/productionprocess/getdat.php?rnd=".rand(10,100000);
+                
+                $post_result = post_data($link,$post_data);
+               
+                
+                
+                if ($post_result)
+                {
+                  $post_result_array = json_decode($post_result,true);
+                  if (array_key_exists("cancelable", $post_result_array))
+                  {
+                    $cancelable = $post_result_array["cancelable"];
+                    if ($cancelable == "true")
+                    {
+          ?>
+          
+          
+          
+          <div class="optie_menu_div">
+             <a onclick="order_cancel_control()">
+                <img src="<?= $base_url ?>/pub/media/icon/optie_3.png"  />
+                <br>
+                  <span>Bestelling</span>
+                  <br>
+                  <span>annuleren</span>
+            </a>
+          </div>
+          
+        <?php }
+              }
+              }
+              
+              ?>  
+          
+          
+          <div class="optie_menu_div">
+              <a onclick="show_klacht()">
+                <img src="<?= $base_url ?>/pub/media/icon/optie_4.png"  />
+                <br>
+                  <span>Klacht</span>
+                  <br>
+                  <span>melden</span>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!-- optiemenu popup end -->
+
+
+
+<!-- order image popup begin -->
+   <button type="button" style="display:none" class="btn btn-info btn-lg" id="myModal_order_fileupload_btn" data-toggle="modal" 
+   data-target="#myModal_order_fileupload"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal_order_fileupload" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content" style="border-radius:10px;-webkit-border-radius:10px">
+        <div class="modal-header" style="text-align:center;display:block">
+          <button type="button" class="close" data-dismiss="modal" style="color: rgb(0,65,97) !important;
+font-size: 25px !important;display: block;
+
+z-index: 9999999999;">&times;</button>
+          <h4 class="modal-title" style="position:relative">Bestanden(<span id="order_file_count"></span>)</h4>
+        </div>
+        <div class="modal-body" id="modal_body_order_fileupload">
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+<!-- order image popup end -->
+<?php
+
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->create('Magento\Customer\Model\Session');
+
+$customer_id = 0;
+if ($customerSession->isLoggedIn()) 
+{
+    $customerSession->getCustomerId();  // get Customer Id
+    $customerSession->getCustomerGroupId();
+    $customerSession->getCustomer();
+    $customerSession->getCustomerData();
+
+    $customer_id =  $customerSession->getCustomer()->getId(); 
+}
+if ($customer_id > 0)
+{
+  if (isset($_GET["id"]))
+  {
+  $_order_id = (int)$_GET["id"];
+  
+  echo "<input type='hidden' id='inp_order_id' value='".$_order_id."' />";
+  $resource =  $objectManager->get('Magento\Framework\App\ResourceConnection');
+  $connection = $resource->getConnection();
+  
+  $order_status_srg = "select status from sales_order where entity_id = ".$_order_id;
+  $order_status = $connection->fetchOne($order_status_srg);  
+  
+  $shipping_methodd_srg = "select shipping_method from sales_order where entity_id = ".$_order_id;
+  $shipping_methodd = $connection->fetchOne($shipping_methodd_srg);
+
+  $order_status_txt = "";  
+  
+  
+
+  switch ($order_status)
+  {
+    case 'canceled':
+        $order_status_txt = "Geannuleerd";
+        break;
+    
+    case 'complete':
+        $order_status_txt = "Voltoid";
+        break;
+    
+    case 'pending':
+        $order_status_txt = "Besteld";
+        break;
+    
+    case 'pending_payment':
+        $order_status_txt = "Besteld";
+        break;
+        
+    case 'closed':
+        $order_status_txt = "Voltoid";
+        break; 
+        
+    case 'processing':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_wewilldesign':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_waitingforfile':
+        $order_status_txt = "Productie";
+        break; 
+        
+    case 'processing_printed':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_packaging':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_fileisnotgood':
+        $order_status_txt = "Productie";
+        break;      
+        
+    case 'processing_customerdidntupload':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_confection':
+        $order_status_txt = "Productie";
+        break;   
+        
+    case 'processing_checkforfile':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_delivery':
+        $order_status_txt = "Productie";
+        break;  
+        
+    case 'processing_deliveredtologistic':
+        $order_status_txt = "Verzonden";
+        
+        if ($shipping_methodd == "pickup_pickup")
+        {
+            $order_status_txt = "Pickup";
+        }
+        break;      
+  }  
+    
+
+    
+
+
+
+  
+ 
+  
+    $customer_address_id_srg  = "select shipping_address_id from sales_order where entity_id = ".$_order_id;   
+         
+	
+	$customer_address_id = $connection->fetchOne($customer_address_id_srg);
+	echo "<input type='hidden' id='inp_sales_address_id' value='".$customer_address_id."' />";
+	
+	
+  $address_count_srg = "select count(entity_id) from sales_order where entity_id = ".$_order_id." and customer_id = ".$customer_id;
+  $address_count = (int)$connection->fetchOne($address_count_srg);
+  
+   /*$link = "https://".$_SERVER['SERVER_NAME']."/code/payment/paymentcontrol2.php";
+    $post_data = "inc=".$_order_id;
+    
+    $payment_result = post_data($link,$post_data);*/
+    $payment_res = "open";
+   /* if ($payment_result)
+    {
+      $payment_result_array = json_decode($payment_result,true);
+      $payment_res = $payment_result_array["status"];
+    }*/
+    
+  
+  if ($address_count == 1){
+    
+    $ref_no = $connection->fetchOne("select ref_no from sales_order_grid where entity_id = ".$_order_id); 
+    $created_at = $connection->fetchOne("select created_at from sales_order_grid where entity_id = ".$_order_id);
+    $delivery_time = $connection->fetchOne("select delivery_time from sales_order_grid where entity_id = ".$_order_id);
+    if (strlen($delivery_time) > 0)
+    {
+      $delivery_time = dutch_strtotime($delivery_time);
+    }
+    $created_at = dutch_strtotime($created_at);
+    
+    
+    $increment_id = $connection->fetchOne("select increment_id from sales_order where entity_id = ".$_order_id);
+    
+   
+    //echo $payment_result;
+    
+    
+    
+    ///$shipping_method = explode("-", $shipping_method)[0];
+    
+    
+    //$shipping_method_srg = "select card_shipping_text from quote_settings where quote_id = (SELECT quote_id FROM sales_order WHERE entity_id = ".$_order_id.")";
+    //$shipping_method = $connection->fetchOne($shipping_method_srg);
+    
+    //$shipping_methodsn_srg = "select shipping_method from sales_order where entity_id = ".$_order_id;
+    $shipping_methodsn_srg = "select method from shipping_records where inc = '".$increment_id."'";;
+    $shipping_method_sn = $connection->fetchOne($shipping_methodsn_srg);
+    if (strlen($shipping_method_sn) == 0)
+    {
+      $shipping_method_srg = "select shipping_method from  sales_order WHERE entity_id = ".$_order_id;
+      $shipping_method_sn = $connection->fetchOne($shipping_method_srg);
+    }
+   
+   
+
+   
+    
+    
+    
+    $shipping_method = "";
+    
+    if ($shipping_method_sn == "pickup_pickup")
+    {
+      $shipping_method = "Ttrepro Afhaalpunt -De Meern";
+    }
+     if ($shipping_method_sn == "onbezorg_onbezorg" || $shipping_method_sn == "onbezorgdstandard_onbezorgdstandard")
+    {
+      $shipping_method = "TTR Bezorgen - Standaard";
+    }
+     if ($shipping_method_sn == "customshipping_customshipping" || $shipping_method_sn == "dhlstandard_dhlstandard")
+    {
+      $shipping_method = "Transmission - Standaard";
+    }
+    
+    
+
+ 
+    
+    $payment_mehod = $connection->fetchOne("select payment_method from sales_order_grid where entity_id = ".$_order_id);
+    
+    if ($payment_mehod == "mollie_methods_creditcard")
+    {
+        $payment_mehod = "Credit Cards";
+    }
+    elseif ($payment_mehod == "mollie_methods_ideal")
+    {
+        $payment_mehod = "Ideal";
+    }
+    elseif ($payment_mehod == "mollie_methods_kbc")
+    {
+        $payment_mehod = "KBC/CBC";
+    }
+    elseif ($payment_mehod == "mollie_methods_banktransfer")
+    {
+        $payment_mehod = "Banktransfer";
+    }
+    elseif ($payment_mehod == "mollie_methods_paypal")
+    {
+        $payment_mehod = "Paypal";
+    }
+    elseif ($payment_mehod == "mollie_methods_sofort")
+    {
+        $payment_mehod = "Sofort";
+    }
+    elseif ($payment_mehod == "mollie_methods_belfius")
+    {
+        $payment_mehod = "Belfius";
+    }
+    elseif ($payment_mehod == "mollie_methods_bancontact")
+    {
+        $payment_mehod = "Bancontact";
+    }
+
+    $base_url = "https://ttrepro.nl";
+    
+    $receiver_srg = " select firstname,lastname,street,city,company,telephone,postcode,country_id,customer_address_id,quote_address_id,house_number,toevoeging from sales_order_address 
+    where entity_id = (select shipping_address_id from sales_order where entity_id = ".$_order_id.")";
+    
+    $receiver = $connection->fetchAll($receiver_srg);
+    
+    if (count($receiver) > 0)
+    {
+        $receiver =  $receiver[0];
+        
+        $receiver_name     = $receiver["firstname"]." ".$receiver["lastname"];
+        $receiver_company  = $receiver["company"];
+        $receiver_street   = $receiver["street"];
+        $receiver_house_number = $receiver["house_number"];
+        $receiver_toevoeging = $receiver["toevoeging"];
+        
+        $receiver_street = $receiver_street." ".$receiver_house_number." ".$receiver_toevoeging;
+        $receiver_street = trim($receiver_street);
+        
+        $receiver_city     = $receiver["city"];
+        $receiver_telephone     = $receiver["telephone"];
+        $receiver_postcode    = $receiver["postcode"];
+        $receiver_country_id    = $receiver["country_id"];
+    }
+    
+    $sender_count_srg = "SELECT length(sender_firstname) FROM quote_settings WHERE quote_id = (SELECT quote_id FROM sales_order WHERE entity_id = ".$_order_id.");";
+    $sender_count = (int)$connection->fetchOne($sender_count_srg);
+    
+    $sender_text = "";
+    if ($sender_count == 0)
+    {
+      $sender_srg = " select firstname,lastname,street,city,company,telephone,postcode,country_id,customer_address_id,quote_address_id,house_number,toevoeging from sales_order_address 
+    where address_type = 'billing' and parent_id = ".$_order_id;
+    
+        
+    
+    
+    
+    
+      $sender = $connection->fetchAll($sender_srg);
+      $sender =  $sender[0];
+        
+      $sender_name     = $sender["firstname"]." ".$sender["lastname"];
+      $sender_company  = $sender["company"];
+      
+      $sender_street   = $sender["street"];
+      $sender_house_number = $sender["house_number"];
+      $sender_toevoeging = $sender["toevoeging"];
+        
+      $sender_street = $sender_street." ".$sender_house_number." ".$sender_toevoeging;
+      $sender_street = trim($sender_street);
+        
+      $sender_city     = $sender["city"];
+      $sender_telephone     = $sender["telephone"];
+      $sender_postcode    = $sender["postcode"];
+      $sender_country_id    = $sender["country_id"];
+    
+    
+     
+      
+      
+      
+      $sender_text = "<li><a>Standaard afzender</a></li>";
+      $sender_text .= "<li>".$sender_company."</li>";
+      $sender_text .= "<li>".$sender_name."</li>";
+      $sender_text .= "<li>".trim($sender_street)."</li>";
+      $sender_text .= "<li>".$sender_postcode." ".$sender_city."</li>";
+      $sender_text .= "<li>".$sender_country_id."</li>";
+        
+        
+        
+        
+        
+        
+    }
+    else
+    {
+        $sender_srg = "SELECT sender_firstname,sender_lastname,sender_company,sender_street,sender_postcode,sender_house_number,sender_toevoeging,sender_city,sender_telephone,sender_country_id FROM quote_settings 
+        WHERE quote_id = (SELECT quote_id FROM sales_order WHERE entity_id = ".$_order_id.");";
+        
+        
+        
+        
+        
+        $sender = $connection->fetchAll($sender_srg);
+        
+        /*if (count($sender) > 0)
+        {
+            $sender = $sender[0];
+            $sender_firstname    = $sender["sender_firstname"];
+            $sender_lastname     = $sender["sender_lastname"];
+            $sender_company      = $sender["sender_company"];
+            $sender_street       = $sender["sender_street"];
+            $sender_postcode     = $sender["sender_postcode"];
+            $sender_house_number = $sender["sender_house_number"];
+            $sender_toevoeging   = $sender["sender_toevoeging"];
+            $sender_city         = $sender["sender_city"];
+            $sender_telephone    = $sender["sender_telephone"];
+            $sender_country_id   = $sender["sender_country_id"];
+            
+            if (strlen($sender_company) > 1)
+            {
+                $sender_text .= "<li>".$sender_company."</li>";
+                $sender_text .= "<li>".$sender_firstname." ".$sender_lastname."</li>";
+                $sender_text .= "<li>".trim($sender_street." ".$sender_house_number." ".$sender_toevoeging)."</li>";
+                $sender_text .= "<li>".$sender_postcode." ".$sender_city."</li>";
+                $sender_text .= "<li>".$sender_country_id."</li>";
+            }
+        }
+        */
+        
+      
+    }
+    
+    $pakbon_str = "-";
+    
+    $pakbon_srg = "SELECT pakbon_loc FROM quote_settings WHERE quote_id = (SELECT quote_id FROM sales_order WHERE entity_id = ".$_order_id.");";
+    $pakbon = $connection->fetchOne($pakbon_srg);
+    
+    if (strlen($pakbon) > 0)
+    {
+        $pakbon_str = "<a href='".$pakbon."' class='page_color' download>Download</a>";
+    } 
+    
+    $datum_str = "Afhaaldatum";
+    $locatie_str = "Afhaallocatie";
+    
+
+    
+    if ($shipping_method_sn == "pickup_pickup")
+    {
+      $datum_str = "Afhaaldatum";
+      $locatie_str = "Afhaallocatie";
+    }
+    if ($shipping_method_sn == "onbezorg_onbezorg" || $shipping_method_sn == "onbezorgdstandard_onbezorgdstandard")
+    {
+      $datum_str = "Bezorgdatum";
+      $locatie_str = "Bezorgmethode";
+    }
+    if ($shipping_method_sn == "customshipping_customshipping" || $shipping_method_sn == "dhlstandard_dhlstandard")
+    {
+      $datum_str = "Bezorgdatum";
+      $locatie_str = "Bezorgmethode";
+    }
+    
+    
+    /*if (!strpos($shipping_method, "Afhaaldatum"))
+    {
+        $datum_str = "Bezorgdatum";
+        $locatie_str = "Bezorgdatum";
+    }*/
+    
+    
+    
+    if ($shipping_method == "Transmission - Standaard")
+    {
+      $count_shipment_srg = "select count(entity_id) from sales_shipment_grid where order_increment_id = '".$increment_id."'";
+      $count_shipment = (int)$connection->fetchOne($count_shipment_srg);
+      
+      //if ($count_shipment > 0)
+      //{
+         $shipment_url_srg = "select description from sales_shipment_track 
+         where parent_id = (select entity_id from sales_shipment_grid where order_increment_id = '".$increment_id."')";
+         $shipment_url = $connection->fetchOne($shipment_url_srg);
+         
+         $shipment_url_srg = "SELECT CONCAT('https://api.trans-mission.nl/tt/',tracking,'/',postcode) AS link FROM shipping_records WHERE inc = '".$increment_id."' AND method = 'customshipping_customshipping'";
+         $shipment_url = $connection->fetchOne($shipment_url_srg);
+         
+         if ($shipment_url)
+         {
+           if (strlen($shipment_url) > 0)
+           {
+             $shipping_method = "<a target='_blank' style='text-decoration:underline' href='".$shipment_url."'>Transmission - Standaard</a>";
+           }
+         }
+      //}
+      
+    }
+    
+?>
+
+<style>
+.bodyCon 
+{
+  -webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+  box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+  border-radius: 10px !important;
+  padding: 20px !important;
+  border:1px solid #eee;
+}
+.bestelProd {
+display: flex;
+border-top: 1px solid rgba(0,65,97, 0.130);
+padding-top: 15px;
+margin-top: 5px;
+}
+.bestelProdImg 
+{
+width: 36px;
+margin-right: 16px;
+}
+.bestelProd ul li, .bestelProdRight ul li {
+font-weight: 600;
+line-height: 13px;
+}
+.bestelProd ul li {
+font-size: 13px !important;
+}
+.bestelProd ul li:nth-child(1) {
+font-size: 12px !important;
+font-weight: 500;
+}
+.bestelProdRight {
+display: flex;
+}
+.bestelTable table tbody tr td {
+
+}
+.adressBookTable table tbody tr td, .facturenTable table tbody tr td, .accTable table tbody tr td, .bestelTable table tbody tr td {
+border-top: 1px solid rgba(0,65,97,0.130);
+font-weight: 500;
+}
+.bastelTotal {
+width: 100%;
+display: flex;
+justify-content: flex-end;
+border-top: 1px solid rgba(0,65,97,0.130);
+padding-top: 16px;
+}
+.bastelTotal ul li {
+font-weight: 600;
+font-size: 13px;
+line-height: 14px;
+display: flex;
+justify-content: space-between;
+}
+.bastelTotal ul li div:nth-child(1) {
+margin-right: 25px;
+width: 133px;
+text-align: right;
+}
+.bastelTotal ul li:nth-child(3) div {
+color: rgb(255,128,35);
+font-size: 15px;
+}
+#div_order_status div
+{
+    text-align:center;
+}
+#div_order_status img
+{
+    height:40px;
+}
+#div_order_status .span1
+{
+   clear: both;
+font-size: 15px;
+display: block;
+padding-top: 10px;
+}
+
+#div_order_status
+{
+    height: 80px;
+    border-bottom: 1px solid #ddd;
+
+}
+#div_order_status .span2
+{
+    height: 4px;
+    width: 100px;
+    background-color: #f60;
+    margin-left: auto;
+    margin-right: auto;
+ 
+}
+#div_order_status .active
+{
+    display:block;
+    color:#f60;
+}
+</style>
+
+<div class="container" id="div_order_status">
+    <div class="col-lg-3">
+        <img src="<?= $base_url ?>/pub/media/icon/order_status_1.png" />
+        <span class="span1">Geannuleerd</span>
+        <span class="span2<?php 
+              if ($order_status_txt == "Geannuleerd")
+              {
+              echo " active";} ?>"></span>
+    </div>
+    <div class="col-lg-3">
+        <img src="<?= $base_url ?>/pub/media/icon/order_status_2.png" />
+        <span class="span1">Besteld</span>
+         <span class="span2<?php if ($order_status_txt == 'Besteld'){echo ' active';}?>"></span>
+    </div>
+    <div class="col-lg-3">
+        <img src="<?= $base_url ?>/pub/media/icon/order_status_3.png" />
+        <span class="span1">Productie</span>
+         <span class="span2<?php if ($order_status_txt == 'Productie'){echo ' active';}?>"></span>
+    </div>
+    <div class="col-lg-3">
+        <img src="<?= $base_url ?>/pub/media/icon/order_status_4.png" />
+        <span class="span1"><?php if    ($shipping_methodd == 'pickup_pickup')
+                                {
+                                    echo 'Pickup';
+                                } 
+                                else 
+                                {
+                                    echo 'Verzonden';
+                                } ?></span>
+         <span class="span2<?php if ($order_status_txt == 'Verzonden' || $order_status_txt == 'Pickup'){echo ' active';}?>"></span>
+    </div>
+
+</div>
+<div style="clear:both"></div>
+<div class="row no-gutters mt-3">
+    <div class="col-12 col-md-4 pr-0 pr-md-4">
+        <div class="bodyCon">
+            <h4><b>Referentie<br><span style="color:rgb(255,128,35)"><?= $ref_no ?></span></b></h4>
+            <button type="button" onclick="show_optiemenu()" class="btn w-100 mt-3" style="background-color:rgb(255,128,35); text-transform: capitalize !important;color: #fff !important; letter-spacing: 1px; font-weight: 600">Optiemenu</button>
+            
+            <div class="bestelProd" style="border-top: none;">
+                <div class="bestelProdImg" style="width: 36px;margin-right: 16px;">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_ontvanger.svg">
+                </div>
+                <ul>
+                    <li>Ontvanger</li>
+                    <?php if ($shipping_method_sn == "pickup_pickup"){  ?>
+                    <?php if (strlen($receiver_company) > 1){ //echo "<li>".$receiver_company."</li>" 
+                    ;} ?>
+                    <?php
+                    
+                    
+                    
+                    echo "<li>".$receiver_company."</li>";
+                    
+                    
+                    
+                    
+                    echo "<li>".$receiver_name."</li>";
+
+
+                    ?> 
+
+                    <li>Molensteijn 5d</li>
+                    <li>3454PT De Meern</li>
+                    <li>NL</li>
+                    
+                    <?php } 
+                      else
+                      {
+                    ?>
+                    
+                    
+                    <?php if (strlen($receiver_company) > 1){ echo "<li>".$receiver_company."</li>" ;} ?>
+                    <li><?= $receiver_name ?></li>
+                    
+                    
+                    <li><?= $receiver_street ?></li>
+                    <li><?= $receiver_postcode ?> <?= $receiver_city ?></li>
+                    <li><?= $receiver_country_id ?></li>
+                    <?php } ?>
+                </ul>
+            </div>
+            
+            <div class="bestelProd">
+                <div class="bestelProdImg resImgProd">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_besteldatum.svg">
+                </div>
+                <ul>
+                    <li>Besteldatum</li>
+                    <li><?= $created_at ?></li>
+                </ul>
+            </div>
+            
+            <div class="bestelProd">
+                <div class="bestelProdImg resImgProd">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_afhaaldatum.svg">
+                </div>
+                <ul>
+                    <li><?= $datum_str ?></li>
+                    <li><?= $delivery_time ?></li>
+                </ul>
+            </div>
+            <div class="bestelProd">
+                <div class="bestelProdImg resImgProd">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_afhaallocatie.svg" style="height: 33px;margin-top: -3px;">
+                </div>
+                <ul>
+                    <li><?= $locatie_str ?></li>
+                    <li><?= $shipping_method ?></li>
+                </ul>
+            </div>
+            <div class="bestelProd">
+                <div class="bestelProdImg">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_afzender.svg">
+                </div>
+                <ul>
+                    <li>Afzender</li>
+                    <?= $sender_text ?>        
+                    
+                    
+                </ul>
+            </div>
+            <div class="bestelProd">
+                <div class="bestelProdImg">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_pakbon.svg">
+                </div>
+                <ul>
+                    <li>Pakbon</li>
+                    <li><?= $pakbon_str ?></li>
+                </ul>
+            </div>
+            <div class="bestelProd">
+                <div class="bestelProdImg">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_betaalmethode.svg">
+                </div>
+                <ul>
+                    <li>Betaalmethode</li>
+                    <li><?php
+                      if ($payment_res == "paid")
+                      {
+                        echo "Betaling ontvangen";
+                      }
+                      else if ($payment_res == "open")
+                      {
+                        /*$srg = "select payment_link from mollie_payment_status where increment_id = '".$increment_id."'";
+                        $payment_link = $connection->fetchOne($srg);
+                        $payment_link = str_replace("checkout", "paymentscreen", $payment_link); 
+                        $payment_link = str_replace("reference", "status", $payment_link);
+                        $payment_link = str_replace("-", "", $payment_link);
+    
+                        $payment_method_link = "<a target='_blank' href='".$payment_link."' style='text-decoration:underline'>".$payment_mehod."</a>";
+                        echo $payment_method_link;*/
+                        echo "Bank Transfer";
+                        
+                      }
+                      else
+                      {
+                        echo $payment_mehod;
+                      }
+                    
+                     ?></li>
+                </ul>
+            </div>
+            <div class="bestelProd">
+                <div class="bestelProdImg">
+                    <img src="<?= $base_url ?>/pub/media/icon/order_nummer.svg">
+                </div>
+                <ul>
+                    <li>Order-nummer</li>
+                    <li><?= $increment_id ?></li>
+                </ul>
+            </div>
+            <div class="bestelProd">
+             <ul>
+               <li><b style="font-size:15px">PDF downloaden</b></li>
+               
+               <li style="padding-top:10px">
+               
+               
+            
+               
+                <a target="_blank" href="<?php
+                   $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 2";
+                  
+                   
+                   $order_pdf_loc = $connection->fetchOne($srg);
+                  
+                   
+                   if (strlen($order_pdf_loc) > 0)
+                   {
+                     //echo $order_pdf_loc;
+                     
+                    $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$order_pdf_loc);
+                    $file = $space->file($short_link);
+                    $fileurl = $file->getSignedURL("1 hours");
+                    echo $fileurl;
+                    //exit;
+
+
+                   }
+                   else
+                   {
+                        $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                        $post_data = "m=createorderpdf&inc=".$increment_id;
+                        echo $post_data;
+                        //exit;
+                        
+                        
+                        $snc = post_data($link,$post_data);
+                        
+                        
+                        
+                        $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 2";
+                        $order_pdf_loc = $connection->fetchOne($srg);
+                        if (strlen($order_pdf_loc) > 0)
+                        {
+                          //echo $order_pdf_loc;
+                          
+                            $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$order_pdf_loc);
+                            $file = $space->file($short_link);
+                            $fileurl = $file->getSignedURL("1 hours");
+                            echo $fileurl;
+                           
+                    
+                    
+                        }
+                   }
+               
+               
+               ?>" style="color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px">Standaard PDF</a>
+                
+                <?php
+                  $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 10";
+                  $whitelabel_pdf_loc = $connection->fetchOne($srg);
+                  if (strlen($whitelabel_pdf_loc) > 0)
+                  {
+                    $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$whitelabel_pdf_loc);
+                     $file = $space->file($short_link);
+                    $whitelabel_pdf_loc = $file->getSignedURL("1 hours");
+                      
+                      
+                      
+                    echo "<a target='_blank'  href='".$whitelabel_pdf_loc."' style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px'>White-label PDF</a>";
+                  }
+                  else
+                  {
+                    $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                    $post_data = "m=createwhitelabelpdf&inc=".$increment_id;
+                  
+                    
+                    
+                    post_data($link,$post_data);
+                    
+                    $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 10";
+                    $whitelabel_pdf_loc = $connection->fetchOne($srg);
+                    if (strlen($whitelabel_pdf_loc) > 0)
+                    {
+                        $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$whitelabel_pdf_loc);
+                        $file = $space->file($short_link);
+                        $whitelabel_pdf_loc = $file->getSignedURL("1 hours");
+                    
+                    
+                      echo "<a target='_blank'  href='".$whitelabel_pdf_loc."' style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px'>White-label PDF</a>";
+                    }
+                    
+                    
+                    
+                  }
+                
+                ?>   
+                   
+                   
+                   
+                   
+                
+                
+                <?php
+                  $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 4";
+                  $pakbona_pdf_loc = $connection->fetchOne($srg);
+                  
+                  if (strlen($pakbona_pdf_loc) > 0)
+                  {
+                      $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$pakbona_pdf_loc);
+                        $file = $space->file($short_link);
+                        $pakbona_pdf_loc = $file->getSignedURL("1 hours");
+                        
+                        
+                     echo '<a  target="_blank" href="'.$pakbona_pdf_loc.'" style="color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px">Pakbon PDF</a>';
+                  }
+                  else
+                  {
+                    $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                    $post_data = "m=createpakbonapdf&inc=".$increment_id;
+                    post_data($link,$post_data);
+                    
+                    $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 4";
+                    $pakbona_pdf_loc = $connection->fetchOne($srg);
+                    
+                    if (strlen($pakbona_pdf_loc) > 0)
+                    {
+                        $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$pakbona_pdf_loc);
+                        $file = $space->file($short_link);
+                        $pakbona_pdf_loc = $file->getSignedURL("1 hours");
+                        
+                        
+                       echo '<a  target="_blank" href="'.$pakbona_pdf_loc.'" style="color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px">Pakbon PDF</a>';
+                    }
+                  }
+                  
+                ?>
+                
+                
+                  
+               <?php 
+               
+                        $invoices_srg = "select * from sales_invoice_grid where order_increment_id = '".$increment_id."'"; 
+                        $invoices = $connection->fetchAll($invoices_srg);
+                    if (count($invoices) > 0)
+                    {
+                    //$srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 1";
+                        $srg = "select pdf_code from invoice_pdf where order_increment_id = '".$increment_id."';";
+                        $invoice_pdf_loc = $connection->fetchOne($srg);
+                   
+                           if (strlen($invoice_pdf_loc) > 0)
+                           {
+                                $invoice_pdf_loc = "https://otherspaces.ams3.digitaloceanspaces.com/media/pdf/ttrepro/invoice/".$invoice_pdf_loc.".pdf";
+                                
+                                $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$invoice_pdf_loc);
+                                $file = $space->file($short_link);
+                                $invoice_pdf_loc = $file->getSignedURL("1 hours");
+                                
+                                
+                             echo "<a  style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px' target='_blank' href='".$invoice_pdf_loc."'>Factuur PDF</a></li>";
+                           }
+                           else
+                           {
+                              
+                                  $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                                  $post_data = "m=createinvoicepdf&inc=".$increment_id;
+                         
+                                   $snc = post_data($link,$post_data);
+                           
+                                $srg = "select pdf_code from invoice_pdf where order_increment_id = '".$increment_id."';";
+                                //$srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 1";
+                                $invoice_pdf_loc = $connection->fetchOne($srg);
+                                if (strlen($invoice_pdf_loc) > 0)
+                                {
+                                    $invoice_pdf_loc = "https://otherspaces.ams3.digitaloceanspaces.com/media/pdf/ttrepro/invoice/".$invoice_pdf_loc.".pdf";
+                                    
+                                    $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$invoice_pdf_loc);
+                                    $file = $space->file($short_link);
+                                    $invoice_pdf_loc = $file->getSignedURL("1 hours");
+                                
+                                
+                                  echo "<a  style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px' target='_blank' href='".$invoice_pdf_loc."'>Factuur PDF</a></li>";
+                                }
+                              
+                           }
+                   }
+                   
+                   
+                    $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 20";
+                    $invoice_pdf_loc = $connection->fetchOne($srg);
+                   if (strlen($invoice_pdf_loc) > 0)
+                   {
+                        $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$invoice_pdf_loc);
+                        $file = $space->file($short_link);
+                        $invoice_pdf_loc = $file->getSignedURL("1 hours");
+                        
+                     echo "<a  style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px' target='_blank' href='".$invoice_pdf_loc."'>Credit Factuur PDF</a></li>";
+                   }
+                   else
+                   {
+                      
+                      //$payment_res
+                    
+                      $invoices_srg = "select * from sales_creditmemo_grid where order_increment_id = '".$increment_id."'"; 
+                      $invoices = $connection->fetchAll($invoices_srg);
+                      
+                      if (count($invoices) > 0)
+                      {
+                          $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                          $post_data = "m=createcreditpdf&inc=".$increment_id;
+                 
+                           $snc = post_data($link,$post_data);
+                   
+                        
+                        $srg = "select pdf_loc from pdf_location where increment_id = '".$increment_id."' and  pdf_type= 20";
+                        $invoice_pdf_loc = $connection->fetchOne($srg);
+                        if (strlen($invoice_pdf_loc) > 0)
+                        {
+                            
+                            $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$invoice_pdf_loc);
+                            $file = $space->file($short_link);
+                            $invoice_pdf_loc = $file->getSignedURL("1 hours");
+                        
+                        
+                        
+                          echo "<a  style='color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px' target='_blank' href='".$invoice_pdf_loc."'>Credit Factuur PDF</a></li>";
+                        }
+                      }
+              
+                      
+                      
+                      
+                      
+                  
+                      
+                   }
+                   
+                   
+                   
+                   
+               ?>
+               
+               </li>
+               
+             </ul>
+ 
+           
+            
+      </div>
+            
+        </div>
+    </div>
+    <div class="col-12 col-md-8 pl-0 pl-md-4" style="overflow: auto">
+        <div class="bodyCon" style="display:none">
+            <h4><b>White-label pagina</b></h4>
+            <p style="font-weight: 500">
+                Bekijk alle details en de verzendstatus van de bestelling. De gehele pagina is white-label, dus je kunt
+                de link (url) doorsturen naar je klant.
+            </p>
+            <div class="d-flex justify-content-between w-100">
+                <div class="resLink">
+                    <a href="" style="color: rgb(255,129,35); text-decoration: underline; font-weight: 500">https:/print.status.com//65922cd4c5433e2f0a-</a>
+                </div>
+                <div class="d-flex">
+                    <a href="" style="color: rgb(255,129,35); text-decoration: underline; margin-right: 10px">Openen</a>
+                    <a href="" style="color: rgb(255,129,35); text-decoration: underline">Kopiëren</a>
+                </div>
+            </div>
+        </div>
+        <div class="bodyCon bestelTable" style="padding-top: 11px !important;">
+            <table>
+                <thead>
+                    <tr style="transform: translateY(13px);">
+                        <td style="font-weight: 500; color: rgb(0,65,97);padding-bottom: 15px;">Product</td>
+                        <td style="font-weight: 500; color: rgb(0,65,97);text-align:right;padding-bottom: 15px;">
+                            Aantal</td>
+                        <td style="font-weight: 500; color: rgb(0,65,97); width: 85px;text-align:right;padding-bottom: 15px;">
+                            Prijs</td>
+                    </tr>
+                </thead>
+                <tbody>
+                  
+                  <?php
+                  
+                  
+                    $srg = "select t1.product_id,t1.quote_item_id,t1.name,round(t1.qty_ordered,0) as qty,round(t1.price,2) as price,
+                    product_options2 as product_option 
+                    from sales_order_item as t1 where t1.order_id = ".$_order_id;
+                    
+                    
+                    
+                    $products = $connection->fetchAll($srg);
+                    foreach ($products as $product)
+                    {
+                      $_quote_item =    $product["quote_item_id"];
+                     
+                      $_name = $product["name"];
+                      $_qty = $product["qty"];
+                      $_price = $product["price"];
+                      $_product_options = $product["product_option"];
+                      $_product_id = $product["product_id"];
+                      $option_arr = [];
+                      if ($_product_options)
+                      {
+                        
+                        
+                        $option_array = unserialize($_product_options);
+                        if (array_key_exists("options", $option_array))
+                        {
+                          $option_arr = $option_array["options"];
+                        }
+                        
+                      }
+                      
+                      $image_srg = "select value from catalog_product_entity_varchar 
+                                    where entity_id = ".$_product_id." and attribute_id > 83 limit 1";
+                                    
+                      $product_image = $connection->fetchOne($image_srg);  
+                      $product_image = "https://ttrepro.nl/pub/media/catalog/product".$product_image;
+                      
+                      $file_images_srg = "select file_link,thumbnail_file_link,file_qty,concat(fname,'.',uzanti1) as fname from infogratic_uploadfilelist where quote_id =  ".$_quote_item;
+                      $file_images = $connection->fetchAll($file_images_srg);    
+                        
+                   
+                     $file_images2 = json_encode($file_images); 
+                     $file_images2 = str_replace('"', "'", $file_images2);
+                    
+    
+                      $file_images_str = "";
+
+                      $first_image = "";
+
+
+                      if (count($file_images) > 0)
+                      {
+                        $first_image = $file_images[0]["file_link"];
+                        
+                        if (strlen($first_image) > 0)
+                        {
+                         $file_images_str =  "<a style='color: rgb(255,129,35); text-decoration: underline;cursor:pointer' onclick='show_order_images(".$_quote_item.")'>Bestanden weergeven (".count($file_images).")</a>";
+                        }
+                          
+                      }
+                      
+
+                    
+
+                      $image_srg = "select thumbnail_file_link from infogratic_uploadfilelist where quote_id = ".$_quote_item." limit 1";
+                      $image = $connection->fetchOne($image_srg); 
+
+                      if (strlen($image) > 0)
+                      {
+                        $product_image = $image;
+                      }
+
+                      echo '  <tr id="order_tr_'.$_quote_item.'">
+                        <td>
+                            <div class="bestelProdRight">
+                                <div class="bestelProdImg2">
+                                    <img src="'.$product_image.'" width="100">
+                                   
+                                    <input type="hidden" class="order_files" value="'.$file_images2.'"  />
+                                   <br>
+                                   <br>
+                                    <a style="font-weight: 500;" class="">'.$file_images_str.'</a>
+                                </div>';
+                                
+                              
+                                if (count($option_arr) > 0)
+                                {
+                                  //echo '<ul class="ml-5">';
+                                  
+                                  echo  '<table id="table_order_content">';
+                                  echo '<tr>
+                                            <td><a style="color: rgb(255,129,35)">'.$_name.'</a></td>
+                                            <td></td>
+                                            <td></td>
+                                        </tr>';
+
+
+                                 
+                                  foreach ($option_arr as $option_ar)
+                                  {
+                                    //$atr    = $option_ar["atr"];
+                                    $atr_def = $option_ar["atr_def"];
+                                    $atr_val = $option_ar["atr_val"];
+                                    
+                                    if ($atr_def !== "qty" 
+                                        && $atr_def !== "day" 
+                                        && $atr_def !== "leverdatum" 
+                                        && $atr_def !== "Aantal orgineel"
+                                        && $atr_def !== "Productiedagen"
+                                        )
+                                    {
+                                      if ($atr_def == "Breedte" || $atr_def == "Hoogte")
+                                      {
+                                        //$atr_val = $atr_val."cm";
+                                      }
+                                    
+                                      //echo '<li><a  style="font-weight: 600;width:120px;display:block;float:left">'.$atr_def.'</a><a style="font-weight: 600;"> :  </a><a  style="font-weight: 300;">'.$atr_val.'</a></li>';
+                                      echo '<tr>
+                                              <td><a  style="font-weight: 500;display:block;float:left">'.$atr_def.'</a></td>
+                                              <td>:</td>
+                                              <td><a  style="font-weight: 500;">'.$atr_val.'</a></td>
+                                            </tr>';
+                                            
+                                      
+                                      
+                                      
+                                    }
+                                    
+                                    
+                                  }
+                                  
+                                  //echo '</ul>';
+                                  echo '</table>';
+                                }
+                        
+                   echo '        </div>
+                        </td>
+                        <td style="text-align:right">'.$_qty.'</td>
+                        <td style="width:85px;text-align:right">€ '.$_price.'</td>
+                    </tr>';
+                      
+                      
+                      
+                    }
+                  
+                  
+                  ?>
+                  
+                  
+                <?php
+                  $quote_id = $connection->fetchOne("select quote_id from sales_order where entity_id = ".$_order_id);
+                  
+                  
+                  
+                  $payment_prices_srg = "select prices from payment_prices where cart_id = ".$quote_id;
+                  $payment_prices = $connection->fetchOne($payment_prices_srg);
+                  
+                  $shipping_amount;
+                  /*if (strlen($payment_prices) > 0)
+                  {
+                        $payment_prices_array = json_decode($payment_prices,true);
+                        $shipping_amount = $payment_prices_array["shipping_price"];
+                        $shipping_amount = round($shipping_amount,2);
+                  }
+                  else
+                  {*/
+                    $shipping_amount_srg = "select round(shipping_amount,2) from sales_order where entity_id = ".$_order_id;
+                    $shipping_amount  = $connection->fetchOne($shipping_amount_srg);
+                 // }
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                  $subtotal = $connection->fetchOne("select subtotal from sales_order where entity_id = ".$_order_id); 
+                  $subtotal = round($subtotal,2);
+                  
+                  
+                  
+                  
+                  //$shipping_amount = $connection->fetchOne("select shipping_amount from sales_order where entity_id = ".$_order_id); 
+                  //$shipping_amount = round($shipping_amount,2);
+                  
+                  $total_excl = $subtotal + $shipping_amount;
+                  
+                  $grand_total = $connection->fetchOne("select grand_total from sales_order where entity_id = ".$_order_id); 
+                  $grand_total = round($grand_total,2);
+                  
+                  $spoedtoeslag_srg = "select toeslag from sales_order where entity_id = ".$_order_id;
+                  $spoedtoeslag = (float)$connection->fetchOne($spoedtoeslag_srg);
+                  
+                  if ($spoedtoeslag == 0.01)
+                  {
+                      $spoedtoeslag = 0;
+                  }
+                  
+                  
+                  $html_0 = "";
+                  if ($spoedtoeslag > 0)
+                  {
+                      $spoedtoeslag = round($spoedtoeslag,2);
+                      $html_0 = '<li><div style="font-weight: 500;">Spoedtoeslag</div><div style="font-weight: 500;">€ '.$spoedtoeslag.'</div></li>';
+                  }
+                  
+                  $verpakkingkosten_srg = "select extrafee from sales_order where entity_id = ".$_order_id;
+                  $verpakkingkosten = (float)$connection->fetchOne($verpakkingkosten_srg);
+                  $html_1 = "";
+                  if ($verpakkingkosten > 0)
+                  {
+                      $verpakkingkosten = round($verpakkingkosten,2);
+                      $html_1 = '<li><div style="font-weight: 500;">Verpakkingkosten</div><div style="font-weight: 500;">€ '.$verpakkingkosten.'</div></li>';
+                  }
+                  
+                  
+                  
+                  $softwarepms_srg = "select softwarepms from sales_order where entity_id = ".$_order_id;
+                  $softwarepms = (float)$connection->fetchOne($softwarepms_srg);
+                  $html_2 = "";
+                  if ($softwarepms > 0)
+                  {
+                      $softwarepms = round($softwarepms,2);
+                      $html_2 = '<li><div style="font-weight: 500;">Digitale PMS controle</div><div style="font-weight: 500;">€ '.$softwarepms.'</div></li>';
+                  }
+                  
+                  
+                  
+                  $hardwarepms_srg = "select hardwarepms from sales_order where entity_id = ".$_order_id;
+                  $hardwarepms = (float)$connection->fetchOne($hardwarepms_srg);
+                  $html_3 = "";
+                  if ($hardwarepms > 0)
+                  {
+                      $hardwarepms = round($hardwarepms,2);
+                      $html_2 = '<li><div style="font-weight: 500;">Geprint PMS controle</div><div style="font-weight: 500;">€ '.$hardwarepms.'</div></li>';
+                  }
+                  
+                  
+                  $total_excl = $subtotal + $shipping_amount + $spoedtoeslag + $verpakkingkosten + $softwarepms + $hardwarepms;
+                  
+                  
+                
+                ?>  
+                    
+                    
+                    
+                    
+                    
+                </tbody>
+            </table>
+            <div class="bastelTotal">
+                <ul style="line-height: 18px">
+                    <li><div style="font-weight: 500;">Subtotaal</div> <div style="font-weight: 500;">€ <?= $subtotal ?></div></li>
+                    <?php
+                        echo $html_0;
+                        echo $html_1;
+                        echo $html_2;
+                        echo $html_3;
+                    
+                    
+                    ?>
+                    
+                    
+                    
+                    <li><div style="font-weight: 500;">Verzendkosten</div> <div style="font-weight: 500;">€ <?= $shipping_amount ?></div></li>
+                    <li><div style="font-weight: 500;">Totaal excl. btw</div> <div style="font-weight: 500;">€ <?= $total_excl ?></div></li>
+                    <li><div style="font-weight: 500;">Totaal incl. btw</div> <div style="font-weight: 500;">€ <?= $grand_total ?></div></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<?php }
+    
+  }
+  
+} else
+{
+  echo "<p>Je moet inloggen om deze pagina te bekijken</p>";?> 
+  
+  
+  
+<?php } ?>
+
+<script>
+
+window.addEventListener('load', function () {
+  setTimeout(function(){customer_login2();},1000);
+  customer_login2();
+})
+  
+
+</script>
+
+
+<?php
+
+function dutch_strtotime($datetime) {
+    $datetime = date("w d m Y", strtotime($datetime));
+    $days = array(
+        "1"   => "Ma",
+        "2"   => "Di",
+        "3"  => "Wo",
+        "4" => "Do",
+        "5"   => "Vr",
+        "6"  => "Za",
+        "0"    => "Zo"
+    );
+
+    $months = array(
+        "01"    => "Jan",
+        "02"    => "Feb",
+        "03"    => "Mrt",
+        "04"    => "Apr",
+        "05"    => "Mei",
+        "06"    => "Juni",
+        "07"    => "Juli",
+        "08"    => "Aug",
+        "09"    => "Sep",
+        "10"    => "Okt",
+        "11"    => "Nov",
+        "12"    => "Dec"
+    );
+
+    $array = explode(" ", $datetime);
+    $day_str  = $days[strtolower($array[0])];
+    $day_num  = $array[1];
+    $month_str = $months[strtolower($array[2])];
+    $year = $array[3];
+    
+  
+    return $day_str." ".$day_num." ".$month_str." ".$year;
+}
+
+
+?>
+<script>
+    
+    function show_order_images(item_id)
+    {
+        var json_item = document.getElementById("order_tr_" + item_id).getElementsByClassName("order_files").item(0);
+        var json_value = json_item.value;
+      
+        json_value = json_value.replace(/'/g, '"');
+        var json = JSON.parse(json_value);
+        
+        document.getElementById("order_file_count").innerHTML = json.length;
+        
+        var html = "";
+        for (var i = 0;i < json.length;i++)
+        {
+            var active_json = json[i];
+            var file_link = active_json.file_link;
+            var thumbnail_file_link = active_json.thumbnail_file_link;
+            var qty = active_json.file_qty;
+            var fname = active_json.fname;
+            
+            html += `<div style='margin:10px;text-align:center;width:210px;float:left'>
+                        <div style='width:100%;height:150px;border:1px solid #eee'>
+                            <img style='max-width:220px;max-height:150px' src='` + thumbnail_file_link + `' />
+                        </div>
+                        <br>
+                        <ul style="text-align:left">
+                            <li><a>` + fname +  `</a></li>
+                            <li><a>Oplage</a>:<a>  ` + qty +  `</a></li>
+                            <li><a style='color:#f60;text-decoration:underline' href='` + file_link + `' target='_blank'>Download</a></li>
+                        </ul>
+                        
+                        
+                    </div>`;
+        }
+        document.getElementById("modal_body_order_fileupload").innerHTML = html;
+        
+        document.getElementById("myModal_order_fileupload_btn").click();
+        
+        
+    }
+    function show_optiemenu()
+    {
+        document.getElementById("myModal_optie_btn").click();
+    }
+    function show_klacht()
+    {
+        document.getElementById("myModal_optie_close_btn").click();
+        document.getElementById("myModal_klach1_btn").click();
+    }
+    function close_klach1()
+    {
+        document.getElementById("myModal_klach1_close_btn").click();
+        document.getElementById("myModal_optie_btn").click();
+        
+    }
+    function open_klach2()
+    {
+        document.getElementById("myModal_klach1_close_btn").click();
+        document.getElementById("myModal_klach2_btn").click();
+    }
+    function close_klach2()
+    {
+        document.getElementById("myModal_klach2_close_btn").click();
+         document.getElementById("myModal_optie_btn").click();
+    }
+    function upload_order_file() 
+    {
+        var api_link = document.getElementById("api_link").value;
+        var files = document.getElementById("file").files;
+       
+       var link = window.location.origin;
+       document.getElementById("div_file_result").innerHTML =   '<img style="width:30px" src="' + link + '/pub/media/materialprice/media/pattern/loading.gif" />'
+    if (files.length > 0) {
+
+      var formData = new FormData();
+      formData.append("file", files[0]);
+      formData.append("order_id", '<?= $_GET["id"] ?>');
+
+      var xhttp = new XMLHttpRequest();
+
+      // Set POST method and ajax file path
+      
+      
+      xhttp.open("POST", api_link + "/code/productionprocess/save_order_file.php", true);
+
+      // call on request changes state
+      xhttp.onreadystatechange = function() {
+        if (this.readyState == 4 && this.status == 200) {
+
+          var response = this.responseText;
+          if (response) {
+            var json = JSON.parse(response);
+            var stat = json.stat;
+            if (stat == "ok") {
+              var loc = json.loc;
+              
+              document.getElementById("inp_file_loc").value = loc;
+              document.getElementById("div_file_result").innerHTML = "bestand geüpload";//"File Uploaded";
+
+
+            } else {
+              document.getElementById("div_file_result").innerHTML = "Er is een probleem met het geüploade bestand";//There is a problem with file upload";
+            }
+          }
+
+
+
+        }
+      };
+
+      // Send request with data
+      xhttp.send(formData);
+
+    } else {
+      alert("Please select a file");
+    }
+}
+
+function open_ticket()
+{
+    var oid         = '<?= $_GET["id"] ?>';
+    var subject     = document.getElementById("order_customer_subject").value;
+    var content     = document.getElementById("order_customer_content").value;
+    var file_loc    = document.getElementById("inp_file_loc").value;
+    
+    var pt = "";
+    var order_chk_1 = document.getElementById("order_chk_1").checked;
+    var order_chk_2 = document.getElementById("order_chk_2").checked;
+    
+    if (order_chk_1 == true)
+    {
+        pt = "all";
+    }
+     if (order_chk_2 == true)
+    {
+        pt = "part";
+    }
+    
+    if (pt.length !== 0 && content.length !== 0)
+    {
+        var formData = "m=openticket&sub=" + subject + "&co=" + content + "&fl=" + file_loc + "&oid=" + oid + "&pt=" + pt;
+        
+        
+        var api_link = document.getElementById("api_link").value;
+        var lnk = api_link + "/code/productionprocess/getdat.php";
+        
+        
+        
+        var xhttp = new XMLHttpRequest();
+          xhttp.onreadystatechange = function() {
+            if (this.readyState == 4 && this.status == 200) {
+              var response = this.responseText;
+              
+              document.getElementById("myModal_klach2_close_btn").click();
+              document.getElementById("myModal_optie_btn").click();
+              
+            }
+          };
+          xhttp.open("POST", lnk, true);
+          xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+          xhttp.send(formData);
+  
+  
+  
+    }
+    else
+    {
+        alert("vul alle velden in");
+    }
+    
+   
+
+}
+function change_shipping_address()
+{
+    document.getElementById("myModal_optie_close_btn").click();
+    var address_id = document.getElementById("inp_sales_address_id").value;
+   
+    sales_edit_address(address_id);
+
+}
+
+
+function order_cancel_control()
+{
+    document.getElementById("myModal_optie_close_btn").click();
+    document.getElementById("myModal_order_cancel_control_btn").click();
+    
+}
+
+function close_order_control()
+{
+     document.getElementById("myModal_order_cancel_control_close_btn").click();
+     document.getElementById("myModal_optie_btn").click();
+}
+
+</script>
+<input type="hidden" id="inp_file_loc" />
+
+
+
+<?php
+  function post_data($link,$post_data)
+  {
+      $ch = curl_init();
+  
+      curl_setopt($ch, CURLOPT_URL,$link);
+      curl_setopt($ch, CURLOPT_POST, 1);
+      curl_setopt($ch, CURLOPT_POSTFIELDS,$post_data);
+      curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+      curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+      $server_output = curl_exec($ch);
+  
+      curl_close ($ch);
+  
+      return $server_output;
+  }
+
+?>

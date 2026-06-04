@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76886","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3c4a763e-73f2-4ea5-8c5e-cc5b74098533\/file\/76886-ttrepro-6239-3c4a763e-73f2-4ea5-8c5e-cc5b74098533_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3c4a763e-73f2-4ea5-8c5e-cc5b74098533\/thumbnail\/76886-ttrepro-6239-3c4a763e-73f2-4ea5-8c5e-cc5b74098533_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Klimop banner R 2.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 69.99cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

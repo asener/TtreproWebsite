@@ -1,0 +1,10 @@
+-----------------
+{"qid":"91770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/91770\/63826191-6435-44d7-bc7e-5551f5f3a522.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/63826191-6435-44d7-bc7e-5551f5f3a522\/63826191-6435-44d7-bc7e-5551f5f3a522.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MSP Events 2025-schaduw opmaak V2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"91770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/91770\/63826191-6435-44d7-bc7e-5551f5f3a522.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/63826191-6435-44d7-bc7e-5551f5f3a522\/63826191-6435-44d7-bc7e-5551f5f3a522.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MSP Events 2025-schaduw opmaak V2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

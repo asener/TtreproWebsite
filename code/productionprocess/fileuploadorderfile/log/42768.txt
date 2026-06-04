@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42768","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42768\/c0da33aa-615d-4e1e-a1d4-ae62e1cc6751.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/c0da33aa-615d-4e1e-a1d4-ae62e1cc6751.jpg\",\"size\":\"28.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 581-5816495_paragon-customer-communications-logo-paragon-transaction-clipart (1).png<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

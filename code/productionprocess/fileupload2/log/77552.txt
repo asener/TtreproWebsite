@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/638fc35f-3a4c-48d8-8993-8def6a4ac1ce\/file\/77552-ttrepro-5701-638fc35f-3a4c-48d8-8993-8def6a4ac1ce.eps\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/638fc35f-3a4c-48d8-8993-8def6a4ac1ce\/thumbnail\/77552-ttrepro-5701-638fc35f-3a4c-48d8-8993-8def6a4ac1ce.jpg\",\"size\":\"5.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dranghekbanner 215x73cm.eps<\/a>\",\"li_size\":\"<a>Size : 5.15MB<\/a>\",\"li_width\":\"<a>Width : 0cm<\/a>\",\"li_height\":\"<a>Height : 0cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

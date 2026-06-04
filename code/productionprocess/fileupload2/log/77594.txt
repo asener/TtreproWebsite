@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77594","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbd6c5fa-c03a-49c7-88b3-4215a7ac9280\/file\/77594-ttrepro-5964-cbd6c5fa-c03a-49c7-88b3-4215a7ac9280_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbd6c5fa-c03a-49c7-88b3-4215a7ac9280\/thumbnail\/77594-ttrepro-5964-cbd6c5fa-c03a-49c7-88b3-4215a7ac9280_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x bord 3 80 x 140.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 81.49cm<\/a>\",\"li_height\":\"<a>Height : 141.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

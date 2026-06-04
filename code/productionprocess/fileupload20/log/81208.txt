@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81208","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5296\/81208\/27ae65b1-0303-4fea-b70c-a3c3da1bf1a3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/27ae65b1-0303-4fea-b70c-a3c3da1bf1a3\/27ae65b1-0303-4fea-b70c-a3c3da1bf1a3.jpg\",\"size\":\"70.8 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisregels340x175cm nieuwe foto.pdf<\/a>\",\"li_size\":\"<a>Size : 67.48MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

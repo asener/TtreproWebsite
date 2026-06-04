@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85346","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85346\/ca70d399-56a3-4dfa-b3ba-0eef664ba631.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ca70d399-56a3-4dfa-b3ba-0eef664ba631\/ca70d399-56a3-4dfa-b3ba-0eef664ba631.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SVOdijk_logo_ mesh spandoek 475 x 100 cm .pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 475cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

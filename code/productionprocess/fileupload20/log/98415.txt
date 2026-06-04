@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98415","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/98415\/e5558462-7542-4722-b599-db4b55657f55.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e5558462-7542-4722-b599-db4b55657f55.jpg\",\"size\":\"1.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Boardwalk solas cover MY.png<\/a>\",\"li_size\":\"<a>Size : 1.74MB<\/a>\",\"li_width\":\"<a>Width : 106cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35006","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/59460949-d085-46ef-bd20-3f5c300d42d5\/file\/35006-snellermedia-0-59460949-d085-46ef-bd20-3f5c300d42d5.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/59460949-d085-46ef-bd20-3f5c300d42d5\/thumbnail\/35006-snellermedia-0-59460949-d085-46ef-bd20-3f5c300d42d5.jpg\",\"size\":\"33.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag wizard .jpg<\/a>\",\"li_size\":\"<a>Size : 31.63MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 541.87<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98100","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/98100\/ae3ad751-7cd9-49b5-8ef3-fdb0409a7b55.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ae3ad751-7cd9-49b5-8ef3-fdb0409a7b55\/ae3ad751-7cd9-49b5-8ef3-fdb0409a7b55.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_Banners_Koningsdag_2025_bouwhekbanner1_338x174cm_x4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

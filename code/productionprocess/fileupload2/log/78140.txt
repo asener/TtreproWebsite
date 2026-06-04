@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78140","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f931df26-db0e-41be-b184-acb322f0bb17\/file\/78140-ttrepro-5846-f931df26-db0e-41be-b184-acb322f0bb17_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f931df26-db0e-41be-b184-acb322f0bb17\/thumbnail\/78140-ttrepro-5846-f931df26-db0e-41be-b184-acb322f0bb17_0.jpg\",\"size\":\"18.2 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230629 Gemeente Waddinxveen beachvlag 80 x 220cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 124.67cm<\/a>\",\"li_height\":\"<a>Height : 324.94cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94278","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/94278\/6d10456f-7ac2-408e-ab6e-fb17c1638862.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6d10456f-7ac2-408e-ab6e-fb17c1638862\/6d10456f-7ac2-408e-ab6e-fb17c1638862.jpg\",\"size\":\"13.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJbooth banners_2000x500mm_Club-Rembrandt_2025_v1-2.pdf<\/a>\",\"li_size\":\"<a>Size : 12.51MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

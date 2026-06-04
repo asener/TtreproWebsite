@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79251","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/79251\/2a16138f-eefe-485e-8af4-fa33c4324ba9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2a16138f-eefe-485e-8af4-fa33c4324ba9\/2a16138f-eefe-485e-8af4-fa33c4324ba9.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RIWASH Banner 450x260cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.84MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

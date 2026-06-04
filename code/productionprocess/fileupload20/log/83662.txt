@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83662","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8829\/83662\/24012100-3d7c-4f1b-aa11-5f2e297c3e78.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/24012100-3d7c-4f1b-aa11-5f2e297c3e78\/24012100-3d7c-4f1b-aa11-5f2e297c3e78.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Holland Leeuw 240x60cm CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

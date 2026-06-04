@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91765","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/91765\/a5651834-3434-49a4-abfa-90d841fbdb29.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a5651834-3434-49a4-abfa-90d841fbdb29\/a5651834-3434-49a4-abfa-90d841fbdb29.jpg\",\"size\":\"4.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER 40 METER NED.pdf<\/a>\",\"li_size\":\"<a>Size : 4.34MB<\/a>\",\"li_width\":\"<a>Width : 4000cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

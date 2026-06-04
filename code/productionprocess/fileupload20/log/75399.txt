@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75399","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/545ec8e8-100e-426f-bcdd-cd75de16a5f5\/file\/75399-ttrepro-6324-545ec8e8-100e-426f-bcdd-cd75de16a5f5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/545ec8e8-100e-426f-bcdd-cd75de16a5f5\/thumbnail\/75399-ttrepro-6324-545ec8e8-100e-426f-bcdd-cd75de16a5f5_0.jpg\",\"size\":\"26.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Afestijn-InfoBalie   BASKI.pdf<\/a>\",\"li_size\":\"<a>Size : 23.44MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

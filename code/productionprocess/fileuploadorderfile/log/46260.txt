@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46260\/1e631354-cda6-4c05-a5aa-a366ecaa2f43.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/1e631354-cda6-4c05-a5aa-a366ecaa2f43\/1e631354-cda6-4c05-a5aa-a366ecaa2f43.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner eindbedrag examenacties.pdf<\/a>\",\"li_size\":\"<a>Size : 1.01MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

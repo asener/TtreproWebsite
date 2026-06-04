@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84039","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/84039\/a980e60c-4d85-40a2-bb0d-377dd3994ddc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a980e60c-4d85-40a2-bb0d-377dd3994ddc\/a980e60c-4d85-40a2-bb0d-377dd3994ddc.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek ballenvanger.pdf<\/a>\",\"li_size\":\"<a>Size : 0.37MB<\/a>\",\"li_width\":\"<a>Width : 1181cm<\/a>\",\"li_height\":\"<a>Height : 74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

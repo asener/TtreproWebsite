@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36003","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f7a6a86b-a122-4dc4-a77a-bf605758eac2\/file\/36003-snellermedia-0-f7a6a86b-a122-4dc4-a77a-bf605758eac2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f7a6a86b-a122-4dc4-a77a-bf605758eac2\/thumbnail\/36003-snellermedia-0-f7a6a86b-a122-4dc4-a77a-bf605758eac2_0.jpg\",\"size\":\"30.2 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quooker werking v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 15.24cm<\/a>\",\"li_height\":\"<a>Height : 15.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36003","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f7a6a86b-a122-4dc4-a77a-bf605758eac2\/file\/36003-snellermedia-0-f7a6a86b-a122-4dc4-a77a-bf605758eac2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f7a6a86b-a122-4dc4-a77a-bf605758eac2\/thumbnail\/36003-snellermedia-0-f7a6a86b-a122-4dc4-a77a-bf605758eac2_0.jpg\",\"size\":\"30.2 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quooker werking v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 15.24cm<\/a>\",\"li_height\":\"<a>Height : 15.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

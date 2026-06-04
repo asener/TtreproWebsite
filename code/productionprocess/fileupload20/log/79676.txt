@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79676","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/79676\/c64c166a-25e2-42f9-9c78-2b7fea2a91d5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c64c166a-25e2-42f9-9c78-2b7fea2a91d5\/c64c166a-25e2-42f9-9c78-2b7fea2a91d5.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Max_BigHoreca_Doek2024_2980x700mm_frontlit.pdf<\/a>\",\"li_size\":\"<a>Size : 1.69MB<\/a>\",\"li_width\":\"<a>Width : 298cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

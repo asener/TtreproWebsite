@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94710","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6320\/94710\/848f9324-4c15-456b-856f-6831a70509cf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/848f9324-4c15-456b-856f-6831a70509cf\/848f9324-4c15-456b-856f-6831a70509cf.jpg\",\"size\":\"36.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : monkey town rollup banner 85x200.pdf<\/a>\",\"li_size\":\"<a>Size : 34.39MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34930","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0ea4225-1c63-43be-9cce-18c7b944867d\/file\/34930-snellermedia-0-c0ea4225-1c63-43be-9cce-18c7b944867d.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c0ea4225-1c63-43be-9cce-18c7b944867d\/thumbnail\/34930-snellermedia-0-c0ea4225-1c63-43be-9cce-18c7b944867d.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aalt-Jan en Zwaantje de poster.png<\/a>\",\"li_size\":\"<a>Size : 10.28MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 173.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 109.73<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

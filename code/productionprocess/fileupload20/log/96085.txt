@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/96085\/fe77bc77-5d00-435e-9755-01b6440b558f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/fe77bc77-5d00-435e-9755-01b6440b558f.jpg\",\"size\":\"16.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1stuks150x90.jpg<\/a>\",\"li_size\":\"<a>Size : 15.45MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

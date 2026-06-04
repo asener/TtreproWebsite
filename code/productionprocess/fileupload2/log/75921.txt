@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75921","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7c0e73d-6875-4b8c-9a96-3be1c860c5eb\/file\/75921-ttrepro-5714-b7c0e73d-6875-4b8c-9a96-3be1c860c5eb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7c0e73d-6875-4b8c-9a96-3be1c860c5eb\/thumbnail\/75921-ttrepro-5714-b7c0e73d-6875-4b8c-9a96-3be1c860c5eb_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-07 Print Hoezen alleen start-finish blanco.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 74.65cm<\/a>\",\"li_height\":\"<a>Height : 130.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

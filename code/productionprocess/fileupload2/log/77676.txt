@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77676","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c5d8cf54-6c7c-4c13-8cda-cceae1eb04f6\/file\/77676-ttrepro-6378-c5d8cf54-6c7c-4c13-8cda-cceae1eb04f6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c5d8cf54-6c7c-4c13-8cda-cceae1eb04f6\/thumbnail\/77676-ttrepro-6378-c5d8cf54-6c7c-4c13-8cda-cceae1eb04f6_0.jpg\",\"size\":\"47.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Venray Rood Druk bestand 1 op 2.pdf<\/a>\",\"li_size\":\"<a>Size : 44.52MB<\/a>\",\"li_width\":\"<a>Width : 216.46cm<\/a>\",\"li_height\":\"<a>Height : 136.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

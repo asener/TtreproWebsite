@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83556","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6071\/83556\/defa9f83-7490-4ae8-a426-04526ce200bc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/defa9f83-7490-4ae8-a426-04526ce200bc\/defa9f83-7490-4ae8-a426-04526ce200bc.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"500x95cm olacak etrafina extra 30cm gelecek\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20241502 PPU PeoplePadel Doeken_500x95cm op 10% C.pdf<\/a>\",\"li_size\":\"<a>Size : 2.57MB<\/a>\",\"li_width\":\"<a>Width : 560cm<\/a>\",\"li_height\":\"<a>Height : 155cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

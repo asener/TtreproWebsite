@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94437","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5930\/94437\/d9a00d58-eb19-478b-a5ac-8238c419f6e7.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d9a00d58-eb19-478b-a5ac-8238c419f6e7.jpg\",\"size\":\"1.8 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WVH logo's 2023.eps<\/a>\",\"li_size\":\"<a>Size : 1.7MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

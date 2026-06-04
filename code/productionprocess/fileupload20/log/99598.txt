@@ -1,0 +1,10 @@
+-----------------
+{"qid":"99598","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9165\/99598\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranghekdoek Huisregels.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"99598","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9165\/99598\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12\/13c09dd0-9d36-4754-bfdb-5dd1496e3d12.jpg\",\"size\":\"3.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranghekdoek Huisregels.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

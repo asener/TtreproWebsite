@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35007","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0f0b34d7-ee21-4e32-af39-a337c76fe447\/file\/35007-snellermedia-5088-0f0b34d7-ee21-4e32-af39-a337c76fe447_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0f0b34d7-ee21-4e32-af39-a337c76fe447\/thumbnail\/35007-snellermedia-5088-0f0b34d7-ee21-4e32-af39-a337c76fe447_0.jpg\",\"size\":\"12 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 200 x 100 fruit pizza.pdf<\/a>\",\"li_size\":\"<a>Size : 11.39MB<\/a>\",\"li_width\":\"<a>Width : 182.88cm<\/a>\",\"li_height\":\"<a>Height : 91.44cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

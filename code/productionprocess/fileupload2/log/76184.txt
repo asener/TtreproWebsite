@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76184","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7be6e2ac-0595-4f29-ab12-c297becd1761\/file\/76184-ttrepro-5192-7be6e2ac-0595-4f29-ab12-c297becd1761_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7be6e2ac-0595-4f29-ab12-c297becd1761\/thumbnail\/76184-ttrepro-5192-7be6e2ac-0595-4f29-ab12-c297becd1761_0.jpg\",\"size\":\"56.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kar2023 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 52.91MB<\/a>\",\"li_width\":\"<a>Width : 415.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

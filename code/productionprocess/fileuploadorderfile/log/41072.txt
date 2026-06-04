@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41072","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41072\/9f54e5c7-1cdf-4477-a943-cba8bc0b70ed.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9f54e5c7-1cdf-4477-a943-cba8bc0b70ed\/9f54e5c7-1cdf-4477-a943-cba8bc0b70ed.jpg\",\"size\":\"93.6 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : div_vlaggen-medeli.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

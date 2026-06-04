@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91847","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91847\/78c22358-402a-4f9a-a49a-a6fcd5d26a2e.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/78c22358-402a-4f9a-a49a-a6fcd5d26a2e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Fort png.png<\/a>\",\"li_size\":\"<a>Size : 1.29MB<\/a>\",\"li_width\":\"<a>Width : 54cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

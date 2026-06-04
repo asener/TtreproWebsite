@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88162","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88162\/c53d0a53-a80e-45dd-ac1b-6d6d91cf7843.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c53d0a53-a80e-45dd-ac1b-6d6d91cf7843\/c53d0a53-a80e-45dd-ac1b-6d6d91cf7843.jpg\",\"size\":\"78.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RaboPersCo_Entreewand_02_100x250cm_Blue5_DEF_1XDRUKKEN.pdf<\/a>\",\"li_size\":\"<a>Size : 74.98MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

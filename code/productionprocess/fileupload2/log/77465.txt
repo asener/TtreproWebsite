@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77465","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/76a134f1-217b-43f3-bea5-eca2d87502f7\/file\/77465-ttrepro-5964-76a134f1-217b-43f3-bea5-eca2d87502f7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/76a134f1-217b-43f3-bea5-eca2d87502f7\/thumbnail\/77465-ttrepro-5964-76a134f1-217b-43f3-bea5-eca2d87502f7_0.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x bord 70 x 110.pdf<\/a>\",\"li_size\":\"<a>Size : 1.19MB<\/a>\",\"li_width\":\"<a>Width : 71.47cm<\/a>\",\"li_height\":\"<a>Height : 111.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

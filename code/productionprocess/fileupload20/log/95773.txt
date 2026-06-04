@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95773","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/95773\/32f7b292-ca57-4a5f-a4ad-4a7eca670e97.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/32f7b292-ca57-4a5f-a4ad-4a7eca670e97\/32f7b292-ca57-4a5f-a4ad-4a7eca670e97.jpg\",\"size\":\"1.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4 x suat bayrak 95cm X350 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 95cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

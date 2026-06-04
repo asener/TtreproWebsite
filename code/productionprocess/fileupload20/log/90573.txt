@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90573","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9017\/90573\/ef2f1115-7606-4510-a007-aca08cfa3f55.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef2f1115-7606-4510-a007-aca08cfa3f55\/ef2f1115-7606-4510-a007-aca08cfa3f55.jpg\",\"size\":\"0.1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier Atelierroute2025_4mx1m_def HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83565","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/83565\/10b44576-9b71-4a85-81ea-b44dab63d209.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/10b44576-9b71-4a85-81ea-b44dab63d209\/10b44576-9b71-4a85-81ea-b44dab63d209.jpg\",\"size\":\"39.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PAD_ROLLUP_DEFFF.pdf<\/a>\",\"li_size\":\"<a>Size : 37.76MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

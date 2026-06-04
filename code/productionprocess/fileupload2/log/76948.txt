@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76948","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ed79f355-f0a7-4c8a-9f97-222fdb638deb\/file\/76948-ttrepro-6346-ed79f355-f0a7-4c8a-9f97-222fdb638deb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ed79f355-f0a7-4c8a-9f97-222fdb638deb\/thumbnail\/76948-ttrepro-6346-ed79f355-f0a7-4c8a-9f97-222fdb638deb_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1957_2021_12_16_11_46_24_jong__t_pallets_banier_pdf_pdf (1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.34MB<\/a>\",\"li_width\":\"<a>Width : 20.64cm<\/a>\",\"li_height\":\"<a>Height : 35.63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

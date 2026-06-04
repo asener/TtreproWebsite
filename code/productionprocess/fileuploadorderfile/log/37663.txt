@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37663","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b18ef11-db18-4c77-a2c2-7be89e13b1cd\/file\/37663-snellermedia-0-8b18ef11-db18-4c77-a2c2-7be89e13b1cd.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b18ef11-db18-4c77-a2c2-7be89e13b1cd\/thumbnail\/37663-snellermedia-0-8b18ef11-db18-4c77-a2c2-7be89e13b1cd.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ojee al 50 jaar lang HJ.jpg<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37663","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b18ef11-db18-4c77-a2c2-7be89e13b1cd\/file\/37663-snellermedia-0-8b18ef11-db18-4c77-a2c2-7be89e13b1cd.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8b18ef11-db18-4c77-a2c2-7be89e13b1cd\/thumbnail\/37663-snellermedia-0-8b18ef11-db18-4c77-a2c2-7be89e13b1cd.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ojee al 50 jaar lang HJ.jpg<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37663","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0a0f93e7-554e-4e6f-8586-c43104211fd9\/file\/37663-snellermedia-5957-0a0f93e7-554e-4e6f-8586-c43104211fd9.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0a0f93e7-554e-4e6f-8586-c43104211fd9\/thumbnail\/37663-snellermedia-5957-0a0f93e7-554e-4e6f-8586-c43104211fd9.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Een titel toevoegen (2).jpg<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

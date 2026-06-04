@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41044","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7998\/41044\/affd3504-9767-4fcd-95bd-c8efa2665fba.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/affd3504-9767-4fcd-95bd-c8efa2665fba.jpg\",\"size\":\"11.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : voorprint22.jpg<\/a>\",\"li_size\":\"<a>Size : 10.9MB<\/a>\",\"li_width\":\"<a>Width : 102cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

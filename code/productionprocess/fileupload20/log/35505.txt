@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35505","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a0c6f2c9-e745-4202-9213-af19ab107579\/file\/35505-snellermedia-0-a0c6f2c9-e745-4202-9213-af19ab107579_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a0c6f2c9-e745-4202-9213-af19ab107579\/thumbnail\/35505-snellermedia-0-a0c6f2c9-e745-4202-9213-af19ab107579_0.jpg\",\"size\":\"48.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Leo-flag.pdf<\/a>\",\"li_size\":\"<a>Size : 46.03MB<\/a>\",\"li_width\":\"<a>Width : 29.99cm<\/a>\",\"li_height\":\"<a>Height : 20cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

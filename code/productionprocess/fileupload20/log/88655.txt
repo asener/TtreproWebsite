@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88655","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/88655\/4393d3d0-db3a-4929-b573-896ba54bb609.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4393d3d0-db3a-4929-b573-896ba54bb609.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ATLJ_GrootBehang_133x133cm_DEF.jpg<\/a>\",\"li_size\":\"<a>Size : 7.0MB<\/a>\",\"li_width\":\"<a>Width : 133cm<\/a>\",\"li_height\":\"<a>Height : 133cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

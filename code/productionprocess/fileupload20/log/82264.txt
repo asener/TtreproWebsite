@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82264","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/82264\/b3a48fb4-1210-4568-b572-acb6c4c75b9c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b3a48fb4-1210-4568-b572-acb6c4c75b9c\/b3a48fb4-1210-4568-b572-acb6c4c75b9c.jpg\",\"size\":\"4.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT (BRAEKFAST) SABRINA.pdf<\/a>\",\"li_size\":\"<a>Size : 4.69MB<\/a>\",\"li_width\":\"<a>Width : 57.5cm<\/a>\",\"li_height\":\"<a>Height : 117.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

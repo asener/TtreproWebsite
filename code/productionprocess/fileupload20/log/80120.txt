@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80120","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/80120\/d0800c02-675f-4c8f-859a-71622ddf8b99.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d0800c02-675f-4c8f-859a-71622ddf8b99.jpg\",\"size\":\"26.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DSC06869-spreekkamer.jpg<\/a>\",\"li_size\":\"<a>Size : 25.53MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

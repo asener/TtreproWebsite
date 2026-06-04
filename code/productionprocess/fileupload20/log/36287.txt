@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36287","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9b5346e9-28d8-4141-ac2a-9427150d35d7\/file\/36287-snellermedia-3540-9b5346e9-28d8-4141-ac2a-9427150d35d7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9b5346e9-28d8-4141-ac2a-9427150d35d7\/thumbnail\/36287-snellermedia-3540-9b5346e9-28d8-4141-ac2a-9427150d35d7_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bestelling banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 101.99cm<\/a>\",\"li_height\":\"<a>Height : 302.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

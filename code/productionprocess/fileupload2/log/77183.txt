@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85b80ef6-e283-4ead-8ebe-a81d33e90467\/file\/77183-ttrepro-6028-85b80ef6-e283-4ead-8ebe-a81d33e90467_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85b80ef6-e283-4ead-8ebe-a81d33e90467\/thumbnail\/77183-ttrepro-6028-85b80ef6-e283-4ead-8ebe-a81d33e90467_0.jpg\",\"size\":\"20 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 338x74-opzet-DRINKS.pdf<\/a>\",\"li_size\":\"<a>Size : 19.04MB<\/a>\",\"li_width\":\"<a>Width : 345.97cm<\/a>\",\"li_height\":\"<a>Height : 81.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

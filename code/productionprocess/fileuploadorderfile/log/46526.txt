@@ -1,0 +1,15 @@
+-----------------
+{"qid":"46526","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46526\/512cb512-d0b6-4722-b204-bd4940b3a0c3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/512cb512-d0b6-4722-b204-bd4940b3a0c3\/512cb512-d0b6-4722-b204-bd4940b3a0c3.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Nammur Kaapi Sticker - 29-June.pdf<\/a>\",\"li_size\":\"<a>Size : 1.12MB<\/a>\",\"li_width\":\"<a>Width : 7cm<\/a>\",\"li_height\":\"<a>Height : 10cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"46526","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46526\/512cb512-d0b6-4722-b204-bd4940b3a0c3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/512cb512-d0b6-4722-b204-bd4940b3a0c3\/512cb512-d0b6-4722-b204-bd4940b3a0c3.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Nammur Kaapi Sticker - 29-June.pdf<\/a>\",\"li_size\":\"<a>Size : 1.12MB<\/a>\",\"li_width\":\"<a>Width : 7cm<\/a>\",\"li_height\":\"<a>Height : 10cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"46526","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46526\/512cb512-d0b6-4722-b204-bd4940b3a0c3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/512cb512-d0b6-4722-b204-bd4940b3a0c3\/512cb512-d0b6-4722-b204-bd4940b3a0c3.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Nammur Kaapi Sticker - 29-June.pdf<\/a>\",\"li_size\":\"<a>Size : 1.12MB<\/a>\",\"li_width\":\"<a>Width : 7cm<\/a>\",\"li_height\":\"<a>Height : 10cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

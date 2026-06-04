@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80365","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5776\/80365\/20fd446b-5695-439b-8e51-f1a5d4aa854d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/20fd446b-5695-439b-8e51-f1a5d4aa854d\/20fd446b-5695-439b-8e51-f1a5d4aa854d.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Uitlaten en verzorgen, 400x40cm, 1cm afloop, oplage 1x.pdf<\/a>\",\"li_size\":\"<a>Size : 4.46MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87987","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/87987\/00d6345d-3ff3-460c-9a6a-ae80b1267ca4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/00d6345d-3ff3-460c-9a6a-ae80b1267ca4\/00d6345d-3ff3-460c-9a6a-ae80b1267ca4.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SUAT HUZUR DUVAR (241 CM x 564 CM ).pdf<\/a>\",\"li_size\":\"<a>Size : 112.78MB<\/a>\",\"li_width\":\"<a>Width : 564cm<\/a>\",\"li_height\":\"<a>Height : 241cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

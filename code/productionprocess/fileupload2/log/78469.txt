@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78469","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eb1413db-0eb5-4961-8557-ab58abe7a51a\/file\/78469-ttrepro-6056-eb1413db-0eb5-4961-8557-ab58abe7a51a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eb1413db-0eb5-4961-8557-ab58abe7a51a\/thumbnail\/78469-ttrepro-6056-eb1413db-0eb5-4961-8557-ab58abe7a51a_0.jpg\",\"size\":\"1.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag 4-1,2 meter.pdf<\/a>\",\"li_size\":\"<a>Size : 1.15MB<\/a>\",\"li_width\":\"<a>Width : 11.99cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83311","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/83311\/03f02455-9887-419e-b553-c381b7fd8964.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/03f02455-9887-419e-b553-c381b7fd8964\/03f02455-9887-419e-b553-c381b7fd8964.jpg\",\"size\":\"67 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MANGALDA TAVUK-400 x 75 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 63.92MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

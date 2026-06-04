@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44999","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/44999\/393971b3-74c0-43e9-809c-4de3ee0b481b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/393971b3-74c0-43e9-809c-4de3ee0b481b\/393971b3-74c0-43e9-809c-4de3ee0b481b.jpg\",\"size\":\"0.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlaggen 1200x3500mm Final.pdf<\/a>\",\"li_size\":\"<a>Size : 0.88MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

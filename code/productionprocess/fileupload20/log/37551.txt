@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37551","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d8a29ff-3ab3-4237-a0c9-10084b0ff64f\/file\/37551-snellermedia-5914-4d8a29ff-3ab3-4237-a0c9-10084b0ff64f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d8a29ff-3ab3-4237-a0c9-10084b0ff64f\/thumbnail\/37551-snellermedia-5914-4d8a29ff-3ab3-4237-a0c9-10084b0ff64f_0.jpg\",\"size\":\"7.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 03 Welcome GE vernova banner.pdf<\/a>\",\"li_size\":\"<a>Size : 6.73MB<\/a>\",\"li_width\":\"<a>Width : 91.44cm<\/a>\",\"li_height\":\"<a>Height : 182.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37551","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d8a29ff-3ab3-4237-a0c9-10084b0ff64f\/file\/37551-snellermedia-5914-4d8a29ff-3ab3-4237-a0c9-10084b0ff64f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d8a29ff-3ab3-4237-a0c9-10084b0ff64f\/thumbnail\/37551-snellermedia-5914-4d8a29ff-3ab3-4237-a0c9-10084b0ff64f_0.jpg\",\"size\":\"7.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"Evergreen:\\nPantone 7721C\\nCMYK 94\/12\/43\/49\\nRGB 0\/94\/96\\nHEX #005E60\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 03 Welcome GE vernova banner.pdf<\/a>\",\"li_size\":\"<a>Size : 6.73MB<\/a>\",\"li_width\":\"<a>Width : 91.44cm<\/a>\",\"li_height\":\"<a>Height : 182.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80802","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/80802\/53199132-5ca7-462d-9174-39689708e6a6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/53199132-5ca7-462d-9174-39689708e6a6\/53199132-5ca7-462d-9174-39689708e6a6.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 284 .pdf<\/a>\",\"li_size\":\"<a>Size : 0.96MB<\/a>\",\"li_width\":\"<a>Width : 284cm<\/a>\",\"li_height\":\"<a>Height : 284cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93369","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/93369\/7c1775f8-7a1c-4bf4-8711-52c786101d47.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c1775f8-7a1c-4bf4-8711-52c786101d47\/7c1775f8-7a1c-4bf4-8711-52c786101d47.jpg\",\"size\":\"21 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek 338 x 174_(DRUK).pdf<\/a>\",\"li_size\":\"<a>Size : 20.05MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

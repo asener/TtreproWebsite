@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75991","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a5f3c038-38c4-4a34-87df-684c97434f74\/file\/75991-ttrepro-5701-a5f3c038-38c4-4a34-87df-684c97434f74.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a5f3c038-38c4-4a34-87df-684c97434f74\/thumbnail\/75991-ttrepro-5701-a5f3c038-38c4-4a34-87df-684c97434f74.jpg\",\"size\":\"29 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : [tiff]2023-05-20 Loswal 25 jaar groen.jpg<\/a>\",\"li_size\":\"<a>Size : 27.68MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

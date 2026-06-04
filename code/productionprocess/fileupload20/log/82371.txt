@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82371","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/82371\/ca371516-27f0-467f-af1d-c865b82682f0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ca371516-27f0-467f-af1d-c865b82682f0\/ca371516-27f0-467f-af1d-c865b82682f0.jpg\",\"size\":\"5.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GL-banner-200x100cm - 3x.pdf<\/a>\",\"li_size\":\"<a>Size : 4.93MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

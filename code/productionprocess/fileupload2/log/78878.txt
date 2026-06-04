@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78878","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ed789bf-0c92-4bca-9287-ba4f80661626\/file\/78878-ttrepro-5277-0ed789bf-0c92-4bca-9287-ba4f80661626_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ed789bf-0c92-4bca-9287-ba4f80661626\/thumbnail\/78878-ttrepro-5277-0ed789bf-0c92-4bca-9287-ba4f80661626_0.jpg\",\"size\":\"5.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek Barbaros.pdf<\/a>\",\"li_size\":\"<a>Size : 1.77MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 80.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84281","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84281\/fde86a67-84ec-486c-a34a-55ad69d85720.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/fde86a67-84ec-486c-a34a-55ad69d85720.jpg\",\"size\":\"11.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1stukpcvfrontlit66x240.jpg<\/a>\",\"li_size\":\"<a>Size : 11.31MB<\/a>\",\"li_width\":\"<a>Width : 66cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

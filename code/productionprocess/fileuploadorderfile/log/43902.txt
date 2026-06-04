@@ -1,0 +1,10 @@
+-----------------
+{"qid":"43902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/11356\/43902\/0c2c8e58-8cef-4c93-914c-19299b47ef46.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/0c2c8e58-8cef-4c93-914c-19299b47ef46.jpg\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-Up Banners - LOODS_26 (1).png<\/a>\",\"li_size\":\"<a>Size : 10.22MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/11356\/43902\/e1cb4027-4b43-497c-a54a-1b1d27e7e7db.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/e1cb4027-4b43-497c-a54a-1b1d27e7e7db.jpg\",\"size\":\"10.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-Up Banners - LOODS_26 (1).png<\/a>\",\"li_size\":\"<a>Size : 10.22MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/887a7f81-91eb-4269-974b-4969535aacda\/file\/78509-ttrepro-6308-887a7f81-91eb-4269-974b-4969535aacda_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/887a7f81-91eb-4269-974b-4969535aacda\/thumbnail\/78509-ttrepro-6308-887a7f81-91eb-4269-974b-4969535aacda_0.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PvdD Spandoek Klimaatmars 12 november 2023 print\u2022.pdf<\/a>\",\"li_size\":\"<a>Size : 9.85MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/887a7f81-91eb-4269-974b-4969535aacda\/file\/78509-ttrepro-6308-887a7f81-91eb-4269-974b-4969535aacda_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/887a7f81-91eb-4269-974b-4969535aacda\/thumbnail\/78509-ttrepro-6308-887a7f81-91eb-4269-974b-4969535aacda_0.jpg\",\"size\":\"11.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PvdD Spandoek Klimaatmars 12 november 2023 print.pdf<\/a>\",\"li_size\":\"<a>Size : 9.85MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

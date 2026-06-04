@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91568","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/91568\/0afa41e4-a442-4d7b-83a5-3d61ddf967df.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0afa41e4-a442-4d7b-83a5-3d61ddf967df\/0afa41e4-a442-4d7b-83a5-3d61ddf967df.jpg\",\"size\":\"46.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : uwtuin-2x335x175.pdf<\/a>\",\"li_size\":\"<a>Size : 44.71MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

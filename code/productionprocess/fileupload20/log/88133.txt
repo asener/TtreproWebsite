@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88133","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/88133\/2567cd02-7e46-472e-a543-c49158af8992.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2567cd02-7e46-472e-a543-c49158af8992\/2567cd02-7e46-472e-a543-c49158af8992.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp_SKZ Peesdoek_1800x2900 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 315.17MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

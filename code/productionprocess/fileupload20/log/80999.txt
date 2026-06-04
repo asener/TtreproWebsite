@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80999","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80999\/7175b0ac-dcd6-4c41-9bea-2479e746ed31.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7175b0ac-dcd6-4c41-9bea-2479e746ed31\/7175b0ac-dcd6-4c41-9bea-2479e746ed31.jpg\",\"size\":\"1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : aap hangend doek 100x250.pdf<\/a>\",\"li_size\":\"<a>Size : 0.96MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

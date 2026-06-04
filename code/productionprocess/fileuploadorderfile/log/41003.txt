@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41003","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7_1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak A5 flyer Sparkling drink.pdf<\/a>\",\"li_size\":\"<a>Size : 2.13MB<\/a>\",\"li_width\":\"<a>Width : NaN<\/a>\",\"li_height\":\"<a>Height : NaN<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41003","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7_1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7\/5bbdbe95-4fa5-445e-965e-5f6fc76624b7_1.jpg\",\"size\":\"0 b\",\"qty\":\"1000\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak A5 flyer Sparkling drink.pdf<\/a>\",\"li_size\":\"<a>Size : 2.13MB<\/a>\",\"li_width\":\"<a>Width : NaN<\/a>\",\"li_height\":\"<a>Height : NaN<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

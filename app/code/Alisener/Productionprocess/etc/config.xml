@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <carriers>
+	
+            <shippingmethod_transmission>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_transmission</model>
+                <name>Transmission</name>
+                <price>00.00</price>
+                <title>Transmission</title>
+                <type>I</type>
+                <sort_order>0</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_transmission>
+			
+            <shippingmethod_dhl>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_dhl</model>
+                <name>DHL</name>
+                <price>00.00</price>
+                <title>DHL</title>
+                <type>I</type>
+                <sort_order>1</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_dhl>
+			
+            <shippingmethod_custom>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_custom</model>
+                <name>Custom</name>
+                <price>00.00</price>
+                <title>Custom</title>
+                <type>I</type>
+                <sort_order>2</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_custom>
+			
+            <shippingmethod_pickup>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_pickup</model>
+                <name>Pickup</name>
+                <price>00.00</price>
+                <title>Pickup</title>
+                <type>I</type>
+                <sort_order>3</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_pickup>
+			
+            <shippingmethod_onbezorg>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_onbezorg</model>
+                <name>On bezorg</name>
+                <price>00.00</price>
+                <title>On bezorg</title>
+                <type>I</type>
+                <sort_order>4</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_onbezorg>
+			
+            <shippingmethod_extra1>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_extra1</model>
+                <name>Extra1</name>
+                <price>00.00</price>
+                <title>Extra1</title>
+                <type>I</type>
+                <sort_order>5</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_extra1>
+			
+            <shippingmethod_extra2>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_extra2</model>
+                <name>Extra2</name>
+                <price>00.00</price>
+                <title>Extra2</title>
+                <type>I</type>
+                <sort_order>6</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_extra2>
+			
+            <shippingmethod_extra3>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_extra3</model>
+                <name>Extra3</name>
+                <price>00.00</price>
+                <title>Extra3</title>
+                <type>I</type>
+                <sort_order>7</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_extra3>
+			
+            <shippingmethod_extra4>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_extra4</model>
+                <name>Extra4</name>
+                <price>00.00</price>
+                <title>Extra4</title>
+                <type>I</type>
+                <sort_order>8</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_extra4>
+			
+            <shippingmethod_extra5>
+                <active>1</active>
+                <sallowspecific>0</sallowspecific>
+                <model>Alisener\Productionprocess\Model\Carrier\Shippingmethod_extra5</model>
+                <name>Extra5</name>
+                <price>00.00</price>
+                <title>Extra5</title>
+                <type>I</type>
+                <sort_order>9</sort_order>
+                <specificerrmsg>This shipping method is not available. To use this shipping method, please contact us.</specificerrmsg>
+            </shippingmethod_extra5>
+			
+        </carriers>
+    </default>
+</config>

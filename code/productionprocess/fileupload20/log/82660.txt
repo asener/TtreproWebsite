@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/82660\/dcfbe4c9-debc-4ec1-bd0f-01a511e67a05.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dcfbe4c9-debc-4ec1-bd0f-01a511e67a05\/dcfbe4c9-debc-4ec1-bd0f-01a511e67a05.jpg\",\"size\":\"2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rooie Armada (115 x 115 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 1.91MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

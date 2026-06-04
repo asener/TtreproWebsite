@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99345","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/99345\/af776a34-14b6-496f-82fe-43901084e9ac.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/af776a34-14b6-496f-82fe-43901084e9ac.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cirwinn - Bouwhekdoek Patrick 50 jaar 1750x3350mm - v2.ai<\/a>\",\"li_size\":\"<a>Size : 110.55MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

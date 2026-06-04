@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35838","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e151a91c-8593-486a-8c24-5761e0208fc6\/file\/35838-snellermedia-0-e151a91c-8593-486a-8c24-5761e0208fc6.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e151a91c-8593-486a-8c24-5761e0208fc6\/thumbnail\/35838-snellermedia-0-e151a91c-8593-486a-8c24-5761e0208fc6.jpg\",\"size\":\"9.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ruth (1 van 1)-5.jpg<\/a>\",\"li_size\":\"<a>Size : 9.08MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 239.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 250.02<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36334","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbfcd03f-607f-4064-bf96-21ab9b303061\/file\/36334-snellermedia-3540-bbfcd03f-607f-4064-bf96-21ab9b303061_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbfcd03f-607f-4064-bf96-21ab9b303061\/thumbnail\/36334-snellermedia-3540-bbfcd03f-607f-4064-bf96-21ab9b303061_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230919_BTZ-25-jaar-vlag-Karel-def.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

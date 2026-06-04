@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35702","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60140968-af02-4e30-a320-b148ee51e224\/file\/35702-snellermedia-3540-60140968-af02-4e30-a320-b148ee51e224_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60140968-af02-4e30-a320-b148ee51e224\/thumbnail\/35702-snellermedia-3540-60140968-af02-4e30-a320-b148ee51e224_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo Salon Mirella.pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

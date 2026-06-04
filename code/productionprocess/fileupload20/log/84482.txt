@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84482\/3d868304-82b0-4310-8b8c-5ea569e534d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3d868304-82b0-4310-8b8c-5ea569e534d9\/3d868304-82b0-4310-8b8c-5ea569e534d9.jpg\",\"size\":\"9.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CV13 DORPSFEEST 2024 banner 200x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 9.32MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

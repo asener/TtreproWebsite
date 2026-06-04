@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80501","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5714\/80501\/c396a0c0-8dcf-400c-a466-7309d7337426.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c396a0c0-8dcf-400c-a466-7309d7337426\/c396a0c0-8dcf-400c-a466-7309d7337426.jpg\",\"size\":\"0.7 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2018-05 Print hoezen ABCD   2 blanco.pdf<\/a>\",\"li_size\":\"<a>Size : 0.63MB<\/a>\",\"li_width\":\"<a>Width : 145cm<\/a>\",\"li_height\":\"<a>Height : 136cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

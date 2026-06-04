@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37688","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3ea5b506-573c-45b6-a4ea-6835ba2aeb75\/file\/37688-snellermedia-0-3ea5b506-573c-45b6-a4ea-6835ba2aeb75.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3ea5b506-573c-45b6-a4ea-6835ba2aeb75\/thumbnail\/37688-snellermedia-0-3ea5b506-573c-45b6-a4ea-6835ba2aeb75.jpg\",\"size\":\"9.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ted parker_Krak_highres (1).jpg<\/a>\",\"li_size\":\"<a>Size : 8.89MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 99.77cm<\/a>\",\"li_dpi\":\"<a>Dpi : 94.97<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

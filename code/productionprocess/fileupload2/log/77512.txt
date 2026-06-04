@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77512","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2491577-2628-416f-8fcf-feec85bbe341\/file\/77512-ttrepro-5701-c2491577-2628-416f-8fcf-feec85bbe341_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c2491577-2628-416f-8fcf-feec85bbe341\/thumbnail\/77512-ttrepro-5701-c2491577-2628-416f-8fcf-feec85bbe341_0.jpg\",\"size\":\"22.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 59_PVC_7250-3600mm-spaanse-droomhuizen.pdf<\/a>\",\"li_size\":\"<a>Size : 21.3MB<\/a>\",\"li_width\":\"<a>Width : 74.61cm<\/a>\",\"li_height\":\"<a>Height : 38.84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

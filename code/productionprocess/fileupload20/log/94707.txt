@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94707","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/94707\/c46e1a90-c8f5-418a-9603-376aca78b35a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c46e1a90-c8f5-418a-9603-376aca78b35a\/c46e1a90-c8f5-418a-9603-376aca78b35a.jpg\",\"size\":\"5.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rijnpinters_doek_80x80_drukker.pdf<\/a>\",\"li_size\":\"<a>Size : 4.97MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

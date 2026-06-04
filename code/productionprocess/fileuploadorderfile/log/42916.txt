@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42916","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42916\/0c66d255-0869-4b63-a945-dc6f6743099c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0c66d255-0869-4b63-a945-dc6f6743099c\/0c66d255-0869-4b63-a945-dc6f6743099c.jpg\",\"size\":\"8.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Neolook_banner_druk-1-7 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 8.29MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

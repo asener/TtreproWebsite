@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94240","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/94240\/85f2c676-a43b-4293-82fa-37b147150460.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85f2c676-a43b-4293-82fa-37b147150460\/85f2c676-a43b-4293-82fa-37b147150460.jpg\",\"size\":\"19.8 KB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 334cm<\/a>\",\"li_height\":\"<a>Height : 173cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35393","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b91e1f64-31cb-400d-905a-fd74eb471b25\/file\/35393-snellermedia-5629-b91e1f64-31cb-400d-905a-fd74eb471b25.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b91e1f64-31cb-400d-905a-fd74eb471b25\/thumbnail\/35393-snellermedia-5629-b91e1f64-31cb-400d-905a-fd74eb471b25.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Eindhoven_vfinal_logo_full colour - geen naam (2).png<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 45.31cm<\/a>\",\"li_dpi\":\"<a>Dpi : 68.33<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98472","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/98472\/8a1fb013-a453-42f9-8fde-46c8cc4d4854.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8a1fb013-a453-42f9-8fde-46c8cc4d4854\/8a1fb013-a453-42f9-8fde-46c8cc4d4854.jpg\",\"size\":\"8.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202604 John Volk - spandoek personeelswerving 240x175.pdf<\/a>\",\"li_size\":\"<a>Size : 8.16MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77224","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dc511a4c-6bb8-4c80-88f6-c1c30588829a\/file\/77224-ttrepro-5943-dc511a4c-6bb8-4c80-88f6-c1c30588829a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dc511a4c-6bb8-4c80-88f6-c1c30588829a\/thumbnail\/77224-ttrepro-5943-dc511a4c-6bb8-4c80-88f6-c1c30588829a_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cowboy Rosbief spandoek 188x117cm print.pdf<\/a>\",\"li_size\":\"<a>Size : 202.46MB<\/a>\",\"li_width\":\"<a>Width : 188cm<\/a>\",\"li_height\":\"<a>Height : 117.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

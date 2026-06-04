@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Event/etc/events.xsd">
+    <!-- Product management events removed -->
+    <event name="catalog_product_delete_commit_after">
+        <observer name="nitropack_cache_product_delete"
+                  instance="NitroPack\NitroPack\Observer\CacheClear\ProductDeletedObserver" shared="true"/>
+    </event>
+    <event name="catalog_category_delete_commit_after">
+        <observer name="nitropack_cache_category_delete"
+                  instance="NitroPack\NitroPack\Observer\CacheClear\CategoryDeletedObserver" shared="true"/>
+    </event>
+    <event name="catalog_entity_attribute_delete_commit_after">
+        <observer name="nitropack_cache_attribute_delete"
+                  instance="NitroPack\NitroPack\Observer\CacheClear\AttributeDeletedObserver" shared="true"/>
+    </event>
+    <event name="eav_entity_attribute_set_delete_commit_after">
+        <observer name="nitropack_cache_attribute_set_delete"
+                  instance="NitroPack\NitroPack\Observer\CacheClear\AttributeSetDeletedObserver" shared="true"/>
+    </event>
+    <event name="cms_page_delete_commit_after">
+        <observer name="nitropack_cache_page_delete" instance="NitroPack\NitroPack\Observer\CacheClear\PageDeletedObserver"
+                  shared="true"/>
+    </event>
+    <event name="cms_block_delete_commit_after">
+        <observer name="nitropack_cache_block_delete" instance="NitroPack\NitroPack\Observer\CacheClear\BlockDeletedObserver"
+                  shared="true"/>
+    </event>
+    <event name="widget_widget_instance_delete_commit_after">
+        <observer name="nitropack_cache_widget_delete" instance="NitroPack\NitroPack\Observer\CacheClear\WidgetDeletedObserver"
+                  shared="true"/>
+    </event>
+
+    <event name="widget_widget_instance_save_before">
+        <observer name="widget_save_observer_before_nitro" instance="NitroPack\NitroPack\Observer\CacheClear\WidgetSaveObserver" />
+    </event>
+
+   <event name="review_delete_commit_after">
+        <observer name="nitropack_cache_review_delete" instance="NitroPack\NitroPack\Observer\CacheClear\ReviewDeletedObserver"
+                  shared="true"/>
+    </event>
+    <event name="nitropack_cache_event_after">
+        <observer name="nitropack_cache_event_after" instance="NitroPack\NitroPack\Observer\NitroPackCacheChecker"/>
+    </event>
+    <!-- Import Product Add bunch product and flust the cache via tag -->
+    <event name="catalog_product_import_bunch_save_after">
+        <observer name="nitropack_module_catalog_product_import_bunch_save_after"
+                  instance="NitroPack\NitroPack\Observer\Import\CatalogProductImportBunchSaveAfter"/>
+    </event>
+    <!-- Cache Flush from admin events -->
+    <event name="adminhtml_cache_flush_system">
+        <observer name="admin_cache_flush" instance="NitroPack\NitroPack\Observer\FullPageCache\Clear"/>
+    </event>
+    <!-- Cache Flush from cmd events -->
+    <event name="adminhtml_cache_flush_all">
+        <observer name="admin_cache_flush_all" instance="NitroPack\NitroPack\Observer\FullPageCache\Clear"/>
+    </event>
+    <event name="nitropack_cache_flush_after">
+        <observer name="nitropack_cache_flush_after" instance="NitroPack\NitroPack\Observer\NitroPackCacheFlush"/>
+    </event>
+    <!-- Cache Flush from cmd events -->
+    <event name="admin_system_config_changed_section_system">
+        <observer name="admin_system_config_changed_section_system"
+                  instance="NitroPack\NitroPack\Observer\ConfigFullPageChange"/>
+    </event>
+    <event name="admin_system_config_changed_section_web">
+        <observer name="admin_system_config_changed_section_web"
+                  instance="NitroPack\NitroPack\Observer\ConfigWebChange"/>
+    </event>
+    <event name="store_add">
+        <observer name="nitropack_add_store_view_observer" instance="NitroPack\NitroPack\Observer\StoreViewObserver" />
+    </event>
+    <event name="store_edit">
+        <observer name="nitropack_add_store_view_observer" instance="NitroPack\NitroPack\Observer\StoreViewObserver" />
+    </event>
+    <event name="store_delete">
+        <observer name="nitropack_add_store_view_observer" instance="NitroPack\NitroPack\Observer\StoreViewObserver" />
+    </event>
+    <event name="controller_action_inventory_source_save_after">
+        <observer name="check_default_source" instance="NitroPack\NitroPack\Observer\Source\SourceAddObserver" />
+    </event>
+    <event name="product_attribute_grid_build">
+        <observer name="nitropack_add_col" instance="NitroPack\NitroPack\Observer\Grid\ProductAttributeGridBuildObserver" />
+    </event>
+    <event name="product_attribute_form_build_main_tab">
+        <observer name="nitropack_add_field" instance="NitroPack\NitroPack\Observer\Edit\Tab\Front\ProductAttributeFormBuildFrontTabObserver" />
+    </event>
+</config>

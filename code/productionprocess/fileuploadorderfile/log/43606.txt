@@ -1,0 +1,20 @@
+-----------------
+{"qid":"43606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43606\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.jpg\",\"size\":\"11 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aardbeien  Wafels Aardbeien met chocolade 6 heerlijke aardbeien in chocolade gedipt Wafel met aardbeien Een wafel met aardbeien en poedersuiker Wafel met Banaan Een wafel met banaan, chocolade en .pdf<\/a>\",\"li_size\":\"<a>Size : 10.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43606\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aardbeien  Wafels Aardbeien met chocolade 6 heerlijke aardbeien in chocolade gedipt Wafel met aardbeien Een wafel met aardbeien en poedersuiker Wafel met Banaan Een wafel met banaan, chocolade en .pdf<\/a>\",\"li_size\":\"<a>Size : 10.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43606\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea\/7117b9d7-55c1-4b6d-a8af-fc45928e91ea.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aardbeien  Wafels Aardbeien met chocolade 6 heerlijke aardbeien in chocolade gedipt Wafel met aardbeien Een wafel met aardbeien en poedersuiker Wafel met Banaan Een wafel met banaan, chocolade en .pdf<\/a>\",\"li_size\":\"<a>Size : 10.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43606","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/\/43606\/efce8c76-0487-4f98-87eb-d7ed5618f152.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/efce8c76-0487-4f98-87eb-d7ed5618f152\/efce8c76-0487-4f98-87eb-d7ed5618f152.jpg\",\"size\":\"11 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aardbeien  Wafels Aardbeien met chocolade 6 heerlijke aardbeien in chocolade gedipt Wafel met aardbeien Een wafel met aardbeien en poedersuiker Wafel met Banaan Een wafel met banaan, chocolade en .pdf<\/a>\",\"li_size\":\"<a>Size : 10.48MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

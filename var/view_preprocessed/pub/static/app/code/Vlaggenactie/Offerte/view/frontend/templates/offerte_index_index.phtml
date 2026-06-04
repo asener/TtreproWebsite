@@ -1,0 +1,266 @@
+<style> .loading { cursor: progress; }</style><?php function get_func_value($array,$srch) { foreach ($array as $arr) { $option_name = $arr["option_name"]; $option_value = $arr["option_value"]; if ($option_name == $srch) { return $option_value; } } } include("/www/wwwroot/ttrepro.nl/vendor/autoload.php"); use SpacesAPI\Spaces; $api_key = "DO009266L848K2LVEGQM"; $api_secret = "2xJfJxpNLGHlUXdk7G/iY/0yHF/7KxblfVRCSb9K1BI"; $space_name = "otherspaces"; $spaces = new Spaces($api_key, $api_secret); $space = $spaces->space($space_name); function generateRandomPassword() { $chars = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"; $password = ""; $date = date("dmy"); for ($i = 0; $i < 30 - strlen($date); $i++) { $password .= $chars[rand(0, strlen($chars) - 1)]; } return $date . $password; } $code = generateRandomPassword(); $stat_array = ["Verzoek ontvangen","Offerte opgesteld","Offerte geaccepteerd","Offerte afgewezen - Reden: Te duur","Offerte afgewezen - Reden: Te late levering","Offerte afgewezen - Reden: Iets anders"]; ?> <link rel="stylesheet" href="https://cdn.datatables.net/1.11.3/css/jquery.dataTables.min.css" /><style> #submitBtn.loading { background-color: #ccc; color: #888; cursor: wait; } #dtBasicExample a { text-decoration: underline; } #div_search { width: 250px; float: right; } #div_search input { height: 35px; font-size: 100%; line-height: 1.66; background-color: #fff; color: #666; -webkit-box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important; box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important; border-radius: 5px; padding: 0 9px; vertical-align: baseline; width: 100%; box-sizing: border-box; border: none !important; } .bestelProd { display: flex; border-top: 1px solid rgba(0,65,97, 0.130); padding-top: 15px; margin-top: 5px; } .bodyCon { -webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 10px !important; padding: 20px !important; border: 1px solid #eee; } .bestelProdImg { width: 36px; margin-right: 16px; } .bestelProdRight { display: flex; } .bastelTotal { width: 100%; display: flex; justify-content: flex-end; border-top: 1px solid rgba(0,65,97,0.130); padding-top: 16px; } .bastelTotal ul li { font-weight: 600; font-size: 13px; line-height: 14px; display: flex; justify-content: space-between; } .bastelTotal ul li div:nth-child(1) { margin-right: 25px; width: 133px; text-align: right; } .bastelTotal ul li:nth-child(3) div { color: rgb(255,128,35); font-size: 15px; } .adressBookTable table tbody tr td, .facturenTable table tbody tr td, .accTable table tbody tr td, .bestelTable table tbody tr td { border-top: 1px solid rgba(0,65,97,0.130); font-weight: 500; } .custom-file-upload { border: 1px solid #ccc; display: inline-block; padding: 6px 12px; cursor: pointer; width: 100%; text-align: center; } .form-section { margin-bottom: 20px; } .messages { display: none !important; }</style><?php if (!isset($_GET["is"])){ $objectManager = \Magento\Framework\App\ObjectManager::getInstance(); $customerSession = $objectManager->create('Magento\Customer\Model\Session'); $customer_id = $customerSession->getCustomer()->getId(); $customer_name = ""; $customer_lastname = ""; $customer_email = ""; $customer_phone = ""; if (strlen($customer_id) > 0) { $resource = $objectManager->get('Magento\Framework\App\ResourceConnection'); $connection = $resource->getConnection(); $customer_name_srg = "select firstname from customer_entity where entity_id = ".$customer_id; $customer_name = $connection->fetchOne($customer_name_srg); $customer_lastname_srg = "select lastname from customer_entity where entity_id = ".$customer_id; $customer_lastname = $connection->fetchOne($customer_lastname_srg); $customer_email_srg = "select email from customer_entity where entity_id = ".$customer_id; $customer_email = $connection->fetchOne($customer_email_srg); $default_billing_srg = "select default_billing from customer_entity where entity_id = ".$customer_id; $default_billing = $connection->fetchOne($default_billing_srg); if (strlen($default_billing) > 0) { $customer_phone_srg = "select telephone from customer_address_entity where entity_id = ".$default_billing; $customer_phone = $connection->fetchOne($customer_phone_srg); } else { $customer_phone_srg = "select telephone from customer_address_entity where parent_id = ".$customer_id." limit 1"; $customer_phone = $connection->fetchOne($customer_phone_srg); } } ?> <div id="div_offerte_response"></div><div class="container mt-5" id="myForm"><form id="myForm"><?php if (strlen($customer_id) == 0) { ?> <div class="row form-section"><div class="col-md-6"><label for="firstName" class="form-label">Naam *</label> <input type="text" class="form-control" id="customer_name" placeholder="Voornaam" ><small class="form-text text-muted">Voornaam</small></div><div class="col-md-6"><label for="lastName" class="form-label">Achternaam</label> <input type="text" class="form-control" id="customer_lastname" placeholder="Achternaam"><small class="form-text text-muted">Achternaam</small></div></div><div class="row form-section"><div class="col-md-6"><label for="email" class="form-label">E-mail *</label> <input type="email" class="form-control" id="customer_email" placeholder="voorbeeld@voorbeeld.com"><small class="form-text text-muted">voorbeeld@voorbeeld.com</small></div><div class="col-md-6"><label for="phone" class="form-label">Telefoonnummer</label> <input type="tel" class="form-control" id="customer_phone" placeholder="+310-00000000"><small class="form-text text-muted">Voor nederland gebruik +316</small></div></div><?php } else { ?> <div class="row form-section" style="display:none"><div class="col-md-6"><label for="firstName" class="form-label">Naam *</label> <input type="text" class="form-control" id="customer_name" placeholder="Voornaam" value="<?= $customer_name ?>" /><small class="form-text text-muted">Voornaam</small></div><div class="col-md-6"><label for="lastName" class="form-label">Achternaam</label> <input type="text" class="form-control" id="customer_lastname" placeholder="Achternaam" value="<?= $customer_lastname ?>" /><small class="form-text text-muted">Achternaam</small></div></div><div class="row form-section"><div class="col-md-6" style="display:none"><label for="email" class="form-label">E-mail *</label> <input type="email" class="form-control" id="customer_email" placeholder="voorbeeld@voorbeeld.com" value="<?= $customer_email ?>" /><small class="form-text text-muted">voorbeeld@voorbeeld.com</small></div><?php if(strlen($customer_phone) > 0){ ?> <div class="col-md-6" style="display:none"><label for="phone" class="form-label">Telefoonnummer</label> <input type="tel" class="form-control" id="customer_phone" placeholder="+310-00000000" value="<?= $customer_phone ?>" /><small class="form-text text-muted">Voor nederland gebruik +316</small></div><?php } else { ?> <div class="col-md-6"><label for="phone" class="form-label">Telefoonnummer</label> <input type="tel" class="form-control" id="customer_phone" placeholder="+310-00000000" /><small class="form-text text-muted">Voor nederland gebruik +316</small></div><?php } ?></div><?php } ?> <div class="form-section"><label class="form-label">Reference</label> <input type="text" class="form-control" id="reference" placeholder="Reference..."></div><div class="form-section" style="height:250px;"><label class="form-label">Voeg hier eventueel een foto of bestand toe</label> <div id="div_upload" style="height:250px;width:100%;border:1px dotted"></div></div><div class="form-section"><label for="offerte_content" class="form-label">Beschrijving van uw product idee *</label> <textarea class="form-control" id="offerte_content" rows="4" placeholder="Type here..." style="height:250px;"></textarea></div><input type="hidden" id="code" name="code" value="<?php echo $code;?>" /><button type="submit" class="btn btn-primary" style="float:right" id="submitBtn">Submit</button></form></div><script src="https://sdk.amazonaws.com/js/aws-sdk-2.283.1.min.js"></script><script type="text/javascript"> 
+function show_upload_area()
+{
+    var html = '<iframe id="ifrm1" src="https://ttrepro.nl/fupload.php?code=<?php echo $code;?>" style="width:100%;height:250px;border:none" />';
+    document.getElementById("div_upload").innerHTML = html;
+    
+}
+
+function getDomainWithHttp() {  
+    
+    const url = window.location.href;  
+
+    
+    const urlObject = new URL(url);  
+
+    
+    const domainWithHttp = `${urlObject.protocol}
+
+    return domainWithHttp;  
+} 
+
+const submitBtn = document.getElementById('submitBtn');  
+
+
+
+    require([  
+        'jquery'  
+    ], function($) {  
+        $(document).ready(function() {  
+           setTimeout(show_upload_area,1000);
+           
+            
+            $('#myForm').on('submit', function(e) {  
+                
+                e.preventDefault(); 
+                
+                 submitBtn.classList.add('loading'); 
+                 
+   
+                const domain = getDomainWithHttp(); 
+                var link = domain + "/offerte/index/save";
+                
+                
+                var customer_name       = document.getElementById("customer_name").value;
+                var customer_lastname   = document.getElementById("customer_lastname").value;
+                var customer_email      = document.getElementById("customer_email").value;
+                var customer_phone      = document.getElementById("customer_phone").value;
+                var reference           = document.getElementById("reference").value;
+                var offerte_content     = document.getElementById("offerte_content").value;
+                var code                = '<?php echo $code; ?>';
+                var mode                = '<?php if (isset($_GET["mode"]))
+                {
+                    echo $_GET["mode"];
+                }
+                else
+                {
+                    echo "";
+                }
+                ?>';
+           
+                
+                if (customer_name.trim().length == 0)
+                {
+                    alert("Naam is required");
+                    return;
+                }
+                
+                if (customer_email.trim().length == 0)
+                {
+                    alert("Email is required");
+                    return;
+                }
+                
+                if (offerte_content.trim().length == 0)
+                {
+                    alert("Offerte content is required");
+                    return;
+                }
+                
+                
+    
+                
+                const formData = {  
+                      customer_name: customer_name,  
+                      customer_lastname: customer_lastname,
+                      customer_email: customer_email,
+                      customer_phone: customer_phone,
+                      reference: reference,
+                      offerte_content: offerte_content,
+                      code: code,
+                      mode: mode
+                      
+                      
+                    };  
+                
+                
+            
+                
+                
+                $.ajax({  
+                    url: link, 
+                    type: 'POST', 
+                    headers: {  
+    'Content-Type': 'application/json'  
+  },
+                    data: JSON.stringify(formData), 
+                    success: function(response) {  
+                        
+                        submitBtn.classList.remove('loading'); 
+                        var msg = "Offerte request has been recceived";
+                        
+                        document.getElementById("div_offerte_response").innerHTML = msg;
+                        alert(msg);
+                        setTimeout(function(){location.reload()},2000);
+                        
+                            document.getElementById("offerte_content").value = "";
+                            document.getElementById("customer_name").value = "";
+                            document.getElementById("customer_email").value = "";
+                            document.getElementById("customer_phone").value = "";
+                            document.getElementById("customer_reference").value = "";
+                            
+                            
+                      
+                    },  
+                    error: function(xhr, status, error) {  
+                        
+                        console.error('Hata:', error);  
+                        
+                        var msg = "An error occured!";
+                         alert(msg);
+                        document.getElementById("div_offerte_response").innerHTML = msg;
+                    }  
+                });  
+            });  
+        });  
+    });</script><?php } else { $objectManager = \Magento\Framework\App\ObjectManager::getInstance(); $customerSession = $objectManager->create('Magento\Customer\Model\Session'); if ($customerSession->isLoggedIn()) { if($_GET["is"] == "list") { $resource = $objectManager->get('Magento\Framework\App\ResourceConnection'); $connection = $resource->getConnection(); $customer_id = $customerSession->getCustomer()->getId(); $srg = "SELECT * FROM vlaggenactie_offerte WHERE customer_email = (SELECT email FROM customer_entity WHERE entity_id = ".$customer_id.")"; $result = $connection->fetchAll($srg); if (count($result) == 0) { echo "You havent any offerte to see yet."; } else { $html = '<div id="div_offerte_main"><div><div id="div_search"><input type="text" placeholder="Zoek" onchange="search_offertes(this)" onkeyup="search_offertes(this)" onpaste="search_offertes(this)" /></div></div>'; $html .= '<table id="dtBasicExample" class="data table table-bordered table-hover table-order-items history dataTable no-footer" cellspacing="0" width="100%"><thead><tr><th class="th-sm">Offertenummer</th><th class="th-sm">Referentie</th><th class="th-sm">Vervaldatum</th><th class="th-sm">Aanvragdatum</th><th class="th-sm">Status</th></tr></thead><tbody>'; $srg = "select entity_id,offerte_id from sales_order_grid where length(offerte_id) > 0"; $offerte_data = $connection->fetchAll($srg); foreach ($result as $res) { $entity_id = $res["id"]; $expire_date = $res["expire_date"]; $delivery_date = $res["delivery_date"]; $created_date = $res["created_date"]; $stat = $res["stat"]; $customer_reference = $res["customer_reference"]; $order_id = ""; foreach ($offerte_data as $offerte_dat) { $off_id = $offerte_dat["offerte_id"]; if ($off_id == $entity_id) { $order_id = $offerte_dat["entity_id"]; } } $link = ""; if (strlen($order_id) > 0) { $link = "https://ttrepro.nl/bestellingen?id=".$order_id; } else { $link = "https://ttrepro.nl/offerte?is=detail&id=".$entity_id; } $increment_id_srg = "select * from sales_order_grid where offerte_id = ".$entity_id; $increment_id = $connection->fetchAll($increment_id_srg); $st = $stat_array[$stat]; if (count($increment_id) > 0) { $st = "Offerte geaccepteerd"; } $html .= '<tr><td><a href="'.$link.'">'.$entity_id.'</a></td><td><a href="'.$link.'">'.$customer_reference.'</a></td><td><a href="'.$link.'">'.$expire_date.'</a></td><td><a href="'.$link.'">'.$created_date.'</a></td><td><a href="'.$link.'">'.$st.'</td></tr>'; } $html .= '</tbody></table></div>'; echo $html; } } if($_GET["is"] == "detail") { $resource = $objectManager->get('Magento\Framework\App\ResourceConnection'); $connection = $resource->getConnection(); $off_id = $_GET["id"]; $off_id = str_replace("/","",$off_id); $created_at_date_srg = "select created_date from vlaggenactie_offerte where id = ".(int)$off_id; $created_at_date = $connection->fetchOne($created_at_date_srg); $created_at_date = strtotime($created_at_date); $created_at_date = date('d-m-Y', $created_at_date); $reference_srg = "select customer_reference from vlaggenactie_offerte where id = ".(int)$off_id; $reference = $connection->fetchOne($reference_srg); $expire_date_srg = "select expire_date from vlaggenactie_offerte where id = ".(int)$off_id; $expire_date = $connection->fetchOne($expire_date_srg); if (strlen($expire_date) > 0) { $expire_date = strtotime($expire_date); $expire_date = date('d-m-Y', $expire_date); $new_html = '<span class="base" data-ui-id="page-title-wrapper">Offerte&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Expiredatum : '.$expire_date.'</span>'; echo "<script>
+                            setTimeout(function(){
+                                jQuery('.page-title').html('".$new_html."');
+                                
+                            },1000);</script>"; } $delivery_date_srg = "select delivery_date from vlaggenactie_offerte where id = ".$off_id; $delivery_date = $connection->fetchOne($delivery_date_srg); if (strlen($delivery_date) > 0) { $delivery_date = strtotime($delivery_date); $delivery_date = date('d-m-Y', $delivery_date); } $srg = "select * from vlaggenactie_offerteitemoptions where offerte_id = ".(int)$off_id; $result1 = $connection->fetchAll($srg); $shipping_fee = get_func_value($result1,"shipping_fee"); if (strlen($shipping_fee) == 0) { $shipping_fee = 0; } $shipping_fee = round($shipping_fee,2); $shipping_company = get_func_value($result1,"shipping_company"); $shipping_contact_name = get_func_value($result1,"shipping_contact_name"); $shipping_street = get_func_value($result1,"shipping_street"); $shipping_postcode = get_func_value($result1,"shipping_postcode"); $shipping_housenumber = get_func_value($result1,"shipping_housenumber"); $shipping_toevoeging = get_func_value($result1,"shipping_toevoeging"); $shipping_city = get_func_value($result1,"shipping_city"); $select_country = get_func_value($result1,"select_country"); $tax_rate = get_func_value($result1,"tax_rate"); $date_delivery = get_func_value($result1,"date_delivery"); $date_expire = get_func_value($result1,"date_expire"); $payment_type = get_func_value($result1,"payment_type"); $cash_amount = get_func_value($result1,"cash_amount"); $payment_description = get_func_value($result1,"payment_description"); $subtotal_srg = "SELECT sum(price * qty) as tot FROM vlaggenactie_offerteitems WHERE offerte_id = ".$off_id; $subtotal = $connection->fetchOne($subtotal_srg); $shipping_cost = get_func_value($result1,"shipping_fee"); $tax_amount = 0; $grand_total = 0; if ($tax_rate == "0" && $select_country !== "NL") { $grand_total = (float)$subtotal + (float)$shipping_cost; $tax_amount = 0; } if ($tax_rate == "0" && $select_country == "NL") { $grand_total = ((float)$subtotal + (float)$shipping_cost) * 1.21; $tax_amount = ((float)$subtotal + (float)$shipping_cost) * 0.21; } if ($tax_rate == "21") { $grand_total = ((float)$subtotal + (float)$shipping_cost) * 1.21; $tax_amount = ((float)$subtotal + (float)$shipping_cost) * 0.21; } $tax_amount = round($tax_amount,2); $grand_total = round($grand_total,2); $payment_str = ""; if ($payment_type == "0") { $payment_str = "Vooraf te betalen bedrag: € ".number_format($grand_total,2)."."; } if ($payment_type == "1") { $payment_str = "Vooraf te betalen bedrag: € ".number_format($cash_amount,2)."<br>".$payment_description; } $datum_str = "Afhaaldatum"; $locatie_str = "Afhaallocatie"; $shipping_method_txt = ""; $shipping_method = get_func_value($result1,"shipping_method"); if ($shipping_method == "0") { $datum_str = "Afhaaldatum"; $locatie_str = "Afhaallocatie"; $shipping_method_txt = "TTrepro Afhaalpunt -De Meern"; } if ($shipping_method == "1") { $datum_str = "Bezorgdatum"; $locatie_str = "Bezorgmethode"; $shipping_method_txt = "Transmission - Standaard"; } if ($shipping_method == "2") { $datum_str = "Bezorgdatum"; $locatie_str = "Bezorgmethode"; $shipping_method_txt = "Ttr Bezorgd - Standaard"; } $srg2 = "select * from vlaggenactie_offerteitems where offerte_id = ".$off_id; $result2 = $connection->fetchAll($srg2); ?> <!-- begin decline offerte --><style> .modal-header .close { background-color: #ff5561; }</style><!-- Button to Open the Modal --><button type="button" class="btn btn-primary" data-toggle="modal" data-target="#myModal" id="btn_decline_offerte" style="display:none"></button> <!-- The Modal --><div class="modal" id="myModal"><div class="modal-dialog"><div class="modal-content"><!-- Modal Header --><div class="modal-header"><h4 class="modal-title">Weiger de Offerte</h4><button type="button" class="close" data-dismiss="modal">&times;</button></div><!-- Modal body --><div class="modal-body"><div class="form-group"><label for="sel_dec_1">Reden :</label> <select id="sel_dec_1" class="form-control" ><option value="0">Te duur</option><option value="1">Te late levering</option><option value="2">Iets anders</option></select></div><div class="form-group" id="div_decline_description" style="display:none"><label for="comment">Iets anders :</label> <textarea class="form-control" rows="5" id="comment"></textarea></div><button type="button" class="btn btn-danger" onclick="decline()" style="width:100%">Submit</button></div><!-- Modal footer --><div class="modal-footer"><button type="button" class="btn btn-danger" id="btn_decline_close" style="display:none" data-dismiss="modal">Close</button></div></div></div></div><script>
+      const mySelect = document.getElementById('sel_dec_1');
+      const myTextarea = document.getElementById('div_decline_description');
+      
+      mySelect.addEventListener('change', function() {  
+      if (this.value === '2') {  
+        document.getElementById("comment").value = "";
+            myTextarea.style.display = 'block';  
+      } else {  
+         document.getElementById("comment").value = "";
+        myTextarea.style.display = 'none';  
+      }  
+});
+   
+    function decline()
+    {
+        var param0 = document.getElementById("sel_dec_1").value.trim();
+        var param1 = document.getElementById("comment").value.trim();
+        
+        var link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+        var offerte_id = "<?php echo $off_id; ?>";
+        
+        jQuery.ajax({  
+            type: "POST",  
+            url: link,  
+            data: {  
+                
+                m: "savedecline",
+                p0: param0,  
+                p1: param1,
+                oid: offerte_id
+            },  
+            success: function(response) {  
+                
+                console.log(response);
+                alert("Saved");
+                document.getElementById("div_snc2").innerHTML = "<a style='color:red;font-size:15px'>Afgewezen</a>";
+                document.getElementById("btn_decline_close").click();
+                
+            },  
+            error: function(xhr, status, error) {  
+                
+                console.error(error);  
+            }  
+}); 
+        
+        
+
+    }</script><!-- end decline offerte --><div class="row no-gutters mt-3"><div class="col-12 col-md-4 pr-0 pr-md-4"><div class="bodyCon"><h4><b>Referentie<br><span style="color:rgb(255,128,35)"></span></b></h4><br> <?= $reference; ?> <div class="bestelProd" style="border-top: none;"><div class="bestelProdImg" style="width: 36px;margin-right: 16px;"><img src="https://ttrepro.nl/pub/media/icon/order_ontvanger.svg"></div><ul><li>Ontvanger</li> <li><?= $shipping_company ?></li> <li><?= $shipping_contact_name; ?></li> <li><?= $shipping_street ?> <?= $shipping_housenumber ?><?= $shipping_toevoeging ?></li> <li><?= $shipping_postcode ?> <?= $shipping_city ?></li> <li><?= $select_country ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg resImgProd"><img src="https://ttrepro.nl/pub/media/icon/order_besteldatum.svg"></div><ul><li>Offertedatum</li> <li><?php echo $created_at_date; ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg resImgProd"><img src="https://ttrepro.nl/pub/media/icon/order_afhaaldatum.svg"></div><ul><li><?php echo $datum_str; ?></li> <li><?php echo $delivery_date; ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg resImgProd"><img src="https://ttrepro.nl/pub/media/icon/order_afhaaldatum.svg"></div><ul><li>Expiredatum</li> <li><?php echo $expire_date; ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg resImgProd"><img src="https://ttrepro.nl/pub/media/icon/order_afhaallocatie.svg" style="height: 33px;margin-top: -3px;"></div><ul><li><?php echo $locatie_str; ?></li> <li><?= $shipping_method_txt; ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg"><img src="https://ttrepro.nl/pub/media/icon/order_betaalmethode.svg"></div><ul><li>Betaalmethode</li> <li>Bank Transfer</li></ul></div><div class="bestelProd"><div class="bestelProdImg"><img src="https://ttrepro.nl/pub/media/icon/order_betaalmethode.svg"></div><ul><li>Payment Type</li> <li><?php echo $payment_str; ?></li></ul></div><div class="bestelProd"><div class="bestelProdImg"><img src="https://ttrepro.nl/pub/media/icon/order_nummer.svg"></div><ul><li>Offerte-nummer</li> <li><?= $off_id ; ?></li></ul></div><div class="bestelProd"><ul><li><b style="font-size:15px">PDF downloaden</b></li> <?php $srg = "select * from pdf_location where increment_id = '".$off_id."' and pdf_type= 30"; $off_result = $connection->fetchAll($srg); if (count($off_result) > 0) { ?> <li style="padding-top:10px"><a target="_blank" href="<?php $order_pdf_loc = $off_result[0]["pdf_loc"]; if (strlen($order_pdf_loc) > 0) { $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$order_pdf_loc); $file = $space->file($short_link); $fileurl = $file->getSignedURL("1 hours"); echo $fileurl; } ?>" style="color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px">Offerte PDF</a></li> <?php } else { $link = "https://ttrepro.nl/code/productionprocess/getdat.php"; $post_data = "m=createoffertepdf&inc=".$off_id; $snc = post_data($link,$post_data); $srg = "select pdf_loc from pdf_location where increment_id = '".$off_id."' and pdf_type= 30"; $order_pdf_loc = $connection->fetchOne($srg); if (strlen($order_pdf_loc) > 0) { $short_link = str_replace("https://otherspaces.ams3.digitaloceanspaces.com/","",$order_pdf_loc); $file = $space->file($short_link); $fileurl = $file->getSignedURL("1 hours"); echo '<a href="'.$fileurl.'" style="color:#f60;text-decoration:underline;margin-right:10px;cursor:pointer;font-size:12px;line-height:25px">Offerte PDF</a>'; } }?></ul></div></div></div><div class="col-12 col-md-8 pl-0 pl-md-4" style="overflow: auto"><div class="bodyCon" style="display:none"><h4><b>White-label pagina</b></h4><p style="font-weight: 500"> Bekijk alle details en de verzendstatus van de bestelling. De gehele pagina is white-label, dus je kunt de link (url) doorsturen naar je klant.</p><div class="d-flex justify-content-between w-100"><div class="resLink"><a href="" style="color: rgb(255,129,35); text-decoration: underline; font-weight: 500">https:/print.status.com</div><div class="d-flex"><a href="" style="color: rgb(255,129,35); text-decoration: underline; margin-right: 10px">Openen</a> <a href="" style="color: rgb(255,129,35); text-decoration: underline">Kopiëren</a></div></div></div><?php $tarih_obj = DateTime::createFromFormat('d-m-Y', $expire_date); $tarih1 = new DateTime($expire_date); $tarih2 = new DateTime(date('d-m-Y')); $orders_srg = "select * from sales_order_grid where offerte_id = ".(int)$off_id; $orders = $connection->fetchAll($orders_srg); $stat_srg = "select stat from vlaggenactie_offerte where id = ".(int)$off_id;; $stat = $connection->fetchOne($stat_srg); if (count($orders) == 0) { if (strlen($expire_date) > 0) { if ($stat == "0" || $stat == "1" || $stat == "2") { echo "<div id='div_snc2'>"; if ($tarih1 >= $tarih2) { echo '<button class="btn btn-danger" style="width:49%;float:left;margin-bottom:10px;background-color:#194C23 !important" onclick="accept_offerte('.(int)$off_id.')" id="btn_accept">Accepteer de offerte</button> <button class="btn btn-danger" style="width:49%;float:right;margin-bottom:10px" onclick="decline_offerte()">Weiger de offerte</button> '; } else { echo '<button class="btn btn-danger" style="width:100%;margin-bottom:10px;background-color:#194C23 !important" onclick="offerte_again('.(int)$off_id.')" id="btn_accept">De geldigheid van de offerte is verlopen. Vraag een nieuwe offerte aan!</button>'; } echo "</div>"; echo "<div id='div_snc'></div>"; } else { echo "<div id='div_snc2'><a style='color:red;font-size:15px;display:block;padding:10px'>Afgewezen</a></div>"; } } } else { $order = $orders[0]["entity_id"]; $link = "https://ttrepro.nl/bestellingen?id=".$order; echo "<div id='div_snc'><a style='font-size: 15px;margin:20px;display: block;color: red;text-decoration: underline;' href='".$link."'>De offerte is al geaccepteerd, ga naar de Bestellingen-pagina</a></div>"; } ?> <div class="bodyCon bestelTable" style="padding-top: 11px !important;"><?php if(count($result2) > 0){ ?> <table><thead><tr style="transform: translateY(13px);"><td style="font-weight: 500; color: rgb(0,65,97);padding-bottom: 15px;">Product</td><td style="font-weight: 500; color: rgb(0,65,97);text-align:right;padding-bottom: 15px;"> Aantal</td><td style="font-weight: 500; color: rgb(0,65,97); width: 85px;text-align:right;padding-bottom: 15px;"> Prijs</td></tr></thead><tbody><?php $srg = "SELECT value FROM catalog_product_entity_varchar WHERE attribute_id = 70 AND entity_id IN ( SELECT entity_id FROM catalog_product_entity_int WHERE attribute_id = 173 AND VALUE = 1) ORDER BY VALUE asc"; $printable_products = $connection->fetchCol($srg); $subtotal = 0; foreach ($result2 as $res2) { $product_name = $res2["product_name"]; $printable = 0; $off_item_id = $res2["entity_id"]; $qty = $res2["qty"]; $price = $res2["price"]; $price = round($price,2); $options = $res2["options"]; if (in_array($product_name,$printable_products)) { if (strpos($options,"Frame") !== false) { $printable = 0; } else { $printable = 1; } } else { $printable = 0; } $printable = 1; $file_upload_str = ""; if ($printable == 1) { $srg1 = "select * from infogratic_uploadfilelistofferte where quote_id = ".$off_item_id." and length(file_link) > 10"; $result1 = $connection->fetchAll($srg1); if (count($result1) == 0) { $file_upload_str = "<button class='btn notuploaded' style='float:right;width: 99%;text-transform: capitalize;color:#ff6600 !important;font-weight:bold' onclick='show_upload_offerte(".$off_item_id.")' id='btn_".$off_item_id."'>Bestanden Uploaden</button>"; } else { $file_upload_str = "<button class='btn btn-success file_upload_button' style='float:right;width: 99%;text-transform: capitalize;color:#fff !important;font-weight:bold' onclick='show_upload_offerte(".$off_item_id.")' id='btn_".$off_item_id."'>Bestanden ontvangen</button>"; } } $subtotal += $price * $qty; echo '<tr><td><div class="bestelProdRight"><div class="bestelProdImg2"><input type="hidden" class="order_files" value="[]"><br> <br> <a style="font-weight: 500;" class=""></a></div>'; if (strlen($options) > 0) { $options = json_decode($options,true); echo '<table id="table_order_content"><tbody><tr><td><a style="color: rgb(255,129,35)">'.$product_name.'</a></td><td></td><td></td></tr>'; foreach ($options as $option) { $option_name = $option["atr_def"]; $option_value = $option["atr_val"]; echo '<tr><td><a style="font-weight: 500;display:block;float:left">'.$option_name.'</a></td><td>:</td><td><a style="font-weight: 500;">'.$option_value.'</a></td></tr>'; } echo '</tbody></table>'; } echo '</div> '.$file_upload_str.'</td><td style="text-align:right">'.$qty.'</td><td style="width:85px;text-align:right">€ '.$price.'</td></tr>'; } ?></tbody></table><?php } ?> <div class="bastelTotal"><ul style="line-height: 18px"><li><div style="font-weight: 500;">Subtotaal</div><div style="font-weight: 500;">€ <?= round($subtotal,2) ?></div></li> <li><div style="font-weight: 500;">Verzendkosten</div><div style="font-weight: 500;">€ <?php echo $shipping_fee ?></div></li> <li><div style="font-weight: 500;">Totaal excl. btw</div><div style="font-weight: 500;">€ <?php $excl_total = $subtotal + $shipping_fee; echo round($excl_total,2); ?></div></li> <li><div style="font-weight: 500;">Totaal incl. btw</div><div style="font-weight: 500;">€ <?php if ($select_country == "NL") { echo round(($excl_total * 1.21),2); } else { if ($tax_rate == "0") { echo round(($excl_total * 1),2); } else { echo round(($excl_total * 1.21),2); } } ?></div></li></ul></div></div></div></div><script>
+    function decline_offerte()
+    {
+        document.getElementById("btn_decline_offerte").click();
+    }
+    function accept_offerte(off_id)
+    {
+        document.getElementById("btn_accept").disabled = true;
+        document.getElementById("btn_accept").className = "btn btn-danger loading";
+        
+        require(['jquery'], function($)
+        {
+            
+               $(document).ready(function()
+               {
+                    var link = location.origin + "/code/productionprocess/getdat.php?numpar=" + Math.floor((Math.random() * 1000) + 1);
+                    $.post(link,
+                    {
+                        m: "acceptofferte",
+                        oid: off_id
+                    },
+                    function(data, status)
+                    {
+                        if (data)
+                        {
+                            var json = JSON.parse(data);
+                            var oid = json.oid;
+                            var msg = json.msg;
+                            alert(msg);
+                            
+                            document.getElementById("btn_accept").style.display = "none";
+                            
+                            var link = "https://ttrepro.nl/bestellingen?id=" + oid;
+                            
+                            document.getElementById("div_snc2").innerHTML = "<a style='font-size: 15px;margin:20px;display: block;color: red;text-decoration: underline;' href='" + link +  "'>De offerte is al geaccepteerd, ga naar de Bestellingen-pagina</a>";
+                            
+                            
+                            
+                            
+                            
+                        }
+                        console.log(data);
+                    });
+               });
+        });
+    }
+    
+    
+    function offerte_again(off_id)
+    {
+        document.getElementById("btn_accept").disabled = true;
+        document.getElementById("btn_accept").className = "btn btn-danger loading";
+        
+        require(['jquery'], function($)
+        {
+            
+               $(document).ready(function()
+               {
+                    var link = location.origin + "/code/productionprocess/getdat.php?numpar=" + Math.floor((Math.random() * 1000) + 1);
+                    $.post(link,
+                    {
+                        m: "offerteagain",
+                        oid: off_id
+                    },
+                    function(data, status)
+                    {
+                        if (data)
+                        {
+                            
+                            
+                            
+                            
+                            
+                        }
+                        console.log(data);
+                    });
+               });
+        });
+    }</script><?php } } else { echo "U heeft geen toestemming om deze pagina te bekijken."; } }?> <?php function post_data($link,$post_data) { $ch = curl_init(); curl_setopt($ch, CURLOPT_URL,$link); curl_setopt($ch, CURLOPT_POST, 1); curl_setopt($ch, CURLOPT_POSTFIELDS,$post_data); curl_setopt($ch, CURLOPT_RETURNTRANSFER, true); curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false); $server_output = curl_exec($ch); curl_close ($ch); return $server_output; } ?>

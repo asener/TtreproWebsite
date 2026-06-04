@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79560","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/79560\/c22812eb-ec47-4c5e-960d-ecc17c6fcc52.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c22812eb-ec47-4c5e-960d-ecc17c6fcc52\/c22812eb-ec47-4c5e-960d-ecc17c6fcc52.jpg\",\"size\":\"38.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROLLUP ORANJE.pdf<\/a>\",\"li_size\":\"<a>Size : 36.72MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

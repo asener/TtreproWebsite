@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77180","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88f9e4d8-8bc7-49a0-a707-aa8101edcf17\/file\/77180-ttrepro-6028-88f9e4d8-8bc7-49a0-a707-aa8101edcf17_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88f9e4d8-8bc7-49a0-a707-aa8101edcf17\/thumbnail\/77180-ttrepro-6028-88f9e4d8-8bc7-49a0-a707-aa8101edcf17_0.jpg\",\"size\":\"12.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Entree 1.pdf<\/a>\",\"li_size\":\"<a>Size : 12.07MB<\/a>\",\"li_width\":\"<a>Width : 222.99cm<\/a>\",\"li_height\":\"<a>Height : 81cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

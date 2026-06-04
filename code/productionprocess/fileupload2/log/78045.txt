@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78045","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/79c231d5-6bcf-438d-84f8-e5589152a15c\/file\/78045-ttrepro-5553-79c231d5-6bcf-438d-84f8-e5589152a15c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/79c231d5-6bcf-438d-84f8-e5589152a15c\/thumbnail\/78045-ttrepro-5553-79c231d5-6bcf-438d-84f8-e5589152a15c_0.jpg\",\"size\":\"24.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR-Frank.pdf<\/a>\",\"li_size\":\"<a>Size : 23.26MB<\/a>\",\"li_width\":\"<a>Width : 345.97cm<\/a>\",\"li_height\":\"<a>Height : 184.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

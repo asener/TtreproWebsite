@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88334","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/88334\/0b2f9323-3402-498d-b91a-e3975925290c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0b2f9323-3402-498d-b91a-e3975925290c\/0b2f9323-3402-498d-b91a-e3975925290c.jpg\",\"size\":\"53.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HB Advies Alkmaar - 635x315cm - Doek 02.pdf<\/a>\",\"li_size\":\"<a>Size : 51.16MB<\/a>\",\"li_width\":\"<a>Width : 645cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

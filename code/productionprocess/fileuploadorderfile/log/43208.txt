@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43208","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10456\/43208\/5027d630-4dfb-4cf9-b403-266aed1b413a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5027d630-4dfb-4cf9-b403-266aed1b413a\/5027d630-4dfb-4cf9-b403-266aed1b413a.jpg\",\"size\":\"1.9 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FDM Banner Bar lange kant.pdf<\/a>\",\"li_size\":\"<a>Size : 1.79MB<\/a>\",\"li_width\":\"<a>Width : 630cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

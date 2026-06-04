@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/83256\/ac0037d1-821d-43f2-87e1-d1d553e4f455.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ac0037d1-821d-43f2-87e1-d1d553e4f455\/ac0037d1-821d-43f2-87e1-d1d553e4f455.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Trendzet bouw BEACH 2 tt.pdf<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/83256\/ac0037d1-821d-43f2-87e1-d1d553e4f455.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ac0037d1-821d-43f2-87e1-d1d553e4f455\/ac0037d1-821d-43f2-87e1-d1d553e4f455.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Trendzet bouw BEACH 2 tt.pdf<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

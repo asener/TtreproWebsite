@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90403","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/90403\/8ad53e12-db7c-4cf3-b27f-988410fb74c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ad53e12-db7c-4cf3-b27f-988410fb74c6\/8ad53e12-db7c-4cf3-b27f-988410fb74c6.jpg\",\"size\":\"2.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TheCoreAlliance_442x110cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.5MB<\/a>\",\"li_width\":\"<a>Width : 442cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80108\/37c86080-42b8-448e-bffe-478b2b13e048.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/37c86080-42b8-448e-bffe-478b2b13e048\/37c86080-42b8-448e-bffe-478b2b13e048.jpg\",\"size\":\"21.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : F bord geknipt.pdf<\/a>\",\"li_size\":\"<a>Size : 20.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

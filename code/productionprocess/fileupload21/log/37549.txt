@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37549","im":"[{\"side\":\"single\",\"file_location\":null,\"thumbnail_file_location\":null,\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"\",\"li_size\":\"\",\"li_width\":\"\",\"li_height\":\"\",\"li_dpi\":\"\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37549","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac66b6d2-940a-4d63-b153-154cab2a1467\/file\/37549-snellermedia-5914-ac66b6d2-940a-4d63-b153-154cab2a1467_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac66b6d2-940a-4d63-b153-154cab2a1467\/thumbnail\/37549-snellermedia-5914-ac66b6d2-940a-4d63-b153-154cab2a1467_0.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"Evergreen:\\nPantone 7721C\\nCMYK 94\/12\/43\/49\\nRGB 0\/94\/96\\nHEX #005E60\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 02 Channel Banner option 2.pdf<\/a>\",\"li_size\":\"<a>Size : 9.34MB<\/a>\",\"li_width\":\"<a>Width : 91.44cm<\/a>\",\"li_height\":\"<a>Height : 182.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

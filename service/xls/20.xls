@@ -1,0 +1,30 @@
+<html>
+                      <table>
+                        <thead>
+                          <tr>
+                            <th>format</th>
+                            <th>format2</th>
+                            <th>size</th>
+                            <th>material</th>
+                            <th>Atr_3</th>
+                            <th>Atr_4</th>
+                            <th>Atr_5</th>
+                            <th>productiagen</th>
+                            <th>price</th>
+                            <th>type</th>
+                            <th>customer_group</th>
+                          </tr>
+                          </thead>
+                          <tbody><tr>
+                                  <td>1|1000</td>
+                                  <td></td>
+                                  <td></td>
+                                  <td>beurs aankleding</td>
+                                  <td></td>
+                                  <td></td>
+                                  <td></td>
+                                  <td>1</td>
+                                  <td>370,0000</td>
+                                  <td>pp</td>
+                                  <td>Ttrepro</td>
+                                </tr></tbody></table></html>

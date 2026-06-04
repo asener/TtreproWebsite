@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76950","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/201ec690-cd9d-4cd5-ad77-1ba7faa3a9b2\/file\/76950-ttrepro-6240-201ec690-cd9d-4cd5-ad77-1ba7faa3a9b2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/201ec690-cd9d-4cd5-ad77-1ba7faa3a9b2\/thumbnail\/76950-ttrepro-6240-201ec690-cd9d-4cd5-ad77-1ba7faa3a9b2_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Breda Beats - Banner dj booth 400x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 400.61cm<\/a>\",\"li_height\":\"<a>Height : 100.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

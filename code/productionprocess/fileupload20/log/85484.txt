@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85484","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85484\/31349d38-e6ea-4661-a634-d458d2e05c9e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/31349d38-e6ea-4661-a634-d458d2e05c9e\/31349d38-e6ea-4661-a634-d458d2e05c9e.jpg\",\"size\":\"37.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll up banner 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 35.86MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

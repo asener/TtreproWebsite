@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94514\/b7d1f968-3cc4-4102-8084-338c539b6e24.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b7d1f968-3cc4-4102-8084-338c539b6e24\/b7d1f968-3cc4-4102-8084-338c539b6e24.jpg\",\"size\":\"8.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hof van Wagtmans_Bouwhekdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 8.46MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

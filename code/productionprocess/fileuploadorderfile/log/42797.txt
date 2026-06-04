@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42797","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42797\/9f75bf98-86ae-4b6d-be90-c0d2c1784de9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9f75bf98-86ae-4b6d-be90-c0d2c1784de9\/9f75bf98-86ae-4b6d-be90-c0d2c1784de9.jpg\",\"size\":\"22.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup 2 Sponsors <\/a>\",\"li_size\":\"<a>Size : 21.38MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35773","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7725fb5c-9cfb-45c5-a1cd-29d9563efc56\/file\/35773-snellermedia-5685-7725fb5c-9cfb-45c5-a1cd-29d9563efc56_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7725fb5c-9cfb-45c5-a1cd-29d9563efc56\/thumbnail\/35773-snellermedia-5685-7725fb5c-9cfb-45c5-a1cd-29d9563efc56_0.jpg\",\"size\":\"20.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR-1406-10735 HSB Bouwhekdoeken HSB Events 3500x2000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 18.89MB<\/a>\",\"li_width\":\"<a>Width : 352cm<\/a>\",\"li_height\":\"<a>Height : 202cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

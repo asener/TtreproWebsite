@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/150bf27a-f7d4-445d-9654-2c4a958bf950\/file\/76717-ttrepro-5721-150bf27a-f7d4-445d-9654-2c4a958bf950_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/150bf27a-f7d4-445d-9654-2c4a958bf950\/thumbnail\/76717-ttrepro-5721-150bf27a-f7d4-445d-9654-2c4a958bf950_0.jpg\",\"size\":\"12.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner ENSCHEDE 16 EN 17 SEPTEMBER 23 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 11.39MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 120.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

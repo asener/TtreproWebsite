@@ -1,0 +1,63 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+/**
+ * Product media data template
+ *
+ * @var $block \Magento\ProductVideo\Block\Product\View\Gallery
+ */
+?>
+<script type="text/x-magento-init">
+    {
+        "[data-gallery-role=gallery-placeholder]": {
+            "Magento_ProductVideo/js/fotorama-add-video-events": {
+                "videoData": <?= /* @noEscape */ $block->getMediaGalleryDataJson() ?>,
+                "videoSettings": <?= /* @noEscape */ $block->getVideoSettingsJson() ?>,
+                "optionsVideoData": <?= /* @noEscape */ $block->getOptionsMediaGalleryDataJson() ?>
+            }
+        }
+    }
+</script>
+
+<div id="div_accordion">
+    
+<ul class="nav nav-tabs">
+    <li class="active" onclick="set_active(this,1)" id="li1"><a>Productinformatie</a></li>
+    <li onclick="set_active(this,2)" id="li2"><a>Downloads</a></li>
+    <li onclick="set_active(this,3)" id="li3" style="display:none"><a>Maximale formaten</a></li>
+   
+  </ul>
+
+<div id="div_1" class="tab_div col-lg-12" style="display:block"></div>
+
+<div id="div_2" class="tab_div col-lg-12"></div>
+
+<div id="div_3" class="tab_div col-lg-12"></div>
+
+
+</div>
+<script>
+function set_active(obj,id)
+    {
+    document.getElementById("li1").classList.remove("active");
+        document.getElementById("li2").classList.remove("active");
+        document.getElementById("li3").classList.remove("active");
+       
+       
+        document.getElementById("div_1").style.display = "none";
+        document.getElementById("div_2").style.display = "none";
+        document.getElementById("div_3").style.display = "none";
+    
+        document.getElementById("div_" + id).style.display = "block";
+    obj.classList.add("active");;
+    }
+function set_active2(id)
+{
+    var obj = document.getElementById("li" + id);
+    set_active(obj,id);
+    slide_accordion(id);
+}    
+</script>

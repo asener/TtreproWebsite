@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77560","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/80bf0378-a35f-4cc2-940b-296d2aa328b1\/file\/77560-ttrepro-5821-80bf0378-a35f-4cc2-940b-296d2aa328b1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/80bf0378-a35f-4cc2-940b-296d2aa328b1\/thumbnail\/77560-ttrepro-5821-80bf0378-a35f-4cc2-940b-296d2aa328b1_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Receptie 500x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 49.99cm<\/a>\",\"li_height\":\"<a>Height : 9.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

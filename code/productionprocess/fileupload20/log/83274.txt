@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83274","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/83274\/f2d1baec-098d-42b1-896b-9e3e7110a283.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f2d1baec-098d-42b1-896b-9e3e7110a283\/f2d1baec-098d-42b1-896b-9e3e7110a283.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Layluna_Dranghekdoek_215x73_x1.pdf<\/a>\",\"li_size\":\"<a>Size : 2.55MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

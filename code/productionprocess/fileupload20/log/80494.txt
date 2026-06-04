@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8880\/80494\/bac8259a-9860-498b-9bba-87514f37f7e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bac8259a-9860-498b-9bba-87514f37f7e2\/bac8259a-9860-498b-9bba-87514f37f7e2.jpg\",\"size\":\"23.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 14526_Spandoek_Open_Bedrijvendag_Oudenrijn_2024_def.pdf<\/a>\",\"li_size\":\"<a>Size : 22.56MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

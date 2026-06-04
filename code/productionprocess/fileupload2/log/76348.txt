@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a3de3c7-bab2-4501-af05-8a6a48b7bedb\/file\/76348-ttrepro-5711-4a3de3c7-bab2-4501-af05-8a6a48b7bedb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4a3de3c7-bab2-4501-af05-8a6a48b7bedb\/thumbnail\/76348-ttrepro-5711-4a3de3c7-bab2-4501-af05-8a6a48b7bedb_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BeachFlag_Ajax_80x220cm_10pct-3.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 14.92cm<\/a>\",\"li_height\":\"<a>Height : 32.81cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

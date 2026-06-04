@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36909","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/113121c3-ec65-4895-9a70-a2fad743f91d\/file\/36909-snellermedia-5833-113121c3-ec65-4895-9a70-a2fad743f91d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/113121c3-ec65-4895-9a70-a2fad743f91d\/thumbnail\/36909-snellermedia-5833-113121c3-ec65-4895-9a70-a2fad743f91d_0.jpg\",\"size\":\"17.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hub10_Backwall_25%_logo_CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 16.31MB<\/a>\",\"li_width\":\"<a>Width : 80.75cm<\/a>\",\"li_height\":\"<a>Height : 57.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

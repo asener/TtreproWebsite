@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38258","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc8c3376-49d5-4e0e-948a-736ee292c0e3\/file\/38258-snellermedia-6527-cc8c3376-49d5-4e0e-948a-736ee292c0e3.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc8c3376-49d5-4e0e-948a-736ee292c0e3\/thumbnail\/38258-snellermedia-6527-cc8c3376-49d5-4e0e-948a-736ee292c0e3.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tikkieland X Paulides.jpg<\/a>\",\"li_size\":\"<a>Size : 7.27MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 223.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 136.05<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38258","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc8c3376-49d5-4e0e-948a-736ee292c0e3\/file\/38258-snellermedia-6527-cc8c3376-49d5-4e0e-948a-736ee292c0e3.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cc8c3376-49d5-4e0e-948a-736ee292c0e3\/thumbnail\/38258-snellermedia-6527-cc8c3376-49d5-4e0e-948a-736ee292c0e3.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tikkieland X Paulides.jpg<\/a>\",\"li_size\":\"<a>Size : 7.27MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 223.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 136.05<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

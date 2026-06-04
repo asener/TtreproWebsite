@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85440","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5151\/85440\/5c2209d7-2e4d-430b-b64c-6d38ddc0147b.tiff\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/5c2209d7-2e4d-430b-b64c-6d38ddc0147b.jpg\",\"size\":\"8.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 61849P_C_Duits_400x195cm_3x.tiff<\/a>\",\"li_size\":\"<a>Size : 8.23MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

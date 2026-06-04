@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84060","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/84060\/2439e420-2977-46a2-a711-77d40e5ba80d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2439e420-2977-46a2-a711-77d40e5ba80d\/2439e420-2977-46a2-a711-77d40e5ba80d.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges Bouwdoek 5650x4800 (50\ufffd) (1).pdf<\/a>\",\"li_size\":\"<a>Size : 142.45MB<\/a>\",\"li_width\":\"<a>Width : 565cm<\/a>\",\"li_height\":\"<a>Height : 480cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

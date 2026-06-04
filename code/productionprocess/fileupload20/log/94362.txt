@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94362","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/94362\/80bd7bc1-d8e0-4678-af66-821d0a80b782.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/80bd7bc1-d8e0-4678-af66-821d0a80b782\/80bd7bc1-d8e0-4678-af66-821d0a80b782.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : zeildoek560x80_parkeren.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 560cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

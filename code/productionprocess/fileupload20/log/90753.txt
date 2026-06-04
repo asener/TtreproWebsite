@@ -1,0 +1,10 @@
+-----------------
+{"qid":"90753","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/90753\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1.jpg\",\"size\":\"13.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-GH.pdf<\/a>\",\"li_size\":\"<a>Size : 12.54MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"90753","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/90753\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1\/59eb3b95-1088-4a0f-be5a-7b6e50c324b1.jpg\",\"size\":\"13.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-GH.pdf<\/a>\",\"li_size\":\"<a>Size : 12.54MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80464","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5711\/80464\/223af8f3-5762-4ada-bde0-f11ee896a4fa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/223af8f3-5762-4ada-bde0-f11ee896a4fa\/223af8f3-5762-4ada-bde0-f11ee896a4fa.jpg\",\"size\":\"28.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : All 4 Running scaffolding banner_6460x9280mm_10pct_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 27.47MB<\/a>\",\"li_width\":\"<a>Width : 646cm<\/a>\",\"li_height\":\"<a>Height : 928cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

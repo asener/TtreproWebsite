@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94309","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/94309\/f9d1a0ce-f82e-497c-9cd2-f754547bab76.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f9d1a0ce-f82e-497c-9cd2-f754547bab76\/f9d1a0ce-f82e-497c-9cd2-f754547bab76.jpg\",\"size\":\"41.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NM250901_SD Weidevogels landingsbaan_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 39.57MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5e8b262-3dca-46d1-9ee0-80ff77c3a98f\/file\/77967-ttrepro-5943-f5e8b262-3dca-46d1-9ee0-80ff77c3a98f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5e8b262-3dca-46d1-9ee0-80ff77c3a98f\/thumbnail\/77967-ttrepro-5943-f5e8b262-3dca-46d1-9ee0-80ff77c3a98f_0.jpg\",\"size\":\"17.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 338x174cm NERC - Dura Vermeer - Camden.pdf<\/a>\",\"li_size\":\"<a>Size : 16.62MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5e8b262-3dca-46d1-9ee0-80ff77c3a98f\/file\/77967-ttrepro-5943-f5e8b262-3dca-46d1-9ee0-80ff77c3a98f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5e8b262-3dca-46d1-9ee0-80ff77c3a98f\/thumbnail\/77967-ttrepro-5943-f5e8b262-3dca-46d1-9ee0-80ff77c3a98f_0.jpg\",\"size\":\"17.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 338x174cm NERC - Dura Vermeer - Camden.pdf<\/a>\",\"li_size\":\"<a>Size : 16.62MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

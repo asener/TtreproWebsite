@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76306","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/83bd0509-08ae-442f-9489-8a4235124157\/file\/76306-ttrepro-6373-83bd0509-08ae-442f-9489-8a4235124157_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/83bd0509-08ae-442f-9489-8a4235124157\/thumbnail\/76306-ttrepro-6373-83bd0509-08ae-442f-9489-8a4235124157_0.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Fouilleren banner The Zoo 338 x 174 cm - FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.86MB<\/a>\",\"li_width\":\"<a>Width : 338.6cm<\/a>\",\"li_height\":\"<a>Height : 174.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

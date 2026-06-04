@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82096","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/82096\/d3508223-fedf-4fb8-b5b3-c1550e1eb220.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3508223-fedf-4fb8-b5b3-c1550e1eb220\/d3508223-fedf-4fb8-b5b3-c1550e1eb220.jpg\",\"size\":\"27.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bona spandoek EXAMENSTUNT_DEF_PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 25.96MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 155cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

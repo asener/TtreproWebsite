@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85416","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/85416\/31784b7f-46b1-4550-abd4-00f64be9a94a.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/31784b7f-46b1-4550-abd4-00f64be9a94a.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : padel.png<\/a>\",\"li_size\":\"<a>Size : 9.62MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

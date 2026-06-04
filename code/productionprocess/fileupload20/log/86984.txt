@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86984","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/86984\/41b09dc0-fecf-4194-9ce7-f394ca9c27b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/41b09dc0-fecf-4194-9ce7-f394ca9c27b1\/41b09dc0-fecf-4194-9ce7-f394ca9c27b1.jpg\",\"size\":\"15.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_bleeds_V2.pdf<\/a>\",\"li_size\":\"<a>Size : 14.92MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

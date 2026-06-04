@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/81177\/0ce72bfc-ad3d-43dc-a804-c552036b8125.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ce72bfc-ad3d-43dc-a804-c552036b8125\/0ce72bfc-ad3d-43dc-a804-c552036b8125.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u00c7epni Boyu bayrak 120x70cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

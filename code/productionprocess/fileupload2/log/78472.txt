@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78472","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6246831a-e8aa-4bc5-898e-9c96ba5ca153\/file\/78472-ttrepro-6391-6246831a-e8aa-4bc5-898e-9c96ba5ca153.png\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6246831a-e8aa-4bc5-898e-9c96ba5ca153\/thumbnail\/78472-ttrepro-6391-6246831a-e8aa-4bc5-898e-9c96ba5ca153.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ekran Resmi 2023-10-22 21.26.14.png<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 31.95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30.53<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

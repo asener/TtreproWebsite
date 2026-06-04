@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79689","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/79689\/e9aa00bd-3169-4136-a240-9c3b35143f07.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e9aa00bd-3169-4136-a240-9c3b35143f07\/e9aa00bd-3169-4136-a240-9c3b35143f07.jpg\",\"size\":\"28.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cocktail_doek-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 26.98MB<\/a>\",\"li_width\":\"<a>Width : 244cm<\/a>\",\"li_height\":\"<a>Height : 122cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

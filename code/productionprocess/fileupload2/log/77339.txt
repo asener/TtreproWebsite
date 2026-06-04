@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77339","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cd8a691c-06ba-422a-83cf-fe0b9817c031\/file\/77339-ttrepro-6133-cd8a691c-06ba-422a-83cf-fe0b9817c031_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cd8a691c-06ba-422a-83cf-fe0b9817c031\/thumbnail\/77339-ttrepro-6133-cd8a691c-06ba-422a-83cf-fe0b9817c031_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lightbox-A0.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 86.11cm<\/a>\",\"li_height\":\"<a>Height : 120.9cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

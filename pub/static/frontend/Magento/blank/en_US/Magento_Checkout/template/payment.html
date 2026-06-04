@@ -1,0 +1,181 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+
+<li id="payment" role="presentation" class="checkout-payment-method" data-bind="fadeVisible: isVisible">
+    <div class="step_error"></div>
+    <div class="step-block-header panel_header panel_header_delivery-method">
+        <div class="panel_icon">
+            <img src="https://snellermedia.nl/pub/media/icon/betaalmethode.svg">
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title">
+                <span  class="link--gray">Betaalmethode</span>
+            </h4>
+            <span class="panel_main_subtitle">Kies de gewenste betaalmethode.</span>
+        </div>
+    </div>
+    
+    <div id="checkout-step-payment"
+         class="step-content"
+         data-role="content"
+         role="tabpanel"
+         aria-hidden="false">
+        
+        <!-- ko if: (quoteIsVirtual) -->
+            <!-- ko foreach: getRegion('customer-email') -->
+                <!-- ko template: getTemplate() --><!-- /ko -->
+            <!--/ko-->
+        <!--/ko-->
+        <form id="co-payment-form" class="form payments" novalidate="novalidate">
+            <input data-bind='attr: {value: getFormKey()}' type="hidden" name="form_key"/>
+            <fieldset class="fieldset">
+                <legend class="legend">
+                    <span data-bind="i18n: 'Payment Information'"></span>
+                </legend><br />
+                <!-- ko foreach: getRegion('place-order-captcha') -->
+                    <!-- ko template: getTemplate() --><!-- /ko -->
+                <!-- /ko -->
+               
+                <!-- ko foreach: getRegion('beforeMethods') -->
+                    <!-- ko template: getTemplate() --><!-- /ko -->
+                <!-- /ko -->
+                <div id="checkout-payment-method-load" class="opc-payment" data-bind="visible: isPaymentMethodsAvailable">
+                    <!-- ko foreach: getRegion('payment-methods-list') -->
+                        <!-- ko template: getTemplate() --><!-- /ko -->
+                    <!-- /ko -->
+                </div>
+                <div class="no-quotes-block" data-bind="visible: isPaymentMethodsAvailable() == false">
+                    <!-- ko i18n: 'No Payment method available.'--><!-- /ko -->
+                </div>
+                <!-- ko foreach: getRegion('afterMethods') -->
+                    <!-- ko template: getTemplate() --><!-- /ko -->
+                <!-- /ko -->
+            </fieldset>
+        </form>
+    </div>
+    <script type="text/javascript">
+    setTimeout(set_billing_address,1000);
+    setTimeout(set_billing_address,2000);
+    setTimeout(set_billing_address,3000);
+</script>
+</li>
+
+<li id="li_pakbon" style="display:none">
+    <div class="step-block-header panel_header panel_header_pakbon">
+        <div class="panel_icon">
+            <img src="https://snellermedia.nl/pub/media/icon/pakbon.svg">
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title">
+                <span class="link--gray">Pakbon</span>
+            </h4>
+            <span class="panel_main_subtitle">Personaliseer je bestelling door een eigen pakbon toe te voegen.</span>
+        </div>
+    </div>
+    <ul id="step2">
+        <li id="step2_li1" onclick="show_geen_pakbona()">
+            <div style="float: left;margin-top:10px">
+                <a style="font-weight:bold">Geen Pakbon</a>
+                <br>
+                <a style="font-size:13px">Er wordt geen pakbon toegevoegd aan je bestelling.</a>
+            </div>
+            <div class="checkmark checkmarkStyle5" style="margin-top:-10px"></div>
+        </li>
+        <li id="step2_li2" onclick="show_eigen_pakbona()">
+            <div>
+                <div style="float: left;margin-top:10px">
+                    <a style="font-weight:bold">Eigen Pakbon</a>
+                    <br>
+                    <a style="font-size:13px">Upload je eigen pakbon en wij voegen hem samen met je bestelling.</a>
+                </div>
+                <div class="checkmark checkmarkStyle5" style="margin-top:-10px"></div>
+            </div>
+         </li>
+    </ul>
+
+        <div id="div_upload" class="selected" style="margin-top:0px">
+            <div class="checkout__packing--dropzone" style="display: flex;">
+        <label class="checkout__packing--dropzone-label" for="file">
+            <i class="icon icon__upload checkout__packing--upload">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="20">
+                    <g fill="none" fill-rule="evenodd" transform="translate(-4 -2)">
+                        <path fill="#b6b6b6" id="upload-a" d="M11 6.415v9.586h2V6.415l3.293 3.293 1.414-1.414L12 2.587 6.293 8.294l1.414 1.414L11 6.415zm7 11.586v2H6v-2H4v2c0 1.102.896 2 2 2h12c1.104 0 2-.898 2-2v-2h-2z"></path>
+                    </g>
+                </svg>
+            </i>
+            <span class="checkout__packing--info">Sleep hier je PDF-bestand of klik om te bladeren</span>
+            
+        </label>
+        <input class="checkout__packing--dropzone-field" id="file" accept=".pdf" onchange="uploadFile()" type="file" name="packingslip">
+    </div>
+
+                
+                
+
+            </div> 
+            <div id="div_file_result" style="width:100%;clear:both"></div>
+
+</li>
+<li id="li_label" style="display:none">
+    <div class="step-block-header panel_header panel_header_afzender">
+        <div class="panel_icon">
+            <img src="https://snellermedia.nl/pub/media/icon/afzender.svg">
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title">
+                <span>Afzender</span>
+            </h4>
+            <span class="panel_main_subtitle">Kiew de afzender van de bestelling.</span>
+        </div>
+    </div>
+    <div style="width:100%;height:120px">
+        <div style="width:50%;float:left;height:100px">
+            <ul id="step3">
+                <li id="step3_li1" onclick="show_eigen_afzender()" class="selected">Eigen afzender<span class="checkmark afzenderCheck"></span></li>
+                <li id="step3_li2" onclick="show_whitelabel_afzender()">Whitelabel afzender<span class="checkmark afzenderCheck"></span></li>
+            </ul>
+        </div>
+        <div id="div_label">
+            <span>Klik <a class="div_label_a" onclick="show_afzender_label()">hier</a> om je eigen afzender in te stellen.</span>
+        </div>
+        
+        
+    </div>
+    
+</li>
+<li id="li_options" style="display:none">
+    <div class="step-block-header panel_header panel_header_options">
+        <div class="panel_icon">
+            <img src="https://snellermedia.nl/pub/media/icon/extra_opties.svg" style="height: 35px; margin-top: 6px;">
+        </div>
+        <div class="panel_main">
+            <h4 class="panel_main_title">
+                <span>Extra Opties</span>
+            </h4>
+            <span class="panel_main_subtitle">Geef je bestelling een naam zodat je hem makkelijk terug kunt vinden.</span>
+        </div>
+    </div>
+    <div style="width:100%">
+        <ul>
+            <li>
+                <div class="form__field form__field--reference  mt-4">
+                    <label class="form__label" for="reference">
+                        <strong>Referentie</strong>
+                        <span class="form__label--red link--gray">(Verplicht)</span>
+                    </label>
+                    <div class="form__control control">
+                        <input type="text" id="reference" onpaste="set_reference(this)" onkeyup="set_reference(this)" onchange="set_reference(this)" 
+                        name="reference" title="Reference" required="required" maxlength="50"  
+                        placeholder="Tip: je kan hier ook een eigen ordernummer invullen" autocomplete="off">
+                    </div>
+                </div>
+            </li>
+        </ul>
+    
+    </div>
+</li>
+

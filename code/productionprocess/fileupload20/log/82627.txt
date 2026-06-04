@@ -1,0 +1,10 @@
+-----------------
+{"qid":"82627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82627\/cec0680a-e726-464a-b86c-abf979d1b40b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cec0680a-e726-464a-b86c-abf979d1b40b\/cec0680a-e726-464a-b86c-abf979d1b40b.jpg\",\"size\":\"0.5 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x_Freshtival2024_338x262_hekwerkbanner opzet OpzethekBanner Zaterdag.pdf<\/a>\",\"li_size\":\"<a>Size : 432.78MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"82627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82627\/cec0680a-e726-464a-b86c-abf979d1b40b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cec0680a-e726-464a-b86c-abf979d1b40b\/cec0680a-e726-464a-b86c-abf979d1b40b.jpg\",\"size\":\"0.5 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x_Freshtival2024_338x262_hekwerkbanner opzet OpzethekBanner Zaterdag.pdf<\/a>\",\"li_size\":\"<a>Size : 432.78MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

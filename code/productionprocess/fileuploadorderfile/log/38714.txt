@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38714","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/fa8ebdc5-d965-4608-a3e8-3447670c5327\/file\/fa8ebdc5-d965-4608-a3e8-3447670c5327.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/fa8ebdc5-d965-4608-a3e8-3447670c5327\/thumbnail\/fa8ebdc5-d965-4608-a3e8-3447670c5327.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo De Dennehorst.jpg<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 25.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 59.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

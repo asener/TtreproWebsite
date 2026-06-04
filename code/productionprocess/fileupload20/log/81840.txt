@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81840","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/81840\/3f2a07a0-758e-4106-9bfd-996913e0a64b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3f2a07a0-758e-4106-9bfd-996913e0a64b\/3f2a07a0-758e-4106-9bfd-996913e0a64b.jpg\",\"size\":\"3.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"pms onek bayrak ahmette\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : x_2024012688_1_____1___ttr80333_version_0.pdf<\/a>\",\"li_size\":\"<a>Size : 3.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

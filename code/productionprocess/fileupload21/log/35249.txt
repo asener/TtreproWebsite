@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35249","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14ebdebb-ea2e-42f7-a0b1-86cf73151542\/file\/35249-snellermedia-0-14ebdebb-ea2e-42f7-a0b1-86cf73151542.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14ebdebb-ea2e-42f7-a0b1-86cf73151542\/thumbnail\/35249-snellermedia-0-14ebdebb-ea2e-42f7-a0b1-86cf73151542.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beets banner 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 3600.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 57.7<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

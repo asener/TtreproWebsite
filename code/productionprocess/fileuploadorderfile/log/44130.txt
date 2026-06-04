@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44130\/114caa3d-1691-4efd-9bd8-fae8ce34cb9a.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/114caa3d-1691-4efd-9bd8-fae8ce34cb9a.jpg\",\"size\":\"6.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Booth1.jpg<\/a>\",\"li_size\":\"<a>Size : 6.18MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 102cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

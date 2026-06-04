@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36605","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac30012e-55f2-40a8-bf62-a29b72c99d5e\/file\/36605-snellermedia-0-ac30012e-55f2-40a8-bf62-a29b72c99d5e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ac30012e-55f2-40a8-bf62-a29b72c99d5e\/thumbnail\/36605-snellermedia-0-ac30012e-55f2-40a8-bf62-a29b72c99d5e_0.jpg\",\"size\":\"43.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ER Banner2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 33.87cm<\/a>\",\"li_height\":\"<a>Height : 19.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

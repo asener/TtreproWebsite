@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99546","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99546\/0516d4ca-fc14-40c4-bdaa-2fcf31d911ed.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0516d4ca-fc14-40c4-bdaa-2fcf31d911ed\/0516d4ca-fc14-40c4-bdaa-2fcf31d911ed.jpg\",\"size\":\"0.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 16-2005_roll up sjabloon 85x200_charcoal - 10 st.pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

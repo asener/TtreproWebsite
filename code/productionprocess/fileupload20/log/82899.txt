@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82899","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/82899\/c87b7834-f534-4308-b5c1-4e468f9e0934.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c87b7834-f534-4308-b5c1-4e468f9e0934\/c87b7834-f534-4308-b5c1-4e468f9e0934.jpg\",\"size\":\"18.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PANEL PUERTA ENTRADA 2024 PRIDE FLAGS.pdf<\/a>\",\"li_size\":\"<a>Size : 17.37MB<\/a>\",\"li_width\":\"<a>Width : 174.5cm<\/a>\",\"li_height\":\"<a>Height : 216.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

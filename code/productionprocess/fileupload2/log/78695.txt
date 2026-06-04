@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78695","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dde35ecf-3eb5-4125-a68b-6569a44c6c06\/file\/78695-ttrepro-8840-dde35ecf-3eb5-4125-a68b-6569a44c6c06_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dde35ecf-3eb5-4125-a68b-6569a44c6c06\/thumbnail\/78695-ttrepro-8840-dde35ecf-3eb5-4125-a68b-6569a44c6c06_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"14\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ILUI23_Signing drinks_338x84cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 86.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

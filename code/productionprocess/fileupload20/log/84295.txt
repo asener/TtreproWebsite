@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84295","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8939\/84295\/c74c351f-0e6d-4cc5-a36c-ad8ff39bfccf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c74c351f-0e6d-4cc5-a36c-ad8ff39bfccf\/c74c351f-0e6d-4cc5-a36c-ad8ff39bfccf.jpg\",\"size\":\"2.1 MB\",\"qty\":\"16\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag 1 VDL Siergrind - banier 1000x3000mm B.pdf<\/a>\",\"li_size\":\"<a>Size : 1.97MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

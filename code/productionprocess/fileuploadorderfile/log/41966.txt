@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41966","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9369\/41966\/e9036e46-aa78-4481-92da-a6c866f2afb0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e9036e46-aa78-4481-92da-a6c866f2afb0\/e9036e46-aa78-4481-92da-a6c866f2afb0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : raam deur.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 57.5cm<\/a>\",\"li_height\":\"<a>Height : 138.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

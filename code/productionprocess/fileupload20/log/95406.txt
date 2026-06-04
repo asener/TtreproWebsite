@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95406\/367e70d8-0c65-4570-b68b-74f562a910e0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/367e70d8-0c65-4570-b68b-74f562a910e0\/367e70d8-0c65-4570-b68b-74f562a910e0.jpg\",\"size\":\"2.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WWA_rollupbanner_algemeen_2025 (1) vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 2.38MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

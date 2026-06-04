@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87161","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6713\/87161\/0a72f88c-8458-4cc1-9896-32df2923eed1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0a72f88c-8458-4cc1-9896-32df2923eed1\/0a72f88c-8458-4cc1-9896-32df2923eed1.jpg\",\"size\":\"34.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-SUNGLOW.pdf<\/a>\",\"li_size\":\"<a>Size : 33.28MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

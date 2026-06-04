@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80963","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8886\/80963\/a7023803-a832-4c23-bc55-301c190b611f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a7023803-a832-4c23-bc55-301c190b611f\/a7023803-a832-4c23-bc55-301c190b611f.jpg\",\"size\":\"49.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek_Versa_BEL_sport.pdf<\/a>\",\"li_size\":\"<a>Size : 47.58MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

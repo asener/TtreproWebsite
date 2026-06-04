@@ -1,0 +1,15 @@
+-----------------
+{"qid":"34852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/file\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/thumbnail\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner PostNL Pride.jpg<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 23.62<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/file\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/thumbnail\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner PostNL Pride.jpg<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 23.62<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/file\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b0390bfd-75ce-49d7-962f-6ade829e6cd4\/thumbnail\/34852-snellermedia-0-b0390bfd-75ce-49d7-962f-6ade829e6cd4.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner PostNL Pride.jpg<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 23.62<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

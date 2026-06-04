@@ -1,0 +1,15 @@
+-----------------
+{"qid":"44524","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44524\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jansen Houtbouw_Logo spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44524","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44524\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jansen Houtbouw_Logo spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44524","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44524\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703\/50e27fcc-c1ce-4d85-a0f4-2e76b4629703.jpg\",\"size\":\"1.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jansen Houtbouw_Logo spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

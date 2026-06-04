@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82284","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/82284\/9a881b63-fe1b-4341-b89f-ba63f9eb1c00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9a881b63-fe1b-4341-b89f-ba63f9eb1c00\/9a881b63-fe1b-4341-b89f-ba63f9eb1c00.jpg\",\"size\":\"1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UNO_Airtex_Saleswand_4730x2685_1op10.pdf<\/a>\",\"li_size\":\"<a>Size : 910.09MB<\/a>\",\"li_width\":\"<a>Width : 473cm<\/a>\",\"li_height\":\"<a>Height : 268.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

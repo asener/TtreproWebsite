@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81304","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6369\/81304\/ce54b928-0d73-4e35-9832-d339d9a4cc7b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ce54b928-0d73-4e35-9832-d339d9a4cc7b.jpg\",\"size\":\"95.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ProjectRob kopie.jpg<\/a>\",\"li_size\":\"<a>Size : 91.11MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

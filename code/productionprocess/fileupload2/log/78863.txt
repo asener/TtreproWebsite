@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78863","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/03f70c92-066f-424a-ab54-a804075c81a9\/file\/78863-ttrepro-6271-03f70c92-066f-424a-ab54-a804075c81a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/03f70c92-066f-424a-ab54-a804075c81a9\/thumbnail\/78863-ttrepro-6271-03f70c92-066f-424a-ab54-a804075c81a9_0.jpg\",\"size\":\"39.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RollBanner Domino Media 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 37.64MB<\/a>\",\"li_width\":\"<a>Width : 87cm<\/a>\",\"li_height\":\"<a>Height : 202cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

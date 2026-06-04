@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84942","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5296\/84942\/f525d1bd-8d29-4eb7-b6a7-1be1080f72d5.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f525d1bd-8d29-4eb7-b6a7-1be1080f72d5.jpg\",\"size\":\"23.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Huisregels215x73cm nieuw_Tekengebied 1.jpg<\/a>\",\"li_size\":\"<a>Size : 22.35MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

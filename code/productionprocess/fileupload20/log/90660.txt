@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6271\/90660\/4426b011-ff90-412f-a786-4175257855af.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4426b011-ff90-412f-a786-4175257855af\/4426b011-ff90-412f-a786-4175257855af.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roton Lifts Spandoek 5x2meter voor drukker.pdf<\/a>\",\"li_size\":\"<a>Size : 6.33MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

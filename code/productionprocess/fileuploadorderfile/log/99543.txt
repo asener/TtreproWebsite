@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99543","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99543\/08fcda07-fb1f-4855-ae83-fc174adcdf68.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/08fcda07-fb1f-4855-ae83-fc174adcdf68\/08fcda07-fb1f-4855-ae83-fc174adcdf68.jpg\",\"size\":\"73.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-4025 HY-MH-00123-New version MH product pull-up 850x2250mm AW HR - 10 st.pdf<\/a>\",\"li_size\":\"<a>Size : 70.02MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

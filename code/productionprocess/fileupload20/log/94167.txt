@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94167","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/94167\/6a1ac6ae-c704-4a1d-b2fe-40b779b312d0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6a1ac6ae-c704-4a1d-b2fe-40b779b312d0\/6a1ac6ae-c704-4a1d-b2fe-40b779b312d0.jpg\",\"size\":\"16.9 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DWP logo groot.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

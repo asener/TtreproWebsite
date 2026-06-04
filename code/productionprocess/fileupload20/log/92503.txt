@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92503","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/92503\/cb916b7f-d0ac-491e-ad6e-f1be7f50a9b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb916b7f-d0ac-491e-ad6e-f1be7f50a9b1\/cb916b7f-d0ac-491e-ad6e-f1be7f50a9b1.jpg\",\"size\":\"62 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Boca  500x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

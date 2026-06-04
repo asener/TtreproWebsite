@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90969","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/90969\/5b6cd4c1-1f7e-45e6-94f6-b8f7949d83e6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b6cd4c1-1f7e-45e6-94f6-b8f7949d83e6\/5b6cd4c1-1f7e-45e6-94f6-b8f7949d83e6.jpg\",\"size\":\"38.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202505 LOOREN - Showroom doek Binnenstebuiten DEF 357x245cm.pdf<\/a>\",\"li_size\":\"<a>Size : 36.42MB<\/a>\",\"li_width\":\"<a>Width : 357cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

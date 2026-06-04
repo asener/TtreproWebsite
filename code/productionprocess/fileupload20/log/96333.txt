@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9104\/96333\/88732dc5-6270-46f4-a90a-8e8ed1b32fdc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/88732dc5-6270-46f4-a90a-8e8ed1b32fdc\/88732dc5-6270-46f4-a90a-8e8ed1b32fdc.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ARTWORK_LINE-UP_BANNER_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 419.35MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

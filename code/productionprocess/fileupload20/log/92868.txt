@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92868","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/92868\/324c3cc9-b49e-4b4d-8be1-417b47084ccc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/324c3cc9-b49e-4b4d-8be1-417b47084ccc\/324c3cc9-b49e-4b4d-8be1-417b47084ccc.jpg\",\"size\":\"4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek John Fontaine V02.pdf<\/a>\",\"li_size\":\"<a>Size : 3.81MB<\/a>\",\"li_width\":\"<a>Width : 725cm<\/a>\",\"li_height\":\"<a>Height : 112cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

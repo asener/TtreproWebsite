@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43054","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43054\/6dc1a875-ef36-436e-ba0c-e2b202782694.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6dc1a875-ef36-436e-ba0c-e2b202782694\/6dc1a875-ef36-436e-ba0c-e2b202782694.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VG Eigenraam - Banners - 110x100cm_Aircocheck_LR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

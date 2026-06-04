@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87419","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/87419\/0a3caae0-c9a1-41f8-9f47-43a6fac9f1d8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0a3caae0-c9a1-41f8-9f47-43a6fac9f1d8\/0a3caae0-c9a1-41f8-9f47-43a6fac9f1d8.jpg\",\"size\":\"2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HSM Baniervlag 3000x1000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.89MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

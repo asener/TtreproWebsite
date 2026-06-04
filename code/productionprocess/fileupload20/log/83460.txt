@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83460","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/83460\/42cf3778-e21f-4d20-9a88-713df5b785e3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/42cf3778-e21f-4d20-9a88-713df5b785e3\/42cf3778-e21f-4d20-9a88-713df5b785e3.jpg\",\"size\":\"28.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2242657_VIS_3400x1780mm_V4_Tanisha lc.pdf<\/a>\",\"li_size\":\"<a>Size : 26.93MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

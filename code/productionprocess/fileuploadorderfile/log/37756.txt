@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37756","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/316c5f6c-23e9-470c-9393-4e9f62c49432\/file\/37756-snellermedia-3540-316c5f6c-23e9-470c-9393-4e9f62c49432_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/316c5f6c-23e9-470c-9393-4e9f62c49432\/thumbnail\/37756-snellermedia-3540-316c5f6c-23e9-470c-9393-4e9f62c49432_0.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x315cm_Links-2 (5).pdf<\/a>\",\"li_size\":\"<a>Size : 2MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 325.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

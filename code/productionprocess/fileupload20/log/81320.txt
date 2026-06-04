@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81320","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6375\/81320\/c7e676da-0e94-4aa8-8051-bd93196ea59b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c7e676da-0e94-4aa8-8051-bd93196ea59b\/c7e676da-0e94-4aa8-8051-bd93196ea59b.jpg\",\"size\":\"95.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sfeer_03082024_hekwerk.pdf<\/a>\",\"li_size\":\"<a>Size : 91.03MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

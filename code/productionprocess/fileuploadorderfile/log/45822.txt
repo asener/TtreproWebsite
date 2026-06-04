@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45822","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45822\/a976faeb-bc6c-498f-bde2-b1b815f81335.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/a976faeb-bc6c-498f-bde2-b1b815f81335\/a976faeb-bc6c-498f-bde2-b1b815f81335.jpg\",\"size\":\"19.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ALLROUND TIMMERMAN (1).pdf<\/a>\",\"li_size\":\"<a>Size : 18.5MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

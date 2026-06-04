@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41391","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/6103\/41391\/6fd677f2-b68b-4c6e-9d0a-ca6e527d9ec9.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6fd677f2-b68b-4c6e-9d0a-ca6e527d9ec9\/6fd677f2-b68b-4c6e-9d0a-ca6e527d9ec9.jpg\",\"size\":\"25 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bel-pro siparis.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

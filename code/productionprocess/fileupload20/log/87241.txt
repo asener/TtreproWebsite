@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87241","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/87241\/201104fd-2668-4013-bf73-227c2f569d23.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/201104fd-2668-4013-bf73-227c2f569d23\/201104fd-2668-4013-bf73-227c2f569d23.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner De Steeg.pdf<\/a>\",\"li_size\":\"<a>Size : 200.75MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

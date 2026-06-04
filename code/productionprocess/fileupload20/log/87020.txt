@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87020","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/87020\/72f87c37-e6da-412f-a9f3-0a4c3abaf2c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/72f87c37-e6da-412f-a9f3-0a4c3abaf2c4\/72f87c37-e6da-412f-a9f3-0a4c3abaf2c4.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Maunt_print_1500x67.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 1500cm<\/a>\",\"li_height\":\"<a>Height : 67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

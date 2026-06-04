@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87004","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/87004\/78ffd4e9-d514-41b9-bb85-7666c8e5a62e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/78ffd4e9-d514-41b9-bb85-7666c8e5a62e\/78ffd4e9-d514-41b9-bb85-7666c8e5a62e.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Slagerij van Es doek 2700x2400mm opzet v1.pdf<\/a>\",\"li_size\":\"<a>Size : 109.99MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

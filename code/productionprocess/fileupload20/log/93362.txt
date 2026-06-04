@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93362","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5721\/93362\/c907d9f6-6fa7-420d-b88c-9b64e072d7b9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c907d9f6-6fa7-420d-b88c-9b64e072d7b9\/c907d9f6-6fa7-420d-b88c-9b64e072d7b9.jpg\",\"size\":\"10.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4 en 5 oktober spandoek 300x170cm final voor drukker (1).pdf<\/a>\",\"li_size\":\"<a>Size : 10.03MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

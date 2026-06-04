@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41030","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41030\/96814cf4-1d19-4144-8f0f-e5b0ea052d94.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/96814cf4-1d19-4144-8f0f-e5b0ea052d94\/96814cf4-1d19-4144-8f0f-e5b0ea052d94.jpg\",\"size\":\"2.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fam wapen.pdf<\/a>\",\"li_size\":\"<a>Size : 2.04MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46265","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5377\/46265\/8e17d80b-721e-4ecb-813d-07f428ab8b0a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/8e17d80b-721e-4ecb-813d-07f428ab8b0a\/8e17d80b-721e-4ecb-813d-07f428ab8b0a.jpg\",\"size\":\"15.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0011-welcome-sign-18x24_66741a8e642588_70801875.pdf<\/a>\",\"li_size\":\"<a>Size : 14.78MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

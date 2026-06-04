@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87377","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/87377\/98f2d004-ea11-49ca-b0ff-4459c8dbd281.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/98f2d004-ea11-49ca-b0ff-4459c8dbd281\/98f2d004-ea11-49ca-b0ff-4459c8dbd281.jpg\",\"size\":\"10.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek extra activiteiten 383x195 jan 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 9.69MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

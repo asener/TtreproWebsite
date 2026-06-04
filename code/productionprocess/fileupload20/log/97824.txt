@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97824","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/97824\/4345e398-0f9b-4d4a-b473-ffd5fd88fccb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4345e398-0f9b-4d4a-b473-ffd5fd88fccb\/4345e398-0f9b-4d4a-b473-ffd5fd88fccb.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MZF banner small 35 x 300.pdf<\/a>\",\"li_size\":\"<a>Size : 3.03MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

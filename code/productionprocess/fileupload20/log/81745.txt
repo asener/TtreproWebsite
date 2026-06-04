@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81745","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6393\/81745\/1f106729-a6e4-45d6-ae95-3869edc5701a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1f106729-a6e4-45d6-ae95-3869edc5701a\/1f106729-a6e4-45d6-ae95-3869edc5701a.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pro Team B.V. Doek 428 X 195 .pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 428cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

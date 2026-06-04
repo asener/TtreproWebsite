@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80368","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5776\/80368\/a158a025-abc8-40be-95d5-85d1f99c6ca2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a158a025-abc8-40be-95d5-85d1f99c6ca2\/a158a025-abc8-40be-95d5-85d1f99c6ca2.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vogel en toebehoren, 300x40cm, 1cm afloop, oplage 1x.pdf<\/a>\",\"li_size\":\"<a>Size : 4.46MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

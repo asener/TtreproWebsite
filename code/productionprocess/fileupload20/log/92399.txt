@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92399","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/92399\/ff0cfeb5-f6c4-4202-abe8-acfc21d199e1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ff0cfeb5-f6c4-4202-abe8-acfc21d199e1\/ff0cfeb5-f6c4-4202-abe8-acfc21d199e1.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 JSV 100_BANIEREN_PROEF.pdf<\/a>\",\"li_size\":\"<a>Size : 7.17MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

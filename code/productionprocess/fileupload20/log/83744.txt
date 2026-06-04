@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83744","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/83744\/cf6c9296-ed50-4903-b88e-839a73629d7b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cf6c9296-ed50-4903-b88e-839a73629d7b\/cf6c9296-ed50-4903-b88e-839a73629d7b.jpg\",\"size\":\"0.3 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF_Banner-A0_Outdoor_RTR_2024-07-20.pdf<\/a>\",\"li_size\":\"<a>Size : 298.91MB<\/a>\",\"li_width\":\"<a>Width : 118.8cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

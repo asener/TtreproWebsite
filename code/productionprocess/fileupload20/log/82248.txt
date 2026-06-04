@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82248","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6640\/82248\/feb529f0-0088-4085-bf92-462a7900e0a5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/feb529f0-0088-4085-bf92-462a7900e0a5\/feb529f0-0088-4085-bf92-462a7900e0a5.jpg\",\"size\":\"29.6 MB\",\"qty\":\"25\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 60x80_meisjeparel 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 28.25MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95801","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/95801\/89bd0c4e-0ca9-4bfe-8b5a-76fed63b8c9b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89bd0c4e-0ca9-4bfe-8b5a-76fed63b8c9b\/89bd0c4e-0ca9-4bfe-8b5a-76fed63b8c9b.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Proeven en vertoeven  Betekenis verlener.pdf<\/a>\",\"li_size\":\"<a>Size : 6.25MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79980","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/79980\/fe795c3b-43f1-4a41-aa0e-1268f6122eaa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fe795c3b-43f1-4a41-aa0e-1268f6122eaa\/fe795c3b-43f1-4a41-aa0e-1268f6122eaa.jpg\",\"size\":\"47.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Purple Modern Carnival Day Poster.pdf<\/a>\",\"li_size\":\"<a>Size : 45.28MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

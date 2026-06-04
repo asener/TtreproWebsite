@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/376ba980-d16d-41c6-b4bb-325dc2a9037e\/file\/77492-ttrepro-6314-376ba980-d16d-41c6-b4bb-325dc2a9037e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/376ba980-d16d-41c6-b4bb-325dc2a9037e\/thumbnail\/77492-ttrepro-6314-376ba980-d16d-41c6-b4bb-325dc2a9037e_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023 outdoor Stoptober 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : 401.5cm<\/a>\",\"li_height\":\"<a>Height : 101.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

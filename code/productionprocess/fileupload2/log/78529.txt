@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78529","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/998a447d-f899-4750-a4fb-169ea2c8e5ed\/file\/78529-ttrepro-5774-998a447d-f899-4750-a4fb-169ea2c8e5ed.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/998a447d-f899-4750-a4fb-169ea2c8e5ed\/thumbnail\/78529-ttrepro-5774-998a447d-f899-4750-a4fb-169ea2c8e5ed.jpg\",\"size\":\"17.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAM bouw 01.jpg<\/a>\",\"li_size\":\"<a>Size : 16.89MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 899.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 254.03<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

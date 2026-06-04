@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91389","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/91389\/ca23c114-3530-468e-9d91-a88704e16295.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ca23c114-3530-468e-9d91-a88704e16295.jpg\",\"size\":\"2.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Solas cover IMO.png<\/a>\",\"li_size\":\"<a>Size : 2.24MB<\/a>\",\"li_width\":\"<a>Width : 103cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38915","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/38915\/7ce838ee-42b9-4e66-a5dd-8e573f47972f.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7ce838ee-42b9-4e66-a5dd-8e573f47972f\/7ce838ee-42b9-4e66-a5dd-8e573f47972f.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : REG140201_BeachflagVVV_60x195cm_231128_V03_OUTLINES_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.55MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

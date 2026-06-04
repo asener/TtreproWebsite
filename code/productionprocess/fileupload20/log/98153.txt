@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98153","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/98153\/a7d37df9-4e0a-489d-9d72-6345ebbb737b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a7d37df9-4e0a-489d-9d72-6345ebbb737b\/a7d37df9-4e0a-489d-9d72-6345ebbb737b.jpg\",\"size\":\"1.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2261185_IJFC_Mastvlag_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.47MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

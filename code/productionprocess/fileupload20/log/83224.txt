@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83224","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83224\/29a59fc6-98bb-4ad5-9d99-5eccc32c0ea0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/29a59fc6-98bb-4ad5-9d99-5eccc32c0ea0\/29a59fc6-98bb-4ad5-9d99-5eccc32c0ea0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2002 HDHYUNDAI_Straightflag_80x220cm_Links_sjabloon design_Blue.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

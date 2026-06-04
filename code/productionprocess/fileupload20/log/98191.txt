@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98191","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/98191\/1caf2b85-8250-484e-8367-71181fd477bd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1caf2b85-8250-484e-8367-71181fd477bd\/1caf2b85-8250-484e-8367-71181fd477bd.jpg\",\"size\":\"65.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : hasan erdem doek ( 302 cm X584cm).pdf<\/a>\",\"li_size\":\"<a>Size : 62.6MB<\/a>\",\"li_width\":\"<a>Width : 584cm<\/a>\",\"li_height\":\"<a>Height : 302cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

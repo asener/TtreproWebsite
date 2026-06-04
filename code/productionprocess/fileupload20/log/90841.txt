@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90841","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/90841\/47b3a46e-525e-473c-bc3f-e2fa057cd3ac.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/47b3a46e-525e-473c-bc3f-e2fa057cd3ac.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek 100x135 2025 schorslijst 2.eps<\/a>\",\"li_size\":\"<a>Size : 8.76MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

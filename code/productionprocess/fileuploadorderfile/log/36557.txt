@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36557","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8cfe2b-6540-45d9-9505-6a6c2482ee3e\/file\/36557-snellermedia-5792-dc8cfe2b-6540-45d9-9505-6a6c2482ee3e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8cfe2b-6540-45d9-9505-6a6c2482ee3e\/thumbnail\/36557-snellermedia-5792-dc8cfe2b-6540-45d9-9505-6a6c2482ee3e_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek sponsering.pdf<\/a>\",\"li_size\":\"<a>Size : 0.41MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

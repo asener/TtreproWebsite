@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86450","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/86450\/30f6f38a-f9c7-4afe-b779-07d7a1e5b63f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/30f6f38a-f9c7-4afe-b779-07d7a1e5b63f\/30f6f38a-f9c7-4afe-b779-07d7a1e5b63f.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ILK - 10th Anniversary banner.pdf<\/a>\",\"li_size\":\"<a>Size : 487.39MB<\/a>\",\"li_width\":\"<a>Width : 322cm<\/a>\",\"li_height\":\"<a>Height : 122cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

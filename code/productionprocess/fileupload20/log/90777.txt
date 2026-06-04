@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90777","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/90777\/0ead0c12-8705-4a6a-88b5-758dabe8fc1c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ead0c12-8705-4a6a-88b5-758dabe8fc1c\/0ead0c12-8705-4a6a-88b5-758dabe8fc1c.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WowHome-36,1x2m.pdf<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 3601cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

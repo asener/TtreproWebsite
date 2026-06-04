@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76703","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a0e77a6-0b14-4444-afa0-4712194c88e3\/file\/76703-ttrepro-6348-6a0e77a6-0b14-4444-afa0-4712194c88e3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a0e77a6-0b14-4444-afa0-4712194c88e3\/thumbnail\/76703-ttrepro-6348-6a0e77a6-0b14-4444-afa0-4712194c88e3_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen geveldoek 3400x1200.pdf<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 340.4cm<\/a>\",\"li_height\":\"<a>Height : 120.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

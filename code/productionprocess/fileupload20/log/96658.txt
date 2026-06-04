@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96658","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8964\/96658\/70e39363-62da-4de0-86e6-76af6f30d593.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/70e39363-62da-4de0-86e6-76af6f30d593\/70e39363-62da-4de0-86e6-76af6f30d593.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 250X75 WEIJTMANS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

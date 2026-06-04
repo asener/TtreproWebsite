@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0e17ed2b-bc2b-457c-a18d-be42b1efb1bc\/file\/35902-snellermedia-0-0e17ed2b-bc2b-457c-a18d-be42b1efb1bc.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0e17ed2b-bc2b-457c-a18d-be42b1efb1bc\/thumbnail\/35902-snellermedia-0-0e17ed2b-bc2b-457c-a18d-be42b1efb1bc.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Wim pensioen.jpg<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 180.19cm<\/a>\",\"li_dpi\":\"<a>Dpi : 10.24<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

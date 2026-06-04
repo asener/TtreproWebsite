@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85933","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5787\/85933\/ebb0a7f4-ca09-4741-8687-05d71bcd5a45.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ebb0a7f4-ca09-4741-8687-05d71bcd5a45\/ebb0a7f4-ca09-4741-8687-05d71bcd5a45.jpg\",\"size\":\"68.1 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag-MMBS-stok-links.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

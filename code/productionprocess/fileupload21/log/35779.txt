@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35779","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/05286064-1ee7-42ce-8de0-b64ed1e3ad9f\/file\/35779-snellermedia-5696-05286064-1ee7-42ce-8de0-b64ed1e3ad9f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/05286064-1ee7-42ce-8de0-b64ed1e3ad9f\/thumbnail\/35779-snellermedia-5696-05286064-1ee7-42ce-8de0-b64ed1e3ad9f_0.jpg\",\"size\":\"6.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M A R T E C H F E S T I V A L-MEDIUM-indoor.pdf<\/a>\",\"li_size\":\"<a>Size : 3.83MB<\/a>\",\"li_width\":\"<a>Width : 36.2cm<\/a>\",\"li_height\":\"<a>Height : 150.18cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

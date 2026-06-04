@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42023","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42023\/84c6462d-4315-4dd1-ac3d-c3cae74f5d1e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/84c6462d-4315-4dd1-ac3d-c3cae74f5d1e\/84c6462d-4315-4dd1-ac3d-c3cae74f5d1e.jpg\",\"size\":\"5.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 22012_SCHOONEMAN_PARK-SB_BANIER_100X300_v02.pdf<\/a>\",\"li_size\":\"<a>Size : 5.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

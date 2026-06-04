@@ -1,0 +1,10 @@
+-----------------
+{"qid":"94052","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/94052\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp voorzetbuffetten.pdf<\/a>\",\"li_size\":\"<a>Size : 107.68MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94052","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/94052\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9\/57d7576e-50f9-40e7-b0f4-a64d4f2296b9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp voorzetbuffetten.pdf<\/a>\",\"li_size\":\"<a>Size : 107.68MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

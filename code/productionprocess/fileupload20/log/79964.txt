@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79964","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/79964\/0ba6955b-c4de-48be-8b09-b11db1f925e1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ba6955b-c4de-48be-8b09-b11db1f925e1\/0ba6955b-c4de-48be-8b09-b11db1f925e1.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doeken podium - Carnaval 2024 - Hoofddoek - 1100x500cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.87MB<\/a>\",\"li_width\":\"<a>Width : 1100cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

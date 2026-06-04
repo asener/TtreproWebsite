@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77659","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ff610f8-c5ff-4a77-9a23-ec5b00b8f3c9\/file\/77659-ttrepro-5277-0ff610f8-c5ff-4a77-9a23-ec5b00b8f3c9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0ff610f8-c5ff-4a77-9a23-ec5b00b8f3c9\/thumbnail\/77659-ttrepro-5277-0ff610f8-c5ff-4a77-9a23-ec5b00b8f3c9_0.jpg\",\"size\":\"5.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek VMC.pdf<\/a>\",\"li_size\":\"<a>Size : 1.75MB<\/a>\",\"li_width\":\"<a>Width : 239.99cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

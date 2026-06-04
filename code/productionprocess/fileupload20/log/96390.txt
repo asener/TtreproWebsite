@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96390","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6071\/96390\/7295d289-478c-4d94-bd48-8f418f1cf726.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7295d289-478c-4d94-bd48-8f418f1cf726\/7295d289-478c-4d94-bd48-8f418f1cf726.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tricolore - doek 125x31cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 125cm<\/a>\",\"li_height\":\"<a>Height : 31cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

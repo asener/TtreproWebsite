@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95516","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9089\/95516\/a7f94c9c-04f9-459d-93d1-7d1c1fc3bfd4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a7f94c9c-04f9-459d-93d1-7d1c1fc3bfd4\/a7f94c9c-04f9-459d-93d1-7d1c1fc3bfd4.jpg\",\"size\":\"5.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YUNAK 400 x 35 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 5.0MB<\/a>\",\"li_width\":\"<a>Width : 35cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

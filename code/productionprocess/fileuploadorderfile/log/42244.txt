@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42244","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42244\/2d51fd91-44f3-48d6-b1d6-f5be78e0a8c2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2d51fd91-44f3-48d6-b1d6-f5be78e0a8c2\/2d51fd91-44f3-48d6-b1d6-f5be78e0a8c2.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER LI def.pdf<\/a>\",\"li_size\":\"<a>Size : 7.4MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

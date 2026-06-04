@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/94188\/1d15a607-975b-46a0-a672-c0fe25362927.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1d15a607-975b-46a0-a672-c0fe25362927\/1d15a607-975b-46a0-a672-c0fe25362927.jpg\",\"size\":\"41.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Renaissance.pdf<\/a>\",\"li_size\":\"<a>Size : 39.4MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 143cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

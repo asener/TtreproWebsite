@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/87348\/aea01bc8-1321-4e8d-9892-2def3632b770.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aea01bc8-1321-4e8d-9892-2def3632b770\/aea01bc8-1321-4e8d-9892-2def3632b770.jpg\",\"size\":\"14.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LED panel AMIS V2.0 drukbestand.pdf<\/a>\",\"li_size\":\"<a>Size : 14.23MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

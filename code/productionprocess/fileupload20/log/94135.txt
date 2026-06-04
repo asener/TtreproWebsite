@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94135","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/94135\/89fd50b0-dad3-4959-bfd6-b6f0606ac47a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89fd50b0-dad3-4959-bfd6-b6f0606ac47a\/89fd50b0-dad3-4959-bfd6-b6f0606ac47a.jpg\",\"size\":\"4.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2043 banierflag met tunnel 100x400cm Navy.pdf<\/a>\",\"li_size\":\"<a>Size : 4.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

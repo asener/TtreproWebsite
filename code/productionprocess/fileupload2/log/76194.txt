@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76194","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/54f03144-570f-4003-bce1-5ba32f2ddc18\/file\/76194-ttrepro-5958-54f03144-570f-4003-bce1-5ba32f2ddc18_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/54f03144-570f-4003-bce1-5ba32f2ddc18\/thumbnail\/76194-ttrepro-5958-54f03144-570f-4003-bce1-5ba32f2ddc18_0.jpg\",\"size\":\"54.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SpandoekDwars-Final-v2-achterhek.pdf<\/a>\",\"li_size\":\"<a>Size : 52.13MB<\/a>\",\"li_width\":\"<a>Width : 178.54cm<\/a>\",\"li_height\":\"<a>Height : 17.57cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

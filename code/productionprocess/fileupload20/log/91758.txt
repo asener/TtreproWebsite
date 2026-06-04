@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/91758\/ffe0d33b-9667-4d0f-91a0-9dd9bb41ce85.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ffe0d33b-9667-4d0f-91a0-9dd9bb41ce85.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Alldek 40 def spandoek.ai<\/a>\",\"li_size\":\"<a>Size : 117.86MB<\/a>\",\"li_width\":\"<a>Width : 185cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

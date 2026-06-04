@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94546","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/94546\/55b5cbf5-b2a7-4a14-a62e-efab0e7dd18d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/55b5cbf5-b2a7-4a14-a62e-efab0e7dd18d\/55b5cbf5-b2a7-4a14-a62e-efab0e7dd18d.jpg\",\"size\":\"29.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LIJNDEN-AW2026-150-50.pdf<\/a>\",\"li_size\":\"<a>Size : 28.01MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

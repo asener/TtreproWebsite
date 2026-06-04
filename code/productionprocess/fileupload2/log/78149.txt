@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78149","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d869cda1-99e5-46d8-87d3-5b7d48de97a8\/file\/78149-ttrepro-5866-d869cda1-99e5-46d8-87d3-5b7d48de97a8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d869cda1-99e5-46d8-87d3-5b7d48de97a8\/thumbnail\/78149-ttrepro-5866-d869cda1-99e5-46d8-87d3-5b7d48de97a8_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_mastvlag 150x225FCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 227.05cm<\/a>\",\"li_height\":\"<a>Height : 152.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

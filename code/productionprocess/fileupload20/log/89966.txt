@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89966","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/89966\/6582dafd-9da2-4dd8-9914-817186064a14.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6582dafd-9da2-4dd8-9914-817186064a14\/6582dafd-9da2-4dd8-9914-817186064a14.jpg\",\"size\":\"0.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2021-12 deel2-2 Print hoezen Cijfers 15 cm kleine finish   okser.pdf<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

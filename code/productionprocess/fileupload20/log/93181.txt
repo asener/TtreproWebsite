@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93181","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/93181\/8f377144-3107-4515-b191-6f99df1f180d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f377144-3107-4515-b191-6f99df1f180d\/8f377144-3107-4515-b191-6f99df1f180d.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KDW_Verhuisdoek_v4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.43MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84364","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/84364\/f464ef84-2101-44c6-ac3e-5edb6d09b7e6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f464ef84-2101-44c6-ac3e-5edb6d09b7e6\/f464ef84-2101-44c6-ac3e-5edb6d09b7e6.jpg\",\"size\":\"48.6 KB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen met 2024 logo 1200x4500mm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 450cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

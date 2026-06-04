@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87700","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/87700\/61846aa2-d1bd-488b-a8d5-e17b09b1ad8b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/61846aa2-d1bd-488b-a8d5-e17b09b1ad8b\/61846aa2-d1bd-488b-a8d5-e17b09b1ad8b.jpg\",\"size\":\"1.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : new style banier flag 6 stuks (98 cm X 400 cm ).pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 98cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

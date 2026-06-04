@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93951","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/93951\/5b56677a-e0fb-4174-9b42-b6dcd8bb2932.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/5b56677a-e0fb-4174-9b42-b6dcd8bb2932.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT_kantine-03.eps<\/a>\",\"li_size\":\"<a>Size : 9.92MB<\/a>\",\"li_width\":\"<a>Width : 795cm<\/a>\",\"li_height\":\"<a>Height : 104cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94903","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/94903\/b428cf41-cc67-4d1d-b2e5-15490ed772f7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b428cf41-cc67-4d1d-b2e5-15490ed772f7\/b428cf41-cc67-4d1d-b2e5-15490ed772f7.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Argus Clean Ammonia Europe Conference Side backdrop 20x10ft_50%.pdf<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

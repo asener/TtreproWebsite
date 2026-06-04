@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85040","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/85040\/102d4baf-5063-4a01-8456-4bffc75f7138.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/102d4baf-5063-4a01-8456-4bffc75f7138\/102d4baf-5063-4a01-8456-4bffc75f7138.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : frikandelbroodje.pdf<\/a>\",\"li_size\":\"<a>Size : 2.31MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

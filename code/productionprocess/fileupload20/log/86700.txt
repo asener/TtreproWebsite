@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86700","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/86700\/fac2bf75-0aa1-4f6c-afec-a89dd0df8868.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fac2bf75-0aa1-4f6c-afec-a89dd0df8868\/fac2bf75-0aa1-4f6c-afec-a89dd0df8868.jpg\",\"size\":\"0.7 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Careyn vlag2200x1400mm-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.68MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

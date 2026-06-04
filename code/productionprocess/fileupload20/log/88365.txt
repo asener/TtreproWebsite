@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88365","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/88365\/df1b0431-3c96-4eab-b4ce-65afeed39197.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/df1b0431-3c96-4eab-b4ce-65afeed39197\/df1b0431-3c96-4eab-b4ce-65afeed39197.jpg\",\"size\":\"14.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner hek Hanif.pdf<\/a>\",\"li_size\":\"<a>Size : 13.6MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

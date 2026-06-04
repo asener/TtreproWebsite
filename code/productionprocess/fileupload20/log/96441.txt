@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/96441\/b301dd1c-4a7a-4ce3-a566-7d4fccabcf5b.tif\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b301dd1c-4a7a-4ce3-a566-7d4fccabcf5b.jpg\",\"size\":\"3.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : behang almere 2500x7500mm_150dpi.tif<\/a>\",\"li_size\":\"<a>Size : 2965.67MB<\/a>\",\"li_width\":\"<a>Width : 750cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3ae2797e-5582-4dfe-96da-d1234ef5d650\/file\/78207-ttrepro-5701-3ae2797e-5582-4dfe-96da-d1234ef5d650_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3ae2797e-5582-4dfe-96da-d1234ef5d650\/thumbnail\/78207-ttrepro-5701-3ae2797e-5582-4dfe-96da-d1234ef5d650_0.jpg\",\"size\":\"88.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : def 1 x Banner leuk dat je er weer bent 286 x 86 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 84.75MB<\/a>\",\"li_width\":\"<a>Width : 286cm<\/a>\",\"li_height\":\"<a>Height : 86.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

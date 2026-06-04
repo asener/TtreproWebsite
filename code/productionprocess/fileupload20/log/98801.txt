@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98801","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/98801\/9fed7d0f-6230-4d0a-a240-ab2353fed332.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9fed7d0f-6230-4d0a-a240-ab2353fed332\/9fed7d0f-6230-4d0a-a240-ab2353fed332.jpg\",\"size\":\"6.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 Spandoek_WELKOM_180x120_V01.pdf<\/a>\",\"li_size\":\"<a>Size : 6.5MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

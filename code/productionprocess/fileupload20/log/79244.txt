@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79244","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5901\/79244\/9ae1be7b-bf69-4582-ae32-3e3a1ba3be1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9ae1be7b-bf69-4582-ae32-3e3a1ba3be1d\/9ae1be7b-bf69-4582-ae32-3e3a1ba3be1d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek_trapezium_MobileConcreteGroup_versie1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 334cm<\/a>\",\"li_height\":\"<a>Height : 244cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

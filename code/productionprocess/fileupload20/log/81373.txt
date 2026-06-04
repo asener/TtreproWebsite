@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5364\/81373\/19fb83bf-0381-419c-812f-f04c70b2d1f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/19fb83bf-0381-419c-812f-f04c70b2d1f6\/19fb83bf-0381-419c-812f-f04c70b2d1f6.jpg\",\"size\":\"2.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PP PeoplePadel Straightflag_80x315cm_Links C.pdf<\/a>\",\"li_size\":\"<a>Size : 2.75MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

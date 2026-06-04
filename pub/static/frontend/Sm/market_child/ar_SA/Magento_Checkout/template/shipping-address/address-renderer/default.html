@@ -1,0 +1,29 @@
+<!--
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+-->
+<div class="shipping-address-item" css="'selected-item' : isSelected() , 'not-selected-item':!isSelected()">
+    <text args="address().prefix"/> <text args="address().firstname"/> <text args="address().middlename"/>
+    <text args="address().lastname"/> <text args="address().suffix"/>, 
+    <text args="_.values(address().street).join(', ')"/> ,
+    <text args="address().city "/>, <span text="address().region"></span> <text args="address().postcode"/>, 
+    <text args="getCountryName(address().countryId)"/>, 
+    <a if="address().telephone" attr="'href': 'tel:' + address().telephone" text="address().telephone"></a>,
+
+    <each args="data: address().customAttributes, as: 'element'">
+        <text args="$parent.getCustomAttributeLabel(element)"/>,
+    </each>
+   
+    <button visible="address().isEditable()" type="button"
+            class="action edit-address-link"
+            click="editAddress">
+        <span translate="'Edit'"></span>
+    </button>
+    <!-- ko if: (!isSelected()) -->
+    <button type="button" click="selectAddress" class="action action-select-shipping-item">
+        <span translate="'Opslaan'"></span>
+    </button>
+    <!-- /ko -->
+</div>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80745","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/80745\/8ed8099b-0c57-4afe-ac11-44d54318cd10.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ed8099b-0c57-4afe-ac11-44d54318cd10\/8ed8099b-0c57-4afe-ac11-44d54318cd10.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Invictus_SmashGym_FrontlitDoek_385x150cm_1op1.pdf<\/a>\",\"li_size\":\"<a>Size : 1.0MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

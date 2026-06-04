@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40176","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5088\/40176\/86d41860-c3cb-4903-abb4-e33e2664a4ec.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/86d41860-c3cb-4903-abb4-e33e2664a4ec\/86d41860-c3cb-4903-abb4-e33e2664a4ec.jpg\",\"size\":\"21 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pamflet_Foodtruck.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

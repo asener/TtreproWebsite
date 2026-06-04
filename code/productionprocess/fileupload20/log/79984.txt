@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79984","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/79984\/e6b58863-0235-45dd-bbd7-4b37e46072d7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e6b58863-0235-45dd-bbd7-4b37e46072d7\/e6b58863-0235-45dd-bbd7-4b37e46072d7.jpg\",\"size\":\"0.5 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banierenholding.pdf<\/a>\",\"li_size\":\"<a>Size : 0.5MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

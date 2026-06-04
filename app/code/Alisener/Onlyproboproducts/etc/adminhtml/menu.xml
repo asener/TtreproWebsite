@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../Magento/Backend/etc/menu.xsd">
+    <menu>
+        <add id="Alisener_Onlyproboproducts::parent" title="Onlyproboproducts" module="Alisener_Onlyproboproducts" sortOrder="100" resource="Alisener_Onlyproboproducts::parent"/>
+		<add id="Alisener_Onlyproboproducts::aliseneronlyproboproducts" title="Only probo products" module="Alisener_Onlyproboproducts" sortOrder="20" parent="Alisener_Onlyproboproducts::parent" action="onlyproboproducts/aliseneronlyproboproducts" resource="Alisener_Onlyproboproducts::aliseneronlyproboproducts"/>
+
+    </menu>
+</config>

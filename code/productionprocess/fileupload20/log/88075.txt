@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88075","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/88075\/92b3812a-8f6a-4dfa-b388-8ac65fb36ac2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/92b3812a-8f6a-4dfa-b388-8ac65fb36ac2\/92b3812a-8f6a-4dfa-b388-8ac65fb36ac2.jpg\",\"size\":\"55.6 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vector-Logo CF Goes - 7.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

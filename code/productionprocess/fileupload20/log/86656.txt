@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86656","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/86656\/04798508-1530-4526-a7ee-3f6f7524942c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/04798508-1530-4526-a7ee-3f6f7524942c\/04798508-1530-4526-a7ee-3f6f7524942c.jpg\",\"size\":\"13.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Jaffa Jaffa.pdf<\/a>\",\"li_size\":\"<a>Size : 12.45MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

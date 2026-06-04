@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34597","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b29df4f0-3250-4d87-880a-d0ba860fa68a\/file\/34597-snellermedia-0-b29df4f0-3250-4d87-880a-d0ba860fa68a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b29df4f0-3250-4d87-880a-d0ba860fa68a\/thumbnail\/34597-snellermedia-0-b29df4f0-3250-4d87-880a-d0ba860fa68a_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BierenBijBonkie (4).pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

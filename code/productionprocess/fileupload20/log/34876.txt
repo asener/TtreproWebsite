@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34876","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18059902-cb93-4d4c-9f11-fba8b4e71d17\/file\/34876-snellermedia-0-18059902-cb93-4d4c-9f11-fba8b4e71d17.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18059902-cb93-4d4c-9f11-fba8b4e71d17\/thumbnail\/34876-snellermedia-0-18059902-cb93-4d4c-9f11-fba8b4e71d17.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Houthakker logo 3d.jpg<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 18.16cm<\/a>\",\"li_dpi\":\"<a>Dpi : 23.77<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34876","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18059902-cb93-4d4c-9f11-fba8b4e71d17\/file\/34876-snellermedia-0-18059902-cb93-4d4c-9f11-fba8b4e71d17.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18059902-cb93-4d4c-9f11-fba8b4e71d17\/thumbnail\/34876-snellermedia-0-18059902-cb93-4d4c-9f11-fba8b4e71d17.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Houthakker logo 3d.jpg<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 18.16cm<\/a>\",\"li_dpi\":\"<a>Dpi : 23.77<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

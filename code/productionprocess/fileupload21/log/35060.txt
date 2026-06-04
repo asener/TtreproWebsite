@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35060","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d9bee719-ae67-4320-8787-fb481d2b5059\/file\/35060-snellermedia-4814-d9bee719-ae67-4320-8787-fb481d2b5059_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d9bee719-ae67-4320-8787-fb481d2b5059\/thumbnail\/35060-snellermedia-4814-d9bee719-ae67-4320-8787-fb481d2b5059_0.jpg\",\"size\":\"10.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : roll up banner horti 3 final.pdf<\/a>\",\"li_size\":\"<a>Size : 10MB<\/a>\",\"li_width\":\"<a>Width : 86.11cm<\/a>\",\"li_height\":\"<a>Height : 201.12cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

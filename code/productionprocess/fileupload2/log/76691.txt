@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76691","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a52cdef1-0bb5-45d6-8a41-e9fb5bb75775\/file\/76691-ttrepro-6387-a52cdef1-0bb5-45d6-8a41-e9fb5bb75775.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a52cdef1-0bb5-45d6-8a41-e9fb5bb75775\/thumbnail\/76691-ttrepro-6387-a52cdef1-0bb5-45d6-8a41-e9fb5bb75775.jpg\",\"size\":\"39.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blokkerend doek_ttrepro.jpg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 12.7<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

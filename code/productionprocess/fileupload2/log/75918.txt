@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75918","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89203ebc-2dc9-43f9-b8ca-cd86a22d07d8\/file\/75918-ttrepro-6073-89203ebc-2dc9-43f9-b8ca-cd86a22d07d8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89203ebc-2dc9-43f9-b8ca-cd86a22d07d8\/thumbnail\/75918-ttrepro-6073-89203ebc-2dc9-43f9-b8ca-cd86a22d07d8_0.jpg\",\"size\":\"65.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner DJ Booth frontside_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 62.64MB<\/a>\",\"li_width\":\"<a>Width : 427.04cm<\/a>\",\"li_height\":\"<a>Height : 124.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90914","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/90914\/aba887d2-e774-4707-bf35-680eb7f8ef76.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aba887d2-e774-4707-bf35-680eb7f8ef76\/aba887d2-e774-4707-bf35-680eb7f8ef76.jpg\",\"size\":\"0.2 MB\",\"qty\":\"11\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-GELDERPOP-Bar_3380x1740_11stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 0.23MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

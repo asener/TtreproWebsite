@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77968","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2a743dc1-17d4-4e0b-ae7f-4c572cde1209\/file\/77968-ttrepro-5967-2a743dc1-17d4-4e0b-ae7f-4c572cde1209_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2a743dc1-17d4-4e0b-ae7f-4c572cde1209\/thumbnail\/77968-ttrepro-5967-2a743dc1-17d4-4e0b-ae7f-4c572cde1209_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : JSV - ING meshdoek 2000x8000mm - v1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 20cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

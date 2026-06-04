@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35453","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b18467f-6706-44c3-be94-aa48b0d25a88\/file\/35453-snellermedia-0-5b18467f-6706-44c3-be94-aa48b0d25a88_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b18467f-6706-44c3-be94-aa48b0d25a88\/thumbnail\/35453-snellermedia-0-5b18467f-6706-44c3-be94-aa48b0d25a88_0.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOUWHEKBANNER CES.pdf<\/a>\",\"li_size\":\"<a>Size : 6.94MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35453","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b18467f-6706-44c3-be94-aa48b0d25a88\/file\/35453-snellermedia-0-5b18467f-6706-44c3-be94-aa48b0d25a88_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5b18467f-6706-44c3-be94-aa48b0d25a88\/thumbnail\/35453-snellermedia-0-5b18467f-6706-44c3-be94-aa48b0d25a88_0.jpg\",\"size\":\"7.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOUWHEKBANNER CES.pdf<\/a>\",\"li_size\":\"<a>Size : 6.94MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

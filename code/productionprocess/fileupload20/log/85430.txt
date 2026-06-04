@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85430","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/85430\/055ca9d2-f320-4d33-b40f-3b01374a0a7e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/055ca9d2-f320-4d33-b40f-3b01374a0a7e\/055ca9d2-f320-4d33-b40f-3b01374a0a7e.jpg\",\"size\":\"80.1 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hekwerkbanner_338x174_PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

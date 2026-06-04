@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34671","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bc7a8733-d5a5-4de2-b1d0-1af31660a23e\/file\/34671-snellermedia-0-bc7a8733-d5a5-4de2-b1d0-1af31660a23e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bc7a8733-d5a5-4de2-b1d0-1af31660a23e\/thumbnail\/34671-snellermedia-0-bc7a8733-d5a5-4de2-b1d0-1af31660a23e_0.jpg\",\"size\":\"21.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Books pop.pdf<\/a>\",\"li_size\":\"<a>Size : 20.63MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 208cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

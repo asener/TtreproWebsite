@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/92887\/e094eed6-885a-4037-a4a4-24402b80801f.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e094eed6-885a-4037-a4a4-24402b80801f.jpg\",\"size\":\"42.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek Mondzorg.ai<\/a>\",\"li_size\":\"<a>Size : 40.33MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

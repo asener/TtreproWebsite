@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85926","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/85926\/629fca5b-36f3-43ba-9ded-c3073535cdd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/629fca5b-36f3-43ba-9ded-c3073535cdd6\/629fca5b-36f3-43ba-9ded-c3073535cdd6.jpg\",\"size\":\"8.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Camlicakitap spandoek stand 97x240_3.pdf<\/a>\",\"li_size\":\"<a>Size : 8.1MB<\/a>\",\"li_width\":\"<a>Width : 97cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

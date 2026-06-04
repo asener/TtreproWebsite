@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/83141\/19b601bc-c525-49e9-a2e7-662ef127234d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/19b601bc-c525-49e9-a2e7-662ef127234d\/19b601bc-c525-49e9-a2e7-662ef127234d.jpg\",\"size\":\"3.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen 4x frontlitdoek 1700x1110 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.31MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

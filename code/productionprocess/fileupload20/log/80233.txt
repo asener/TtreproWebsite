@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6276\/80233\/aaabcf0d-c01e-4ac3-94f8-0af60e17717e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aaabcf0d-c01e-4ac3-94f8-0af60e17717e\/aaabcf0d-c01e-4ac3-94f8-0af60e17717e.jpg\",\"size\":\"28.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LOCATIETEKENING 70X50.pdf<\/a>\",\"li_size\":\"<a>Size : 27.26MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

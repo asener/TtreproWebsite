@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82147","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/82147\/76ef6a65-7751-4c78-b9de-b440c9ee5f44.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/76ef6a65-7751-4c78-b9de-b440c9ee5f44\/76ef6a65-7751-4c78-b9de-b440c9ee5f44.jpg\",\"size\":\"42.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Royal Fuar_300x75-p2.pdf<\/a>\",\"li_size\":\"<a>Size : 40.17MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

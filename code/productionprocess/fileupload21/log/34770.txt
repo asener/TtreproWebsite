@@ -1,0 +1,15 @@
+-----------------
+{"qid":"34770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/file\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/thumbnail\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 26-07-2023_08-26-28_2Mnc_mgPBPXaym910bj_GK9tHTLQORVDyB_dSsm.jpg<\/a>\",\"li_size\":\"<a>Size : 2.1MB<\/a>\",\"li_width\":\"<a>Width : 44cm<\/a>\",\"li_height\":\"<a>Height : 21.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 190.79<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/file\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/thumbnail\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"size\":\"2.2 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 26-07-2023_08-26-28_2Mnc_mgPBPXaym910bj_GK9tHTLQORVDyB_dSsm.jpg<\/a>\",\"li_size\":\"<a>Size : 2.1MB<\/a>\",\"li_width\":\"<a>Width : 44cm<\/a>\",\"li_height\":\"<a>Height : 21.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 190.79<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/file\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc8b9b37-028b-4525-9d28-6a798ed755ad\/thumbnail\/34770-snellermedia-0-dc8b9b37-028b-4525-9d28-6a798ed755ad.jpg\",\"size\":\"2.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 26-07-2023_08-26-28_2Mnc_mgPBPXaym910bj_GK9tHTLQORVDyB_dSsm.jpg<\/a>\",\"li_size\":\"<a>Size : 2.1MB<\/a>\",\"li_width\":\"<a>Width : 44cm<\/a>\",\"li_height\":\"<a>Height : 21.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 190.79<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

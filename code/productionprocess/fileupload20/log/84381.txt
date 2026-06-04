@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84381","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/84381\/8cdfdb3b-6f0c-4915-8b82-10e9526a8bc8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8cdfdb3b-6f0c-4915-8b82-10e9526a8bc8\/8cdfdb3b-6f0c-4915-8b82-10e9526a8bc8.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Korrelzout banner.pdf<\/a>\",\"li_size\":\"<a>Size : 1.88MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

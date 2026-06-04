@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34673","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/152c2a4f-b05c-49b0-952a-abb5b2170d6a\/file\/34673-snellermedia-0-152c2a4f-b05c-49b0-952a-abb5b2170d6a.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/152c2a4f-b05c-49b0-952a-abb5b2170d6a\/thumbnail\/34673-snellermedia-0-152c2a4f-b05c-49b0-952a-abb5b2170d6a.jpg\",\"size\":\"15 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : stephanie vlag.jpg<\/a>\",\"li_size\":\"<a>Size : 14.33MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 300.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

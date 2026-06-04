@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5df6795f-aa7c-4a19-af2b-1038c5d602df\/file\/78319-ttrepro-5701-5df6795f-aa7c-4a19-af2b-1038c5d602df_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5df6795f-aa7c-4a19-af2b-1038c5d602df\/thumbnail\/78319-ttrepro-5701-5df6795f-aa7c-4a19-af2b-1038c5d602df_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dorpshuis Sinterklaas poster 2023 banner 250x129.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 252.34cm<\/a>\",\"li_height\":\"<a>Height : 131.34cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

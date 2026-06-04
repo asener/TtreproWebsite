@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34969","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ca9545c-2ef7-4a09-8bd9-9ec7ae29f796\/file\/34969-snellermedia-0-6ca9545c-2ef7-4a09-8bd9-9ec7ae29f796.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6ca9545c-2ef7-4a09-8bd9-9ec7ae29f796\/thumbnail\/34969-snellermedia-0-6ca9545c-2ef7-4a09-8bd9-9ec7ae29f796.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 11 sharrivar CPI.jpg<\/a>\",\"li_size\":\"<a>Size : 364.89MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 266.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 762<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

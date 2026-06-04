@@ -1,0 +1,15 @@
+-----------------
+{"qid":"76946","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e8978004-4ae2-4556-9c16-9e15e6c84cfd\/file\/76946-ttrepro-6276-e8978004-4ae2-4556-9c16-9e15e6c84cfd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/e8978004-4ae2-4556-9c16-9e15e6c84cfd\/thumbnail\/76946-ttrepro-6276-e8978004-4ae2-4556-9c16-9e15e6c84cfd_0.jpg\",\"size\":\"70.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 320 X 260 MET KLITTEBAND.pdf<\/a>\",\"li_size\":\"<a>Size : 66.33MB<\/a>\",\"li_width\":\"<a>Width : 160.02cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76946","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a024e65f-88d4-43d3-9a74-0333bdaaf187\/file\/76946-ttrepro-6276-a024e65f-88d4-43d3-9a74-0333bdaaf187.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a024e65f-88d4-43d3-9a74-0333bdaaf187\/thumbnail\/76946-ttrepro-6276-a024e65f-88d4-43d3-9a74-0333bdaaf187.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 320 X 260 MET KLITTEBAND LOGO PAD3L.ai<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76946","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbe966be-d0f9-4c4d-b921-51dfdd7fb827\/file\/76946-ttrepro-6276-cbe966be-d0f9-4c4d-b921-51dfdd7fb827.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbe966be-d0f9-4c4d-b921-51dfdd7fb827\/thumbnail\/76946-ttrepro-6276-cbe966be-d0f9-4c4d-b921-51dfdd7fb827.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 320 X 260 MET KLITTEBAND PIP LOGO.ai<\/a>\",\"li_size\":\"<a>Size : 1.1MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

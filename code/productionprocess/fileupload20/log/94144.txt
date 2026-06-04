@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94144","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9065\/94144\/f1c852a6-ce1f-4958-9b91-cf2b4026e141.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f1c852a6-ce1f-4958-9b91-cf2b4026e141\/f1c852a6-ce1f-4958-9b91-cf2b4026e141.jpg\",\"size\":\"22.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEXU_banner-cretan-prince-5486x3000 mm op.pdf<\/a>\",\"li_size\":\"<a>Size : 21.13MB<\/a>\",\"li_width\":\"<a>Width : 574cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

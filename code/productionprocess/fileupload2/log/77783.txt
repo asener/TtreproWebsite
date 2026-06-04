@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77783","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/59277329-1306-44d0-88d4-b89d35977782\/file\/77783-ttrepro-5860-59277329-1306-44d0-88d4-b89d35977782_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/59277329-1306-44d0-88d4-b89d35977782\/thumbnail\/77783-ttrepro-5860-59277329-1306-44d0-88d4-b89d35977782_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TREBBE 3350 X 1750 aangepast RAL1018.pdf<\/a>\",\"li_size\":\"<a>Size : 0.6MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

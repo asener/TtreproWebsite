@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/84530\/eff20036-e011-489e-9572-a41992139b1f.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/eff20036-e011-489e-9572-a41992139b1f.jpg\",\"size\":\"74 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Edelweiss schapen.ai<\/a>\",\"li_size\":\"<a>Size : 70.61MB<\/a>\",\"li_width\":\"<a>Width : 324cm<\/a>\",\"li_height\":\"<a>Height : 234cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

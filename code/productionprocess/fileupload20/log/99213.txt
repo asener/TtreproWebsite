@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99213","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5964\/99213\/0f8dd0c2-d990-4c5c-bb95-f7bd83e1e834.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f8dd0c2-d990-4c5c-bb95-f7bd83e1e834\/0f8dd0c2-d990-4c5c-bb95-f7bd83e1e834.jpg\",\"size\":\"5.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HOV Pride zeildoek 14 m.pdf<\/a>\",\"li_size\":\"<a>Size : 5.28MB<\/a>\",\"li_width\":\"<a>Width : 1400cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

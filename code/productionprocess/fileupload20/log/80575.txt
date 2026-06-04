@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80575","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8885\/80575\/d077a03e-327d-448f-b0a6-fa7ac8d0c68f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d077a03e-327d-448f-b0a6-fa7ac8d0c68f.jpg\",\"size\":\"14.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Panorama door de honingraad.jpg<\/a>\",\"li_size\":\"<a>Size : 13.71MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80481","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80481\/41c81ef0-e10b-4768-9b7d-a3f9efaf9656.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/41c81ef0-e10b-4768-9b7d-a3f9efaf9656\/41c81ef0-e10b-4768-9b7d-a3f9efaf9656.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Water415x230.pdf<\/a>\",\"li_size\":\"<a>Size : 125.84MB<\/a>\",\"li_width\":\"<a>Width : 415cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

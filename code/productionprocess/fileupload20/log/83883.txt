@@ -1,0 +1,15 @@
+-----------------
+{"qid":"83883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/83883\/c921d9c3-7742-4947-a4a5-85fd451d5ca4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c921d9c3-7742-4947-a4a5-85fd451d5ca4\/c921d9c3-7742-4947-a4a5-85fd451d5ca4.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : defqonGRAB.pdf<\/a>\",\"li_size\":\"<a>Size : 133.83MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/83883\/c921d9c3-7742-4947-a4a5-85fd451d5ca4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c921d9c3-7742-4947-a4a5-85fd451d5ca4\/c921d9c3-7742-4947-a4a5-85fd451d5ca4.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : defqonGRAB.pdf<\/a>\",\"li_size\":\"<a>Size : 133.83MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/83883\/f431ea69-8f85-486e-8e02-a92cd944048d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f431ea69-8f85-486e-8e02-a92cd944048d\/f431ea69-8f85-486e-8e02-a92cd944048d.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : defqonGRAB.pdf<\/a>\",\"li_size\":\"<a>Size : 133.83MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

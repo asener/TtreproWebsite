@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93057","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93057\/fc13096e-7e44-4be5-8e0b-ea4386df05d3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc13096e-7e44-4be5-8e0b-ea4386df05d3\/fc13096e-7e44-4be5-8e0b-ea4386df05d3.jpg\",\"size\":\"0.1 GB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HY-MH-00096-Marketing Kit B-X_Pull Up Banner_850x2250mm AW-4-5.5T_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 96.64MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

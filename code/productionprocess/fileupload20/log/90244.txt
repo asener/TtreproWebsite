@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90244","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/90244\/64657f66-0f32-4a81-a1fd-216b393a3cb7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/64657f66-0f32-4a81-a1fd-216b393a3cb7\/64657f66-0f32-4a81-a1fd-216b393a3cb7.jpg\",\"size\":\"3.2 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhek spandoek groot_teksthorizontaal.pdf<\/a>\",\"li_size\":\"<a>Size : 3.08MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

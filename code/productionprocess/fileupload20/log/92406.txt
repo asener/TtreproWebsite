@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5855\/92406\/7be1795e-e3e7-4b4f-ba8a-d47317de471f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7be1795e-e3e7-4b4f-ba8a-d47317de471f\/7be1795e-e3e7-4b4f-ba8a-d47317de471f.jpg\",\"size\":\"35.8 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek VI 2000x1000 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

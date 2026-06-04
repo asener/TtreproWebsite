@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77566","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8ca0d3c1-c21d-448b-9916-cbca201d21fb\/file\/77566-ttrepro-5701-8ca0d3c1-c21d-448b-9916-cbca201d21fb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8ca0d3c1-c21d-448b-9916-cbca201d21fb\/thumbnail\/77566-ttrepro-5701-8ca0d3c1-c21d-448b-9916-cbca201d21fb_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 16-2004_mesh spandoek_300 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

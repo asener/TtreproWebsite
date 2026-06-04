@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92524","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/92524\/5cabddea-e90e-45fb-99c9-2dd59b93119c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5cabddea-e90e-45fb-99c9-2dd59b93119c\/5cabddea-e90e-45fb-99c9-2dd59b93119c.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_Banner_Jaarmarktfestival_580x70cm_10%_ZonderAfloop_ZonderSnijtekens.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90938","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/90938\/14770a7e-95f3-4335-a4dc-de1be8cbef2d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/14770a7e-95f3-4335-a4dc-de1be8cbef2d\/14770a7e-95f3-4335-a4dc-de1be8cbef2d.jpg\",\"size\":\"76.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NM250408 BB Erfgoed Volmolen 280x145_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 72.67MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

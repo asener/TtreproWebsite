@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84327","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/84327\/85ca21c6-8db3-4f4a-b3e3-ca87fd5a8aaf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85ca21c6-8db3-4f4a-b3e3-ca87fd5a8aaf\/85ca21c6-8db3-4f4a-b3e3-ca87fd5a8aaf.jpg\",\"size\":\"1.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen 2x frontlitdoek 2700x1820 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.8MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84531","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/84531\/2d131173-9377-4a99-a3d4-103c21a6491b.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2d131173-9377-4a99-a3d4-103c21a6491b.jpg\",\"size\":\"55.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kampioens spandoek.ai<\/a>\",\"li_size\":\"<a>Size : 53.3MB<\/a>\",\"li_width\":\"<a>Width : 228cm<\/a>\",\"li_height\":\"<a>Height : 197cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

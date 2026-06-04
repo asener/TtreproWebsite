@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79247","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6131\/79247\/6c2948cb-85ef-4f82-ac0d-eec82dc84cc4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6c2948cb-85ef-4f82-ac0d-eec82dc84cc4\/6c2948cb-85ef-4f82-ac0d-eec82dc84cc4.jpg\",\"size\":\"18.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Welkom in het vernieuwde Makado_03.pdf<\/a>\",\"li_size\":\"<a>Size : 17.67MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 258cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

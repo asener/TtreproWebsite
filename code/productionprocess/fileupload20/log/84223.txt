@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84223","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/84223\/bcfbb740-e055-461a-83d3-8a18c9f40c23.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bcfbb740-e055-461a-83d3-8a18c9f40c23\/bcfbb740-e055-461a-83d3-8a18c9f40c23.jpg\",\"size\":\"90.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Taurus_Banner_CMYK_VST_315x500cm.pdf<\/a>\",\"li_size\":\"<a>Size : 86.64MB<\/a>\",\"li_width\":\"<a>Width : 315cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

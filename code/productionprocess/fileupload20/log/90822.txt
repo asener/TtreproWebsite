@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90822","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8803\/90822\/13c9fcdb-5eb0-4081-af6a-c44c0f23ec9f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/13c9fcdb-5eb0-4081-af6a-c44c0f23ec9f\/13c9fcdb-5eb0-4081-af6a-c44c0f23ec9f.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag_DDB_DRUCK_NEU.pdf<\/a>\",\"li_size\":\"<a>Size : 3.19MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

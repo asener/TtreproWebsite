@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86403","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/86403\/6641d1fd-8c37-4d38-a9c2-fca2ae5d280a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6641d1fd-8c37-4d38-a9c2-fca2ae5d280a\/6641d1fd-8c37-4d38-a9c2-fca2ae5d280a.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sigma_FrontlitDoek_ogen30_2024_4100x960.pdf<\/a>\",\"li_size\":\"<a>Size : 0.91MB<\/a>\",\"li_width\":\"<a>Width : 410cm<\/a>\",\"li_height\":\"<a>Height : 96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

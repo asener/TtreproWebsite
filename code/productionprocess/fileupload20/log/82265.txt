@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82265","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/82265\/b4b65d58-0bd0-423d-a778-104f30f9a1da.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4b65d58-0bd0-423d-a778-104f30f9a1da\/b4b65d58-0bd0-423d-a778-104f30f9a1da.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT (TARRAS) SABRINA.pdf<\/a>\",\"li_size\":\"<a>Size : 6.92MB<\/a>\",\"li_width\":\"<a>Width : 171cm<\/a>\",\"li_height\":\"<a>Height : 51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

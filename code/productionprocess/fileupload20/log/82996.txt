@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82996","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/82996\/2fe0d121-5867-403e-94f4-d87c37493733.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2fe0d121-5867-403e-94f4-d87c37493733\/2fe0d121-5867-403e-94f4-d87c37493733.jpg\",\"size\":\"0.4 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : oostborg-3x335x175.pdf<\/a>\",\"li_size\":\"<a>Size : 389.49MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

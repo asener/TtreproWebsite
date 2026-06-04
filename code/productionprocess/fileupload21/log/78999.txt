@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78999","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ba011f13-1aea-460a-b1d9-773da3a3adf9\/file\/ba011f13-1aea-460a-b1d9-773da3a3adf9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/ba011f13-1aea-460a-b1d9-773da3a3adf9\/thumbnail\/ba011f13-1aea-460a-b1d9-773da3a3adf9_0.jpg\",\"size\":\"6.7 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT Bouwhekdoek 338 x 174 Hellevoetsluis-Brielle HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.41MB<\/a>\",\"li_width\":\"<a>Width : 348.02cm<\/a>\",\"li_height\":\"<a>Height : 184.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34468","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b6378128-a769-416f-8dd4-bd5a7186fe53\/file\/34468-snellermedia-5489-b6378128-a769-416f-8dd4-bd5a7186fe53.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b6378128-a769-416f-8dd4-bd5a7186fe53\/thumbnail\/34468-snellermedia-5489-b6378128-a769-416f-8dd4-bd5a7186fe53.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beursstand_Spandoek_Links_460x325cm.ai<\/a>\",\"li_size\":\"<a>Size : 1.41MB<\/a>\",\"li_width\":\"<a>Width : 459.99cm<\/a>\",\"li_height\":\"<a>Height : 325.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

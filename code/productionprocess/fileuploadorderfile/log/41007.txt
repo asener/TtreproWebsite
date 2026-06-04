@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41007","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5761\/41007\/334918ba-ab11-46d0-a587-02e924f1622d.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/334918ba-ab11-46d0-a587-02e924f1622d\/334918ba-ab11-46d0-a587-02e924f1622d.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2000\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Elderflower Sticker Tray Slim Can 12x250ML 160x65mm v3.pdf<\/a>\",\"li_size\":\"<a>Size : 1.65MB<\/a>\",\"li_width\":\"<a>Width : 16cm<\/a>\",\"li_height\":\"<a>Height : 6.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

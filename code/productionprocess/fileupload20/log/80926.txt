@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80926","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/80926\/cfb65f4e-1418-42ff-a525-e6bb808b1829.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cfb65f4e-1418-42ff-a525-e6bb808b1829\/cfb65f4e-1418-42ff-a525-e6bb808b1829.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : calisma.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

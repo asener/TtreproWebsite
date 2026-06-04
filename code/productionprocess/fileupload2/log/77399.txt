@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77399","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c05ce49e-10d1-48d9-8537-ecfb0531073a\/file\/77399-ttrepro-6242-c05ce49e-10d1-48d9-8537-ecfb0531073a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c05ce49e-10d1-48d9-8537-ecfb0531073a\/thumbnail\/77399-ttrepro-6242-c05ce49e-10d1-48d9-8537-ecfb0531073a_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek - Naessens Derby Cup 23-24 (3).pdf<\/a>\",\"li_size\":\"<a>Size : 2.23MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

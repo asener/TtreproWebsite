@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83225","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83225\/34127f76-269c-4b89-8195-0ee50f784c58.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/34127f76-269c-4b89-8195-0ee50f784c58.jpg\",\"size\":\"80.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2005 HY_CE_00397_Pull Up Banner_85x200mm.jpg<\/a>\",\"li_size\":\"<a>Size : 76.64MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

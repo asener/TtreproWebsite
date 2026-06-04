@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92890","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/92890\/9f4f1b7d-2b66-4d31-a61f-0d88bac9b2f4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9f4f1b7d-2b66-4d31-a61f-0d88bac9b2f4\/9f4f1b7d-2b66-4d31-a61f-0d88bac9b2f4.jpg\",\"size\":\"18.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amersfoort Hali Kampanyasi 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 17.41MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/83479\/43abd228-ea03-45ee-a43a-261c61637f1e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/43abd228-ea03-45ee-a43a-261c61637f1e\/43abd228-ea03-45ee-a43a-261c61637f1e.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"RAL 1028\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen bouwhekdoek vacatures 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92809","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/92809\/0f46d1bd-174e-435f-82a8-1e828db4a1a5.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/0f46d1bd-174e-435f-82a8-1e828db4a1a5.jpg\",\"size\":\"88.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek Proef de zomer.ai<\/a>\",\"li_size\":\"<a>Size : 84.53MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

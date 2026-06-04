@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84328","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/84328\/efb428f3-6fc5-43b3-9a02-7d3ce5fc6346.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/efb428f3-6fc5-43b3-9a02-7d3ce5fc6346\/efb428f3-6fc5-43b3-9a02-7d3ce5fc6346.jpg\",\"size\":\"1.9 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen 5x frontlitdoek 1700x1110 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.8MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 111cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"41092","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41092\/b7691908-4bb1-42b7-9167-39e06f9fdfca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/b7691908-4bb1-42b7-9167-39e06f9fdfca\/b7691908-4bb1-42b7-9167-39e06f9fdfca.jpg\",\"size\":\"12.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.pdf<\/a>\",\"li_size\":\"<a>Size : 12.3MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41092","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41092\/52d7b9db-2ffb-4195-8fb0-446a07265420.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/52d7b9db-2ffb-4195-8fb0-446a07265420\/52d7b9db-2ffb-4195-8fb0-446a07265420.jpg\",\"size\":\"12.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.pdf<\/a>\",\"li_size\":\"<a>Size : 12.3MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41092","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41092\/52d7b9db-2ffb-4195-8fb0-446a07265420.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/52d7b9db-2ffb-4195-8fb0-446a07265420\/52d7b9db-2ffb-4195-8fb0-446a07265420.jpg\",\"size\":\"13.5 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.pdf<\/a>\",\"li_size\":\"<a>Size : 12.3MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

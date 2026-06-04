@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6618\/93155\/8b45d1a0-20fe-4bc1-93f9-d391c0ade20a.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/8b45d1a0-20fe-4bc1-93f9-d391c0ade20a.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TY25_ttr.jpg<\/a>\",\"li_size\":\"<a>Size : 192.16MB<\/a>\",\"li_width\":\"<a>Width : 790cm<\/a>\",\"li_height\":\"<a>Height : 345cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

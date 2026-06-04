@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84033","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/84033\/942c995c-da03-437d-a07d-4a267d821a2e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/942c995c-da03-437d-a07d-4a267d821a2e\/942c995c-da03-437d-a07d-4a267d821a2e.jpg\",\"size\":\"26 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2 bayrak   2 sopa setinden lazim.pdf<\/a>\",\"li_size\":\"<a>Size : 24.81MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

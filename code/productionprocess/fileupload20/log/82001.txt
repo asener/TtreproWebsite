@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6320\/82001\/63e73931-1467-4a1a-8c21-50909f79115a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/63e73931-1467-4a1a-8c21-50909f79115a\/63e73931-1467-4a1a-8c21-50909f79115a.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 04-recht-3x1meter.pdf<\/a>\",\"li_size\":\"<a>Size : 131.06MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

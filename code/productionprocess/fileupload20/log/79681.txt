@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79681","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6320\/79681\/ae50e3bd-6b79-452a-bf33-f570ff4c19b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ae50e3bd-6b79-452a-bf33-f570ff4c19b1\/ae50e3bd-6b79-452a-bf33-f570ff4c19b1.jpg\",\"size\":\"87.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 01-vlag-120x400 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 83.63MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

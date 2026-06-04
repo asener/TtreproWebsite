@@ -1,0 +1,10 @@
+-----------------
+{"qid":"97008","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/97008\/33dd1f11-7b1c-4981-88ce-6fd4b695664b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/33dd1f11-7b1c-4981-88ce-6fd4b695664b\/33dd1f11-7b1c-4981-88ce-6fd4b695664b.jpg\",\"size\":\"22.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jet 25.pdf<\/a>\",\"li_size\":\"<a>Size : 21.58MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"97008","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5552\/97008\/33dd1f11-7b1c-4981-88ce-6fd4b695664b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/33dd1f11-7b1c-4981-88ce-6fd4b695664b\/33dd1f11-7b1c-4981-88ce-6fd4b695664b.jpg\",\"size\":\"23.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jet 25.pdf<\/a>\",\"li_size\":\"<a>Size : 21.58MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

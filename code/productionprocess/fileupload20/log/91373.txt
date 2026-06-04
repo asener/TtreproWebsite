@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/91373\/493bcde6-6964-49ba-ab8e-6b71ee5aa866.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/493bcde6-6964-49ba-ab8e-6b71ee5aa866\/493bcde6-6964-49ba-ab8e-6b71ee5aa866.jpg\",\"size\":\"28.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 400 x 180 cm spandoek sade 4 tarafinda ring.pdf<\/a>\",\"li_size\":\"<a>Size : 27.37MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

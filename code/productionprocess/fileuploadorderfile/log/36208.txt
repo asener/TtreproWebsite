@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36208","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2020ecfa-7ff0-4c87-a465-12813975db4c\/file\/36208-snellermedia-5774-2020ecfa-7ff0-4c87-a465-12813975db4c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2020ecfa-7ff0-4c87-a465-12813975db4c\/thumbnail\/36208-snellermedia-5774-2020ecfa-7ff0-4c87-a465-12813975db4c_0.jpg\",\"size\":\"30.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Saskia3.pdf<\/a>\",\"li_size\":\"<a>Size : 28.91MB<\/a>\",\"li_width\":\"<a>Width : 90.49cm<\/a>\",\"li_height\":\"<a>Height : 180.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

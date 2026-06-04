@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 50 50" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+<style type="text/css">
+	.st0{clip-path:url(#SVGID_00000136370290360108451140000007108138570892510374_);fill:none;stroke:#004161;stroke-width:0.8;}
+	.st1{clip-path:url(#SVGID_00000084488135799484068200000000037387692540156574_);fill:none;stroke:#004161;stroke-width:0.8;}
+	.st2{clip-path:url(#SVGID_00000023988969094048189840000014869806070701646764_);fill:none;stroke:#004161;stroke-width:0.8;}
+	.st3{fill:none;stroke:#004161;stroke-width:0.8;}
+	.st4{clip-path:url(#SVGID_00000106836600012915044470000015365956466588901821_);fill:none;stroke:#004161;stroke-width:2;}
+	.st5{clip-path:url(#SVGID_00000093860317407182306720000008936889901646878862_);fill:none;stroke:#004161;stroke-width:2;}
+</style>
+<g>
+	<g>
+		<g>
+			<defs>
+				<rect id="SVGID_1_" x="1.8" y="0" width="46.4" height="50.1"/>
+			</defs>
+			<clipPath id="SVGID_00000070825767272846262700000013519632786255781036_">
+				<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<polygon style="clip-path:url(#SVGID_00000070825767272846262700000013519632786255781036_);fill:none;stroke:#004161;stroke-width:0.8;" points="
+				2.1,34.9 24.1,49.8 47.8,34.9 47.9,11.1 24.3,23.9 2.1,11.6 			"/>
+		</g>
+		<g>
+			<defs>
+				<rect id="SVGID_00000103263647977723250550000008858746038431937425_" x="1.8" y="0" width="46.4" height="50.1"/>
+			</defs>
+			<clipPath id="SVGID_00000119094078855556297850000004248750015133502356_">
+				<use xlink:href="#SVGID_00000103263647977723250550000008858746038431937425_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<polyline style="clip-path:url(#SVGID_00000119094078855556297850000004248750015133502356_);fill:none;stroke:#004161;stroke-width:0.8;" points="
+				2,11.4 24.3,0.4 48,10.9 			"/>
+		</g>
+		<g>
+			<defs>
+				<rect id="SVGID_00000132053283345634401450000000723234611811976087_" x="1.8" y="0" width="46.4" height="50.1"/>
+			</defs>
+			<clipPath id="SVGID_00000062165170281570788640000016100798859556269993_">
+				<use xlink:href="#SVGID_00000132053283345634401450000000723234611811976087_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<line style="clip-path:url(#SVGID_00000062165170281570788640000016100798859556269993_);fill:none;stroke:#004161;stroke-width:0.8;" x1="24.3" y1="23.9" x2="24.3" y2="49.5"/>
+		</g>
+	</g>
+	<polygon class="st3" points="10.4,16.3 32.7,4.2 39,6.9 17,19.8 	"/>
+	<g>
+		<g>
+			<defs>
+				<rect id="SVGID_00000031172620226737096980000006519019976657609350_" x="1.8" y="0" width="46.4" height="50.1"/>
+			</defs>
+			<clipPath id="SVGID_00000056420210371007096130000005704172868216064185_">
+				<use xlink:href="#SVGID_00000031172620226737096980000006519019976657609350_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<path style="clip-path:url(#SVGID_00000056420210371007096130000005704172868216064185_);fill:none;stroke:#004161;stroke-width:2;" d="
+				M40.5,23.3l-2.2,0c0,0-4.4-0.3-4.4,3.5v9.6"/>
+		</g>
+		<g>
+			<defs>
+				<rect id="SVGID_00000016793859962111073110000003904647900297851563_" x="0.8" y="0" width="49.4" height="50.1"/>
+			</defs>
+			<clipPath id="SVGID_00000182523030751150998330000014117290963939588508_">
+				<use xlink:href="#SVGID_00000016793859962111073110000003904647900297851563_"  style="overflow:visible;"/>
+			</clipPath>
+			
+				<polyline style="clip-path:url(#SVGID_00000182523030751150998330000014117290963939588508_);fill:none;stroke:#004161;stroke-width:2;" points="
+				37.5,32.5 33.9,36.3 30.3,32.5 			"/>
+		</g>
+	</g>
+</g>
+</svg>

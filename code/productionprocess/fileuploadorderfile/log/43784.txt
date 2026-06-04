@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43784","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43784\/7ff956e9-f7f2-4974-b1bb-2fb6252a0736.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7ff956e9-f7f2-4974-b1bb-2fb6252a0736\/7ff956e9-f7f2-4974-b1bb-2fb6252a0736.jpg\",\"size\":\"47 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NBV-spandoek-LandelijkeOpenImkerijdag_DRUK(2).pdf<\/a>\",\"li_size\":\"<a>Size : 44.78MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

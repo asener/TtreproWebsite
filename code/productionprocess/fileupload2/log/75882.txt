@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75882","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c577eab4-ebf5-4059-b654-513e6d516229\/file\/75882-ttrepro-5945-c577eab4-ebf5-4059-b654-513e6d516229_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c577eab4-ebf5-4059-b654-513e6d516229\/thumbnail\/75882-ttrepro-5945-c577eab4-ebf5-4059-b654-513e6d516229_0.jpg\",\"size\":\"5.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SKS-Store-Van-Weedestraat-Spandoek-11072023.pdf<\/a>\",\"li_size\":\"<a>Size : 4.55MB<\/a>\",\"li_width\":\"<a>Width : 226.48cm<\/a>\",\"li_height\":\"<a>Height : 232.48cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

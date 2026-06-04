@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88541","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/88541\/31828762-52ff-4739-a85d-cde74fa7e616.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/31828762-52ff-4739-a85d-cde74fa7e616\/31828762-52ff-4739-a85d-cde74fa7e616.jpg\",\"size\":\"3.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2032 Mesh Banner 300x100cm navy.pdf<\/a>\",\"li_size\":\"<a>Size : 3.73MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

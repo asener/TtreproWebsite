@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1cd6f52c-d65f-4b59-86fd-6ec330ca1bf0\/file\/37183-snellermedia-0-1cd6f52c-d65f-4b59-86fd-6ec330ca1bf0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1cd6f52c-d65f-4b59-86fd-6ec330ca1bf0\/thumbnail\/37183-snellermedia-0-1cd6f52c-d65f-4b59-86fd-6ec330ca1bf0_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NET4IT_Spandoek 6x1,20m_Rev03_ID.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 600.6cm<\/a>\",\"li_height\":\"<a>Height : 120.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

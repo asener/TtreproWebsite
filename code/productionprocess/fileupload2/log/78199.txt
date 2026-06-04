@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78199","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85127ab6-afdc-4717-a40a-9c8dd08c17ca\/file\/78199-ttrepro-5866-85127ab6-afdc-4717-a40a-9c8dd08c17ca_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/85127ab6-afdc-4717-a40a-9c8dd08c17ca\/thumbnail\/78199-ttrepro-5866-85127ab6-afdc-4717-a40a-9c8dd08c17ca_0.jpg\",\"size\":\"36.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Droom van Schalkwijk Logo RGB_correct .pdf<\/a>\",\"li_size\":\"<a>Size : 34.59MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

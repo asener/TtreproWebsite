@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35340","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dbf30836-24d4-4c58-8299-7b8e1a9ce59b\/file\/35340-snellermedia-0-dbf30836-24d4-4c58-8299-7b8e1a9ce59b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dbf30836-24d4-4c58-8299-7b8e1a9ce59b\/thumbnail\/35340-snellermedia-0-dbf30836-24d4-4c58-8299-7b8e1a9ce59b_0.jpg\",\"size\":\"5.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek Barrie.pdf<\/a>\",\"li_size\":\"<a>Size : 5.16MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35340","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dbf30836-24d4-4c58-8299-7b8e1a9ce59b\/file\/35340-snellermedia-0-dbf30836-24d4-4c58-8299-7b8e1a9ce59b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dbf30836-24d4-4c58-8299-7b8e1a9ce59b\/thumbnail\/35340-snellermedia-0-dbf30836-24d4-4c58-8299-7b8e1a9ce59b_0.jpg\",\"size\":\"5.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek Barrie.pdf<\/a>\",\"li_size\":\"<a>Size : 5.16MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

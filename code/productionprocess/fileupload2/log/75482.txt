@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cbe2b52-85cf-472b-b960-aed689e92d0a\/file\/75482-ttrepro-6306-6cbe2b52-85cf-472b-b960-aed689e92d0a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cbe2b52-85cf-472b-b960-aed689e92d0a\/thumbnail\/75482-ttrepro-6306-6cbe2b52-85cf-472b-b960-aed689e92d0a_0.jpg\",\"size\":\"53.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : S0051092_Frontlit_300x200_CC_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 51.06MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

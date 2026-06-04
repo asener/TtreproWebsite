@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84533","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/84533\/97ff147a-c176-47b2-8230-81f64afcc3cd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/97ff147a-c176-47b2-8230-81f64afcc3cd\/97ff147a-c176-47b2-8230-81f64afcc3cd.jpg\",\"size\":\"6.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Futureproof.pdf<\/a>\",\"li_size\":\"<a>Size : 6.37MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82809","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6034\/82809\/f77d099a-2044-4ec7-92c5-8c6050de0c2f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f77d099a-2044-4ec7-92c5-8c6050de0c2f\/f77d099a-2044-4ec7-92c5-8c6050de0c2f.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gevelmeester_beachvlag_80x220cm_Links_2ex.pdf<\/a>\",\"li_size\":\"<a>Size : 1.6MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

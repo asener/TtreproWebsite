@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/86852\/58ffeeb2-3deb-4c90-a11c-ecc80fc3e43c.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/58ffeeb2-3deb-4c90-a11c-ecc80fc3e43c.jpg\",\"size\":\"17.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Heidra_1x_160x200cm.jpg<\/a>\",\"li_size\":\"<a>Size : 16.48MB<\/a>\",\"li_width\":\"<a>Width : 160cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

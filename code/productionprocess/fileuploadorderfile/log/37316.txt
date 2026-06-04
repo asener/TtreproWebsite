@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37316","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/07cc9a8f-1197-4869-b53d-0316c4364641\/file\/37316-snellermedia-0-07cc9a8f-1197-4869-b53d-0316c4364641.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/07cc9a8f-1197-4869-b53d-0316c4364641\/thumbnail\/37316-snellermedia-0-07cc9a8f-1197-4869-b53d-0316c4364641.jpg\",\"size\":\"70.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De-Wipe Logo - Green R.png<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 34cm<\/a>\",\"li_height\":\"<a>Height : 44.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 47.81<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37316","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/07cc9a8f-1197-4869-b53d-0316c4364641\/file\/37316-snellermedia-0-07cc9a8f-1197-4869-b53d-0316c4364641.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/07cc9a8f-1197-4869-b53d-0316c4364641\/thumbnail\/37316-snellermedia-0-07cc9a8f-1197-4869-b53d-0316c4364641.jpg\",\"size\":\"70.4 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De-Wipe Logo - Green R.png<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 34cm<\/a>\",\"li_height\":\"<a>Height : 44.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 47.81<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

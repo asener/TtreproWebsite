@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81202","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6701\/81202\/924d6992-3507-4796-a225-01843bb60519.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/924d6992-3507-4796-a225-01843bb60519\/924d6992-3507-4796-a225-01843bb60519.jpg\",\"size\":\"17 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mark Design - Spandoek (nieuw).pdf<\/a>\",\"li_size\":\"<a>Size : 16.17MB<\/a>\",\"li_width\":\"<a>Width : 186cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

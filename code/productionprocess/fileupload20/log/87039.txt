@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87039","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5721\/87039\/dd7d1eea-34ec-40d7-bd43-52cc1b789029.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dd7d1eea-34ec-40d7-bd43-52cc1b789029\/dd7d1eea-34ec-40d7-bd43-52cc1b789029.jpg\",\"size\":\"30.1 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhek doek Duitsland kalkar.pdf<\/a>\",\"li_size\":\"<a>Size : 28.7MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

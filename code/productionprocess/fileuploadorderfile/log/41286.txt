@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41286","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8651\/41286\/e6782917-c27a-4ffb-8832-45199896b88d.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/e6782917-c27a-4ffb-8832-45199896b88d.jpg\",\"size\":\"3.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : niet printen basma.png<\/a>\",\"li_size\":\"<a>Size : 0.0MB<\/a>\",\"li_width\":\"<a>Width : 182cm<\/a>\",\"li_height\":\"<a>Height : 76cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76570","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dec90a44-6b19-4211-af73-6ba88b8ffb70\/file\/76570-ttrepro-5836-dec90a44-6b19-4211-af73-6ba88b8ffb70_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dec90a44-6b19-4211-af73-6ba88b8ffb70\/thumbnail\/76570-ttrepro-5836-dec90a44-6b19-4211-af73-6ba88b8ffb70_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 700x1200 contouren.pdf<\/a>\",\"li_size\":\"<a>Size : 0.58MB<\/a>\",\"li_width\":\"<a>Width : 69.99cm<\/a>\",\"li_height\":\"<a>Height : 120.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82271","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/82271\/c4440d12-7d4f-4618-a986-de56b714bad2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c4440d12-7d4f-4618-a986-de56b714bad2\/c4440d12-7d4f-4618-a986-de56b714bad2.jpg\",\"size\":\"8.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOB-60_spandoek_7x2m_1op10 HR.pdf<\/a>\",\"li_size\":\"<a>Size : 8.46MB<\/a>\",\"li_width\":\"<a>Width : 700cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

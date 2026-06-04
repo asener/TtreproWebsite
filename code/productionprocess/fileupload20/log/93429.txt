@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93429\/0ced308c-07c8-404e-a4b3-7ab81b9f616e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ced308c-07c8-404e-a4b3-7ab81b9f616e\/0ced308c-07c8-404e-a4b3-7ab81b9f616e.jpg\",\"size\":\"62.6 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2035 roll up B.pdf<\/a>\",\"li_size\":\"<a>Size : 59.71MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

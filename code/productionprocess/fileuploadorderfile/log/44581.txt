@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44581","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44581\/fc09f08c-6f4c-4834-b8c6-598f0194bbd1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/fc09f08c-6f4c-4834-b8c6-598f0194bbd1.jpg\",\"size\":\"10.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : countus-steenwijk-fotografie-roadshow-collega-27.jpg<\/a>\",\"li_size\":\"<a>Size : 10.33MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

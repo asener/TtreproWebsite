@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80661","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6348\/80661\/767b7863-b90f-4e09-8677-f4aeec503d13.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/767b7863-b90f-4e09-8677-f4aeec503d13\/767b7863-b90f-4e09-8677-f4aeec503d13.jpg\",\"size\":\"1.1 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen fonterra.pdf<\/a>\",\"li_size\":\"<a>Size : 1.05MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36531","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/538f0074-bd0d-4e80-8d3e-d3c8a59270c5\/file\/36531-snellermedia-0-538f0074-bd0d-4e80-8d3e-d3c8a59270c5.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/538f0074-bd0d-4e80-8d3e-d3c8a59270c5\/thumbnail\/36531-snellermedia-0-538f0074-bd0d-4e80-8d3e-d3c8a59270c5.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wijs2.jpg<\/a>\",\"li_size\":\"<a>Size : 2.31MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 34.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 128.33<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35589","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/83279318-a814-4b8d-9d96-96c9e7d8a3bc\/file\/35589-snellermedia-5664-83279318-a814-4b8d-9d96-96c9e7d8a3bc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/83279318-a814-4b8d-9d96-96c9e7d8a3bc\/thumbnail\/35589-snellermedia-5664-83279318-a814-4b8d-9d96-96c9e7d8a3bc_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Marion.2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 42.02cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

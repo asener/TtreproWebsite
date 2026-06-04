@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12892\/45900\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Danziger Flag.pdf<\/a>\",\"li_size\":\"<a>Size : 2.39MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12892\/45900\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775\/5935b14d-0784-4ed7-9e8e-0c53d6e9b775.jpg\",\"size\":\"2.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Danziger Flag.pdf<\/a>\",\"li_size\":\"<a>Size : 2.39MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

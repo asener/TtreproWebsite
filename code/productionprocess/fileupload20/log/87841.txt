@@ -1,0 +1,10 @@
+-----------------
+{"qid":"87841","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/87841\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e.jpg\",\"size\":\"1.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2X Spandoek 100x150cm  -150dpi DHV(1laag).pdf<\/a>\",\"li_size\":\"<a>Size : 1461.56MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"87841","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/87841\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e\/ec7f9d17-12e8-44db-8e17-7baf3b0bff2e.jpg\",\"size\":\"1.5 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2X Spandoek 100x150cm  -150dpi DHV(1laag).pdf<\/a>\",\"li_size\":\"<a>Size : 1461.56MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

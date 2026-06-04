@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78084","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/194d73d8-03af-4131-9f3b-3d7147d6c042\/file\/78084-ttrepro-5945-194d73d8-03af-4131-9f3b-3d7147d6c042_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/194d73d8-03af-4131-9f3b-3d7147d6c042\/thumbnail\/78084-ttrepro-5945-194d73d8-03af-4131-9f3b-3d7147d6c042_0.jpg\",\"size\":\"7.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachvlag Bakkerij Serhan.pdf<\/a>\",\"li_size\":\"<a>Size : 7.38MB<\/a>\",\"li_width\":\"<a>Width : 80.08cm<\/a>\",\"li_height\":\"<a>Height : 220.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

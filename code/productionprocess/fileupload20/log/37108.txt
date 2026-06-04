@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fda77966-8a0e-41a8-941c-cc637068cbfd\/file\/37108-snellermedia-0-fda77966-8a0e-41a8-941c-cc637068cbfd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fda77966-8a0e-41a8-941c-cc637068cbfd\/thumbnail\/37108-snellermedia-0-fda77966-8a0e-41a8-941c-cc637068cbfd_0.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RWF Banner 3.pdf<\/a>\",\"li_size\":\"<a>Size : 4.15MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

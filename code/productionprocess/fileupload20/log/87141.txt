@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5855\/87141\/b9b813ec-8a38-4682-b795-787cf07faa09.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b9b813ec-8a38-4682-b795-787cf07faa09\/b9b813ec-8a38-4682-b795-787cf07faa09.jpg\",\"size\":\"2.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek met PMS kleuren.pdf<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

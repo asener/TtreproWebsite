@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/90394\/3877b59a-15e6-4d80-aeaa-5cc48320448c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3877b59a-15e6-4d80-aeaa-5cc48320448c\/3877b59a-15e6-4d80-aeaa-5cc48320448c.jpg\",\"size\":\"10 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : locomotifstraat PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 9.56MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

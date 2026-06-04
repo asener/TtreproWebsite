@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99344","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/99344\/7c5f2263-e83b-40a7-8081-5c40885d2d59.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c5f2263-e83b-40a7-8081-5c40885d2d59\/7c5f2263-e83b-40a7-8081-5c40885d2d59.jpg\",\"size\":\"6.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Wasstraat Banner 2920x1420mm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.41MB<\/a>\",\"li_width\":\"<a>Width : 292cm<\/a>\",\"li_height\":\"<a>Height : 142cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

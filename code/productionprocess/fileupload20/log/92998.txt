@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92998","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/92998\/887185ea-b393-4886-9b3f-88a05026db2e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/887185ea-b393-4886-9b3f-88a05026db2e\/887185ea-b393-4886-9b3f-88a05026db2e.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Q-sys tafellaken 2800x2100mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.53MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 210cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

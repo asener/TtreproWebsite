@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38616","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7bab5872-fcc9-46af-9318-74de62565dfd\/file\/7bab5872-fcc9-46af-9318-74de62565dfd.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/7bab5872-fcc9-46af-9318-74de62565dfd\/thumbnail\/7bab5872-fcc9-46af-9318-74de62565dfd.jpg\",\"size\":\"31.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rolbanner Aan Het Loo.png<\/a>\",\"li_size\":\"<a>Size : 29.93MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 214.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 86.41<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

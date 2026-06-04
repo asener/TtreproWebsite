@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80799","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5888\/80799\/502f75a4-c6e8-4a37-9e55-1f06b370f3ed.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/502f75a4-c6e8-4a37-9e55-1f06b370f3ed\/502f75a4-c6e8-4a37-9e55-1f06b370f3ed.jpg\",\"size\":\"50.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fotowand.pdf<\/a>\",\"li_size\":\"<a>Size : 48.13MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

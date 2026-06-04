@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96563","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/96563\/092e3730-efe4-45d4-97d1-cd05c1b9d585.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/092e3730-efe4-45d4-97d1-cd05c1b9d585\/092e3730-efe4-45d4-97d1-cd05c1b9d585.jpg\",\"size\":\"4.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek gemeentedag 2026 DEF door Jolijn.pdf<\/a>\",\"li_size\":\"<a>Size : 4.12MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

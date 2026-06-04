@@ -1,0 +1,10 @@
+-----------------
+{"qid":"41610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0875a551-ca09-445f-a2da-696f26b13660\/0875a551-ca09-445f-a2da-696f26b13660_1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0875a551-ca09-445f-a2da-696f26b13660\/0875a551-ca09-445f-a2da-696f26b13660_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Yellow Modern Burger Food Advertising Aesthetic Your Story  (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 14.41MB<\/a>\",\"li_width\":\"<a>Width : 80<\/a>\",\"li_height\":\"<a>Height : 220<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0875a551-ca09-445f-a2da-696f26b13660\/0875a551-ca09-445f-a2da-696f26b13660_1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0875a551-ca09-445f-a2da-696f26b13660\/0875a551-ca09-445f-a2da-696f26b13660_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Yellow Modern Burger Food Advertising Aesthetic Your Story  (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 14.41MB<\/a>\",\"li_width\":\"<a>Width : 80<\/a>\",\"li_height\":\"<a>Height : 220<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

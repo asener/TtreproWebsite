@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81490","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81490\/d23ed428-47a1-4597-bf4b-790f312d3dd7.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d23ed428-47a1-4597-bf4b-790f312d3dd7.jpg\",\"size\":\"31.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : marmer-322x265.jpg<\/a>\",\"li_size\":\"<a>Size : 29.65MB<\/a>\",\"li_width\":\"<a>Width : 322cm<\/a>\",\"li_height\":\"<a>Height : 265cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

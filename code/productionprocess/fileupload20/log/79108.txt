@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/47aab326-4f4d-4fae-8012-2a9cc6bdd5b0\/file\/47aab326-4f4d-4fae-8012-2a9cc6bdd5b0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/47aab326-4f4d-4fae-8012-2a9cc6bdd5b0\/thumbnail\/47aab326-4f4d-4fae-8012-2a9cc6bdd5b0_0.jpg\",\"size\":\"32.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT Custom Doek Suidgeest HR.pdf<\/a>\",\"li_size\":\"<a>Size : 31.24MB<\/a>\",\"li_width\":\"<a>Width : 309.99cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79108","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/663dcf60-6441-48eb-8180-c6af83e41e14\/file\/663dcf60-6441-48eb-8180-c6af83e41e14_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/663dcf60-6441-48eb-8180-c6af83e41e14\/thumbnail\/663dcf60-6441-48eb-8180-c6af83e41e14_0.jpg\",\"size\":\"3.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Printbestand_bouwhekwerkdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 3.5MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86895","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/86895\/7cf6fd63-016d-438d-b7ba-92b250ce6ffc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7cf6fd63-016d-438d-b7ba-92b250ce6ffc\/7cf6fd63-016d-438d-b7ba-92b250ce6ffc.jpg\",\"size\":\"26.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF 2403079 Fliteboard Geveldoek 249x499cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 24.88MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"75489","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/611c367f-c693-4121-8fc7-8c146d47af19\/file\/75489-ttrepro-6304-611c367f-c693-4121-8fc7-8c146d47af19_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/611c367f-c693-4121-8fc7-8c146d47af19\/thumbnail\/75489-ttrepro-6304-611c367f-c693-4121-8fc7-8c146d47af19_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wam banier 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"75489","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/611c367f-c693-4121-8fc7-8c146d47af19\/file\/75489-ttrepro-6304-611c367f-c693-4121-8fc7-8c146d47af19_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/611c367f-c693-4121-8fc7-8c146d47af19\/thumbnail\/75489-ttrepro-6304-611c367f-c693-4121-8fc7-8c146d47af19_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wam banier 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

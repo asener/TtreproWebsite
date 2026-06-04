@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96516","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/96516\/29fe8986-472e-41c4-ba22-d703b8be5e43.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/29fe8986-472e-41c4-ba22-d703b8be5e43\/29fe8986-472e-41c4-ba22-d703b8be5e43.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tgonderhoud spandoek 229x200.pdf<\/a>\",\"li_size\":\"<a>Size : 7.17MB<\/a>\",\"li_width\":\"<a>Width : 229cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80091","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/80091\/4e816da3-ed55-43c6-b568-b7ac5016ea14.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4e816da3-ed55-43c6-b568-b7ac5016ea14\/4e816da3-ed55-43c6-b568-b7ac5016ea14.jpg\",\"size\":\"23.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kurtulus zorg vlag X2.pdf<\/a>\",\"li_size\":\"<a>Size : 22.08MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

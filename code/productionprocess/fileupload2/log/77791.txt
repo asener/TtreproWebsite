@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77791","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c5a5a03b-84d3-428b-af8e-658af2bf8cf9\/file\/77791-ttrepro-5776-c5a5a03b-84d3-428b-af8e-658af2bf8cf9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c5a5a03b-84d3-428b-af8e-658af2bf8cf9\/thumbnail\/77791-ttrepro-5776-c5a5a03b-84d3-428b-af8e-658af2bf8cf9_0.jpg\",\"size\":\"11.3 MB\",\"qty\":\"28\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAGNEETBORD 6 (28x) - Funtasy- 199x96cm.pdf<\/a>\",\"li_size\":\"<a>Size : 10.73MB<\/a>\",\"li_width\":\"<a>Width : 199cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

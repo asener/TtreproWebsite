@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85723","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8830\/85723\/38d7afa0-f4e5-46a5-ab1d-b7aeef8aab35.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/38d7afa0-f4e5-46a5-ab1d-b7aeef8aab35\/38d7afa0-f4e5-46a5-ab1d-b7aeef8aab35.jpg\",\"size\":\"5.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Thuisteam v1.pdf<\/a>\",\"li_size\":\"<a>Size : 5.32MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

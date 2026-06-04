@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92562","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/92562\/f4a7e91c-f39e-44eb-a73c-43ce6b9e93cd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f4a7e91c-f39e-44eb-a73c-43ce6b9e93cd\/f4a7e91c-f39e-44eb-a73c-43ce6b9e93cd.jpg\",\"size\":\"40.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Archeon bord 400x100-Zij gingen u voor-DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 38.58MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

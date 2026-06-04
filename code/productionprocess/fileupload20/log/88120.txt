@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88120","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6029\/88120\/e621b86c-6037-4434-9c7b-fd36c3dee290.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e621b86c-6037-4434-9c7b-fd36c3dee290\/e621b86c-6037-4434-9c7b-fd36c3dee290.jpg\",\"size\":\"13.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_ALG Bouwdoek 5 - 335x175 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 13.26MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

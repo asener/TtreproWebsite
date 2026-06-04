@@ -1,0 +1,10 @@
+-----------------
+{"qid":"98317","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/98317\/db2ccc4e-c865-4219-b006-e0b57dadf757.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/db2ccc4e-c865-4219-b006-e0b57dadf757\/db2ccc4e-c865-4219-b006-e0b57dadf757.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TRESPA-HELLEVOETSLUIS-LOGO-215CMx80CM.pdf<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"98317","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/98317\/db2ccc4e-c865-4219-b006-e0b57dadf757.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/db2ccc4e-c865-4219-b006-e0b57dadf757\/db2ccc4e-c865-4219-b006-e0b57dadf757.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TRESPA-HELLEVOETSLUIS-LOGO-215CMx80CM.pdf<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89890","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/89890\/7d9e6293-e3f4-4278-930b-cab2cb883bdb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7d9e6293-e3f4-4278-930b-cab2cb883bdb\/7d9e6293-e3f4-4278-930b-cab2cb883bdb.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek DWARS double dutch 388x174.pdf<\/a>\",\"li_size\":\"<a>Size : 201.8MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

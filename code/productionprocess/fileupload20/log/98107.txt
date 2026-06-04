@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98107","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/98107\/d48e6a76-899b-4e5a-9437-907297372289.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d48e6a76-899b-4e5a-9437-907297372289\/d48e6a76-899b-4e5a-9437-907297372289.jpg\",\"size\":\"11.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Muurprint witte kamer 10\ufffd 400 x 270.pdf<\/a>\",\"li_size\":\"<a>Size : 10.8MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

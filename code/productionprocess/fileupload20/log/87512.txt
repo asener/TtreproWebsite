@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87512","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/87512\/19d22b48-157c-4ea0-9f61-19a81396147d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/19d22b48-157c-4ea0-9f61-19a81396147d\/19d22b48-157c-4ea0-9f61-19a81396147d.jpg\",\"size\":\"22 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16075_Rollbanner_Huur_Stuur_Werving_Banenmarkt_Westland.pdf<\/a>\",\"li_size\":\"<a>Size : 20.97MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

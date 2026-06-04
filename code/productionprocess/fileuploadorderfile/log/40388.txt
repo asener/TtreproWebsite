@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40388\/08ff3c5c-7b0a-47ad-aff5-4abaf42fc5a6.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/08ff3c5c-7b0a-47ad-aff5-4abaf42fc5a6\/08ff3c5c-7b0a-47ad-aff5-4abaf42fc5a6.jpg\",\"size\":\"44.5 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo pickleballday.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

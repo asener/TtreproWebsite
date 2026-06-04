@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40368","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/40368\/723c508f-bd9a-4aab-b01f-08b3939fcc55.ai\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/723c508f-bd9a-4aab-b01f-08b3939fcc55.jpg\",\"size\":\"1.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vogellanden_logo_kleur.ai<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

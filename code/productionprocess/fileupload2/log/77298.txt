@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77298","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d9bc3357-18a7-4b76-a671-4c8e60257108\/file\/77298-ttrepro-6056-d9bc3357-18a7-4b76-a671-4c8e60257108_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d9bc3357-18a7-4b76-a671-4c8e60257108\/thumbnail\/77298-ttrepro-6056-d9bc3357-18a7-4b76-a671-4c8e60257108_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag300x200_2019.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

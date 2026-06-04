@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82225","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6203\/82225\/a684f322-0932-444b-927e-3a6891336b4e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a684f322-0932-444b-927e-3a6891336b4e\/a684f322-0932-444b-927e-3a6891336b4e.jpg\",\"size\":\"15 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Visjes spandoek 200x130 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 14.26MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

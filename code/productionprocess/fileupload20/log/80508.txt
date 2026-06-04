@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80508","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/80508\/0040c350-35e9-4f55-951e-595f35c2e070.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/0040c350-35e9-4f55-951e-595f35c2e070.jpg\",\"size\":\"12.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ENTRADA maiama LEFT OLEO.jpg<\/a>\",\"li_size\":\"<a>Size : 12.29MB<\/a>\",\"li_width\":\"<a>Width : 276cm<\/a>\",\"li_height\":\"<a>Height : 305cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

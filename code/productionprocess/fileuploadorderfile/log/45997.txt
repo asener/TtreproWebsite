@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45997","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5156\/45997\/f6a2a318-efa3-4bbd-9b94-f54c63b3f1a5.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f6a2a318-efa3-4bbd-9b94-f54c63b3f1a5\/f6a2a318-efa3-4bbd-9b94-f54c63b3f1a5.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20240613_Roll-up_WireX_2mx1m.pdf<\/a>\",\"li_size\":\"<a>Size : 118.4MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

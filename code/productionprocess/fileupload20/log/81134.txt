@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81134","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/81134\/233105d7-d44d-4026-bbd0-b23e0f45c801.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/233105d7-d44d-4026-bbd0-b23e0f45c801\/233105d7-d44d-4026-bbd0-b23e0f45c801.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2241312 FixBrigade Straightflag_80x220cm_Links HR.pdf<\/a>\",\"li_size\":\"<a>Size : 2.03MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

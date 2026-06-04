@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98194","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/98194\/8783e398-f0c2-4814-86b4-1791740975e0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8783e398-f0c2-4814-86b4-1791740975e0\/8783e398-f0c2-4814-86b4-1791740975e0.jpg\",\"size\":\"16.8 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : van der Hulst baniervlag 390x150 2022 met tunnel en longlife.pdf<\/a>\",\"li_size\":\"<a>Size : 0.02MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 390cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

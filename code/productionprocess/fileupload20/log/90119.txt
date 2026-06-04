@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90119","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90119\/0d4d3d6d-dce5-4b6c-a7a5-2c583d8d3373.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0d4d3d6d-dce5-4b6c-a7a5-2c583d8d3373\/0d4d3d6d-dce5-4b6c-a7a5-2c583d8d3373.jpg\",\"size\":\"29.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : T1-C - 916X3880.pdf<\/a>\",\"li_size\":\"<a>Size : 28.21MB<\/a>\",\"li_width\":\"<a>Width : 91.6cm<\/a>\",\"li_height\":\"<a>Height : 388cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

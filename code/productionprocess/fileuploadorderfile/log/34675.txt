@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34675","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14a9b5df-1c39-47c7-9bda-d18a60db205d\/file\/34675-snellermedia-0-14a9b5df-1c39-47c7-9bda-d18a60db205d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14a9b5df-1c39-47c7-9bda-d18a60db205d\/thumbnail\/34675-snellermedia-0-14a9b5df-1c39-47c7-9bda-d18a60db205d_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pride Beach Flag (1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.04MB<\/a>\",\"li_width\":\"<a>Width : 82.2cm<\/a>\",\"li_height\":\"<a>Height : 332.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34675","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14a9b5df-1c39-47c7-9bda-d18a60db205d\/file\/34675-snellermedia-0-14a9b5df-1c39-47c7-9bda-d18a60db205d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/14a9b5df-1c39-47c7-9bda-d18a60db205d\/thumbnail\/34675-snellermedia-0-14a9b5df-1c39-47c7-9bda-d18a60db205d_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pride Beach Flag (1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.04MB<\/a>\",\"li_width\":\"<a>Width : 82.2cm<\/a>\",\"li_height\":\"<a>Height : 332.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

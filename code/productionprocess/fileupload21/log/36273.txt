@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36273","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1b0129-3b20-492f-ba1b-9a87106e3f66\/file\/36273-snellermedia-0-df1b0129-3b20-492f-ba1b-9a87106e3f66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1b0129-3b20-492f-ba1b-9a87106e3f66\/thumbnail\/36273-snellermedia-0-df1b0129-3b20-492f-ba1b-9a87106e3f66_0.jpg\",\"size\":\"11.4 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blaco Banner Kunstproject.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36273","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1b0129-3b20-492f-ba1b-9a87106e3f66\/file\/36273-snellermedia-0-df1b0129-3b20-492f-ba1b-9a87106e3f66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1b0129-3b20-492f-ba1b-9a87106e3f66\/thumbnail\/36273-snellermedia-0-df1b0129-3b20-492f-ba1b-9a87106e3f66_0.jpg\",\"size\":\"11.7 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blaco Banner Kunstproject.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

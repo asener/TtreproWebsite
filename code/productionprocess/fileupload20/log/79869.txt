@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79869","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/0\/79869\/4395ffce-26e5-4cae-b9e4-4325ca6de1dc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4395ffce-26e5-4cae-b9e4-4325ca6de1dc\/4395ffce-26e5-4cae-b9e4-4325ca6de1dc.jpg\",\"size\":\"23.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RoweOne_Doek-Frontlit3120x1450mm_1op1.pdf<\/a>\",\"li_size\":\"<a>Size : 22.01MB<\/a>\",\"li_width\":\"<a>Width : 312cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

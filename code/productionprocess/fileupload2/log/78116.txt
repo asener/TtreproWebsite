@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78116","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c989a0cc-b42f-4e81-87f9-67c124662196\/file\/78116-ttrepro-6640-c989a0cc-b42f-4e81-87f9-67c124662196_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c989a0cc-b42f-4e81-87f9-67c124662196\/thumbnail\/78116-ttrepro-6640-c989a0cc-b42f-4e81-87f9-67c124662196_0.jpg\",\"size\":\"25.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 150x50 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 21.44MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 49.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

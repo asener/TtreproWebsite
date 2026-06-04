@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2f7dc5fd-f1bb-42dc-8417-85f66a37f8f8\/file\/35406-snellermedia-3540-2f7dc5fd-f1bb-42dc-8417-85f66a37f8f8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2f7dc5fd-f1bb-42dc-8417-85f66a37f8f8\/thumbnail\/35406-snellermedia-3540-2f7dc5fd-f1bb-42dc-8417-85f66a37f8f8_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vuurwerklogo (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 28.58cm<\/a>\",\"li_height\":\"<a>Height : 28.58cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

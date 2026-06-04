@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91187","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/91187\/386bc0e0-c21b-41f3-86f5-a1bcd2edfde8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/386bc0e0-c21b-41f3-86f5-a1bcd2edfde8\/386bc0e0-c21b-41f3-86f5-a1bcd2edfde8.jpg\",\"size\":\"18.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VBM Ontwikkeling DeDraai_bouwdoek_4100x3200.pdf<\/a>\",\"li_size\":\"<a>Size : 17.84MB<\/a>\",\"li_width\":\"<a>Width : 410cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91466","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6131\/91466\/25449dfe-1341-4388-9fe0-caef122f2841.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/25449dfe-1341-4388-9fe0-caef122f2841\/25449dfe-1341-4388-9fe0-caef122f2841.jpg\",\"size\":\"19.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Magnus Festival 2025 1x hekbanner Zaterdag.pdf<\/a>\",\"li_size\":\"<a>Size : 18.94MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

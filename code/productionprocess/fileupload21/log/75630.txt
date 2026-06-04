@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/50064fbc-fa05-4192-ba82-842c3b6ecd06\/file\/75630-ttrepro-5991-50064fbc-fa05-4192-ba82-842c3b6ecd06_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/50064fbc-fa05-4192-ba82-842c3b6ecd06\/thumbnail\/75630-ttrepro-5991-50064fbc-fa05-4192-ba82-842c3b6ecd06_0.jpg\",\"size\":\"45.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UVO-Lopik-230291-Bouwhekdoek-Vacatures-2.pdf<\/a>\",\"li_size\":\"<a>Size : 42.67MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

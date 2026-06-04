@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96369","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/f28e91d8-d7e3-4e46-af6e-10c7bb9afe12\/f28e91d8-d7e3-4e46-af6e-10c7bb9afe12_1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f28e91d8-d7e3-4e46-af6e-10c7bb9afe12\/f28e91d8-d7e3-4e46-af6e-10c7bb9afe12_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foto wand def 2bestanden.pdf<\/a>\",\"li_size\":\"<a>Size : 8.79MB<\/a>\",\"li_width\":\"<a>Width : 292<\/a>\",\"li_height\":\"<a>Height : 359<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

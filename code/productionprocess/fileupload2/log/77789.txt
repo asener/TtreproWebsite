@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77789","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6eaa6797-1606-4299-8c34-0ae7612f4672\/file\/77789-ttrepro-5776-6eaa6797-1606-4299-8c34-0ae7612f4672_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6eaa6797-1606-4299-8c34-0ae7612f4672\/thumbnail\/77789-ttrepro-5776-6eaa6797-1606-4299-8c34-0ae7612f4672_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"47\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAGNEETBORD 4 (47x) - All about stars - 199x96cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.31MB<\/a>\",\"li_width\":\"<a>Width : 199cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

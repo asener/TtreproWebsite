@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83743","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/83743\/ece4031b-753d-4c1f-a576-5786e39f9e36.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ece4031b-753d-4c1f-a576-5786e39f9e36\/ece4031b-753d-4c1f-a576-5786e39f9e36.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF_Banner-Bouwhek_Outdoor_RTR_2024-07-20.pdf<\/a>\",\"li_size\":\"<a>Size : 298.93MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

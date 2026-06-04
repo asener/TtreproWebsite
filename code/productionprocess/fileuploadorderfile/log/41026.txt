@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41026","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3740\/41026\/fe007a1f-7a26-4903-b5f7-744ff70a37ef.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/fe007a1f-7a26-4903-b5f7-744ff70a37ef\/fe007a1f-7a26-4903-b5f7-744ff70a37ef.jpg\",\"size\":\"2.1 MB\",\"qty\":\"2000\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lemongrass Sticker Tray Slim Can 12x250ML 160x65mm v3.pdf<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 16cm<\/a>\",\"li_height\":\"<a>Height : 6.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

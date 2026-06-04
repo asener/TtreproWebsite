@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77390","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/889a6879-1e4c-489a-a52c-b5cb435acf67\/file\/77390-ttrepro-5945-889a6879-1e4c-489a-a52c-b5cb435acf67_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/889a6879-1e4c-489a-a52c-b5cb435acf67\/thumbnail\/77390-ttrepro-5945-889a6879-1e4c-489a-a52c-b5cb435acf67_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 217x221cm Scheffer.pdf<\/a>\",\"li_size\":\"<a>Size : 1.39MB<\/a>\",\"li_width\":\"<a>Width : 217.1cm<\/a>\",\"li_height\":\"<a>Height : 221.09cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

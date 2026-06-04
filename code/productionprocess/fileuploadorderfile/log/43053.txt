@@ -1,0 +1,15 @@
+-----------------
+{"qid":"43053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43053\/6eeb891d-9dcf-4560-8623-a4d0704367d8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6eeb891d-9dcf-4560-8623-a4d0704367d8\/6eeb891d-9dcf-4560-8623-a4d0704367d8.jpg\",\"size\":\"0.8 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VG Eigenraam - Banners - 110x100cm_Accu zomer_LR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43053\/6eeb891d-9dcf-4560-8623-a4d0704367d8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6eeb891d-9dcf-4560-8623-a4d0704367d8\/6eeb891d-9dcf-4560-8623-a4d0704367d8.jpg\",\"size\":\"0.8 MB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VG Eigenraam - Banners - 110x100cm_Accu zomer_LR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43053","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43053\/6eeb891d-9dcf-4560-8623-a4d0704367d8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6eeb891d-9dcf-4560-8623-a4d0704367d8\/6eeb891d-9dcf-4560-8623-a4d0704367d8.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VG Eigenraam - Banners - 110x100cm_Accu zomer_LR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.79MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 135cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

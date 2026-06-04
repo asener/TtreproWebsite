@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92147","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/92147\/7dd40d43-c20c-4115-ac7b-e7b9eb6b5f39.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/7dd40d43-c20c-4115-ac7b-e7b9eb6b5f39.jpg\",\"size\":\"19.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16072_Kantine_aankleding_De_Lier_120x90cm_WEYCOR.jpg<\/a>\",\"li_size\":\"<a>Size : 18.19MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

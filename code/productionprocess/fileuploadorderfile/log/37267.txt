@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/21cf9f58-01e3-4480-97f0-5d48cade7b28\/file\/37267-snellermedia-5217-21cf9f58-01e3-4480-97f0-5d48cade7b28_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/21cf9f58-01e3-4480-97f0-5d48cade7b28\/thumbnail\/37267-snellermedia-5217-21cf9f58-01e3-4480-97f0-5d48cade7b28_0.jpg\",\"size\":\"13.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kabouterbos definitief.pdf<\/a>\",\"li_size\":\"<a>Size : 12.85MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/21cf9f58-01e3-4480-97f0-5d48cade7b28\/file\/37267-snellermedia-5217-21cf9f58-01e3-4480-97f0-5d48cade7b28_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/21cf9f58-01e3-4480-97f0-5d48cade7b28\/thumbnail\/37267-snellermedia-5217-21cf9f58-01e3-4480-97f0-5d48cade7b28_0.jpg\",\"size\":\"14.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kabouterbos definitief.pdf<\/a>\",\"li_size\":\"<a>Size : 12.85MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

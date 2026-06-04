@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92377","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5608\/92377\/43e56b50-946d-443e-af5d-ec804688b599.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/43e56b50-946d-443e-af5d-ec804688b599\/43e56b50-946d-443e-af5d-ec804688b599.jpg\",\"size\":\"1.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x beachflag-straightflag-80x220-links-.pdf<\/a>\",\"li_size\":\"<a>Size : 1.53MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

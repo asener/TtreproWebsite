@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77134","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0b3f874a-0a8b-424e-9bae-9c2534be06bd\/file\/77134-ttrepro-6354-0b3f874a-0a8b-424e-9bae-9c2534be06bd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0b3f874a-0a8b-424e-9bae-9c2534be06bd\/thumbnail\/77134-ttrepro-6354-0b3f874a-0a8b-424e-9bae-9c2534be06bd_0.jpg\",\"size\":\"45.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : calandweg338x174cm.pdf<\/a>\",\"li_size\":\"<a>Size : 42.97MB<\/a>\",\"li_width\":\"<a>Width : 345.97cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

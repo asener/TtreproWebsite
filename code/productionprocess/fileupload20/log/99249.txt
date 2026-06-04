@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99249","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/99249\/f0f93157-b754-45a8-b372-f36b46df8ae1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f0f93157-b754-45a8-b372-f36b46df8ae1\/f0f93157-b754-45a8-b372-f36b46df8ae1.jpg\",\"size\":\"71 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : pdf CYNERGIZE_Bouwhekbanner_CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 67.71MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

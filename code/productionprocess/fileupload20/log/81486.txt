@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81486","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81486\/0f4ad44f-09ae-4094-8b5c-9b10df34e0fb.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/0f4ad44f-09ae-4094-8b5c-9b10df34e0fb.jpg\",\"size\":\"53.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spreekkamer-273x240.jpg<\/a>\",\"li_size\":\"<a>Size : 50.98MB<\/a>\",\"li_width\":\"<a>Width : 273cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8871ff02-34fb-4ee3-a219-661fb46e98ab\/file\/36041-snellermedia-0-8871ff02-34fb-4ee3-a219-661fb46e98ab_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8871ff02-34fb-4ee3-a219-661fb46e98ab\/thumbnail\/36041-snellermedia-0-8871ff02-34fb-4ee3-a219-661fb46e98ab_0.jpg\",\"size\":\"5 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek zwart_xander.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 81cm<\/a>\",\"li_height\":\"<a>Height : 150.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93365","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9061\/93365\/7f5d698d-bf87-4d0a-9557-8276c3e52d84.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7f5d698d-bf87-4d0a-9557-8276c3e52d84\/7f5d698d-bf87-4d0a-9557-8276c3e52d84.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2514266 Newasco - Geveldoek 4000 x 2000 mm (HR).pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

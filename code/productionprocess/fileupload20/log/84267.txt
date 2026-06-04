@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5251\/84267\/1e7d54e2-d218-44c5-800e-2c21f2fb07e3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e7d54e2-d218-44c5-800e-2c21f2fb07e3\/1e7d54e2-d218-44c5-800e-2c21f2fb07e3.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 845 - Tommy - Ponton banner A B - Bisonyl_19125x688_10% -  2 STUKS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 1912.5cm<\/a>\",\"li_height\":\"<a>Height : 68.8cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

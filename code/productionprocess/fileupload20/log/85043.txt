@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85043","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6240\/85043\/37311935-cbe5-49dc-a794-60ccc00e7c31.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/37311935-cbe5-49dc-a794-60ccc00e7c31\/37311935-cbe5-49dc-a794-60ccc00e7c31.jpg\",\"size\":\"28.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DreamVillage2024_VIP_banner (1).pdf<\/a>\",\"li_size\":\"<a>Size : 27.42MB<\/a>\",\"li_width\":\"<a>Width : 2476cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

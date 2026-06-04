@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40310\/77c5d798-69cb-461c-8c8a-92a32316fcf8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/77c5d798-69cb-461c-8c8a-92a32316fcf8\/77c5d798-69cb-461c-8c8a-92a32316fcf8.jpg\",\"size\":\"64.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3XWOT BANIER_Part1.pdf<\/a>\",\"li_size\":\"<a>Size : 61.88MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

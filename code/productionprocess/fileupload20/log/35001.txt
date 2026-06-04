@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35001","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c2c9ec60-86e7-44ff-a09b-fd7d1059afdc\/file\/35001-snellermedia-0-c2c9ec60-86e7-44ff-a09b-fd7d1059afdc.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/c2c9ec60-86e7-44ff-a09b-fd7d1059afdc\/thumbnail\/35001-snellermedia-0-c2c9ec60-86e7-44ff-a09b-fd7d1059afdc.jpg\",\"size\":\"49.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2SHOES_EXHIBITION_BANNER_FINAL.jpg<\/a>\",\"li_size\":\"<a>Size : 47.02MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 470.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 299.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

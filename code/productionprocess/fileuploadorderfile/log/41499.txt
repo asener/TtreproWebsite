@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41499","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41499\/71cd8ec7-c263-40e7-acf7-f46a9c0bbc11.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/71cd8ec7-c263-40e7-acf7-f46a9c0bbc11\/71cd8ec7-c263-40e7-acf7-f46a9c0bbc11.jpg\",\"size\":\"0.1 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BMB_Banier_100x300.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

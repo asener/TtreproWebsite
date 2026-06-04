@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35571","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e2aecb36-c938-4d70-94c4-13618f7d924b\/file\/35571-snellermedia-0-e2aecb36-c938-4d70-94c4-13618f7d924b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e2aecb36-c938-4d70-94c4-13618f7d924b\/thumbnail\/35571-snellermedia-0-e2aecb36-c938-4d70-94c4-13618f7d924b_0.jpg\",\"size\":\"28.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 5430_Meijer-Potato_Rollbanner-Lady-Jane_100x200cm_HR met url.pdf<\/a>\",\"li_size\":\"<a>Size : 27.49MB<\/a>\",\"li_width\":\"<a>Width : 102.06cm<\/a>\",\"li_height\":\"<a>Height : 207.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

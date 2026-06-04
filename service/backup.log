@@ -1,0 +1,1 @@
+PHP Fatal error:  require_once(): Failed opening required '../app/Mage.php' (include_path='.:/usr/share/pear:/usr/share/php') in /chroot/home/ttrepron/ttrepro.nl/html/service/doma.php on line 3

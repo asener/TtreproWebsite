@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76080","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7273a4d-d27a-4880-873c-2631d2c28249\/file\/76080-ttrepro-5882-b7273a4d-d27a-4880-873c-2631d2c28249_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b7273a4d-d27a-4880-873c-2631d2c28249\/thumbnail\/76080-ttrepro-5882-b7273a4d-d27a-4880-873c-2631d2c28249_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"Kleur code rood pms 186\\nCMYK 10\/100\/70\/0\\nRal 3020\\n\\nLET op tunnel 1cm groter dan standard\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BR002_Banier_1000x3000_Versie2_def_hr.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 104cm<\/a>\",\"li_height\":\"<a>Height : 303.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

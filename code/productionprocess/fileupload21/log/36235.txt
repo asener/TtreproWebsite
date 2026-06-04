@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36235","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cb8fd07e-2715-4f89-8801-88c544d22699\/file\/36235-snellermedia-5777-cb8fd07e-2715-4f89-8801-88c544d22699.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cb8fd07e-2715-4f89-8801-88c544d22699\/thumbnail\/36235-snellermedia-5777-cb8fd07e-2715-4f89-8801-88c544d22699.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner voor candy wall.png<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 319.95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95981","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/95981\/e383129b-dfab-4fc7-a99b-c66e6ff8d4fc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e383129b-dfab-4fc7-a99b-c66e6ff8d4fc\/e383129b-dfab-4fc7-a99b-c66e6ff8d4fc.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Zaan 79 trendzet tt.pdf<\/a>\",\"li_size\":\"<a>Size : 590.65MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 285cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83400","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6158\/83400\/aa2b33d5-0468-435a-9fd5-2a42f6c4d4f2.pptx\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ondertekenen SOK Ymere 100624.pptx<\/a>\",\"li_size\":\"<a>Size : 1.86MB<\/a>\",\"li_width\":\"<a>Width : 84.1cm<\/a>\",\"li_height\":\"<a>Height : 59.4cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

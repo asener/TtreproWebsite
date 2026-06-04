@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/95717\/25a177d9-d42d-40db-afff-4abc9785abfb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/25a177d9-d42d-40db-afff-4abc9785abfb\/25a177d9-d42d-40db-afff-4abc9785abfb.jpg\",\"size\":\"0.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : deltasports-terras-3-91x71.pdf<\/a>\",\"li_size\":\"<a>Size : 0.64MB<\/a>\",\"li_width\":\"<a>Width : 91cm<\/a>\",\"li_height\":\"<a>Height : 71cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

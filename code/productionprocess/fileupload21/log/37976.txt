@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37976","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/988e5bc6-3eab-4954-b319-4ff74de18d15\/file\/37976-snellermedia-0-988e5bc6-3eab-4954-b319-4ff74de18d15_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/988e5bc6-3eab-4954-b319-4ff74de18d15\/thumbnail\/37976-snellermedia-0-988e5bc6-3eab-4954-b319-4ff74de18d15_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Fris.pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

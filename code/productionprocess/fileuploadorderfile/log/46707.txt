@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46707","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46707\/9e317c4f-c9e3-444d-a07e-bf00f8488dca.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/9e317c4f-c9e3-444d-a07e-bf00f8488dca.jpg\",\"size\":\"28.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2.jpg<\/a>\",\"li_size\":\"<a>Size : 27.1MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

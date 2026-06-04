@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/86310\/a4ed67aa-dc98-4a77-a3c4-a14f4e98ecce.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/a4ed67aa-dc98-4a77-a3c4-a14f4e98ecce.jpg\",\"size\":\"53.1 KB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachvlaggen 62x285   tekening vormsnijden model VeraCruz zelf gemeten .ai<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78704","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eb0fdffa-20db-410f-bb48-b8440257b8a7\/file\/78704-ttrepro-6354-eb0fdffa-20db-410f-bb48-b8440257b8a7.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/eb0fdffa-20db-410f-bb48-b8440257b8a7\/thumbnail\/78704-ttrepro-6354-eb0fdffa-20db-410f-bb48-b8440257b8a7.jpg\",\"size\":\"17.7 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 8stuksplattegrond337x175.jpg<\/a>\",\"li_size\":\"<a>Size : 16.85MB<\/a>\",\"li_width\":\"<a>Width : 337cm<\/a>\",\"li_height\":\"<a>Height : 90.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 100<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

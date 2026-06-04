@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41406","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7875\/41406\/dd8200e2-bc4d-4c04-b294-0ae0a6d8e1f2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/dd8200e2-bc4d-4c04-b294-0ae0a6d8e1f2\/dd8200e2-bc4d-4c04-b294-0ae0a6d8e1f2.jpg\",\"size\":\"31.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LOGO NETBANNERS (3).pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43110","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43110\/76689ee9-ccf3-4d3d-aeca-f286f058e2f8.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/76689ee9-ccf3-4d3d-aeca-f286f058e2f8\/76689ee9-ccf3-4d3d-aeca-f286f058e2f8.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bord regels_peuterbad_Rev10.pdf<\/a>\",\"li_size\":\"<a>Size : 0.77MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

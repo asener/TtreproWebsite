@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79982","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6688\/79982\/86461b11-ec79-4f4e-ba80-b223db26a931.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/86461b11-ec79-4f4e-ba80-b223db26a931\/86461b11-ec79-4f4e-ba80-b223db26a931.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Axis spandoek 135x100 TTREPRO.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

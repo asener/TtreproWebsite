@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79981","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/79981\/8df7279f-38e5-4606-9b44-e5bf720d05ab.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8df7279f-38e5-4606-9b44-e5bf720d05ab\/8df7279f-38e5-4606-9b44-e5bf720d05ab.jpg\",\"size\":\"17 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PDF_Banner_Outdoor_Agenda_2024_02-06.pdf<\/a>\",\"li_size\":\"<a>Size : 16.17MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91152","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5881\/91152\/7728fa78-e425-4aaf-bcb5-decc1ea0089a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7728fa78-e425-4aaf-bcb5-decc1ea0089a\/7728fa78-e425-4aaf-bcb5-decc1ea0089a.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banners USE 850_2000   10 mm afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 1.21MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

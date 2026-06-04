@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76705","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7202202c-0378-459c-9de6-01c1816f7ec1\/file\/76705-ttrepro-5592-7202202c-0378-459c-9de6-01c1816f7ec1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7202202c-0378-459c-9de6-01c1816f7ec1\/thumbnail\/76705-ttrepro-5592-7202202c-0378-459c-9de6-01c1816f7ec1_0.jpg\",\"size\":\"16.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 300x200_Wilko_v02.pdf<\/a>\",\"li_size\":\"<a>Size : 15.18MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

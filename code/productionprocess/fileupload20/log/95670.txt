@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95670","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/95670\/ebfe7729-d070-455c-89c2-2b1bf7afe9ea.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ebfe7729-d070-455c-89c2-2b1bf7afe9ea\/ebfe7729-d070-455c-89c2-2b1bf7afe9ea.jpg\",\"size\":\"85.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner IJSSELSTEINFONDS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * Copyright © Ulmod. All rights reserved.
+ * See LICENSE.txt for license details.
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="Ulmod\OrderReference\Api\Data\OrderReferenceInterface"
+             	type="Ulmod\OrderReference\Model\Data\OrderReference" />
+    <preference for="Ulmod\OrderReference\Api\OrderReferenceManagementInterface"
+            	type="Ulmod\OrderReference\Model\OrderReferenceManagement" />
+    <preference for="Ulmod\OrderReference\Api\GuestOrderReferenceManagementInterface"
+             	type="Ulmod\OrderReference\Model\GuestOrderReferenceManagement" />    
+    <virtualType name="Magento\Sales\Model\ResourceModel\Order\Grid">
+        <arguments>
+            <argument name="columns" xsi:type="array">
+                <item name="um_order_reference" 
+				      xsi:type="string">sales_order.um_order_reference</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <type name="Magento\Sales\Api\OrderRepositoryInterface">
+        <plugin name="um_add_orderreference" type="Ulmod\OrderReference\Plugin\Model\Order\AddUmOrderReference"/>
+    </type>	
+</config>

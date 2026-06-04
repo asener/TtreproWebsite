@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79419","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/79419\/2b8bb152-e85b-41fc-83c9-ec0e789084ab.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2b8bb152-e85b-41fc-83c9-ec0e789084ab\/2b8bb152-e85b-41fc-83c9-ec0e789084ab.jpg\",\"size\":\"5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : expo bord 80x80.pdf<\/a>\",\"li_size\":\"<a>Size : 4.72MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

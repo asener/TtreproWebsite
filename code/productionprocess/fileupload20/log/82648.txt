@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82648","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6655\/82648\/0de41135-5a52-448e-90b9-17f5765ccd1b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0de41135-5a52-448e-90b9-17f5765ccd1b\/0de41135-5a52-448e-90b9-17f5765ccd1b.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ingang_banner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.43MB<\/a>\",\"li_width\":\"<a>Width : 337cm<\/a>\",\"li_height\":\"<a>Height : 88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

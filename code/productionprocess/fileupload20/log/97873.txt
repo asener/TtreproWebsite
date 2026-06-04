@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97873","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/97873\/17fb0a8e-cfff-4768-a070-8df2babbb7cc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/17fb0a8e-cfff-4768-a070-8df2babbb7cc\/17fb0a8e-cfff-4768-a070-8df2babbb7cc.jpg\",\"size\":\"3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachvlag 80x220- balk Loodgieters.pdf<\/a>\",\"li_size\":\"<a>Size : 2.86MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

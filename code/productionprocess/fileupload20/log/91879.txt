@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91879","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/91879\/75ddd3b1-ddc0-4120-a853-687cabbc5156.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/75ddd3b1-ddc0-4120-a853-687cabbc5156\/75ddd3b1-ddc0-4120-a853-687cabbc5156.jpg\",\"size\":\"68.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2. Spandoekbanner_ringen 30cm 438x138cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 438cm<\/a>\",\"li_height\":\"<a>Height : 138cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

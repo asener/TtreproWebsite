@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6135\/81852\/19c8eaf8-a09d-45b7-b5d7-5f18c8593f5e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/19c8eaf8-a09d-45b7-b5d7-5f18c8593f5e\/19c8eaf8-a09d-45b7-b5d7-5f18c8593f5e.jpg\",\"size\":\"0.8 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MVOI_logo_PMS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.76MB<\/a>\",\"li_width\":\"<a>Width : 341cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

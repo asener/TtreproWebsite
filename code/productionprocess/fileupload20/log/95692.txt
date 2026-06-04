@@ -1,0 +1,10 @@
+-----------------
+{"qid":"95692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/95692\/df8f9429-3f0d-4730-84ed-02b9d889247c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/df8f9429-3f0d-4730-84ed-02b9d889247c\/df8f9429-3f0d-4730-84ed-02b9d889247c.jpg\",\"size\":\"13.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vrijstaat Apenrots A0.pdf<\/a>\",\"li_size\":\"<a>Size : 13.06MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/95692\/df8f9429-3f0d-4730-84ed-02b9d889247c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/df8f9429-3f0d-4730-84ed-02b9d889247c\/df8f9429-3f0d-4730-84ed-02b9d889247c.jpg\",\"size\":\"13.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vrijstaat Apenrots A0.pdf<\/a>\",\"li_size\":\"<a>Size : 13.06MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

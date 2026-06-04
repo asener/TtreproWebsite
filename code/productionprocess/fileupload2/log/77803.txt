@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77803","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1bee42fc-58fd-49e7-a488-a4b8691bf7b7\/file\/77803-ttrepro-5866-1bee42fc-58fd-49e7-a488-a4b8691bf7b7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1bee42fc-58fd-49e7-a488-a4b8691bf7b7\/thumbnail\/77803-ttrepro-5866-1bee42fc-58fd-49e7-a488-a4b8691bf7b7_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Welkomstbord.pdf<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 335.99cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

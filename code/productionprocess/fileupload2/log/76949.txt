@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76949","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a429cab7-75ae-454d-9f82-909b4db7712e\/file\/76949-ttrepro-6023-a429cab7-75ae-454d-9f82-909b4db7712e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a429cab7-75ae-454d-9f82-909b4db7712e\/thumbnail\/76949-ttrepro-6023-a429cab7-75ae-454d-9f82-909b4db7712e_0.jpg\",\"size\":\"4.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_12380_Rolbanner_Dealers_Partners_DBK_Matexpo.pdf<\/a>\",\"li_size\":\"<a>Size : 4.58MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 210.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

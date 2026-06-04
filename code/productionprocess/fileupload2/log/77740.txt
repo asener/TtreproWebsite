@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77740","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/02c56f3b-fe3e-4f42-a46c-3aea6e5d6a5a\/file\/77740-ttrepro-5776-02c56f3b-fe3e-4f42-a46c-3aea6e5d6a5a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/02c56f3b-fe3e-4f42-a46c-3aea6e5d6a5a\/thumbnail\/77740-ttrepro-5776-02c56f3b-fe3e-4f42-a46c-3aea6e5d6a5a_0.jpg\",\"size\":\"26.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ASSEN SPANDOEK KERST netto 740x250cm met 5 cm omslag rondom.pdf<\/a>\",\"li_size\":\"<a>Size : 24.88MB<\/a>\",\"li_width\":\"<a>Width : 763.27cm<\/a>\",\"li_height\":\"<a>Height : 273.3cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

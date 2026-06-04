@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83500","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/83500\/eb10d3e4-2631-4dea-903e-c45d3d51e555.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/eb10d3e4-2631-4dea-903e-c45d3d51e555\/eb10d3e4-2631-4dea-903e-c45d3d51e555.jpg\",\"size\":\"90.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D-Dance zeildoek 730x170.pdf<\/a>\",\"li_size\":\"<a>Size : 86.3MB<\/a>\",\"li_width\":\"<a>Width : 730cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

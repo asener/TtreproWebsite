@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83673","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/83673\/5576d609-1aa1-4fc4-9a16-0da3e4d33af8.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/5576d609-1aa1-4fc4-9a16-0da3e4d33af8.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foresters spandoek Jeugdkamp.ai<\/a>\",\"li_size\":\"<a>Size : 6.27MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

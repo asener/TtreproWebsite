@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8812\/82021\/7577c0c2-b4fa-40e0-9bfc-1a71c901e9be.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7577c0c2-b4fa-40e0-9bfc-1a71c901e9be\/7577c0c2-b4fa-40e0-9bfc-1a71c901e9be.jpg\",\"size\":\"45.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek-LIEF.pdf<\/a>\",\"li_size\":\"<a>Size : 43.26MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

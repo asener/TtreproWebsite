@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99596","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/99596\/cbecbb66-0ab9-4bb3-89df-c3c5ac9ede28.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cbecbb66-0ab9-4bb3-89df-c3c5ac9ede28\/cbecbb66-0ab9-4bb3-89df-c3c5ac9ede28.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : chicken kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.67MB<\/a>\",\"li_width\":\"<a>Width : 475cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

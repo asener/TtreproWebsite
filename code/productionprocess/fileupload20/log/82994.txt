@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82994","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/82994\/60311884-0bde-45a7-a476-4039a007b664.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/60311884-0bde-45a7-a476-4039a007b664\/60311884-0bde-45a7-a476-4039a007b664.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ritueel-bar-1x40x80.pdf<\/a>\",\"li_size\":\"<a>Size : 23.86MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35410","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6c4646f5-2bb5-46f1-a98f-465ce74d5f91\/file\/35410-snellermedia-0-6c4646f5-2bb5-46f1-a98f-465ce74d5f91.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6c4646f5-2bb5-46f1-a98f-465ce74d5f91\/thumbnail\/35410-snellermedia-0-6c4646f5-2bb5-46f1-a98f-465ce74d5f91.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF Dranghekdoek thai food.ai<\/a>\",\"li_size\":\"<a>Size : 4.21MB<\/a>\",\"li_width\":\"<a>Width : 216.99cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

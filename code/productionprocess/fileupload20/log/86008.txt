@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86008","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/86008\/2b23b051-fd2b-47b6-a479-aeca8d6ae430.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2b23b051-fd2b-47b6-a479-aeca8d6ae430\/2b23b051-fd2b-47b6-a479-aeca8d6ae430.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024-10-16 Jyske bouwhekdoeken - v1.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86008","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/86008\/2b23b051-fd2b-47b6-a479-aeca8d6ae430.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2b23b051-fd2b-47b6-a479-aeca8d6ae430\/2b23b051-fd2b-47b6-a479-aeca8d6ae430.jpg\",\"size\":\"3.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024-10-16 Jyske bouwhekdoeken - v1.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

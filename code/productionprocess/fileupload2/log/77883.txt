@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88ae9f08-9e24-49e4-b77d-28d56cf08823\/file\/77883-ttrepro-8830-88ae9f08-9e24-49e4-b77d-28d56cf08823_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/88ae9f08-9e24-49e4-b77d-28d56cf08823\/thumbnail\/77883-ttrepro-8830-88ae9f08-9e24-49e4-b77d-28d56cf08823_0.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Lenferink_Werken Bij Jimmy.pdf<\/a>\",\"li_size\":\"<a>Size : 3.69MB<\/a>\",\"li_width\":\"<a>Width : 337.01cm<\/a>\",\"li_height\":\"<a>Height : 176.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87481","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/87481\/b397caf2-7bce-404e-b4ac-2e06b6c77830.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b397caf2-7bce-404e-b4ac-2e06b6c77830\/b397caf2-7bce-404e-b4ac-2e06b6c77830.jpg\",\"size\":\"0.4 MB\",\"qty\":\"25\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DEF_HY-MH-00051 - Merchandise_Pull Up Banners_850x2060mm AW_HR_02.pdf<\/a>\",\"li_size\":\"<a>Size : 0.34MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

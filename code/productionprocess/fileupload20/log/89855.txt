@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89855","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/89855\/860f4408-b071-4b5c-babc-7e1c6a2f7a17.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/860f4408-b071-4b5c-babc-7e1c6a2f7a17\/860f4408-b071-4b5c-babc-7e1c6a2f7a17.jpg\",\"size\":\"0.1 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen royal aware driven by taste 2250x1500 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80820","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/80820\/b70a72af-7ccb-4f26-b512-ecfe17f88a82.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b70a72af-7ccb-4f26-b512-ecfe17f88a82\/b70a72af-7ccb-4f26-b512-ecfe17f88a82.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2241015_Vegten spandoek2000x1270mm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.79MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 127cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

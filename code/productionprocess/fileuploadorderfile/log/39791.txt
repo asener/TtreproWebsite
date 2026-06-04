@@ -1,0 +1,10 @@
+-----------------
+{"qid":"39791","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/39791\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a.jpg\",\"size\":\"13.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER HEKWERK 400X215.pdf<\/a>\",\"li_size\":\"<a>Size : 12.92MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 215cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"39791","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/39791\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a\/6a65f22a-8e6a-4d4c-abea-4fda71b2e67a.jpg\",\"size\":\"13.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER HEKWERK 400X215.pdf<\/a>\",\"li_size\":\"<a>Size : 12.92MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 215cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

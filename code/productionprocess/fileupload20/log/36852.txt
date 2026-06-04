@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4863c07e-9738-430f-810a-112f0159faf1\/file\/36852-snellermedia-3540-4863c07e-9738-430f-810a-112f0159faf1.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4863c07e-9738-430f-810a-112f0159faf1\/thumbnail\/36852-snellermedia-3540-4863c07e-9738-430f-810a-112f0159faf1.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag1   70cm x 315 Medium size.png<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 1316.45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 21.08<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

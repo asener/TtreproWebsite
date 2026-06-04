@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76642","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0dea396f-2439-4c09-8bf2-f8a8fa76dff6\/file\/76642-ttrepro-8806-0dea396f-2439-4c09-8bf2-f8a8fa76dff6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0dea396f-2439-4c09-8bf2-f8a8fa76dff6\/thumbnail\/76642-ttrepro-8806-0dea396f-2439-4c09-8bf2-f8a8fa76dff6_0.jpg\",\"size\":\"1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag banner - Cim Online.pdf<\/a>\",\"li_size\":\"<a>Size : 0.88MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

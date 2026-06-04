@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78760","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/781b38e1-0273-47e4-9731-f4fb3b8d112d\/file\/78760-ttrepro-5809-781b38e1-0273-47e4-9731-f4fb3b8d112d.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/781b38e1-0273-47e4-9731-f4fb3b8d112d\/thumbnail\/78760-ttrepro-5809-781b38e1-0273-47e4-9731-f4fb3b8d112d.jpg\",\"size\":\"36.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hekwerkbanneraangepast.jpg<\/a>\",\"li_size\":\"<a>Size : 34.42MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 90.09cm<\/a>\",\"li_dpi\":\"<a>Dpi : 151.35<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

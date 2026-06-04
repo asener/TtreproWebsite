@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42381","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42381\/495bd334-6b58-4d3d-a50a-5c9c75f02f4c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/495bd334-6b58-4d3d-a50a-5c9c75f02f4c\/495bd334-6b58-4d3d-a50a-5c9c75f02f4c.jpg\",\"size\":\"1.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LOGO OLE ESTRELLAS.pdf<\/a>\",\"li_size\":\"<a>Size : 1.14MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

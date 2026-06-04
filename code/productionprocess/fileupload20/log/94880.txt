@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94880","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/94880\/569e9019-44b2-4a6e-8328-883b511c05c2.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/569e9019-44b2-4a6e-8328-883b511c05c2.jpg\",\"size\":\"27.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cirwinn - 3350x1750mm Bouwhekdoek nieuw kantoor - v1.ai<\/a>\",\"li_size\":\"<a>Size : 26.05MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

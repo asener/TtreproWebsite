@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77021","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f1da2def-fb0e-4170-95de-30eef2e7f295\/file\/77021-ttrepro-6160-f1da2def-fb0e-4170-95de-30eef2e7f295_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f1da2def-fb0e-4170-95de-30eef2e7f295\/thumbnail\/77021-ttrepro-6160-f1da2def-fb0e-4170-95de-30eef2e7f295_0.jpg\",\"size\":\"18.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Friends menu.pdf<\/a>\",\"li_size\":\"<a>Size : 17.1MB<\/a>\",\"li_width\":\"<a>Width : 136cm<\/a>\",\"li_height\":\"<a>Height : 104.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

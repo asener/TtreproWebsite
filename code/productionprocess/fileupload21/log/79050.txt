@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79050","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/bf5b7da3-a499-4b6e-87df-eb7573e8e8f3\/file\/bf5b7da3-a499-4b6e-87df-eb7573e8e8f3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/bf5b7da3-a499-4b6e-87df-eb7573e8e8f3\/thumbnail\/bf5b7da3-a499-4b6e-87df-eb7573e8e8f3_0.jpg\",\"size\":\"72.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Domtoren_350x440cm.pdf<\/a>\",\"li_size\":\"<a>Size : 69.14MB<\/a>\",\"li_width\":\"<a>Width : 348.02cm<\/a>\",\"li_height\":\"<a>Height : 438.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

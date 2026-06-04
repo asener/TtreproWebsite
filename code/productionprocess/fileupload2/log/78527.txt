@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78527","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/281f5e6b-7863-4bad-9656-0b3b370eff0a\/file\/78527-ttrepro-5202-281f5e6b-7863-4bad-9656-0b3b370eff0a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/281f5e6b-7863-4bad-9656-0b3b370eff0a\/thumbnail\/78527-ttrepro-5202-281f5e6b-7863-4bad-9656-0b3b370eff0a_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 291x382 cm Autodam_spandeoken.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 293.02cm<\/a>\",\"li_height\":\"<a>Height : 384cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

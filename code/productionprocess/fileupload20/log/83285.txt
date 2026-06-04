@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83285","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/83285\/6f531e96-a84f-47ba-9a7b-d4a9f9f07c3b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6f531e96-a84f-47ba-9a7b-d4a9f9f07c3b\/6f531e96-a84f-47ba-9a7b-d4a9f9f07c3b.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wam bouwhekdoek 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

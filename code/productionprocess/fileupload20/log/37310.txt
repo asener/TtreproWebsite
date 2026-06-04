@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37310","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/215fbc08-8d4b-4c75-9ca0-0ef9c21f5ce7\/file\/37310-snellermedia-0-215fbc08-8d4b-4c75-9ca0-0ef9c21f5ce7.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/215fbc08-8d4b-4c75-9ca0-0ef9c21f5ce7\/thumbnail\/37310-snellermedia-0-215fbc08-8d4b-4c75-9ca0-0ef9c21f5ce7.jpg\",\"size\":\"5.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-up banner VANDAAG.png<\/a>\",\"li_size\":\"<a>Size : 5.59MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 103.27<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

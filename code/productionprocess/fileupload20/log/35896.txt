@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35896","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/62b82541-4c55-407d-9a6e-6e80dbacb323\/file\/35896-snellermedia-3540-62b82541-4c55-407d-9a6e-6e80dbacb323_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/62b82541-4c55-407d-9a6e-6e80dbacb323\/thumbnail\/35896-snellermedia-3540-62b82541-4c55-407d-9a6e-6e80dbacb323_0.jpg\",\"size\":\"5.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VV Arnemuiden voetbal logo_230729_161755.pdf<\/a>\",\"li_size\":\"<a>Size : 5.16MB<\/a>\",\"li_width\":\"<a>Width : 216.01cm<\/a>\",\"li_height\":\"<a>Height : 146.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

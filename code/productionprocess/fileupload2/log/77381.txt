@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77381","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a57e1e97-4564-4ce6-bc92-47c91e12caea\/file\/77381-ttrepro-5800-a57e1e97-4564-4ce6-bc92-47c91e12caea_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a57e1e97-4564-4ce6-bc92-47c91e12caea\/thumbnail\/77381-ttrepro-5800-a57e1e97-4564-4ce6-bc92-47c91e12caea_0.jpg\",\"size\":\"14.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJBOOTH-270X75.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 270.02cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

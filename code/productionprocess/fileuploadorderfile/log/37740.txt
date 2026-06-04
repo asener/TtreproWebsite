@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37740","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bdcedf9c-5cae-4020-a19f-5602bff4ba36\/file\/37740-snellermedia-3540-bdcedf9c-5cae-4020-a19f-5602bff4ba36_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bdcedf9c-5cae-4020-a19f-5602bff4ba36\/thumbnail\/37740-snellermedia-3540-bdcedf9c-5cae-4020-a19f-5602bff4ba36_0.jpg\",\"size\":\"91.2 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag-of-Zeeland.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 21.17cm<\/a>\",\"li_height\":\"<a>Height : 21.17cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

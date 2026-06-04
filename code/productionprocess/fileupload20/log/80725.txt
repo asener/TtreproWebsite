@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80725","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/80725\/88d00e56-fadb-4e00-a5c0-9bb0bbafef25.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/88d00e56-fadb-4e00-a5c0-9bb0bbafef25.jpg\",\"size\":\"34.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek jos en chantal 106x265.jpg<\/a>\",\"li_size\":\"<a>Size : 32.74MB<\/a>\",\"li_width\":\"<a>Width : 265cm<\/a>\",\"li_height\":\"<a>Height : 106cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

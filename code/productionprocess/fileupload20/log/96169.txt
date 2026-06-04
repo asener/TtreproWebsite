@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96169","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/96169\/7806f480-e713-4a30-af2e-f9a16301d190.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7806f480-e713-4a30-af2e-f9a16301d190\/7806f480-e713-4a30-af2e-f9a16301d190.jpg\",\"size\":\"2.3 MB\",\"qty\":\"16\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Janssen Bouwen Ontwikkelen-25006-100 jaar_hekwerkbanner-DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.18MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

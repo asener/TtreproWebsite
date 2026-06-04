@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95119","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6215\/95119\/d2e73b5b-5444-43bf-a3fb-20eb72c87a51.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d2e73b5b-5444-43bf-a3fb-20eb72c87a51\/d2e73b5b-5444-43bf-a3fb-20eb72c87a51.jpg\",\"size\":\"7.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PIZZA - BAR (600 x 200 px) (130 x 32 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 7.1MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

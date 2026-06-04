@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80442\/7cb8296f-3626-4414-b9bb-73e063a3b2e4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7cb8296f-3626-4414-b9bb-73e063a3b2e4\/7cb8296f-3626-4414-b9bb-73e063a3b2e4.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : global-spain-725-360.pdf<\/a>\",\"li_size\":\"<a>Size : 244.04MB<\/a>\",\"li_width\":\"<a>Width : 725cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

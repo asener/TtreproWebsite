@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/84967\/1e13d6e7-b0b4-41fd-a73a-684c5dbcf7e7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e13d6e7-b0b4-41fd-a73a-684c5dbcf7e7\/1e13d6e7-b0b4-41fd-a73a-684c5dbcf7e7.jpg\",\"size\":\"81.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ruysdael doek - 692x241cm - 10 procent.pdf<\/a>\",\"li_size\":\"<a>Size : 78.02MB<\/a>\",\"li_width\":\"<a>Width : 692cm<\/a>\",\"li_height\":\"<a>Height : 241cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

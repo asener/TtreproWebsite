@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79749","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/79749\/f0f34b6e-0e4a-4770-aab4-7d33dd1df266.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f0f34b6e-0e4a-4770-aab4-7d33dd1df266\/f0f34b6e-0e4a-4770-aab4-7d33dd1df266.jpg\",\"size\":\"0.3 MB\",\"qty\":\"40\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag150x225cmnieuw.pdf<\/a>\",\"li_size\":\"<a>Size : 0.25MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

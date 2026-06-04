@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91696","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6051\/91696\/a3e055dc-27f1-42a1-bcff-6955e22a7b1b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a3e055dc-27f1-42a1-bcff-6955e22a7b1b\/a3e055dc-27f1-42a1-bcff-6955e22a7b1b.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Staphyle_Beachflag_80x315.pdf<\/a>\",\"li_size\":\"<a>Size : 0.5MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

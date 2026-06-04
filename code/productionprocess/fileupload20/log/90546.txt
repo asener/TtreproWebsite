@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90546","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/90546\/930923e2-d486-4b37-b7ff-4f0327366b21.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/930923e2-d486-4b37-b7ff-4f0327366b21.jpg\",\"size\":\"19.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 250x700cm.jpg<\/a>\",\"li_size\":\"<a>Size : 18.4MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 700cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

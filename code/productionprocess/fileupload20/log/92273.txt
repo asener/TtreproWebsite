@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92273","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/92273\/d5672a7b-c188-4284-94ce-64fa461bffb2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d5672a7b-c188-4284-94ce-64fa461bffb2\/d5672a7b-c188-4284-94ce-64fa461bffb2.jpg\",\"size\":\"42.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Arnold van Dam.pdf<\/a>\",\"li_size\":\"<a>Size : 40.31MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

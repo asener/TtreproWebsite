@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83646","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83646\/8b1aa5ca-45a6-4452-8968-8824342e7349.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8b1aa5ca-45a6-4452-8968-8824342e7349\/8b1aa5ca-45a6-4452-8968-8824342e7349.jpg\",\"size\":\"10.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Odijk Kampioen (211 x 42 cm) (1).pdf<\/a>\",\"li_size\":\"<a>Size : 9.97MB<\/a>\",\"li_width\":\"<a>Width : 211cm<\/a>\",\"li_height\":\"<a>Height : 42cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81482\/452bc47a-0a75-4f29-ba0c-3abacc854417.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/452bc47a-0a75-4f29-ba0c-3abacc854417.jpg\",\"size\":\"97.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : concierge-270x240.jpg<\/a>\",\"li_size\":\"<a>Size : 93.01MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

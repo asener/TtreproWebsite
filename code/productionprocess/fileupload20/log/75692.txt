@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c0d365c2-e9c4-4a29-bf4f-6660d2a04e8c\/file\/75692-ttrepro-5701-c0d365c2-e9c4-4a29-bf4f-6660d2a04e8c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c0d365c2-e9c4-4a29-bf4f-6660d2a04e8c\/thumbnail\/75692-ttrepro-5701-c0d365c2-e9c4-4a29-bf4f-6660d2a04e8c_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Peppelkade Vlag 100x300cm-2022 123automatisering.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 101.67cm<\/a>\",\"li_height\":\"<a>Height : 301.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86061","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/86061\/5fe643b2-bc5a-4edb-90f0-7561915bac86.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5fe643b2-bc5a-4edb-90f0-7561915bac86\/5fe643b2-bc5a-4edb-90f0-7561915bac86.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek viering PBS Noen 250 x 250 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 127.78MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

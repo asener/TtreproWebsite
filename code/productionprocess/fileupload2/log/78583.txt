@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78583","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9f0aa493-3c48-4ea2-b71e-beba0cdf005f\/file\/78583-ttrepro-5597-9f0aa493-3c48-4ea2-b71e-beba0cdf005f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/9f0aa493-3c48-4ea2-b71e-beba0cdf005f\/thumbnail\/78583-ttrepro-5597-9f0aa493-3c48-4ea2-b71e-beba0cdf005f_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : K_1952x400mm-Pandemonium.pdf<\/a>\",\"li_size\":\"<a>Size : 1.43MB<\/a>\",\"li_width\":\"<a>Width : 195.19cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

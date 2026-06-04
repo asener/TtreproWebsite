@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76819","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/db9f3e34-bcb2-4179-bfec-1e5e2cb0dfd5\/file\/76819-ttrepro-5525-db9f3e34-bcb2-4179-bfec-1e5e2cb0dfd5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/db9f3e34-bcb2-4179-bfec-1e5e2cb0dfd5\/thumbnail\/76819-ttrepro-5525-db9f3e34-bcb2-4179-bfec-1e5e2cb0dfd5_0.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek 280.pdf<\/a>\",\"li_size\":\"<a>Size : 3.55MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 179.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

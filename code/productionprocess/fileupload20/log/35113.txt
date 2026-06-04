@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35113","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/722b95f3-3d02-4164-95f6-6f9d3034fcbe\/file\/35113-snellermedia-0-722b95f3-3d02-4164-95f6-6f9d3034fcbe.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/722b95f3-3d02-4164-95f6-6f9d3034fcbe\/thumbnail\/35113-snellermedia-0-722b95f3-3d02-4164-95f6-6f9d3034fcbe.jpg\",\"size\":\"35.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Djembe.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 48.57cm<\/a>\",\"li_dpi\":\"<a>Dpi : 13.34<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35614","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c032a67-8f03-4cd9-adb9-c43b3ac84885\/file\/35614-snellermedia-0-1c032a67-8f03-4cd9-adb9-c43b3ac84885_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c032a67-8f03-4cd9-adb9-c43b3ac84885\/thumbnail\/35614-snellermedia-0-1c032a67-8f03-4cd9-adb9-c43b3ac84885_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Factuur NVMO congres 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

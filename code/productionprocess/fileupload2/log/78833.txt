@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78833","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/78577312-a061-4765-a1a4-bbcb1c3e198a\/file\/78833-ttrepro-6029-78577312-a061-4765-a1a4-bbcb1c3e198a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/78577312-a061-4765-a1a4-bbcb1c3e198a\/thumbnail\/78833-ttrepro-6029-78577312-a061-4765-a1a4-bbcb1c3e198a_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Rutges steigerdoek2 kerst 250x250.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 251.99cm<\/a>\",\"li_height\":\"<a>Height : 251.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

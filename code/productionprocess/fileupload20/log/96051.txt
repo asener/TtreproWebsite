@@ -1,0 +1,10 @@
+-----------------
+{"qid":"96051","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6693\/96051\/6a78d598-c5ac-4a79-8ebb-00c0f3e54656.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6a78d598-c5ac-4a79-8ebb-00c0f3e54656\/6a78d598-c5ac-4a79-8ebb-00c0f3e54656.jpg\",\"size\":\"94 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ElektroRail banner 2026 85x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 89.64MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"96051","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6693\/96051\/d3597f38-9b4c-480c-a7a7-7cdcbbf6d1f3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3597f38-9b4c-480c-a7a7-7cdcbbf6d1f3\/d3597f38-9b4c-480c-a7a7-7cdcbbf6d1f3.jpg\",\"size\":\"94 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ElektroRail banner 2026 85x200cm (1).pdf<\/a>\",\"li_size\":\"<a>Size : 89.64MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

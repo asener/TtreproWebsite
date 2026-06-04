@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81382","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/81382\/71d032d5-1828-4d05-87d9-188f89b16edd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/71d032d5-1828-4d05-87d9-188f89b16edd\/71d032d5-1828-4d05-87d9-188f89b16edd.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rollup airtex 200 x 200.pdf<\/a>\",\"li_size\":\"<a>Size : 2.67MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

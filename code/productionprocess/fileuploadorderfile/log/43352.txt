@@ -1,0 +1,20 @@
+-----------------
+{"qid":"43352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10524\/43352\/9bddee50-4d54-4b4f-b795-cb10e1f1b8f0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9bddee50-4d54-4b4f-b795-cb10e1f1b8f0\/9bddee50-4d54-4b4f-b795-cb10e1f1b8f0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek banner (58 x 18 cm)-2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.68MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10524\/43352\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bc83ae4a-a997-4fa5-bfaf-3f1883522319\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek banner DEF (58 x 18 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.67MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10524\/43352\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bc83ae4a-a997-4fa5-bfaf-3f1883522319\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek banner DEF (58 x 18 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.67MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10524\/43352\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bc83ae4a-a997-4fa5-bfaf-3f1883522319\/bc83ae4a-a997-4fa5-bfaf-3f1883522319.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hek banner DEF (58 x 18 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 0.67MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34649","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bc77f072-145a-4d46-8800-3c934dd760aa\/file\/34649-snellermedia-3862-bc77f072-145a-4d46-8800-3c934dd760aa.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bc77f072-145a-4d46-8800-3c934dd760aa\/thumbnail\/34649-snellermedia-3862-bc77f072-145a-4d46-8800-3c934dd760aa.jpg\",\"size\":\"37 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tarp_1_2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 133.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17.93<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

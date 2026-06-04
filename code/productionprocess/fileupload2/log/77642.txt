@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77642","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dfa74a31-5fb2-41f0-b708-44dc6732bd83\/file\/77642-ttrepro-5800-dfa74a31-5fb2-41f0-b708-44dc6732bd83_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/dfa74a31-5fb2-41f0-b708-44dc6732bd83\/thumbnail\/77642-ttrepro-5800-dfa74a31-5fb2-41f0-b708-44dc6732bd83_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DRINKS-BAR-SIGN.pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 164.99cm<\/a>\",\"li_height\":\"<a>Height : 30.52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

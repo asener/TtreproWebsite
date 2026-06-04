@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78384","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a95094c9-428c-4add-b788-7881d00bcb25\/file\/78384-ttrepro-6002-a95094c9-428c-4add-b788-7881d00bcb25_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a95094c9-428c-4add-b788-7881d00bcb25\/thumbnail\/78384-ttrepro-6002-a95094c9-428c-4add-b788-7881d00bcb25_0.jpg\",\"size\":\"13 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AAM BV FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 12.36MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/99545\/34fab55a-54e1-42e7-803d-2e5a19695ae8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34fab55a-54e1-42e7-803d-2e5a19695ae8\/34fab55a-54e1-42e7-803d-2e5a19695ae8.jpg\",\"size\":\"92.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2034 CE Roll Up Banners B Update - 10 st.pdf<\/a>\",\"li_size\":\"<a>Size : 87.9MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

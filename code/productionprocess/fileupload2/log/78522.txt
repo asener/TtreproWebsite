@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c34e1c53-9c18-4ddf-b821-fd71cc630c66\/file\/78522-ttrepro-6299-c34e1c53-9c18-4ddf-b821-fd71cc630c66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c34e1c53-9c18-4ddf-b821-fd71cc630c66\/thumbnail\/78522-ttrepro-6299-c34e1c53-9c18-4ddf-b821-fd71cc630c66_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EFDN Sustainable Banner 4x2.pdf<\/a>\",\"li_size\":\"<a>Size : 316.53MB<\/a>\",\"li_width\":\"<a>Width : 157.49cm<\/a>\",\"li_height\":\"<a>Height : 78.74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78522","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c34e1c53-9c18-4ddf-b821-fd71cc630c66\/file\/78522-ttrepro-6299-c34e1c53-9c18-4ddf-b821-fd71cc630c66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c34e1c53-9c18-4ddf-b821-fd71cc630c66\/thumbnail\/78522-ttrepro-6299-c34e1c53-9c18-4ddf-b821-fd71cc630c66_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EFDN Sustainable Banner 4x2.pdf<\/a>\",\"li_size\":\"<a>Size : 316.53MB<\/a>\",\"li_width\":\"<a>Width : 157.49cm<\/a>\",\"li_height\":\"<a>Height : 78.74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

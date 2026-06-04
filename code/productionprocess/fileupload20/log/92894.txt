@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92894","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5936\/92894\/d53dfabb-b592-477e-961c-eb432cf7de1e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d53dfabb-b592-477e-961c-eb432cf7de1e\/d53dfabb-b592-477e-961c-eb432cf7de1e.jpg\",\"size\":\"0.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FF-20250719 Final sale abri augustus_1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.63MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

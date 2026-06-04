@@ -1,0 +1,167 @@
+<?php
+/**
+ * Copyright © Magento, Inc. All rights reserved.
+ * See COPYING.txt for license details.
+ */
+
+/** @var \Magento\Customer\Block\Account\Dashboard\Address $block */
+
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->create('Magento\Customer\Model\Session');
+
+if ($customerSession->isLoggedIn()) {
+    $customerSession->getCustomerId();  
+     
+    $customer_id =  $customerSession->getCustomer()->getId(); 
+    $resource =  $objectManager->get('Magento\Framework\App\ResourceConnection');
+	$connection = $resource->getConnection();
+    
+    $default_billing = $connection->fetchAll("SELECT * from customer_address_entity WHERE entity_id = (SELECT default_billing FROM customer_entity WHERE entity_id = ".$customer_id.")");
+    $default_shipping = $connection->fetchAll("SELECT * from customer_address_entity WHERE entity_id = (SELECT default_shipping FROM customer_entity WHERE entity_id = ".$customer_id.")");
+    
+}
+?>
+<div class="block block-dashboard-addresses">
+    <div class="block-title">
+        <strong><?= $block->escapeHtml(__('Address Book')) ?></strong>
+        <a class="action edit" href="<?= $block->escapeUrl($block->getAddressBookUrl()) ?>"><span><?= $block->escapeHtml(__('Manage Addresses')) ?></span></a>
+    </div>
+    <div class="block-content">
+        <div class="box box-billing-address">
+            <strong class="box-title">
+                <span><?= $block->escapeHtml(__('Default Billing Address')) ?></span>
+            </strong>
+            <div class="box-content">
+                <address>
+                    <?php
+                        if (count($default_billing) > 0)
+                        {
+                            $default_billing = $default_billing[0];
+                            
+                            $billing_firstname  = $default_billing["firstname"];
+                            $billing_lastname   = $default_billing["lastname"];
+                            $billing_company    = $default_billing["company"];
+                            
+                            $billing_street         = $default_billing["street"];
+                            $billing_house_number   = $default_billing["house_number"];
+                            $billing_toevoeging     = $default_billing["toevoeging"];
+                            $billing_city           = $default_billing["city"];
+                            $billing_country_id     = $default_billing["country_id"];
+                            $billing_telephone      = $default_billing["telephone"];
+                            $billing_postcode      = $default_billing["postcode"];
+                            
+                            echo '<address>
+                                    '.$billing_firstname.' '.$billing_lastname.'<br>
+                                    '.$billing_company.'<br>
+                                    '.$billing_street.' '.$billing_house_number.' '.$billing_toevoeging.'<br>
+                                    '.$billing_city.',  '.$billing_postcode.'<br>
+                                    '.$billing_country_id.'<br>
+                                    T: <a href="tel:'.$billing_telephone.'">'.$billing_telephone.'</a>
+                                </address>';
+                            
+                        }
+                        else
+                        {
+                            echo "You have not set a default billing address.";
+                        }
+                        //var_dump($block);
+                    
+                    ?>
+                    
+                    <? $block->getPrimaryBillingAddressHtml() ?>
+                </address>
+            </div>
+            <div class="box-actions">
+                <?php 
+                    if (count($default_billing) > 0)
+                        {
+                ?>
+                <a class="action edit" onclick="customer_edit_address(<?php 
+                    $biillng_address_link = $block->escapeUrl($block->getPrimaryBillingAddressEditUrl());  
+                    $biillng_address_link .= "|";
+                    $biillng_address_link = str_replace("/|", "", $biillng_address_link);
+                    $billing_bol = explode("/",$biillng_address_link);
+                    $billing_address_id = $billing_bol[count($billing_bol) -1];
+                    echo $billing_address_id;
+                ?>)" style="cursor:pointer" data-ui-id="default-billing-edit-link"><span><?= $block->escapeHtml(__('Edit Address')) ?></span></a>
+                
+                
+                <?php 
+                        }
+                ?>
+                
+                
+                
+            </div>
+        </div>
+        <div class="box box-shipping-address">
+            <strong class="box-title">
+                <span><?= $block->escapeHtml(__('Default Shipping Address')) ?></span>
+            </strong>
+            <div class="box-content">
+                <?php
+                     if (count($default_shipping) > 0)
+                        {
+                            $default_shipping = $default_shipping[0];
+                            
+                            $shipping_firstname  = $default_shipping["firstname"];
+                            $shipping_lastname   = $default_shipping["lastname"];
+                            $shipping_company    = $default_shipping["company"];
+                            
+                            $shipping_street         = $default_shipping["street"];
+                            $shipping_house_number   = $default_shipping["house_number"];
+                            $shipping_toevoeging     = $default_shipping["toevoeging"];
+                            $shipping_city           = $default_shipping["city"];
+                            $shipping_country_id     = $default_shipping["country_id"];
+                            $shipping_telephone      = $default_shipping["telephone"];
+                            $shipping_postcode      = $default_shipping["postcode"];
+                            
+                            echo '<address>
+                                    '.$shipping_firstname.' '.$shipping_lastname.'<br>
+                                    '.$shipping_company.'<br>
+                                    '.$shipping_street.' '.$shipping_house_number.' '.$shipping_toevoeging.'<br>
+                                    '.$shipping_city.',  '.$shipping_postcode.'<br>
+                                    '.$shipping_country_id.'<br>
+                                    T: <a href="tel:'.$shipping_telephone.'">'.$shipping_telephone.'</a>
+                                </address>';
+                            
+                        }
+                        else
+                        {
+                            echo "You have not set a default billing address.";
+                        }
+                
+                
+                ?>
+                
+                
+                <address>
+                    <? $block->getPrimaryShippingAddressHtml() ?>
+                </address>
+            </div>
+            <div class="box-actions">
+                <?php 
+                    if (count($default_shipping) > 0)
+                        {
+                ?>
+                
+                
+                <a class="action edit" onclick="customer_edit_address(<?php 
+                    $shipping_address_link = $block->escapeUrl($block->getPrimaryShippingAddressEditUrl());  
+                    $shipping_address_link .= "|";
+                    $shipping_address_link = str_replace("/|", "", $shipping_address_link);
+                    $shipping_bol = explode("/",$shipping_address_link);
+                    $shipping_address_id = $shipping_bol[count($shipping_bol) -1];
+                    echo $shipping_address_id;
+                ?>)" style="cursor:pointer" data-ui-id="default-shipping-edit-link"><span><?= $block->escapeHtml(__('Edit Address')) ?></span></a>
+                
+                <?php 
+                
+                    }
+                    
+                ?>
+                
+            </div>
+        </div>
+    </div>
+</div>

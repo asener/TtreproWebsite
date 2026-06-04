@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78633","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f9a7d94-41bb-47e2-a1bb-89baa8da75a6\/file\/78633-ttrepro-5202-1f9a7d94-41bb-47e2-a1bb-89baa8da75a6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1f9a7d94-41bb-47e2-a1bb-89baa8da75a6\/thumbnail\/78633-ttrepro-5202-1f9a7d94-41bb-47e2-a1bb-89baa8da75a6_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : het bouw verbond spandoek_150x100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 152.01cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

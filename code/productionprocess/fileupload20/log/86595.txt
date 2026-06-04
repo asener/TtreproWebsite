@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86595","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/86595\/adb30d82-d777-4d57-a458-3fde8c9a4cfe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/adb30d82-d777-4d57-a458-3fde8c9a4cfe\/adb30d82-d777-4d57-a458-3fde8c9a4cfe.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 40499 Kerstviering_Spandoek_1985x990mm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.66MB<\/a>\",\"li_width\":\"<a>Width : 198.5cm<\/a>\",\"li_height\":\"<a>Height : 99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

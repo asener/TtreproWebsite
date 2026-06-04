@@ -1,0 +1,5 @@
+-----------------
+{"qid":"39949","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5450\/39949\/08064e54-6496-47e0-a25c-083e52ed2037.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/08064e54-6496-47e0-a25c-083e52ed2037.jpg\",\"size\":\"44.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Ramon v2.jpg<\/a>\",\"li_size\":\"<a>Size : 42.73MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

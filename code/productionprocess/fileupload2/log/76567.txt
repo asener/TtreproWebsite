@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76567","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1dce7f08-0888-490f-8095-a1ef272ae520\/file\/76567-ttrepro-6160-1dce7f08-0888-490f-8095-a1ef272ae520.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1dce7f08-0888-490f-8095-a1ef272ae520\/thumbnail\/76567-ttrepro-6160-1dce7f08-0888-490f-8095-a1ef272ae520.jpg\",\"size\":\"13.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER-FOOD- 24H STORE CAMPING.jpg<\/a>\",\"li_size\":\"<a>Size : 12.65MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 147.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 73.12<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

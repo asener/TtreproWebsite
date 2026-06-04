@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76624","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a7d829d-c991-4463-bf4e-c617f9ee3ecb\/file\/76624-ttrepro-5711-6a7d829d-c991-4463-bf4e-c617f9ee3ecb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6a7d829d-c991-4463-bf4e-c617f9ee3ecb\/thumbnail\/76624-ttrepro-5711-6a7d829d-c991-4463-bf4e-c617f9ee3ecb_0.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opzet gatendoel Ajax Vrouwen Fandag 2023_5050x2050mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.88MB<\/a>\",\"li_width\":\"<a>Width : 505cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

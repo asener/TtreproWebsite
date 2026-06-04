@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83591","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/83591\/f81a8817-8e35-462a-bb36-f56b99c558c3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f81a8817-8e35-462a-bb36-f56b99c558c3\/f81a8817-8e35-462a-bb36-f56b99c558c3.jpg\",\"size\":\"7.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Welkom Banner TV de Hei Zwart   3cm afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 6.74MB<\/a>\",\"li_width\":\"<a>Width : 103cm<\/a>\",\"li_height\":\"<a>Height : 103cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35822","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/72bd3016-3667-48fa-9bc4-f7aa37901176\/file\/35822-snellermedia-0-72bd3016-3667-48fa-9bc4-f7aa37901176.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/72bd3016-3667-48fa-9bc4-f7aa37901176\/thumbnail\/35822-snellermedia-0-72bd3016-3667-48fa-9bc4-f7aa37901176.jpg\",\"size\":\"45.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek KLAAR Snellermedia.jpg<\/a>\",\"li_size\":\"<a>Size : 43.02MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 50.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 190.49<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

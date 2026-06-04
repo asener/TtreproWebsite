@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90970","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/90970\/9cf86e22-7a25-4cd5-b4ec-75436d904e13.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9cf86e22-7a25-4cd5-b4ec-75436d904e13\/9cf86e22-7a25-4cd5-b4ec-75436d904e13.jpg\",\"size\":\"15.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202505 LOOREN - Showroom doek Barbier DEF 205x205cm.pdf<\/a>\",\"li_size\":\"<a>Size : 14.44MB<\/a>\",\"li_width\":\"<a>Width : 205cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79075","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/d440ec01-fe16-49df-96ab-dbf2669225cd\/file\/d440ec01-fe16-49df-96ab-dbf2669225cd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/d440ec01-fe16-49df-96ab-dbf2669225cd\/thumbnail\/d440ec01-fe16-49df-96ab-dbf2669225cd_0.jpg\",\"size\":\"34.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT Custom Doek Vuurwerkgigant Waalwijk HR.pdf<\/a>\",\"li_size\":\"<a>Size : 32.68MB<\/a>\",\"li_width\":\"<a>Width : 309.99cm<\/a>\",\"li_height\":\"<a>Height : 159.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

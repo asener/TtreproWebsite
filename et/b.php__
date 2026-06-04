@@ -1,0 +1,136 @@
+<?php
+    require_once('../app/Mage.php'); //Path to Magento
+    umask(0);
+    Mage::app();
+    
+    $clientId         = '{'. Mage::getStoreConfig('exactonline/exactonline/exactonline', Mage::app()->getStore()).'}';
+    $clientSecret         = Mage::getStoreConfig('exactonline/exactonline/exactonline2', Mage::app()->getStore());
+    $redirectUri         = Mage::getBaseUrl().Mage::getStoreConfig('exactonline/exactonline/exactonline3', Mage::app()->getStore());
+    $division        = Mage::getStoreConfig('exactonline/exactonline/exactonline4', Mage::app()->getStore());
+    
+    define('__REDIRECT_URL__',$redirectUri);
+    define('__CLIENT_ID__',$clientId);
+    define('__CLIENT_SECRET__',$clientSecret);
+    
+    
+    
+    $base_path = Mage::getBaseDir('base');
+    $path = $base_path."/et/";
+    
+    
+    require $path .'vendor/autoload.php';
+    function getValue($key)
+    {
+        Mage::log("getValue",null,"aut2.txt");
+        
+        $storage = json_decode(file_get_contents('storage.json'), true);
+        if (array_key_exists($key, $storage)) {
+            return $storage[$key];
+        }
+        return null;
+    }
+    /**
+     * Function to persist some data for the example
+     * @param string $key
+     * @param string $value
+     */
+    function setValue($key, $value)
+    {
+        Mage::log("setValue",null,"aut2.txt");
+        
+        $storage       = json_decode(file_get_contents('storage.json'), true);
+        $storage[$key] = $value;
+        file_put_contents('storage.json', json_encode($storage));
+    }
+    /**
+     * Function to authorize with Exact, this redirects to Exact login promt and retrieves authorization code
+     * to set up requests for oAuth tokens
+     */
+    function authorize()
+    {
+        Mage::log("authorize",null,"aut2.txt");
+        $connection = new \Picqer\Financials\Exact\Connection();
+        $connection->setRedirectUrl(__REDIRECT_URL__);
+        $connection->setExactClientId(__CLIENT_ID__);
+        $connection->setExactClientSecret(__CLIENT_SECRET__);
+        $connection->redirectForAuthorization();
+    }
+    /**
+     * Callback function that sets values that expire and are refreshed by Connection.
+     *
+     * @param \Picqer\Financials\Exact\Connection $connection
+     */
+    function tokenUpdateCallback(\Picqer\Financials\Exact\Connection $connection) {
+        Mage::log("tokenUpdateCallback",null,"aut2.txt");
+        
+        // Save the new tokens for next connections
+        setValue('accesstoken', $connection->getAccessToken());
+        setValue('refreshtoken', $connection->getRefreshToken());
+        // Save expires time for next connections
+        setValue('expires_in', $connection->getTokenExpires());
+    }
+    /**
+     * Function to connect to Exact, this creates the client and automatically retrieves oAuth tokens if needed
+     *
+     * @return \Picqer\Financials\Exact\Connection
+     * @throws Exception
+     */
+    function connect()
+    {
+        Mage::log("connect",null,"aut2.txt");
+        
+        $connection = new \Picqer\Financials\Exact\Connection();
+        $connection->setRedirectUrl(__REDIRECT_URL__);
+        $connection->setExactClientId(__CLIENT_ID__);
+        $connection->setExactClientSecret(__CLIENT_SECRET__);
+        // Retrieves authorizationcode from database
+        if (getValue('authorizationcode')) {
+            $connection->setAuthorizationCode(getValue('authorizationcode'));
+        }
+        // Retrieves accesstoken from database
+        if (getValue('accesstoken')) {
+            $connection->setAccessToken(getValue('accesstoken'));
+        }
+        // Retrieves refreshtoken from database
+        if (getValue('refreshtoken')) {
+            $connection->setRefreshToken(getValue('refreshtoken'));
+        }
+        // Retrieves expires timestamp from database
+        if (getValue('expires_in')) {
+            $connection->setTokenExpires(getValue('expires_in'));
+        }
+        // Set callback to save newly generated tokens
+        $connection->setTokenUpdateCallback('tokenUpdateCallback');
+        // Make the client connect and exchange tokens
+        try {
+            $connection->connect();
+        } catch (\Exception $e) {
+            echo 'Could not connect to Exact: ' . $e->getMessage();
+        }
+        return $connection;
+    }
+    // If authorization code is returned from Exact, save this to use for token request
+    if (isset($_GET['code']) && is_null(getValue('authorizationcode'))) {
+        Mage::log("1",null,"aut2.txt");
+        setValue('authorizationcode', $_GET['code']);
+    }
+    // If we do not have a authorization code, authorize first to setup tokens
+    if (getValue('authorizationcode') === null) {
+        Mage::log("2",null,"aut2.txt");
+        authorize();
+    }
+    // Create the Exact client
+    $connection = connect();
+    // Get the journals from our administration
+    try {
+        $accounts = new \Picqer\Financials\Exact\Account($connection);
+        $result   = $accounts->get();
+        var_dump($result);
+        
+        
+    } catch (\Exception $e) {
+        echo get_class($e) . ' : ' . $e->getMessage();
+    }
+    
+    ?>
+

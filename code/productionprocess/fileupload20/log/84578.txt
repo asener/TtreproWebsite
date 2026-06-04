@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84578","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/84578\/ae88102e-111d-486f-93c5-11bcf78b3873.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ae88102e-111d-486f-93c5-11bcf78b3873\/ae88102e-111d-486f-93c5-11bcf78b3873.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Elektrakast 49 x 212 cm .pdf<\/a>\",\"li_size\":\"<a>Size : 2.41MB<\/a>\",\"li_width\":\"<a>Width : 49cm<\/a>\",\"li_height\":\"<a>Height : 212cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

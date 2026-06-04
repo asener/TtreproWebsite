@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79334","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6324\/79334\/37a4ff52-c8ab-4ed9-9cec-ad0a4d173c0d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/37a4ff52-c8ab-4ed9-9cec-ad0a4d173c0d.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hokaf_1_Stuk_231215_162800.jpg<\/a>\",\"li_size\":\"<a>Size : 2.02MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

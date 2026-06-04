@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86235","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5774\/86235\/ea3b0be1-b293-436e-a20f-ac4ad4ee273e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ea3b0be1-b293-436e-a20f-ac4ad4ee273e\/ea3b0be1-b293-436e-a20f-ac4ad4ee273e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag07042023_300x100_wit A01.pdf<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

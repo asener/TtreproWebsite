@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82791","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5344\/82791\/303468db-4c07-4015-9c59-c51a2b623317.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/303468db-4c07-4015-9c59-c51a2b623317\/303468db-4c07-4015-9c59-c51a2b623317.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : mainstagebanner.pdf<\/a>\",\"li_size\":\"<a>Size : 98.38MB<\/a>\",\"li_width\":\"<a>Width : 412cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

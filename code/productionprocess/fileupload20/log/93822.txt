@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93822","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/93822\/1e4e7b33-af1d-425a-a62e-c30071c42be2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e4e7b33-af1d-425a-a62e-c30071c42be2\/1e4e7b33-af1d-425a-a62e-c30071c42be2.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2039120 - RoyalAWare-Wandbekleding-Houten-F2-10procent 3000x200 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.38MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94400","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/94400\/844964ea-50eb-40eb-8a25-d6423d17e554.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/844964ea-50eb-40eb-8a25-d6423d17e554\/844964ea-50eb-40eb-8a25-d6423d17e554.jpg\",\"size\":\"6.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek V<\/a>\",\"li_size\":\"<a>Size : 5.93MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

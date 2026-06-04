@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87871","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6117\/87871\/dbf8d395-32d9-4e8f-bd5c-ed9e7edc266a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dbf8d395-32d9-4e8f-bd5c-ed9e7edc266a\/dbf8d395-32d9-4e8f-bd5c-ed9e7edc266a.jpg\",\"size\":\"20.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TurkFederasyon_spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 19.3MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

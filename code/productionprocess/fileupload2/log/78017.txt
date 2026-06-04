@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78017","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/99ee2da4-8bf8-407a-ac1c-22bd3e6bae69\/file\/78017-ttrepro-6242-99ee2da4-8bf8-407a-ac1c-22bd3e6bae69.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/99ee2da4-8bf8-407a-ac1c-22bd3e6bae69\/thumbnail\/78017-ttrepro-6242-99ee2da4-8bf8-407a-ac1c-22bd3e6bae69.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot_20231009_215833_Canva.jpg<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 331.2cm<\/a>\",\"li_dpi\":\"<a>Dpi : 8.26<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

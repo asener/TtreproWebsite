@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35575","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/baf1f299-d61f-4cea-b205-20b86ebd3edc\/file\/35575-snellermedia-0-baf1f299-d61f-4cea-b205-20b86ebd3edc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/baf1f299-d61f-4cea-b205-20b86ebd3edc\/thumbnail\/35575-snellermedia-0-baf1f299-d61f-4cea-b205-20b86ebd3edc_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ROLL_UP_BANNER_PBHOLDING_AUG23_NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

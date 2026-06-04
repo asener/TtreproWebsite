@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41630\/9b8ffb7a-94bb-425b-888f-d4010039ceaa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9b8ffb7a-94bb-425b-888f-d4010039ceaa\/9b8ffb7a-94bb-425b-888f-d4010039ceaa.jpg\",\"size\":\"8.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blauw en Wit Cirkel Zakelijk Strak Vaccin Planning Algemene Gezondheid Banner (3).pdf<\/a>\",\"li_size\":\"<a>Size : 7.69MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

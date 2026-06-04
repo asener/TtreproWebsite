@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46565","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9506\/46565\/db16b58a-c852-46ba-9716-24e34e11a68d.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/db16b58a-c852-46ba-9716-24e34e11a68d\/db16b58a-c852-46ba-9716-24e34e11a68d.jpg\",\"size\":\"8.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dibond Buitenbord Frans - 8 stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 8.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

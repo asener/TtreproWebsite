@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78178","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/accf0894-b3f6-4d55-8508-76afc7b500ca\/file\/78178-ttrepro-5967-accf0894-b3f6-4d55-8508-76afc7b500ca_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/accf0894-b3f6-4d55-8508-76afc7b500ca\/thumbnail\/78178-ttrepro-5967-accf0894-b3f6-4d55-8508-76afc7b500ca_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DDM - Fronlit doek 2246x5866mm - v2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 58.67cm<\/a>\",\"li_height\":\"<a>Height : 22.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

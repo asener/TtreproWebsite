@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9aac810c-c492-48bb-8922-072b9741c515\/file\/38373-snellermedia-3540-9aac810c-c492-48bb-8922-072b9741c515_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9aac810c-c492-48bb-8922-072b9741c515\/thumbnail\/38373-snellermedia-3540-9aac810c-c492-48bb-8922-072b9741c515_0.jpg\",\"size\":\"40.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"Blauw RAL 5015\\n Zwart RAL 9011\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo grond-sloopwerken 27-6.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9aac810c-c492-48bb-8922-072b9741c515\/file\/38373-snellermedia-3540-9aac810c-c492-48bb-8922-072b9741c515_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9aac810c-c492-48bb-8922-072b9741c515\/thumbnail\/38373-snellermedia-3540-9aac810c-c492-48bb-8922-072b9741c515_0.jpg\",\"size\":\"40.9 KB\",\"qty\":\"10\",\"pms_textarea\":\"Blauw RAL 5015\\n Zwart RAL 9011\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo grond-sloopwerken 27-6.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

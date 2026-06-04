@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77998","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cb8f574-8cc9-430b-939b-593acacb17c6\/file\/77998-ttrepro-5525-6cb8f574-8cc9-430b-939b-593acacb17c6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cb8f574-8cc9-430b-939b-593acacb17c6\/thumbnail\/77998-ttrepro-5525-6cb8f574-8cc9-430b-939b-593acacb17c6_0.jpg\",\"size\":\"83.8 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekbanner_johan.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

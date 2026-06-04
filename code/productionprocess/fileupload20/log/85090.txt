@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85090","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/85090\/544784c3-1e2f-41c5-8139-ea87fe56f3ba.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/544784c3-1e2f-41c5-8139-ea87fe56f3ba\/544784c3-1e2f-41c5-8139-ea87fe56f3ba.jpg\",\"size\":\"2.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Locatie78 banner voetbal 250x120cm 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 2.77MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

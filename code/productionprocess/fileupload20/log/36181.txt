@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36181","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/38eb496b-a97f-4205-b189-70225f2c7ee1\/file\/36181-snellermedia-5769-38eb496b-a97f-4205-b189-70225f2c7ee1.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/38eb496b-a97f-4205-b189-70225f2c7ee1\/thumbnail\/36181-snellermedia-5769-38eb496b-a97f-4205-b189-70225f2c7ee1.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo Full Velocity Definitief (1).jpg<\/a>\",\"li_size\":\"<a>Size : 3.48MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 76.2<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

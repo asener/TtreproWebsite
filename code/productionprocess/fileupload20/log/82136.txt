@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82136","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5729\/82136\/232ffd25-87cb-4ce4-a597-26b6ea2e70c7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/232ffd25-87cb-4ce4-a597-26b6ea2e70c7\/232ffd25-87cb-4ce4-a597-26b6ea2e70c7.jpg\",\"size\":\"22.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pressewand_b300cmxh200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 21.76MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

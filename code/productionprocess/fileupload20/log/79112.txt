@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79112","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/4141182f-906f-4d40-ac33-ee9cd0348ef7\/file\/4141182f-906f-4d40-ac33-ee9cd0348ef7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/4141182f-906f-4d40-ac33-ee9cd0348ef7\/thumbnail\/4141182f-906f-4d40-ac33-ee9cd0348ef7_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlaggen 100x300.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

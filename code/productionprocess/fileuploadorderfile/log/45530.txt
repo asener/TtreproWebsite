@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5777\/45530\/f5db02ae-256a-4426-8b4b-31f628b97853.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f5db02ae-256a-4426-8b4b-31f628b97853.jpg\",\"size\":\"12.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Warappakreek-bakkie Veldwachter.png<\/a>\",\"li_size\":\"<a>Size : 11.93MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

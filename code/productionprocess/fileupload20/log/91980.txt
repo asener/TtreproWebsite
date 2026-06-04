@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91980","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8957\/91980\/1a7ff6ce-630a-4e5a-b2cb-66e9f765d641.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1a7ff6ce-630a-4e5a-b2cb-66e9f765d641\/1a7ff6ce-630a-4e5a-b2cb-66e9f765d641.jpg\",\"size\":\"41.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER ONBESKOFT 85x200.pdf<\/a>\",\"li_size\":\"<a>Size : 39.19MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

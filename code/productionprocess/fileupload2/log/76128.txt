@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76128","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cf7d61ee-c175-4272-a579-590caa4dd368\/file\/76128-ttrepro-6242-cf7d61ee-c175-4272-a579-590caa4dd368_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cf7d61ee-c175-4272-a579-590caa4dd368\/thumbnail\/76128-ttrepro-6242-cf7d61ee-c175-4272-a579-590caa4dd368_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-07-19 Bouwregels bouwhek 3400x1750 (NL).pdf<\/a>\",\"li_size\":\"<a>Size : 0.45MB<\/a>\",\"li_width\":\"<a>Width : 340.61cm<\/a>\",\"li_height\":\"<a>Height : 175.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

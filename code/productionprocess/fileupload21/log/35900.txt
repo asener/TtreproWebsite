@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7afe37c7-1140-48ef-a12a-28f35af3fb99\/file\/35900-snellermedia-0-7afe37c7-1140-48ef-a12a-28f35af3fb99.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7afe37c7-1140-48ef-a12a-28f35af3fb99\/thumbnail\/35900-snellermedia-0-7afe37c7-1140-48ef-a12a-28f35af3fb99.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : new estatec banner.jpg<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 396.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7afe37c7-1140-48ef-a12a-28f35af3fb99\/file\/35900-snellermedia-0-7afe37c7-1140-48ef-a12a-28f35af3fb99.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7afe37c7-1140-48ef-a12a-28f35af3fb99\/thumbnail\/35900-snellermedia-0-7afe37c7-1140-48ef-a12a-28f35af3fb99.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : new estatec banner.jpg<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 396.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/87bf8eb3-d3b3-4ef3-b546-400379d3751f\/file\/35900-snellermedia-0-87bf8eb3-d3b3-4ef3-b546-400379d3751f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/87bf8eb3-d3b3-4ef3-b546-400379d3751f\/thumbnail\/35900-snellermedia-0-87bf8eb3-d3b3-4ef3-b546-400379d3751f.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : new estatec banner.jpg<\/a>\",\"li_size\":\"<a>Size : 2.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 396.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 97.94<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

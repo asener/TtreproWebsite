@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/87831\/cea43f2c-966c-4815-95c3-36a6f8c13b1a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cea43f2c-966c-4815-95c3-36a6f8c13b1a\/cea43f2c-966c-4815-95c3-36a6f8c13b1a.jpg\",\"size\":\"1.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 2 - 400x200cm -150dpi DHV(1laag).pdf<\/a>\",\"li_size\":\"<a>Size : 1593.44MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

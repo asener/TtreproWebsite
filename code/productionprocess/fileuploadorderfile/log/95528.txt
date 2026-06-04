@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95528","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/95528\/dc5abc72-5e64-4a6f-9c6d-02c41ecf2a1c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dc5abc72-5e64-4a6f-9c6d-02c41ecf2a1c\/dc5abc72-5e64-4a6f-9c6d-02c41ecf2a1c.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FLOH_Type3_Westin.pdf<\/a>\",\"li_size\":\"<a>Size : 2.95MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

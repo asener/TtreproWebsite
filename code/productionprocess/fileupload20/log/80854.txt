@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80854","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80854\/6288f44a-500b-4d26-9318-ee582936b50b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6288f44a-500b-4d26-9318-ee582936b50b\/6288f44a-500b-4d26-9318-ee582936b50b.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 725-360-Lustica-bay.pdf<\/a>\",\"li_size\":\"<a>Size : 193.26MB<\/a>\",\"li_width\":\"<a>Width : 725cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

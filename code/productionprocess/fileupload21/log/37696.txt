@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37696","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83\/file\/37696-snellermedia-0-36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83\/thumbnail\/37696-snellermedia-0-36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : St Willibrordus Rollbanner CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37696","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83\/file\/37696-snellermedia-0-36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83\/thumbnail\/37696-snellermedia-0-36b2ccc2-e2ba-4e8d-b000-ae79ccbbad83_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : St Willibrordus Rollbanner CPDF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

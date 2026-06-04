@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94036","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/94036\/19961837-ac5d-4227-958b-8f271f6ab6e3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/19961837-ac5d-4227-958b-8f271f6ab6e3\/19961837-ac5d-4227-958b-8f271f6ab6e3.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek b for you (2)-1.pdf<\/a>\",\"li_size\":\"<a>Size : 7.67MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

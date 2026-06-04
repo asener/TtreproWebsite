@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77933","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/af1f2304-74e9-4514-a3a6-6ccaf060adb5\/file\/77933-ttrepro-6315-af1f2304-74e9-4514-a3a6-6ccaf060adb5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/af1f2304-74e9-4514-a3a6-6ccaf060adb5\/thumbnail\/77933-ttrepro-6315-af1f2304-74e9-4514-a3a6-6ccaf060adb5_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Climpex_doekBeringe_3200x1800_2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.94MB<\/a>\",\"li_width\":\"<a>Width : 320cm<\/a>\",\"li_height\":\"<a>Height : 179.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

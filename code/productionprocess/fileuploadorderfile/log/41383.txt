@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41383","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41383\/c09aff02-fa5d-4dbf-90ab-9e594c8be239.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c09aff02-fa5d-4dbf-90ab-9e594c8be239\/c09aff02-fa5d-4dbf-90ab-9e594c8be239.jpg\",\"size\":\"7.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Yanafashion.pdf<\/a>\",\"li_size\":\"<a>Size : 6.88MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

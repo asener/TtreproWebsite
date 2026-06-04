@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/24ff00a8-415e-4ff3-9d23-c26b8b7adc9f\/file\/76256-ttrepro-6373-24ff00a8-415e-4ff3-9d23-c26b8b7adc9f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/24ff00a8-415e-4ff3-9d23-c26b8b7adc9f\/thumbnail\/76256-ttrepro-6373-24ff00a8-415e-4ff3-9d23-c26b8b7adc9f_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CSC_LetsGO_booth_6,11x1,70.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 611.05cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

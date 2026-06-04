@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83691","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/83691\/04e9e2be-e81f-47a2-a276-b68e238b71a6.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/04e9e2be-e81f-47a2-a276-b68e238b71a6.jpg\",\"size\":\"1.2 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VLAG kuussegat 17-10-2017 100x150 cm.eps<\/a>\",\"li_size\":\"<a>Size : 1.19MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

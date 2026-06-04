@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80591","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/80591\/47a5ad6a-b4c5-46ff-b0f4-d8c8346bb6b0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/47a5ad6a-b4c5-46ff-b0f4-d8c8346bb6b0\/47a5ad6a-b4c5-46ff-b0f4-d8c8346bb6b0.jpg\",\"size\":\"49.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner monteur.pdf<\/a>\",\"li_size\":\"<a>Size : 47.63MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 500cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91306","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/91306\/9e62d7d1-d5b7-4133-801f-6f6771a27903.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9e62d7d1-d5b7-4133-801f-6f6771a27903\/9e62d7d1-d5b7-4133-801f-6f6771a27903.jpg\",\"size\":\"29 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : pvc doeken kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 27.68MB<\/a>\",\"li_width\":\"<a>Width : 385cm<\/a>\",\"li_height\":\"<a>Height : 237cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

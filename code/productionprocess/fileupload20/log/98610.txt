@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98610","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/98610\/87d3d6d6-3e49-459b-9412-e30b13d0c865.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/87d3d6d6-3e49-459b-9412-e30b13d0c865\/87d3d6d6-3e49-459b-9412-e30b13d0c865.jpg\",\"size\":\"1.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner-moederdag-2026.pdf<\/a>\",\"li_size\":\"<a>Size : 1.61MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

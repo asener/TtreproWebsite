@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95791","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5774\/95791\/3422ca3a-ab0b-40a7-8abe-9e494d50d89c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3422ca3a-ab0b-40a7-8abe-9e494d50d89c\/3422ca3a-ab0b-40a7-8abe-9e494d50d89c.jpg\",\"size\":\"1.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlaggen 1200 x 3000 MM window solutions.pdf<\/a>\",\"li_size\":\"<a>Size : 1.32MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

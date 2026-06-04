@@ -1,0 +1,10 @@
+-----------------
+{"qid":"44758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44758\/4a443a3e-fe5c-48c9-8249-10204bce3db1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/4a443a3e-fe5c-48c9-8249-10204bce3db1\/4a443a3e-fe5c-48c9-8249-10204bce3db1.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner draken V2.pdf<\/a>\",\"li_size\":\"<a>Size : 7.23MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44758","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44758\/4a443a3e-fe5c-48c9-8249-10204bce3db1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/4a443a3e-fe5c-48c9-8249-10204bce3db1\/4a443a3e-fe5c-48c9-8249-10204bce3db1.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner draken V2.pdf<\/a>\",\"li_size\":\"<a>Size : 7.23MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

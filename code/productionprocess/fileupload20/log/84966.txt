@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84966","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6239\/84966\/e7d4a435-8100-49ca-b3b1-a889db2b2b94.cdr\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"61.5 KB\",\"qty\":\"27\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : minerva alles of niets vlag logo.cdr<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

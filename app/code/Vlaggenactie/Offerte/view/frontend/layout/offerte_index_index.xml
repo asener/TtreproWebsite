@@ -1,0 +1,32 @@
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" layout="1column" xsi:noNamespaceSchemaLocation="../../../../../../../lib/internal/Magento/Framework/View/Layout/etc/page_configuration.xsd">
+
+	<head>
+        <title>Offerte</title>
+        <!--
+		demo
+		<css src="Vlaggenactie_Offerte::css/css.css"/>
+		<script src="Vlaggenactie_Offerte::js/js.js"/>
+		<css src="jquery/fileUploader/css/jquery.fileupload-ui.css"/>
+		<script src="path/file.js" defer="defer"/>
+		<link src="http://url.com" src_type="url"/>
+		<remove src="path/remove/file.css"/>
+
+		-->
+		
+    </head>
+
+
+    <body>
+
+
+        <referenceContainer name="sidebar.main">
+            <block class="Vlaggenactie\Offerte\Block\Index\Sidebar" name="offerte_index_sidebar" before="-" template="Vlaggenactie_Offerte::offerte_index_sidebar.phtml"/>
+        </referenceContainer>
+
+        <referenceContainer name="content">
+            <block class="Vlaggenactie\Offerte\Block\Index\Index" name="offerte_index_index" template="Vlaggenactie_Offerte::offerte_index_index.phtml"/>
+        </referenceContainer>
+
+
+    </body>
+</page>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44157","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/44157\/72172153-ae78-4358-8c45-b72c6eb8a180.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/72172153-ae78-4358-8c45-b72c6eb8a180\/72172153-ae78-4358-8c45-b72c6eb8a180.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PlantAanHuis_kioskvlag-75x150x75-dubbelzijdig-az-banner610-nl.pdf<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

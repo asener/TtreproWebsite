@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88443","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88443\/3a215d32-3310-4610-ad5d-c10a67950c98.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3a215d32-3310-4610-ad5d-c10a67950c98\/3a215d32-3310-4610-ad5d-c10a67950c98.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Haven solas cover BIKINI.pdf<\/a>\",\"li_size\":\"<a>Size : 4.08MB<\/a>\",\"li_width\":\"<a>Width : 356cm<\/a>\",\"li_height\":\"<a>Height : 83cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35661","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a8cee52c-1773-43e8-bf30-c1467083bf6e\/file\/35661-snellermedia-2367-a8cee52c-1773-43e8-bf30-c1467083bf6e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a8cee52c-1773-43e8-bf30-c1467083bf6e\/thumbnail\/35661-snellermedia-2367-a8cee52c-1773-43e8-bf30-c1467083bf6e_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roo vlag 180x120.pdf<\/a>\",\"li_size\":\"<a>Size : 0.77MB<\/a>\",\"li_width\":\"<a>Width : 181.01cm<\/a>\",\"li_height\":\"<a>Height : 121cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

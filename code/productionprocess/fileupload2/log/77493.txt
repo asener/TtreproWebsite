@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77493","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/11c8bc33-2dfa-4d14-a00a-0df8179ec27c\/file\/77493-ttrepro-6314-11c8bc33-2dfa-4d14-a00a-0df8179ec27c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/11c8bc33-2dfa-4d14-a00a-0df8179ec27c\/thumbnail\/77493-ttrepro-6314-11c8bc33-2dfa-4d14-a00a-0df8179ec27c_0.jpg\",\"size\":\"1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Aanhangerspandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 992.02MB<\/a>\",\"li_width\":\"<a>Width : 135.29cm<\/a>\",\"li_height\":\"<a>Height : 86.96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

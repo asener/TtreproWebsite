@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35046","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/95044fd6-4db3-4d17-b040-727f95f1acce\/file\/35046-snellermedia-0-95044fd6-4db3-4d17-b040-727f95f1acce.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/95044fd6-4db3-4d17-b040-727f95f1acce\/thumbnail\/35046-snellermedia-0-95044fd6-4db3-4d17-b040-727f95f1acce.jpg\",\"size\":\"91.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag.png<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.65cm<\/a>\",\"li_dpi\":\"<a>Dpi : 33.87<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

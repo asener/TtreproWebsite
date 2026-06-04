@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81173\/d47b36ae-206b-4ef8-b95e-ae2c82b1ccd3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d47b36ae-206b-4ef8-b95e-ae2c82b1ccd3\/d47b36ae-206b-4ef8-b95e-ae2c82b1ccd3.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DU banner 200x200cm 2024 (2).pdf<\/a>\",\"li_size\":\"<a>Size : 1.87MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

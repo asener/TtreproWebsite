@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35263","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1e09a3b4-8720-4953-ab00-3344c1aa3d05\/file\/35263-snellermedia-0-1e09a3b4-8720-4953-ab00-3344c1aa3d05.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1e09a3b4-8720-4953-ab00-3344c1aa3d05\/thumbnail\/35263-snellermedia-0-1e09a3b4-8720-4953-ab00-3344c1aa3d05.jpg\",\"size\":\"10 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poster kermis 2023.jpg<\/a>\",\"li_size\":\"<a>Size : 9.57MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150.03<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35263","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1e09a3b4-8720-4953-ab00-3344c1aa3d05\/file\/35263-snellermedia-0-1e09a3b4-8720-4953-ab00-3344c1aa3d05.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1e09a3b4-8720-4953-ab00-3344c1aa3d05\/thumbnail\/35263-snellermedia-0-1e09a3b4-8720-4953-ab00-3344c1aa3d05.jpg\",\"size\":\"10 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poster kermis 2023.jpg<\/a>\",\"li_size\":\"<a>Size : 9.57MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 150.03<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83207","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83207\/56bf5b5a-9262-460b-a78e-237f6b5909cb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/56bf5b5a-9262-460b-a78e-237f6b5909cb\/56bf5b5a-9262-460b-a78e-237f6b5909cb.jpg\",\"size\":\"11.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : toiletten338x74.pdf<\/a>\",\"li_size\":\"<a>Size : 11.25MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

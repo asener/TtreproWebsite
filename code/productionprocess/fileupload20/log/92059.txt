@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92059","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6618\/92059\/fa170f8c-f3d7-4fd0-a8eb-803a4c228f40.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fa170f8c-f3d7-4fd0-a8eb-803a4c228f40\/fa170f8c-f3d7-4fd0-a8eb-803a4c228f40.jpg\",\"size\":\"28.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek_prijzenfestival_300x100_ttr.pdf<\/a>\",\"li_size\":\"<a>Size : 27.45MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

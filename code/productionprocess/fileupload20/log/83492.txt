@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/83492\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b.jpg\",\"size\":\"6.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEREN_50x30_5mm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.28MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/83492\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b\/0318318b-69dc-45c7-a1b4-a1265e1d1c1b.jpg\",\"size\":\"6.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEREN_50x30_5mm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.28MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

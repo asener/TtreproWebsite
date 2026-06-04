@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37465","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bf4c8a8e-2a25-4c7f-a806-97de69f667eb\/file\/37465-snellermedia-5892-bf4c8a8e-2a25-4c7f-a806-97de69f667eb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bf4c8a8e-2a25-4c7f-a806-97de69f667eb\/thumbnail\/37465-snellermedia-5892-bf4c8a8e-2a25-4c7f-a806-97de69f667eb_0.jpg\",\"size\":\"81.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BigShots_600x80_Banner_Print.pdf<\/a>\",\"li_size\":\"<a>Size : 77.34MB<\/a>\",\"li_width\":\"<a>Width : 623.29cm<\/a>\",\"li_height\":\"<a>Height : 103.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92846","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/92846\/7c8338f7-740f-4529-b2bd-0c1cc10ccd31.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c8338f7-740f-4529-b2bd-0c1cc10ccd31\/7c8338f7-740f-4529-b2bd-0c1cc10ccd31.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : JSV 100 - FOTO_ACHTERWAND_def.pdf<\/a>\",\"li_size\":\"<a>Size : 6.29MB<\/a>\",\"li_width\":\"<a>Width : 760cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

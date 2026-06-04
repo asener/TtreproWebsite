@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37686","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/54659518-d1ef-4e8d-947c-f8580f9bab9b\/file\/37686-snellermedia-0-54659518-d1ef-4e8d-947c-f8580f9bab9b.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/54659518-d1ef-4e8d-947c-f8580f9bab9b\/thumbnail\/37686-snellermedia-0-54659518-d1ef-4e8d-947c-f8580f9bab9b.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : IMG-20230513-WA0012.jpg<\/a>\",\"li_size\":\"<a>Size : 0.16MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 177.78cm<\/a>\",\"li_dpi\":\"<a>Dpi : 18.29<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37686","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbc6f0df-ed8a-46c5-a628-4c76573525f6\/file\/37686-snellermedia-6037-bbc6f0df-ed8a-46c5-a628-4c76573525f6.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbc6f0df-ed8a-46c5-a628-4c76573525f6\/thumbnail\/37686-snellermedia-6037-bbc6f0df-ed8a-46c5-a628-4c76573525f6.jpg\",\"size\":\"17 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50.png<\/a>\",\"li_size\":\"<a>Size : 16.2MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37686","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbc6f0df-ed8a-46c5-a628-4c76573525f6\/file\/37686-snellermedia-6037-bbc6f0df-ed8a-46c5-a628-4c76573525f6.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bbc6f0df-ed8a-46c5-a628-4c76573525f6\/thumbnail\/37686-snellermedia-6037-bbc6f0df-ed8a-46c5-a628-4c76573525f6.jpg\",\"size\":\"17.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50.png<\/a>\",\"li_size\":\"<a>Size : 16.2MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 66.68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 96<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

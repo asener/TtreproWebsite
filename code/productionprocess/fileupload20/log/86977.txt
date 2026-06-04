@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86977","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/86977\/e6695250-bb9e-4b3d-9ded-16b8a0d400d8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e6695250-bb9e-4b3d-9ded-16b8a0d400d8\/e6695250-bb9e-4b3d-9ded-16b8a0d400d8.jpg\",\"size\":\"14.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR met qr A3 poster Leeuwestein.pdf<\/a>\",\"li_size\":\"<a>Size : 13.86MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

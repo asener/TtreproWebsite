@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98919","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6034\/98919\/636bd437-25b7-46c7-8462-fb566cbc820d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/636bd437-25b7-46c7-8462-fb566cbc820d\/636bd437-25b7-46c7-8462-fb566cbc820d.jpg\",\"size\":\"14.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : e310392_wes_wadv_werfbord_584x384_0426_2v_hr1_1op10.pdf<\/a>\",\"li_size\":\"<a>Size : 13.4MB<\/a>\",\"li_width\":\"<a>Width : 584cm<\/a>\",\"li_height\":\"<a>Height : 384cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

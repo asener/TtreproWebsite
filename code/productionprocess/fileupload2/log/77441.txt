@@ -1,0 +1,15 @@
+-----------------
+{"qid":"77441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/751142c4-a22b-4c1f-80de-f101548ff338\/file\/77441-ttrepro-6304-751142c4-a22b-4c1f-80de-f101548ff338_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/751142c4-a22b-4c1f-80de-f101548ff338\/thumbnail\/77441-ttrepro-6304-751142c4-a22b-4c1f-80de-f101548ff338_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : custom construction tt 500cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8cb79f03-9294-41a6-a0e7-682994cecdff\/file\/77441-ttrepro-6304-8cb79f03-9294-41a6-a0e7-682994cecdff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/8cb79f03-9294-41a6-a0e7-682994cecdff\/thumbnail\/77441-ttrepro-6304-8cb79f03-9294-41a6-a0e7-682994cecdff_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : custom construction tt banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/15f95163-201b-43ff-883a-5f89738a185e\/file\/77441-ttrepro-6304-15f95163-201b-43ff-883a-5f89738a185e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/15f95163-201b-43ff-883a-5f89738a185e\/thumbnail\/77441-ttrepro-6304-15f95163-201b-43ff-883a-5f89738a185e_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : custom construction tt banier.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 312.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

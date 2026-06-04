@@ -1,0 +1,53 @@
+<?php
+
+$InvalidationHelper = $this->helper('NitroPack\NitroPack\Helper\InvalidationHelper');
+$nitroPackConfigHelper = $this->helper('NitroPack\NitroPack\Helper\NitroPackConfigHelper');
+
+
+if ($nitroPackConfigHelper->getFullPageCacheValue() && $InvalidationHelper->checkHavePreviouslyConnected()) {
+    if (!$InvalidationHelper->checkInvalidationAndPurgeProcess() && !$InvalidationHelper->checkCronJobIsSetup()) {
+        //Disable
+        $InvalidationHelper->makeConnectionsDisableAndEnable(false);
+        ?>
+        <div class="messages">
+            <div class="message message-warning message-demo-mode">
+                NitroPack is currently switched off due to CRON settings issues. In order to address the issue, please run the following command: php bin/magento queue:consumers:start nitropack.cache.queue.comsumer &
+            </div>
+        </div>
+
+        <?php
+    } else if (!$InvalidationHelper->checkCronJobIsSetup(120) && !$InvalidationHelper->checkInvalidationAndPurgeProcess()) {
+        ?>
+        <div class="messages">
+            <div class="message message-warning message-demo-mode">
+                NitroPack will be disabled because your CRON is switched off. To resolve the issue, run <strong>php bin/magento cron:run</strong> or set up a crontab using <strong>php bin/magento cron:install</strong>.
+            </div>
+        </div>
+    <?php } else {
+        //Enabled
+        $InvalidationHelper->makeConnectionsDisableAndEnable(true);
+    } ?>
+    <?php
+    if ($InvalidationHelper->checkNotificationLegacyDisconnect()): ?>
+        <div class="messages">
+            <div class="message message-warning message-demo-mode">
+                Thank you for updating NitroPack! This Store needs to be reconnected to a website in your <a
+                    href="https://nitropack.io/user/login">NitroPack account</a>.
+                <a href="<?= $InvalidationHelper->backUrlRedirectToConnect(
+                    $InvalidationHelper->checkNotificationLegacyDisconnect()
+                ) ?>">Connect</a> and follow the instructions.
+            </div>
+        </div>
+    <?php
+    endif;
+
+    if ($InvalidationHelper->checkHavePreviouslyConnected(true)):
+        ?>
+        <div class="messages">
+            <div class="message message-warning message-demo-mode" id="test-mode-disable">
+                NitroPack <strong>Test Mode</strong> is currently enabled. To view the optimized version of any page on your website, add the following parameter to the end of the URL: ?testnitro=1. While Test Mode is active, NitroPack won't serve optimized pages to your website visitors.
+            </div>
+        </div>
+    <?php endif;
+}
+?>

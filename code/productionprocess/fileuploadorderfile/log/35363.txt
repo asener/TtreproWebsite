@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35363","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/73d848f4-6ed0-4c08-8293-94ebbba09267\/file\/35363-snellermedia-3862-73d848f4-6ed0-4c08-8293-94ebbba09267.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/73d848f4-6ed0-4c08-8293-94ebbba09267\/thumbnail\/35363-snellermedia-3862-73d848f4-6ed0-4c08-8293-94ebbba09267.jpg\",\"size\":\"9.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Flag_of_Amsterdam.png<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 27.09<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

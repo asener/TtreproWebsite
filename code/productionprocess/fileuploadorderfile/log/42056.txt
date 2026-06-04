@@ -1,0 +1,10 @@
+-----------------
+{"qid":"42056","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42056\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : poster-schisis.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"42056","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42056\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a\/5ab38b59-3a6d-45a3-8de4-dd28d3fd9c1a.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : poster-schisis.pdf<\/a>\",\"li_size\":\"<a>Size : 0.99MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

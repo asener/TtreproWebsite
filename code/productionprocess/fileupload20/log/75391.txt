@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75391","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5a7e8b57-ac2d-4336-9e3a-4d9b842f8e66\/file\/75391-ttrepro-6328-5a7e8b57-ac2d-4336-9e3a-4d9b842f8e66_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5a7e8b57-ac2d-4336-9e3a-4d9b842f8e66\/thumbnail\/75391-ttrepro-6328-5a7e8b57-ac2d-4336-9e3a-4d9b842f8e66_0.jpg\",\"size\":\"59.4 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier 1000x4000mm BNW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 101.49cm<\/a>\",\"li_height\":\"<a>Height : 401.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

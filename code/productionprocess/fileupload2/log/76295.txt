@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76295","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3d3ffdf4-6a3f-47e4-a20d-fe34b3ba6750\/file\/76295-ttrepro-5277-3d3ffdf4-6a3f-47e4-a20d-fe34b3ba6750_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3d3ffdf4-6a3f-47e4-a20d-fe34b3ba6750\/thumbnail\/76295-ttrepro-5277-3d3ffdf4-6a3f-47e4-a20d-fe34b3ba6750_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MDI vlaggen wit.pdf<\/a>\",\"li_size\":\"<a>Size : 0.4MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

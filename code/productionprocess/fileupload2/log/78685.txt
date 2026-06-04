@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78685","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4af8989e-80e0-42a7-8725-21f49c49a256\/file\/78685-ttrepro-5701-4af8989e-80e0-42a7-8725-21f49c49a256_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4af8989e-80e0-42a7-8725-21f49c49a256\/thumbnail\/78685-ttrepro-5701-4af8989e-80e0-42a7-8725-21f49c49a256_0.jpg\",\"size\":\"4.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Geveldoek_ONDER_ 6000X2400.pdf<\/a>\",\"li_size\":\"<a>Size : 4.53MB<\/a>\",\"li_width\":\"<a>Width : 256.58cm<\/a>\",\"li_height\":\"<a>Height : 122.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

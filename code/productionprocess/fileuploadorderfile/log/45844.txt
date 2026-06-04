@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45844","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45844\/f9930b3c-2471-4c4e-b1b2-9c2cd257ce76.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f9930b3c-2471-4c4e-b1b2-9c2cd257ce76\/f9930b3c-2471-4c4e-b1b2-9c2cd257ce76.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDDOEK DESIGN 1.pdf<\/a>\",\"li_size\":\"<a>Size : 7.21MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

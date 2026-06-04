@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34541","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/edb62b80-b92b-418e-b8a4-daafb4e9ee2d\/file\/34541-snellermedia-0-edb62b80-b92b-418e-b8a4-daafb4e9ee2d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/edb62b80-b92b-418e-b8a4-daafb4e9ee2d\/thumbnail\/34541-snellermedia-0-edb62b80-b92b-418e-b8a4-daafb4e9ee2d_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TMBanner1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.71MB<\/a>\",\"li_width\":\"<a>Width : 89.99cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

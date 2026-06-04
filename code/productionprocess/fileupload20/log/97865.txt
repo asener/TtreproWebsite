@@ -1,0 +1,5 @@
+-----------------
+{"qid":"97865","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/97865\/774e71a0-9150-4fbb-bc9f-1f75f7b7cc86.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/774e71a0-9150-4fbb-bc9f-1f75f7b7cc86\/774e71a0-9150-4fbb-bc9f-1f75f7b7cc86.jpg\",\"size\":\"26.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : Coppa_Logo_Contour.pdf<\/a>\",\"li_size\":\"<a>Size : 25.53MB<\/a>\",\"li_width\":\"<a>Width : 151cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

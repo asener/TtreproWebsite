@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35897","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ff168822-d9c5-4d54-b921-1bde8634269d\/file\/35897-snellermedia-3540-ff168822-d9c5-4d54-b921-1bde8634269d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ff168822-d9c5-4d54-b921-1bde8634269d\/thumbnail\/35897-snellermedia-3540-ff168822-d9c5-4d54-b921-1bde8634269d_0.jpg\",\"size\":\"3.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Nieuwlogovvarnemuiden.pdf<\/a>\",\"li_size\":\"<a>Size : 2.97MB<\/a>\",\"li_width\":\"<a>Width : 216.01cm<\/a>\",\"li_height\":\"<a>Height : 146.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

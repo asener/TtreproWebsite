@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91759","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5279\/91759\/cc49c2c8-2e95-4d8d-9a25-540d47941b3e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cc49c2c8-2e95-4d8d-9a25-540d47941b3e\/cc49c2c8-2e95-4d8d-9a25-540d47941b3e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Foresters spandoek 25.pdf<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

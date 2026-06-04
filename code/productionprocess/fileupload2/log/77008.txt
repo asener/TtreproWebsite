@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77008","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fa0e9f66-3a12-415a-b4cb-ce8e8ec5cf39\/file\/77008-ttrepro-6172-fa0e9f66-3a12-415a-b4cb-ce8e8ec5cf39_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/fa0e9f66-3a12-415a-b4cb-ce8e8ec5cf39\/thumbnail\/77008-ttrepro-6172-fa0e9f66-3a12-415a-b4cb-ce8e8ec5cf39_0.jpg\",\"size\":\"5.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoek_voorbeeld_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 4.94MB<\/a>\",\"li_width\":\"<a>Width : 345.02cm<\/a>\",\"li_height\":\"<a>Height : 107.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

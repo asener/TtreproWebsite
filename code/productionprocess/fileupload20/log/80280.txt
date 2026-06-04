@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80280","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6302\/80280\/8945c868-7dad-428c-9e52-c21bd3230064.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8945c868-7dad-428c-9e52-c21bd3230064\/8945c868-7dad-428c-9e52-c21bd3230064.jpg\",\"size\":\"72.1 MB\",\"qty\":\"60\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Johanna's Hof Banieren 100x300cm 02-24.pdf<\/a>\",\"li_size\":\"<a>Size : 68.77MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

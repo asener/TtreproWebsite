@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/81492\/263f4f58-9ce3-438c-bf71-e5b8775970eb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/263f4f58-9ce3-438c-bf71-e5b8775970eb\/263f4f58-9ce3-438c-bf71-e5b8775970eb.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek_boot.pdf<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 305cm<\/a>\",\"li_height\":\"<a>Height : 276cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

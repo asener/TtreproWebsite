@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34830","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2fade7a4-1ebc-4072-8d80-44b3fe2e5f49\/file\/34830-snellermedia-3862-2fade7a4-1ebc-4072-8d80-44b3fe2e5f49.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2fade7a4-1ebc-4072-8d80-44b3fe2e5f49\/thumbnail\/34830-snellermedia-3862-2fade7a4-1ebc-4072-8d80-44b3fe2e5f49.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : atom-icon.png<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17.34<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

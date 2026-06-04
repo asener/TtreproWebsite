@@ -1,0 +1,10 @@
+-----------------
+{"qid":"35866","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a4c6367-3b21-4329-a1f4-c3e21f384fda\/file\/35866-snellermedia-0-9a4c6367-3b21-4329-a1f4-c3e21f384fda.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a4c6367-3b21-4329-a1f4-c3e21f384fda\/thumbnail\/35866-snellermedia-0-9a4c6367-3b21-4329-a1f4-c3e21f384fda.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vrijmibo DOF.jpg<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17.32<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35866","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a4c6367-3b21-4329-a1f4-c3e21f384fda\/file\/35866-snellermedia-0-9a4c6367-3b21-4329-a1f4-c3e21f384fda.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a4c6367-3b21-4329-a1f4-c3e21f384fda\/thumbnail\/35866-snellermedia-0-9a4c6367-3b21-4329-a1f4-c3e21f384fda.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vrijmibo DOF.jpg<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17.32<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

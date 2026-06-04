@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91324","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/91324\/7a9dc35d-b47b-45a9-af48-5b2b241f4266.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7a9dc35d-b47b-45a9-af48-5b2b241f4266\/7a9dc35d-b47b-45a9-af48-5b2b241f4266.jpg\",\"size\":\"17.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2252432 SHL Straightflag_80x315cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 16.88MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

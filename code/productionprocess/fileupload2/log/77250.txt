@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77250","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a52c99da-21b0-4d69-b6f7-28adc8b1a829\/file\/77250-ttrepro-5688-a52c99da-21b0-4d69-b6f7-28adc8b1a829_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a52c99da-21b0-4d69-b6f7-28adc8b1a829\/thumbnail\/77250-ttrepro-5688-a52c99da-21b0-4d69-b6f7-28adc8b1a829_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : baniervlag 80x300 cm .pdf<\/a>\",\"li_size\":\"<a>Size : 0.76MB<\/a>\",\"li_width\":\"<a>Width : 8.01cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

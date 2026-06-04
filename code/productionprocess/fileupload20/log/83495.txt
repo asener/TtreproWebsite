@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83495","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/83495\/59738cba-1aee-43ec-884e-bd0d5619720a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59738cba-1aee-43ec-884e-bd0d5619720a\/59738cba-1aee-43ec-884e-bd0d5619720a.jpg\",\"size\":\"6.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TOILETTEN_70x30.pdf<\/a>\",\"li_size\":\"<a>Size : 6.47MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

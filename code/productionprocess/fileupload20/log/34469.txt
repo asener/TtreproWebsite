@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34469","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57a0b2ef-5021-437e-ae10-348f4c47b42d\/file\/34469-snellermedia-5489-57a0b2ef-5021-437e-ae10-348f4c47b42d.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57a0b2ef-5021-437e-ae10-348f4c47b42d\/thumbnail\/34469-snellermedia-5489-57a0b2ef-5021-437e-ae10-348f4c47b42d.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beursstand_Spandoek_Achterzijde_690x325cm.ai<\/a>\",\"li_size\":\"<a>Size : 1.47MB<\/a>\",\"li_width\":\"<a>Width : 690cm<\/a>\",\"li_height\":\"<a>Height : 325.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

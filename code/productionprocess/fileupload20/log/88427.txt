@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88427","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/88427\/a86aa311-d9e4-4bf9-a95f-0fe0ccfd1909.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a86aa311-d9e4-4bf9-a95f-0fe0ccfd1909\/a86aa311-d9e4-4bf9-a95f-0fe0ccfd1909.jpg\",\"size\":\"1.2 MB\",\"qty\":\"13\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 162054 100x400cm tunelli bayrak longlife.pdf<\/a>\",\"li_size\":\"<a>Size : 1.15MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

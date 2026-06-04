@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3f705780-f9b9-4390-b6eb-d96951630ae3\/file\/35645-snellermedia-0-3f705780-f9b9-4390-b6eb-d96951630ae3.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3f705780-f9b9-4390-b6eb-d96951630ae3\/thumbnail\/35645-snellermedia-0-3f705780-f9b9-4390-b6eb-d96951630ae3.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner doek 2 voor print_canvas doek 3.png<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 83.36cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

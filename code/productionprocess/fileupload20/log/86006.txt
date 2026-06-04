@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86006","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8967\/86006\/0ec6669f-9e88-494b-bb75-71f3bf26acfe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ec6669f-9e88-494b-bb75-71f3bf26acfe\/0ec6669f-9e88-494b-bb75-71f3bf26acfe.jpg\",\"size\":\"0.7 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20210409 - Vlag Meclean 400x150cm netto - schaal 1-1 CMYK voor productie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77045","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8687bef-0157-4f9b-9dd3-3c2c0895754f\/file\/77045-ttrepro-6028-a8687bef-0157-4f9b-9dd3-3c2c0895754f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8687bef-0157-4f9b-9dd3-3c2c0895754f\/thumbnail\/77045-ttrepro-6028-a8687bef-0157-4f9b-9dd3-3c2c0895754f_0.jpg\",\"size\":\"7.8 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Forex - A4_liggend - 6x pin<\/a>\",\"li_size\":\"<a>Size : 3.7MB<\/a>\",\"li_width\":\"<a>Width : 44.91cm<\/a>\",\"li_height\":\"<a>Height : 32.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90408","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/90408\/5bd24c84-9cab-4721-b3c2-8c8613146ea9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5bd24c84-9cab-4721-b3c2-8c8613146ea9\/5bd24c84-9cab-4721-b3c2-8c8613146ea9.jpg\",\"size\":\"1.7 MB\",\"qty\":\"14\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pandemonium_Flag-100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.58MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

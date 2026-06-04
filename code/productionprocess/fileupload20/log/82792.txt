@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82792","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5344\/82792\/54bba43a-d9bf-47a6-a0dd-794dac3f323d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/54bba43a-d9bf-47a6-a0dd-794dac3f323d\/54bba43a-d9bf-47a6-a0dd-794dac3f323d.jpg\",\"size\":\"0.1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : timetable_floorplan_banner-01.pdf<\/a>\",\"li_size\":\"<a>Size : 119.52MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

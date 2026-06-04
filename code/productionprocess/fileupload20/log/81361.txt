@@ -1,0 +1,10 @@
+-----------------
+{"qid":"81361","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/81361\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sunrise masaortusu dekostof 299x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.61MB<\/a>\",\"li_width\":\"<a>Width : 299cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"81361","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/81361\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0\/a3192a6b-8aed-4a33-9f0a-7940a58a7ef0.jpg\",\"size\":\"2.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sunrise masaortusu dekostof 299x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.61MB<\/a>\",\"li_width\":\"<a>Width : 299cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

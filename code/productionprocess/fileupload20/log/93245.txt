@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/93245\/6aefed5e-aed2-4f35-a420-fa96e56d8b71.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/6aefed5e-aed2-4f35-a420-fa96e56d8b71.jpg\",\"size\":\"10 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Finale versie Voordaan OMD 2025.jpg<\/a>\",\"li_size\":\"<a>Size : 9.5MB<\/a>\",\"li_width\":\"<a>Width : 251cm<\/a>\",\"li_height\":\"<a>Height : 155cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

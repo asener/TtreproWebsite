@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96142","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6172\/96142\/28d22060-7f9b-4565-96b6-501d6e18cc6e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/28d22060-7f9b-4565-96b6-501d6e18cc6e\/28d22060-7f9b-4565-96b6-501d6e18cc6e.jpg\",\"size\":\"1.6 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KERN-0026_Veiligheid_Bord_500x700mm_05_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 1.52MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

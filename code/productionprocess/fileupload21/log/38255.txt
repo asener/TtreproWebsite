@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38255","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1195c368-a49d-4f97-9ed7-aed9ba76a82a\/file\/38255-snellermedia-0-1195c368-a49d-4f97-9ed7-aed9ba76a82a.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1195c368-a49d-4f97-9ed7-aed9ba76a82a\/thumbnail\/38255-snellermedia-0-1195c368-a49d-4f97-9ed7-aed9ba76a82a.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tikkieland X Paulides.jpg<\/a>\",\"li_size\":\"<a>Size : 7.27MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 223.21cm<\/a>\",\"li_dpi\":\"<a>Dpi : 136.05<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

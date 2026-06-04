@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84279","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84279\/c961bfe9-1ffd-44c3-8df2-36f1aef0862b.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/c961bfe9-1ffd-44c3-8df2-36f1aef0862b.jpg\",\"size\":\"5.9 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : funfactoryvlag100x75g8stuks.jpg<\/a>\",\"li_size\":\"<a>Size : 5.59MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

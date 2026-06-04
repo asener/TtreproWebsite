@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40255","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40255\/9fafab44-f754-4afe-b205-ce62bef703f3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9fafab44-f754-4afe-b205-ce62bef703f3\/9fafab44-f754-4afe-b205-ce62bef703f3.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CV D'R SJEIVE WEAG_230x250 V2.pdf<\/a>\",\"li_size\":\"<a>Size : 1.06MB<\/a>\",\"li_width\":\"<a>Width : 230cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

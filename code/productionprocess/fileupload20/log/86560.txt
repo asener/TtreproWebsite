@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86560","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/86560\/c83eb98e-c864-436e-8220-87d839ed2450.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c83eb98e-c864-436e-8220-87d839ed2450\/c83eb98e-c864-436e-8220-87d839ed2450.jpg\",\"size\":\"10.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024-12 Print kubussen.pdf<\/a>\",\"li_size\":\"<a>Size : 10.0MB<\/a>\",\"li_width\":\"<a>Width : 404cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

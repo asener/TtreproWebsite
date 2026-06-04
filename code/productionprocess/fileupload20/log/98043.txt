@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98043","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9028\/98043\/4fa42da9-e29b-4965-a060-70a3953db445.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4fa42da9-e29b-4965-a060-70a3953db445\/4fa42da9-e29b-4965-a060-70a3953db445.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BACKWALL_LIBELLE FAIR_JP CHENET_500x225 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 382.85MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

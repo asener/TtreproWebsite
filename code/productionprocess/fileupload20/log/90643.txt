@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/90643\/40b51e5f-fb19-447d-bf3a-0099783c0a8d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/40b51e5f-fb19-447d-bf3a-0099783c0a8d\/40b51e5f-fb19-447d-bf3a-0099783c0a8d.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Menno's banner_1000x5000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.97MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

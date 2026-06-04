@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90728","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8820\/90728\/85d87c4e-38e7-4ccf-ad05-bf24cdffbd38.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/85d87c4e-38e7-4ccf-ad05-bf24cdffbd38\/85d87c4e-38e7-4ccf-ad05-bf24cdffbd38.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-Borrel.pdf<\/a>\",\"li_size\":\"<a>Size : 99.49MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

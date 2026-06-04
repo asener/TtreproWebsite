@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92481","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9051\/92481\/c15872dd-6774-4edb-b7fe-c29c84914c32.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c15872dd-6774-4edb-b7fe-c29c84914c32\/c15872dd-6774-4edb-b7fe-c29c84914c32.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50_41-_unbekannt_csd2502_000176_Halle5_5150x3800_1zu10_RZ02.pdf<\/a>\",\"li_size\":\"<a>Size : 1.77MB<\/a>\",\"li_width\":\"<a>Width : 515cm<\/a>\",\"li_height\":\"<a>Height : 380cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86236","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6378\/86236\/d31de832-39fe-4d5d-9c05-7097c29b0597.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d31de832-39fe-4d5d-9c05-7097c29b0597\/d31de832-39fe-4d5d-9c05-7097c29b0597.jpg\",\"size\":\"6.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT doek 402x197 Hellevoetsluis-Brielle HR.pdf<\/a>\",\"li_size\":\"<a>Size : 6.42MB<\/a>\",\"li_width\":\"<a>Width : 410cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

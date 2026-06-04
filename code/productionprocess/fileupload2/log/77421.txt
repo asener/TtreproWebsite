@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77421","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/293668a6-d4c4-4869-9d3f-f08dd53a466b\/file\/77421-ttrepro-5833-293668a6-d4c4-4869-9d3f-f08dd53a466b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/293668a6-d4c4-4869-9d3f-f08dd53a466b\/thumbnail\/77421-ttrepro-5833-293668a6-d4c4-4869-9d3f-f08dd53a466b_0.jpg\",\"size\":\"8.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x-ipa-beachflag-ibiza-estates.pdf<\/a>\",\"li_size\":\"<a>Size : 7.75MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 219.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

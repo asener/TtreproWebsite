@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35073","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d5269e13-5cf9-4b4d-b01c-7e4b219f91a9\/file\/35073-snellermedia-0-d5269e13-5cf9-4b4d-b01c-7e4b219f91a9.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d5269e13-5cf9-4b4d-b01c-7e4b219f91a9\/thumbnail\/35073-snellermedia-0-d5269e13-5cf9-4b4d-b01c-7e4b219f91a9.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : THmachines-zeilAI.ai<\/a>\",\"li_size\":\"<a>Size : 1.48MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

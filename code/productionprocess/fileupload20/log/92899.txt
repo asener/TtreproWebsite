@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92899","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6173\/92899\/5510f203-b2d1-4e54-8a09-143f5dae1356.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5510f203-b2d1-4e54-8a09-143f5dae1356\/5510f203-b2d1-4e54-8a09-143f5dae1356.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Supersol_3,50m x 8,50m.pdf<\/a>\",\"li_size\":\"<a>Size : 2.69MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 850cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

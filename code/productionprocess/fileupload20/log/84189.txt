@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84189","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84189\/89e1291a-586b-4f28-ab1e-e22b7e5c4d67.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89e1291a-586b-4f28-ab1e-e22b7e5c4d67\/89e1291a-586b-4f28-ab1e-e22b7e5c4d67.jpg\",\"size\":\"9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Vroeg buiten kp 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 8.54MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

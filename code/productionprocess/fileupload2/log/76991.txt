@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76991","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/22cad2a9-c84b-4642-b7db-ac27e0c8b83e\/file\/76991-ttrepro-5353-22cad2a9-c84b-4642-b7db-ac27e0c8b83e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/22cad2a9-c84b-4642-b7db-ac27e0c8b83e\/thumbnail\/76991-ttrepro-5353-22cad2a9-c84b-4642-b7db-ac27e0c8b83e_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER SCOTT 2900x5800mm drukgereed.pdf<\/a>\",\"li_size\":\"<a>Size : 270.42MB<\/a>\",\"li_width\":\"<a>Width : 580cm<\/a>\",\"li_height\":\"<a>Height : 289.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

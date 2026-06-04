@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85490","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5344\/85490\/057af724-7022-4778-9894-ddb17ad49d00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/057af724-7022-4778-9894-ddb17ad49d00\/057af724-7022-4778-9894-ddb17ad49d00.jpg\",\"size\":\"92.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hekbanner_GT25-Lineup.pdf<\/a>\",\"li_size\":\"<a>Size : 88.51MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

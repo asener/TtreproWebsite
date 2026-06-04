@@ -1,0 +1,10 @@
+-----------------
+{"qid":"94898","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/94898\/544b7304-76f2-42e3-bcba-6d862d6f20ad.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/544b7304-76f2-42e3-bcba-6d862d6f20ad\/544b7304-76f2-42e3-bcba-6d862d6f20ad.jpg\",\"size\":\"16.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DWP logo groot.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94898","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/94898\/544b7304-76f2-42e3-bcba-6d862d6f20ad.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/544b7304-76f2-42e3-bcba-6d862d6f20ad\/544b7304-76f2-42e3-bcba-6d862d6f20ad.jpg\",\"size\":\"16.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DWP logo groot.pdf<\/a>\",\"li_size\":\"<a>Size : 16.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

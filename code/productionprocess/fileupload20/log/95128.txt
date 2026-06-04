@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95128","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9085\/95128\/c0716190-d2ff-44a6-a8d8-9abd45ec8d07.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c0716190-d2ff-44a6-a8d8-9abd45ec8d07\/c0716190-d2ff-44a6-a8d8-9abd45ec8d07.jpg\",\"size\":\"39.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner pagode.pdf<\/a>\",\"li_size\":\"<a>Size : 37.65MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

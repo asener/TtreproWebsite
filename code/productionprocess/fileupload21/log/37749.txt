@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37749","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7ee34503-3a8f-4345-b844-60a0221cc154\/file\/37749-snellermedia-3540-7ee34503-3a8f-4345-b844-60a0221cc154.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/7ee34503-3a8f-4345-b844-60a0221cc154\/thumbnail\/37749-snellermedia-3540-7ee34503-3a8f-4345-b844-60a0221cc154.jpg\",\"size\":\"0.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag Stramien 75x260 Medium.pdf (3).png<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 748.73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 74.55<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

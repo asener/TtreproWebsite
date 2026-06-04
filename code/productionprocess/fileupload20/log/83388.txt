@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/83388\/3033b3b9-33b4-4766-ba39-e9011807bea4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3033b3b9-33b4-4766-ba39-e9011807bea4\/3033b3b9-33b4-4766-ba39-e9011807bea4.jpg\",\"size\":\"0.5 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Luzac_OpenDag_Spandoek_200x80cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.5MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

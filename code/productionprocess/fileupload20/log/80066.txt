@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80066","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80066\/a23ab7b0-b6cf-4a20-a3b1-c1519689a578.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a23ab7b0-b6cf-4a20-a3b1-c1519689a578\/a23ab7b0-b6cf-4a20-a3b1-c1519689a578.jpg\",\"size\":\"21.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banners carnaval-3.pdf<\/a>\",\"li_size\":\"<a>Size : 20.56MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

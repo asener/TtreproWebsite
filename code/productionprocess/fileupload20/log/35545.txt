@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/file\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/thumbnail\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek.jpg<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 266cm<\/a>\",\"li_height\":\"<a>Height : 41.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 76.15<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/file\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/thumbnail\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek.jpg<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 266cm<\/a>\",\"li_height\":\"<a>Height : 41.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 76.15<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/file\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab54eb8b-2bba-46a6-83ac-c2661f2bbf95\/thumbnail\/35545-snellermedia-0-ab54eb8b-2bba-46a6-83ac-c2661f2bbf95.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek.jpg<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 266cm<\/a>\",\"li_height\":\"<a>Height : 41.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 76.15<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

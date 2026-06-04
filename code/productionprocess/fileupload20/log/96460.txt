@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96460","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6324\/96460\/ffef3d38-d1e7-4f75-bd66-d0daae9913ce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ffef3d38-d1e7-4f75-bd66-d0daae9913ce\/ffef3d38-d1e7-4f75-bd66-d0daae9913ce.jpg\",\"size\":\"2.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : chp omer gunduz.pdf<\/a>\",\"li_size\":\"<a>Size : 1.96MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

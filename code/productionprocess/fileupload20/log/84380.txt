@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84380","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/84380\/cd987cef-3fe8-4140-96a4-ab9814347fd5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cd987cef-3fe8-4140-96a4-ab9814347fd5\/cd987cef-3fe8-4140-96a4-ab9814347fd5.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Margret.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

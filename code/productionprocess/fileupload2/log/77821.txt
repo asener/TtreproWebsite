@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77821","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfeaa4fa-3e34-4ee3-bf29-c3bb2950fd78\/file\/77821-ttrepro-5866-bfeaa4fa-3e34-4ee3-bf29-c3bb2950fd78_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfeaa4fa-3e34-4ee3-bf29-c3bb2950fd78\/thumbnail\/77821-ttrepro-5866-bfeaa4fa-3e34-4ee3-bf29-c3bb2950fd78_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x315cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 2.65MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 325.93cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

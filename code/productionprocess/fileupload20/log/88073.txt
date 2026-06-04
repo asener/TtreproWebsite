@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88073","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/88073\/5b0d87d0-dfd5-4988-a4b5-fcef5e7288bc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b0d87d0-dfd5-4988-a4b5-fcef5e7288bc\/5b0d87d0-dfd5-4988-a4b5-fcef5e7288bc.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x1m-DJbooth-Hartjewinter.pdf<\/a>\",\"li_size\":\"<a>Size : 2.24MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

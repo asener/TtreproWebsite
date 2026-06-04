@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81140","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/81140\/9d3da8dc-ebe6-40f6-9f31-6bf47017de37.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9d3da8dc-ebe6-40f6-9f31-6bf47017de37\/9d3da8dc-ebe6-40f6-9f31-6bf47017de37.jpg\",\"size\":\"5.7 MB\",\"qty\":\"7\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tuinhout_2024_spandoek_2m_1m.pdf<\/a>\",\"li_size\":\"<a>Size : 5.43MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

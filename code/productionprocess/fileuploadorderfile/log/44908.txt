@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44908","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44908\/44186a88-4013-4bd1-abd2-204ffe4e0d48.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/44186a88-4013-4bd1-abd2-204ffe4e0d48\/44186a88-4013-4bd1-abd2-204ffe4e0d48.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Praatplaat mini-symposium adventure therapie.pdf<\/a>\",\"li_size\":\"<a>Size : 3.7MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

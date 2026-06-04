@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4ddfe2da-7e52-471a-86c0-977b7fc627a4\/file\/37429-snellermedia-5881-4ddfe2da-7e52-471a-86c0-977b7fc627a4.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4ddfe2da-7e52-471a-86c0-977b7fc627a4\/thumbnail\/37429-snellermedia-5881-4ddfe2da-7e52-471a-86c0-977b7fc627a4.jpg\",\"size\":\"0.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot - 2023-10-12T132643.563.png<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 111.84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 3.27<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4ddfe2da-7e52-471a-86c0-977b7fc627a4\/file\/37429-snellermedia-5881-4ddfe2da-7e52-471a-86c0-977b7fc627a4.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4ddfe2da-7e52-471a-86c0-977b7fc627a4\/thumbnail\/37429-snellermedia-5881-4ddfe2da-7e52-471a-86c0-977b7fc627a4.jpg\",\"size\":\"0.6 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot - 2023-10-12T132643.563.png<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 111.84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 3.27<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

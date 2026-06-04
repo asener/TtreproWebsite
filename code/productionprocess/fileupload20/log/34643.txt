@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0f7cf3de-d9e7-4c1e-add5-42c228965c08\/file\/34643-snellermedia-0-0f7cf3de-d9e7-4c1e-add5-42c228965c08_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0f7cf3de-d9e7-4c1e-add5-42c228965c08\/thumbnail\/34643-snellermedia-0-0f7cf3de-d9e7-4c1e-add5-42c228965c08_0.jpg\",\"size\":\"83.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag-land-van-kampelot.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

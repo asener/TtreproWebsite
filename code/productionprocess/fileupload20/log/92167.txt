@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92167","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8983\/92167\/8d6c0cfa-0228-41a1-93c2-bce86f6f5f8e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8d6c0cfa-0228-41a1-93c2-bce86f6f5f8e\/8d6c0cfa-0228-41a1-93c2-bce86f6f5f8e.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner PB Zeist 2000x1000mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.54MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

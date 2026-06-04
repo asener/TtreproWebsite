@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38889","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7271\/38889\/f48ff42e-a384-4780-8a39-1a70fe5a420a.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/f48ff42e-a384-4780-8a39-1a70fe5a420a.jpg\",\"size\":\"80.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : iPhone-wallpaper-back-to-the-future-doc-marty CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 77.18MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

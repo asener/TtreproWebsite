@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90261","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90261\/b2cfb3c4-be3f-4438-b4dc-e7c53f085d92.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b2cfb3c4-be3f-4438-b4dc-e7c53f085d92\/b2cfb3c4-be3f-4438-b4dc-e7c53f085d92.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D4L2025_FRONTLIT_3380x1740_bouwhekbanner_fotobanners2024_zomen_en_ringen_1x_09.pdf<\/a>\",\"li_size\":\"<a>Size : 4.2MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

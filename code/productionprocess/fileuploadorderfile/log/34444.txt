@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34444","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/af7a42fb-8fbd-47b1-a2a5-c3a7018e2785\/file\/34444-snellermedia-0-af7a42fb-8fbd-47b1-a2a5-c3a7018e2785.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/af7a42fb-8fbd-47b1-a2a5-c3a7018e2785\/thumbnail\/34444-snellermedia-0-af7a42fb-8fbd-47b1-a2a5-c3a7018e2785.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 200x50cm.ai<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 49.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

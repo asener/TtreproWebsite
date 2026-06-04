@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82816","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8907\/82816\/3ba92481-5314-4d1b-a049-d559e33d28dc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3ba92481-5314-4d1b-a049-d559e33d28dc\/3ba92481-5314-4d1b-a049-d559e33d28dc.jpg\",\"size\":\"3.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 145x195_kurallar 2_adet branda.pdf<\/a>\",\"li_size\":\"<a>Size : 3.68MB<\/a>\",\"li_width\":\"<a>Width : 145cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

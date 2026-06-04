@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79139","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/ef7b037f-66b1-4782-b228-aea4efebbbcc\/ef7b037f-66b1-4782-b228-aea4efebbbcc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef7b037f-66b1-4782-b228-aea4efebbbcc\/ef7b037f-66b1-4782-b228-aea4efebbbcc.jpg\",\"size\":\"13.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231018 VWT Spandoeken 300x100 HR Showtime.pdf<\/a>\",\"li_size\":\"<a>Size : 13.03MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79139","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/ef7b037f-66b1-4782-b228-aea4efebbbcc\/ef7b037f-66b1-4782-b228-aea4efebbbcc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef7b037f-66b1-4782-b228-aea4efebbbcc\/ef7b037f-66b1-4782-b228-aea4efebbbcc.jpg\",\"size\":\"13.7 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231018 VWT Spandoeken 300x100 HR Showtime.pdf<\/a>\",\"li_size\":\"<a>Size : 13.03MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

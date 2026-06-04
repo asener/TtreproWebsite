@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90126","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90126\/f973e2f0-bca1-4f8d-bcfc-e3aeed9ef0e7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f973e2f0-bca1-4f8d-bcfc-e3aeed9ef0e7\/f973e2f0-bca1-4f8d-bcfc-e3aeed9ef0e7.jpg\",\"size\":\"8.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : T2-C - SP -  916X1380.pdf<\/a>\",\"li_size\":\"<a>Size : 8.04MB<\/a>\",\"li_width\":\"<a>Width : 91.6cm<\/a>\",\"li_height\":\"<a>Height : 138cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

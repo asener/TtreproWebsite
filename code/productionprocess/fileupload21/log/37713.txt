@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37713","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e299eb55-5917-46c6-bd89-3cef67ba0690\/file\/37713-snellermedia-0-e299eb55-5917-46c6-bd89-3cef67ba0690.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e299eb55-5917-46c6-bd89-3cef67ba0690\/thumbnail\/37713-snellermedia-0-e299eb55-5917-46c6-bd89-3cef67ba0690.jpg\",\"size\":\"43.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : S T E R K (Logo) 1063x1063 HQ.jpg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 235cm<\/a>\",\"li_dpi\":\"<a>Dpi : 67.5<\/a>\"}]","ac":"0"}
+-----------------
+ 
+ 

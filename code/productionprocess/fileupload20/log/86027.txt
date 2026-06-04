@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86027","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/86027\/bd9b4407-ab3e-4f10-9463-782ccf52f111.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bd9b4407-ab3e-4f10-9463-782ccf52f111\/bd9b4407-ab3e-4f10-9463-782ccf52f111.jpg\",\"size\":\"17.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 200x150cm padelcare.pdf<\/a>\",\"li_size\":\"<a>Size : 16.97MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81142","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/81142\/8bbd1096-a755-454b-b8e4-3205e74d7d95.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/8bbd1096-a755-454b-b8e4-3205e74d7d95.jpg\",\"size\":\"32 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek maarten 50.jpg<\/a>\",\"li_size\":\"<a>Size : 30.48MB<\/a>\",\"li_width\":\"<a>Width : 265cm<\/a>\",\"li_height\":\"<a>Height : 106cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91234","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/91234\/d0f7b3f4-3abd-42a0-8ebf-559ec8d4379a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d0f7b3f4-3abd-42a0-8ebf-559ec8d4379a\/d0f7b3f4-3abd-42a0-8ebf-559ec8d4379a.jpg\",\"size\":\"6.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VIP-koerierslaan 3.pdf<\/a>\",\"li_size\":\"<a>Size : 6.41MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 274cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

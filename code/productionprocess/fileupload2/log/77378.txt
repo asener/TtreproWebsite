@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77378","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1eeeafba-fa98-4c0c-94d9-be1fa48957d2\/file\/77378-ttrepro-5800-1eeeafba-fa98-4c0c-94d9-be1fa48957d2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1eeeafba-fa98-4c0c-94d9-be1fa48957d2\/thumbnail\/77378-ttrepro-5800-1eeeafba-fa98-4c0c-94d9-be1fa48957d2_0.jpg\",\"size\":\"19.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HB-85x300-MOW-Rechts.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

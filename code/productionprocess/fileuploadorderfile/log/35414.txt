@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35414","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/67142f44-3164-47f9-b842-2695f334d7f0\/file\/35414-snellermedia-3540-67142f44-3164-47f9-b842-2695f334d7f0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/67142f44-3164-47f9-b842-2695f334d7f0\/thumbnail\/35414-snellermedia-3540-67142f44-3164-47f9-b842-2695f334d7f0_0.jpg\",\"size\":\"6.3 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230612 Bruinings Maritiem vlaggen 1500 x 1000 mm VA HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 150.6cm<\/a>\",\"li_height\":\"<a>Height : 100.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94002","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5936\/94002\/2f7ecbfa-925b-45d9-a3ca-ccd87afd1f8c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2f7ecbfa-925b-45d9-a3ca-ccd87afd1f8c\/2f7ecbfa-925b-45d9-a3ca-ccd87afd1f8c.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner ESH Media_01.pdf<\/a>\",\"li_size\":\"<a>Size : 1.3MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

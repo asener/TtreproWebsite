@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79574","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/79574\/571b91a5-1979-4091-bb10-9d227f828ce0.eps\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/error.png\",\"size\":\"5.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Loods11_banner 255x85-01.eps<\/a>\",\"li_size\":\"<a>Size : 5.57MB<\/a>\",\"li_width\":\"<a>Width : 255cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

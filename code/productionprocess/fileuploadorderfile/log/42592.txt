@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42592","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/42592\/b83e2e6d-7a1c-48ac-8793-18f6d8f31e56.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/b83e2e6d-7a1c-48ac-8793-18f6d8f31e56\/b83e2e6d-7a1c-48ac-8793-18f6d8f31e56.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DELTA HOUSE_banier_100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 270cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

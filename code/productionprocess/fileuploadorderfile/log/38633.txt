@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38633","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/4f1cd636-b0e2-4df0-9505-daddd21b1780\/file\/4f1cd636-b0e2-4df0-9505-daddd21b1780.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/4f1cd636-b0e2-4df0-9505-daddd21b1780\/thumbnail\/4f1cd636-b0e2-4df0-9505-daddd21b1780.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Atelier Chiel.jpg<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 127<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91536","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/91536\/c276b85f-0a63-4572-91aa-c6ac40678eef.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c276b85f-0a63-4572-91aa-c6ac40678eef\/c276b85f-0a63-4572-91aa-c6ac40678eef.jpg\",\"size\":\"5.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vdg spandoek 1cm afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 5.17MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

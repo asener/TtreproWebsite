@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+	
+    var link = "https://tt6.alisener.com.tr/customer/account/loginPost/referer/aHR0cHM6Ly90dDYuYWxpc2VuZXIuY29tLnRyL2Ntcy9ub3JvdXRlL2luZGV4Lw%2C%2C/";
+  $.post(link,
+  {
+    email: "asener1981@gmail.com",
+    pass: "Duckburg"
+  },
+  function(data, status){
+      console.log(data);
+    alert("Data: " + data + "\nStatus: " + status);
+  });
+
+</script>
+</head>
+<body>
+
+<h2>This is a heading</h2>
+
+<p>This is a paragraph.</p>
+<p>This is another paragraph.</p>
+
+<button>Click me</button>
+
+</body>
+</html>
+
+
+
+
+
+<form class="form form-login" action="https://tt6.alisener.com.tr/customer/account/loginPost/referer/aHR0cHM6Ly90dDYuYWxpc2VuZXIuY29tLnRyL2Ntcy9ub3JvdXRlL2luZGV4Lw%2C%2C/" method="post" id="login-form" novalidate="novalidate">
+            <input name="form_key" type="hidden" value="B6pvTMrii3mw4L2b"><fieldset class="fieldset login" data-hasrequired="* Required Fields">
+                <div class="field note">If you have an account, sign in with your email address.</div>
+                <div class="field email required">
+                    <label class="label" for="email"><span>Email</span></label>
+                    <div class="control">
+                        <input name="login[username]" value="asener1981@gmail.com" autocomplete="off" id="email" type="email" class="input-text" title="Email" data-validate="{required:true, 'validate-email':true}" aria-required="true">
+                    </div>
+                </div>
+                <div class="field password required">
+                    <label for="pass" class="label"><span>Password</span></label>
+                    <div class="control">
+                        <input name="login[password]" type="password" autocomplete="off" class="input-text" id="pass" title="Password" data-validate="{required:true}" aria-required="true">
+                    </div>
+                </div>
+                                <div class="actions-toolbar">
+                    <div class="primary"><button type="submit" class="action login primary" name="send" id="send2"><span>Sign In</span></button></div>
+                    <div class="secondary"><a class="action remind" href="https://tt6.alisener.com.tr/customer/account/forgotpassword/"><span>Forgot Your Password?</span></a></div>
+                </div>
+            </fieldset>
+        </form>

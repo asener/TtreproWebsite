@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96643","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/96643\/f451a95a-0bb8-4a28-9e7d-843ae874396e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f451a95a-0bb8-4a28-9e7d-843ae874396e\/f451a95a-0bb8-4a28-9e7d-843ae874396e.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RIVAGO SPANDOEK mesh.pdf<\/a>\",\"li_size\":\"<a>Size : 0.36MB<\/a>\",\"li_width\":\"<a>Width : 243cm<\/a>\",\"li_height\":\"<a>Height : 186cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

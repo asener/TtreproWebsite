@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81717","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/81717\/1afddbf5-0a32-48cd-a5cd-15afb3a42a4a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1afddbf5-0a32-48cd-a5cd-15afb3a42a4a\/1afddbf5-0a32-48cd-a5cd-15afb3a42a4a.jpg\",\"size\":\"0.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x Boron vlag 1000x3000mm_incl 10mm afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 0.46MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

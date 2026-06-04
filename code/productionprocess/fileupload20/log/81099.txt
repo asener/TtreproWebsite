@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81099","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/81099\/26e27c12-6a82-48d7-8721-91c95cd410f0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/26e27c12-6a82-48d7-8721-91c95cd410f0\/26e27c12-6a82-48d7-8721-91c95cd410f0.jpg\",\"size\":\"11.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Turkse pizza.pdf<\/a>\",\"li_size\":\"<a>Size : 11.25MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

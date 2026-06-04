@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/82645\/8b255fd2-9cb0-4c83-843a-8353462c719c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8b255fd2-9cb0-4c83-843a-8353462c719c\/8b255fd2-9cb0-4c83-843a-8353462c719c.jpg\",\"size\":\"32.8 KB\",\"qty\":\"75\",\"pms_textarea\":\"pms 7597 rood\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dockshelter_306 x 360 cm_PMS 7597 Rood.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 306cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

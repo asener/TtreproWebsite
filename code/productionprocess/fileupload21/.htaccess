@@ -1,0 +1,2 @@
+RewriteEngine On    # Turn on the rewriting engine
+RewriteRule ^qid/([0-9a-zA-Z_-]*)$ index.php?qid=$1 [NC,L]

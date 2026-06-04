@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40479\/22fb93dd-1a21-4d44-9783-fc0e051ab7b4.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/22fb93dd-1a21-4d44-9783-fc0e051ab7b4.jpg\",\"size\":\"1 KB\",\"qty\":\"1\",\"pms_textarea\":\"kleur groen met kleurcode #287233\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot (52).png<\/a>\",\"li_size\":\"<a>Size : 0.0MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

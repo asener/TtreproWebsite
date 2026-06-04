@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83640","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/83640\/63ca2737-e4f1-4101-a0aa-bbf83a8218cd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/63ca2737-e4f1-4101-a0aa-bbf83a8218cd\/63ca2737-e4f1-4101-a0aa-bbf83a8218cd.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : randkort 182x38.pdf<\/a>\",\"li_size\":\"<a>Size : 1.46MB<\/a>\",\"li_width\":\"<a>Width : 182cm<\/a>\",\"li_height\":\"<a>Height : 38cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

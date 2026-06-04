@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85320","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8827\/85320\/dd9b5754-27c3-403f-ab96-0d7120712baa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dd9b5754-27c3-403f-ab96-0d7120712baa\/dd9b5754-27c3-403f-ab96-0d7120712baa.jpg\",\"size\":\"76.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR DVW01896 Achterwand Beurs VT wonen 500x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 73.29MB<\/a>\",\"li_width\":\"<a>Width : 520cm<\/a>\",\"li_height\":\"<a>Height : 320cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

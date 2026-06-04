@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77234","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a189468b-f703-4758-88fe-223c00d85cab\/file\/77234-ttrepro-8820-a189468b-f703-4758-88fe-223c00d85cab_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a189468b-f703-4758-88fe-223c00d85cab\/thumbnail\/77234-ttrepro-8820-a189468b-f703-4758-88fe-223c00d85cab_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1xBanners-hekbanner-338x174-Huisregels.pdf<\/a>\",\"li_size\":\"<a>Size : 0.81MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

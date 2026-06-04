@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82667","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/82667\/ea799399-e9c7-4328-a93a-ebaabb29cc2f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ea799399-e9c7-4328-a93a-ebaabb29cc2f\/ea799399-e9c7-4328-a93a-ebaabb29cc2f.jpg\",\"size\":\"5.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 350 x 160 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 5.03MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80436","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/80436\/a928517a-4cf5-46d1-a60a-caaa631263e2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a928517a-4cf5-46d1-a60a-caaa631263e2\/a928517a-4cf5-46d1-a60a-caaa631263e2.jpg\",\"size\":\"9.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 IS Modeshow NC Maart 2024_def.pdf<\/a>\",\"li_size\":\"<a>Size : 8.9MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75667","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1b183b3-7db2-4e01-8c1a-81686ffbde44\/file\/75667-ttrepro-5844-a1b183b3-7db2-4e01-8c1a-81686ffbde44_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a1b183b3-7db2-4e01-8c1a-81686ffbde44\/thumbnail\/75667-ttrepro-5844-a1b183b3-7db2-4e01-8c1a-81686ffbde44_0.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Enexis 3x2 4 juli.pdf<\/a>\",\"li_size\":\"<a>Size : 9.3MB<\/a>\",\"li_width\":\"<a>Width : 302.05cm<\/a>\",\"li_height\":\"<a>Height : 202.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

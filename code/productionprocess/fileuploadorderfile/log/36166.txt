@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36166","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d69263e-f754-418b-8e8e-20e9549e2433\/file\/36166-snellermedia-3540-4d69263e-f754-418b-8e8e-20e9549e2433_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4d69263e-f754-418b-8e8e-20e9549e2433\/thumbnail\/36166-snellermedia-3540-4d69263e-f754-418b-8e8e-20e9549e2433_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : REG140201_VlagVVV_1500x1000mm_230913_V01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 153.18cm<\/a>\",\"li_height\":\"<a>Height : 103.15cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80849","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/80849\/66c2f806-1f42-4676-99b8-0999ffba4891.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/66c2f806-1f42-4676-99b8-0999ffba4891\/66c2f806-1f42-4676-99b8-0999ffba4891.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 TVR Boarding_9. 276x88cm.pdf<\/a>\",\"li_size\":\"<a>Size : 9.63MB<\/a>\",\"li_width\":\"<a>Width : 276cm<\/a>\",\"li_height\":\"<a>Height : 88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

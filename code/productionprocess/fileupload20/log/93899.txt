@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93899","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93899\/181b3eb2-7055-4694-801d-1a4809a2a89d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/181b3eb2-7055-4694-801d-1a4809a2a89d.jpg\",\"size\":\"15.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 482x232cm evenement 5 okt.jpg<\/a>\",\"li_size\":\"<a>Size : 15.12MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

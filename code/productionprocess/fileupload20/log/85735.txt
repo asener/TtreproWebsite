@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85735","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/85735\/b19338a1-1671-4f94-be2e-df99dc32b2a9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b19338a1-1671-4f94-be2e-df99dc32b2a9\/b19338a1-1671-4f94-be2e-df99dc32b2a9.jpg\",\"size\":\"12.8 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlaggendoek_banner_850x2050mm_ADE-2024_v2.pdf<\/a>\",\"li_size\":\"<a>Size : 12.19MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

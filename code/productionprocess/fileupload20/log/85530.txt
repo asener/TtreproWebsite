@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/85530\/207ae837-25e1-4225-abed-33cd40d9b89c.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/207ae837-25e1-4225-abed-33cd40d9b89c.jpg\",\"size\":\"28.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mike ZVH spandoek 2.jpg<\/a>\",\"li_size\":\"<a>Size : 27.3MB<\/a>\",\"li_width\":\"<a>Width : 336.5cm<\/a>\",\"li_height\":\"<a>Height : 172.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

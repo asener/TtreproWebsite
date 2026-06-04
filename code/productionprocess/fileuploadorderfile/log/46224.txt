@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46224","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46224\/72cdcf6f-db2a-4348-baa2-51326acbcb91.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/72cdcf6f-db2a-4348-baa2-51326acbcb91\/72cdcf6f-db2a-4348-baa2-51326acbcb91.jpg\",\"size\":\"15.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ESC002-3_Spandoek_4000x2400.pdf<\/a>\",\"li_size\":\"<a>Size : 14.81MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/73f13b03-1ff3-4881-84f2-8ae5b3369995\/file\/78978-ttrepro-5967-73f13b03-1ff3-4881-84f2-8ae5b3369995_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/73f13b03-1ff3-4881-84f2-8ae5b3369995\/thumbnail\/78978-ttrepro-5967-73f13b03-1ff3-4881-84f2-8ae5b3369995_0.jpg\",\"size\":\"28.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kerstdoek 23'24 - Reimert - v3..pdf<\/a>\",\"li_size\":\"<a>Size : 26.49MB<\/a>\",\"li_width\":\"<a>Width : 407.99cm<\/a>\",\"li_height\":\"<a>Height : 107.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1d9ca682-ebb0-43c2-ae56-8900ea80f919\/file\/78978-ttrepro-5967-1d9ca682-ebb0-43c2-ae56-8900ea80f919_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1d9ca682-ebb0-43c2-ae56-8900ea80f919\/thumbnail\/78978-ttrepro-5967-1d9ca682-ebb0-43c2-ae56-8900ea80f919_0.jpg\",\"size\":\"28.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kerstdoek 23'24 - Reimert - v3..pdf<\/a>\",\"li_size\":\"<a>Size : 26.49MB<\/a>\",\"li_width\":\"<a>Width : 407.99cm<\/a>\",\"li_height\":\"<a>Height : 107.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

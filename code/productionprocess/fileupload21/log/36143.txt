@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36143","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57f499d7-209e-4a9c-a266-c33a35700f02\/file\/36143-snellermedia-5763-57f499d7-209e-4a9c-a266-c33a35700f02_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/57f499d7-209e-4a9c-a266-c33a35700f02\/thumbnail\/36143-snellermedia-5763-57f499d7-209e-4a9c-a266-c33a35700f02_0.jpg\",\"size\":\"5.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van Technology Company Retracrable Banner.pdf<\/a>\",\"li_size\":\"<a>Size : 5.19MB<\/a>\",\"li_width\":\"<a>Width : 85.09cm<\/a>\",\"li_height\":\"<a>Height : 199.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

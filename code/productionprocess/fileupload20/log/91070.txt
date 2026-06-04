@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91070","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/91070\/b68ce010-425e-430f-b178-c2487c311c8e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b68ce010-425e-430f-b178-c2487c311c8e\/b68ce010-425e-430f-b178-c2487c311c8e.jpg\",\"size\":\"83.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Template Dropflag 70x180 _nananas kitchenm DEF1.pdf<\/a>\",\"li_size\":\"<a>Size : 80.0MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95660","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/0\/95660\/a65d02d1-c430-4a28-aaaf-46c8656bf9a4.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/a65d02d1-c430-4a28-aaaf-46c8656bf9a4.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Speelgoedbank De Meern - Roll-up banner - v1.ai<\/a>\",\"li_size\":\"<a>Size : 183.37MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

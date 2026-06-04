@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82436","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6713\/82436\/3cffa200-ed20-441d-8a5e-ba019334f19b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3cffa200-ed20-441d-8a5e-ba019334f19b\/3cffa200-ed20-441d-8a5e-ba019334f19b.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hekbanner_Complete_Line-up.pdf<\/a>\",\"li_size\":\"<a>Size : 108.27MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

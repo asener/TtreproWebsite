@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37161","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69c3de74-aeda-4b8e-bed7-b6eb22fdce9e\/file\/37161-snellermedia-5399-69c3de74-aeda-4b8e-bed7-b6eb22fdce9e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/69c3de74-aeda-4b8e-bed7-b6eb22fdce9e\/thumbnail\/37161-snellermedia-5399-69c3de74-aeda-4b8e-bed7-b6eb22fdce9e_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FLAG NL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

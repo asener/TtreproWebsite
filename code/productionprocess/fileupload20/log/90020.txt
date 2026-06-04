@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90020","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90020\/c26e983d-2a4d-48f9-931f-0166030f2dfd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c26e983d-2a4d-48f9-931f-0166030f2dfd\/c26e983d-2a4d-48f9-931f-0166030f2dfd.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M3-B - SP - 5910X10170.pdf<\/a>\",\"li_size\":\"<a>Size : 322.53MB<\/a>\",\"li_width\":\"<a>Width : 591cm<\/a>\",\"li_height\":\"<a>Height : 1017cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

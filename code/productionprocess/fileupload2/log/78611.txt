@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78611","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/deed2d72-fd81-49c4-9576-bd05289971a5\/file\/78611-ttrepro-5688-deed2d72-fd81-49c4-9576-bd05289971a5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/deed2d72-fd81-49c4-9576-bd05289971a5\/thumbnail\/78611-ttrepro-5688-deed2d72-fd81-49c4-9576-bd05289971a5_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x220cm_PortTech.pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 229.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

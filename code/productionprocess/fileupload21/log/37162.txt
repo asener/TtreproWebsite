@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37162","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d64d5ad9-a55d-400a-8795-5cd92d378c56\/file\/37162-snellermedia-0-d64d5ad9-a55d-400a-8795-5cd92d378c56.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d64d5ad9-a55d-400a-8795-5cd92d378c56\/thumbnail\/37162-snellermedia-0-d64d5ad9-a55d-400a-8795-5cd92d378c56.jpg\",\"size\":\"8.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : rozen banner rond .png<\/a>\",\"li_size\":\"<a>Size : 7.88MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 31.82<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

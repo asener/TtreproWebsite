@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95548","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/95548\/0ea82cbc-1755-451e-a1d9-be17c98e70c1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ea82cbc-1755-451e-a1d9-be17c98e70c1\/0ea82cbc-1755-451e-a1d9-be17c98e70c1.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPELREGELS ROLBANIER.pdf<\/a>\",\"li_size\":\"<a>Size : 112.71MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

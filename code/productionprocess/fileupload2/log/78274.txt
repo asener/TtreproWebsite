@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78274","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1835245c-bd44-4044-bd9c-d8b2048bd7a1\/file\/78274-ttrepro-6056-1835245c-bd44-4044-bd9c-d8b2048bd7a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1835245c-bd44-4044-bd9c-d8b2048bd7a1\/thumbnail\/78274-ttrepro-6056-1835245c-bd44-4044-bd9c-d8b2048bd7a1_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier200x100.pdf<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 106.68cm<\/a>\",\"li_height\":\"<a>Height : 203.73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

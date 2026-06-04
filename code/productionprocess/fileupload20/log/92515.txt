@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92515","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/92515\/d4d467e8-8614-40c1-90a4-232ab2daaa39.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d4d467e8-8614-40c1-90a4-232ab2daaa39\/d4d467e8-8614-40c1-90a4-232ab2daaa39.jpg\",\"size\":\"51.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print buizenframe evenement DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 48.73MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84640","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84640\/9b426497-e0f0-44b4-94e9-44ce6b287263.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9b426497-e0f0-44b4-94e9-44ce6b287263\/9b426497-e0f0-44b4-94e9-44ce6b287263.jpg\",\"size\":\"3.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EK softball Veld 1 (1865x75) - Backstop.pdf<\/a>\",\"li_size\":\"<a>Size : 2.95MB<\/a>\",\"li_width\":\"<a>Width : 1865cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

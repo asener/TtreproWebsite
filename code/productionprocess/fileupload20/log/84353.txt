@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84353","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5683\/84353\/a12fce73-f8b0-4210-bc91-2daa52353663.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a12fce73-f8b0-4210-bc91-2daa52353663\/a12fce73-f8b0-4210-bc91-2daa52353663.jpg\",\"size\":\"83.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Talpa.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 690cm<\/a>\",\"li_height\":\"<a>Height : 990cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

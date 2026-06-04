@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37657","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e9e52c22-b79c-48bc-8a19-f6c52df62410\/file\/37657-snellermedia-5955-e9e52c22-b79c-48bc-8a19-f6c52df62410.tiff\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e9e52c22-b79c-48bc-8a19-f6c52df62410\/thumbnail\/37657-snellermedia-5955-e9e52c22-b79c-48bc-8a19-f6c52df62410.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : IPBanner-PrintVersion.tiff<\/a>\",\"li_size\":\"<a>Size : 230.89MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 110.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 86.4<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

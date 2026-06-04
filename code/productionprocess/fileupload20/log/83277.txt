@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83277","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/83277\/0be5a295-ad5b-455d-8d75-3fba37c4441d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0be5a295-ad5b-455d-8d75-3fba37c4441d\/0be5a295-ad5b-455d-8d75-3fba37c4441d.jpg\",\"size\":\"2.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Layluna_197,2x590_4x.pdf<\/a>\",\"li_size\":\"<a>Size : 2.56MB<\/a>\",\"li_width\":\"<a>Width : 197cm<\/a>\",\"li_height\":\"<a>Height : 590cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

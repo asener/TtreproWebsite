@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79088","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/665d91ac-67ea-4d3b-ab00-1c3826cf0168\/file\/665d91ac-67ea-4d3b-ab00-1c3826cf0168_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/665d91ac-67ea-4d3b-ab00-1c3826cf0168\/thumbnail\/665d91ac-67ea-4d3b-ab00-1c3826cf0168_0.jpg\",\"size\":\"24.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : cag kebap-120 x 70 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 22.76MB<\/a>\",\"li_width\":\"<a>Width : 121.99cm<\/a>\",\"li_height\":\"<a>Height : 72cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

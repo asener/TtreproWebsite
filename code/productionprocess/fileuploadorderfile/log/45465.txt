@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45465","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12560\/45465\/87fdf194-8c5c-46cd-be51-2f907a41a8e4.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/87fdf194-8c5c-46cd-be51-2f907a41a8e4\/87fdf194-8c5c-46cd-be51-2f907a41a8e4.jpg\",\"size\":\"0.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Finse_Vlag_300x450cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

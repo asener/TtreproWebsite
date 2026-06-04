@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81824","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/81824\/14b49c5b-ca3d-4463-8ec5-74546582e886.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/14b49c5b-ca3d-4463-8ec5-74546582e886\/14b49c5b-ca3d-4463-8ec5-74546582e886.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 1.pdf<\/a>\",\"li_size\":\"<a>Size : 226.65MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

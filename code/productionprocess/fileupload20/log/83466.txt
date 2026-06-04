@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83466","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5830\/83466\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9.jpg\",\"size\":\"17.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 135134  3735_2023_SPAR Petten_FoodClub-Bord285X185cm (002).pdf<\/a>\",\"li_size\":\"<a>Size : 17.07MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 185cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83466","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5830\/83466\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9\/5f945e4d-990f-4d4a-b3ec-417dc5ed67d9.jpg\",\"size\":\"17.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 135134  3735_2023_SPAR Petten_FoodClub-Bord285X185cm (002).pdf<\/a>\",\"li_size\":\"<a>Size : 17.07MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 185cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

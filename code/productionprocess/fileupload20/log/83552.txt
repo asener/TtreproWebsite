@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83552","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/83552\/ffe59f21-db1d-41a7-bffe-edf683fdef0f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ffe59f21-db1d-41a7-bffe-edf683fdef0f\/ffe59f21-db1d-41a7-bffe-edf683fdef0f.jpg\",\"size\":\"0.5 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Blankestijn_Vlag_Geslaagd_150x100cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81968","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6314\/81968\/3edfd953-84e3-4538-9b97-8e082443a350.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3edfd953-84e3-4538-9b97-8e082443a350\/3edfd953-84e3-4538-9b97-8e082443a350.jpg\",\"size\":\"0.2 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek veenendaal groot.pdf<\/a>\",\"li_size\":\"<a>Size : 189.76MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

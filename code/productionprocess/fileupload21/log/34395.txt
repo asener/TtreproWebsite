@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34395","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1aff7403-1363-4960-b89d-734784980db9\/file\/34395-snellermedia-3540-1aff7403-1363-4960-b89d-734784980db9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1aff7403-1363-4960-b89d-734784980db9\/thumbnail\/34395-snellermedia-3540-1aff7403-1363-4960-b89d-734784980db9_0.jpg\",\"size\":\"93.5 KB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : regelink-01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 124.99cm<\/a>\",\"li_height\":\"<a>Height : 359.52cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

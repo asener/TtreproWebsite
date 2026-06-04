@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91448","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/91448\/55b863a8-d9e7-42a2-8683-6eb8c4ff2f97.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/55b863a8-d9e7-42a2-8683-6eb8c4ff2f97\/55b863a8-d9e7-42a2-8683-6eb8c4ff2f97.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_2025_Hoogwerker_Spandoek310x120cm_GeenAfloop_MetZwarteSnijlijn_2x.pdf<\/a>\",\"li_size\":\"<a>Size : 0.52MB<\/a>\",\"li_width\":\"<a>Width : 310cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

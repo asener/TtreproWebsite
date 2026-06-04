@@ -1,0 +1,5 @@
+-----------------
+{"qid":"39794","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/4253\/39794\/94ab2574-b1a0-4675-9939-6e7e941d2b44.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/94ab2574-b1a0-4675-9939-6e7e941d2b44\/94ab2574-b1a0-4675-9939-6e7e941d2b44.jpg\",\"size\":\"13.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER HEKWERK 400X215.pdf<\/a>\",\"li_size\":\"<a>Size : 12.92MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 215cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

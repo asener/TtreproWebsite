@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43030","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43030\/1dcf08c6-c3b5-4aa7-b2a9-95c18d876caa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/1dcf08c6-c3b5-4aa7-b2a9-95c18d876caa\/1dcf08c6-c3b5-4aa7-b2a9-95c18d876caa.jpg\",\"size\":\"0.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bord regels_grote bad_Rev01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.78MB<\/a>\",\"li_width\":\"<a>Width : 68cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

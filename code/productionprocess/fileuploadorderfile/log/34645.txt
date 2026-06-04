@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3b879782-9b69-4513-94ce-efd53aa41155\/file\/34645-snellermedia-3862-3b879782-9b69-4513-94ce-efd53aa41155.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3b879782-9b69-4513-94ce-efd53aa41155\/thumbnail\/34645-snellermedia-3862-3b879782-9b69-4513-94ce-efd53aa41155.jpg\",\"size\":\"14.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : voetplaat_1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 20.92<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

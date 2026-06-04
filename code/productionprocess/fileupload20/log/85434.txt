@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85434","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/85434\/e35d8a49-573d-4f70-93d1-951dcfbfcf98.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e35d8a49-573d-4f70-93d1-951dcfbfcf98\/e35d8a49-573d-4f70-93d1-951dcfbfcf98.jpg\",\"size\":\"6.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_15027_Banner_230X230_Concrete_Days_Gomaco_DBK.pdf<\/a>\",\"li_size\":\"<a>Size : 6.17MB<\/a>\",\"li_width\":\"<a>Width : 230cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

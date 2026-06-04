@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37807","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/34446d17-8319-4421-952c-dac74b24b1ad\/file\/37807-snellermedia-3540-34446d17-8319-4421-952c-dac74b24b1ad_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/34446d17-8319-4421-952c-dac74b24b1ad\/thumbnail\/37807-snellermedia-3540-34446d17-8319-4421-952c-dac74b24b1ad_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo_Son en Breugel.pdf<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

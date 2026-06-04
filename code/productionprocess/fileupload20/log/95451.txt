@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95451","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/95451\/f63bfe97-26d0-43cb-a8ba-c9eaa86e7277.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f63bfe97-26d0-43cb-a8ba-c9eaa86e7277\/f63bfe97-26d0-43cb-a8ba-c9eaa86e7277.jpg\",\"size\":\"9.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_17045_Doek_Truss_Onderhoudscontracten_Open_Dagen.pdf<\/a>\",\"li_size\":\"<a>Size : 9.26MB<\/a>\",\"li_width\":\"<a>Width : 226cm<\/a>\",\"li_height\":\"<a>Height : 313cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

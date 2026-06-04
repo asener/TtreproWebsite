@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78902","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7020dee5-b8a8-40c3-93ad-241f9e45b38b\/file\/78902-ttrepro-6242-7020dee5-b8a8-40c3-93ad-241f9e45b38b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7020dee5-b8a8-40c3-93ad-241f9e45b38b\/thumbnail\/78902-ttrepro-6242-7020dee5-b8a8-40c3-93ad-241f9e45b38b_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"25\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baniervlaggen WN Nederland.pdf<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 349.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

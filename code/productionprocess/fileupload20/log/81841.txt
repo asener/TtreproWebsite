@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81841","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/81841\/683678d1-9f4b-461c-9171-6a6d19be6f9b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/683678d1-9f4b-461c-9171-6a6d19be6f9b\/683678d1-9f4b-461c-9171-6a6d19be6f9b.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ic Gorsel 1.pdf<\/a>\",\"li_size\":\"<a>Size : 2.4MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

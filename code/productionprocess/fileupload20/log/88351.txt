@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88351","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9003\/88351\/6629b522-27de-4af8-85df-dd4eece401ac.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6629b522-27de-4af8-85df-dd4eece401ac\/6629b522-27de-4af8-85df-dd4eece401ac.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Baner 420x74_3 mm afloop-snij.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 420cm<\/a>\",\"li_height\":\"<a>Height : 74cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

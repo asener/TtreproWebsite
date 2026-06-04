@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99566","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/99566\/236fb907-c8fd-45d8-a206-af8ac51a0eb1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/236fb907-c8fd-45d8-a206-af8ac51a0eb1\/236fb907-c8fd-45d8-a206-af8ac51a0eb1.jpg\",\"size\":\"3.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ronde tafel Straightflag_80x220cm_Links_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 3.22MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

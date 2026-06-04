@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84284","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84284\/2d0c9109-a9c2-4839-a98a-39a4a51e8882.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2d0c9109-a9c2-4839-a98a-39a4a51e8882.jpg\",\"size\":\"13.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2stuksfronlit500x38.jpg<\/a>\",\"li_size\":\"<a>Size : 12.8MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 38cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

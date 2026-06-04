@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94064","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/94064\/2609561e-25c6-487f-a702-3524ca7418dd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2609561e-25c6-487f-a702-3524ca7418dd\/2609561e-25c6-487f-a702-3524ca7418dd.jpg\",\"size\":\"20.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HRFST25-Flooplan-2080x1020.pdf<\/a>\",\"li_size\":\"<a>Size : 19.96MB<\/a>\",\"li_width\":\"<a>Width : 208cm<\/a>\",\"li_height\":\"<a>Height : 102cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

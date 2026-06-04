@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92923","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/92923\/5b244d81-1c3c-4b6a-b347-b0119a72cb1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b244d81-1c3c-4b6a-b347-b0119a72cb1d\/5b244d81-1c3c-4b6a-b347-b0119a72cb1d.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Binnenkomst outlet 4x2.pdf<\/a>\",\"li_size\":\"<a>Size : 9.59MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

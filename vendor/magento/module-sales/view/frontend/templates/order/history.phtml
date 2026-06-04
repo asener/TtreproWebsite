@@ -1,0 +1,316 @@
+<style>
+    .table_orders td:nth-child(1)
+    {
+        text-align: left;
+    }
+    .table_orders tr
+    {
+        height:50px;
+    }
+    .table_orders th
+    {
+        color:#f60;
+    }
+     .table_orders th:nth-child(1)
+    {
+        text-align: left;
+    }
+     .table_orders th
+    {
+        text-align: right;
+    }
+    .sales-order-history table tr td 
+{
+    padding: 13px 0;
+    height: 30px;
+    text-align: left !important;
+}
+
+.table_orders th {
+    text-align: left !important;
+}
+#div_search
+{
+    width: 250px; 
+    float: right; 
+    position: absolute; 
+    right: 0; 
+    margin-top: -20px;
+}
+#div_search input
+{
+    height: 35px;
+    font-size: 100%;
+    line-height: 1.66;
+    background-color: #fff;
+    color: #666;
+    -webkit-box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+    box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+    border-radius: 5px;
+    padding: 0 9px;
+    vertical-align: baseline;
+    width: 100%;
+    box-sizing: border-box;
+    border: none !important;
+}
+
+
+</style>
+
+
+
+
+<?php
+
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->create('Magento\Customer\Model\Session');
+
+$customer_id = 0;
+if ($customerSession->isLoggedIn()) 
+{
+    $customerSession->getCustomerId();  // get Customer Id
+    $customerSession->getCustomerGroupId();
+    $customerSession->getCustomer();
+    $customerSession->getCustomerData();
+
+    $customer_id =  $customerSession->getCustomer()->getId(); 
+    
+    
+}
+   
+	$resource =  $objectManager->get('Magento\Framework\App\ResourceConnection');
+	$connection = $resource->getConnection();
+	
+$order_srg = "select t1.ref_no,t1.shipping_name,t1.created_at,t1.delivery_time,t1.increment_id,t1.entity_id,t1.status,t2.label from sales_order_grid  as t1
+left join `sales_order_status_label` as t2
+on t2.status = t1.status and t1.store_id = t2.store_id
+where t1.customer_id =".$customer_id."  order by t1.created_at desc;";
+
+$order_srg = "select t1.ref_no,t1.shipping_name,t1.created_at,t1.delivery_time,t1.increment_id,t1.entity_id,t1.status,t2.label,(select concat(firstname,' ',lastname) as shipping_name2  from sales_order_address where entity_id = t3.shipping_address_id) as shipping_name2 from sales_order_grid  as t1
+left join `sales_order_status_label` as t2
+on t2.status = t1.status and t1.store_id = t2.store_id
+
+left join sales_order as t3
+on t3.entity_id = t1.entity_id
+
+where t1.customer_id = ".$customer_id."  order by t1.created_at desc;";
+
+
+$order_srg = "select t1.ref_no,t1.shipping_name,t1.created_at,t1.delivery_time,t1.increment_id,t1.entity_id,
+t1.status,
+case
+when t1.status = 'pending_payment' then 'Besteld'
+when t1.status = 'canceled' then 'Geannuleerd'
+when t1.status = 'complete' then 'Voltoid'
+when t1.status = 'pending' then 'Productie'
+when t1.status = 'closed' then 'Voltoid'
+when t1.status = 'processing' then 'Productie'
+when t1.status = 'processing_wewilldesign' then 'Productie'
+when t1.status = 'processing_waitingforfile' then 'Productie'
+when t1.status = 'processing_printed' then 'Productie'
+when t1.status = 'processing_packaging' then 'Productie'
+when t1.status = 'processing_fileisnotgood' then 'Productie'
+when t1.status = 'processing_customerdidntupload' then 'Productie'
+when t1.status = 'processing_confection' then 'Productie'
+when t1.status = 'processing_checkforfile' then 'Productie'
+when t1.status = 'processing_delivery' then 'Productie'
+
+
+when t1.status = 'processing_deliveredtologistic' then 'Verzonden'
+
+END AS label,
+
+
+(select concat(firstname,' ',lastname) as shipping_name2 from sales_order_address where entity_id = t3.shipping_address_id) as shipping_name2 from sales_order_grid as t1 left join `sales_order_status_label` as t2 on t2.status = t1.status and t1.store_id = t2.store_id left join sales_order as t3 on t3.entity_id = t1.entity_id where t1.customer_id =  ".$customer_id." order by t1.created_at desc";
+
+
+
+$order_srg = "select t1.ref_no,t1.shipping_name,t1.created_at,t1.delivery_time,t1.increment_id,t1.entity_id,
+t1.status,
+case
+when t1.status = 'pending_payment' then 'Besteld'
+when t1.status = 'canceled' then 'Geannuleerd'
+when t1.status = 'complete' then 'Voltoid'
+when t1.status = 'pending' then 'Productie'
+when t1.status = 'closed' then 'Voltoid'
+when t1.status = 'processing' then 'Productie'
+when t1.status = 'processing_wewilldesign' then 'Productie'
+when t1.status = 'processing_waitingforfile' then 'Productie'
+when t1.status = 'processing_printed' then 'Productie'
+when t1.status = 'processing_packaging' then 'Productie'
+when t1.status = 'processing_fileisnotgood' then 'Productie'
+when t1.status = 'processing_customerdidntupload' then 'Productie'
+when t1.status = 'processing_confection' then 'Productie'
+when t1.status = 'processing_checkforfile' then 'Productie'
+when t1.status = 'processing_delivery' then 'Productie'
+
+
+when t1.status = 'processing_deliveredtologistic' then 'Verzonden'
+
+END AS label,
+
+
+(select concat(firstname,' ',lastname) as shipping_name2 from sales_order_address where entity_id = t3.shipping_address_id) as shipping_name2, 
+(select shipping_method from sales_order where entity_id = t1.entity_id) as shipping_method
+
+
+from sales_order_grid as t1 
+
+
+
+left join `sales_order_status_label` as t2 on t2.status = t1.status and t1.store_id = t2.store_id left join sales_order as t3 on t3.entity_id = t1.entity_id 
+where t1.customer_id =  ".$customer_id." order by t1.created_at desc";
+
+
+
+
+
+$orders = $connection->fetchAll($order_srg);
+setlocale(LC_ALL, 'nl_NL');
+
+if (count($orders) > 0)
+{
+?>
+<div id="div_search"><input type="text" placeholder="Zoek" onchange="search_orders(this)" 
+onkeyup="search_orders(this)" onpaste="search_orders(this)"  /></div>
+    
+    <div class="table_orders" id="table_orders">
+        <table>
+            <thead>
+                <tr>
+                    <th>Referentie</th>
+                    <th>Ontvanger</th>
+                    <th>Besteldatum</th>
+                    <th>Bezorgdatum</th>
+                    <th>Nummer</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+            <?php
+                foreach ($orders as $order)
+                {
+                    $reference     = $order["ref_no"];
+                    $shipping_name = $order["shipping_name2"];
+                    $created_at    = $order["created_at"];
+                    $delivery_time = $order["delivery_time"];
+                    $increment_id  = $order["increment_id"];
+                    $order_id      = $order["entity_id"];
+                    $shipping_methodd =  $order["shipping_method"];
+                    $status        = $order["label"];
+                    
+                    if ($status == "Verzonden" && $shipping_methodd == "pickup_pickup")
+                    {
+                        $status = "Pickup";
+                    }
+                    
+                   
+                    
+                    $created_at = dutch_strtotime($created_at);
+                   if (strlen($delivery_time) > 0)
+                   {
+                       $delivery_time = dutch_strtotime($delivery_time);
+                   }
+                    
+                    
+                    $link = "https://".$_SERVER['SERVER_NAME']."/bestellingen?id=".$order_id;
+                    echo "<tr>
+                            <td><a href='".$link."'>".$reference."</a></td>
+                            <td><a href='".$link."'>".$shipping_name."</a></td>
+                            <td><a href='".$link."'>".$created_at."</a></td>
+                            <td><a href='".$link."'>".$delivery_time."</a></td>
+                            <td><a href='".$link."'>".$increment_id."</a></td>
+                            <td class='orangeTd'><a href='".$link."'>".$status."</a></td>
+                        </tr>";
+                }
+            ?>    
+            </tbody>
+        </table>
+    </div>
+<?php
+}
+
+
+?>
+
+<?php
+function dutch_strtotime($datetime) {
+    $datetime = date("w d m Y", strtotime($datetime));
+    $days = array(
+        "1"   => "Ma",
+        "2"   => "Di",
+        "3"  => "Wo",
+        "4" => "Do",
+        "5"   => "Vr",
+        "6"  => "Za",
+        "0"    => "Zo"
+    );
+
+    $months = array(
+        "01"    => "Jan",
+        "02"    => "Feb",
+        "03"    => "Mrt",
+        "04"    => "Apr",
+        "05"    => "Mei",
+        "06"    => "Juni",
+        "07"    => "Juli",
+        "08"    => "Aug",
+        "09"    => "Sep",
+        "10"    => "Okt",
+        "11"    => "Nov",
+        "12"    => "Dec"
+    );
+
+    $array = explode(" ", $datetime);
+    $day_str  = $days[strtolower($array[0])];
+    $day_num  = $array[1];
+    $month_str = $months[strtolower($array[2])];
+    $year = $array[3];
+    
+  
+    return $day_str." ".$day_num." ".$month_str." ".$year;
+}
+
+
+?>
+<script>
+    function search_orders(obj)
+    {
+        var aranacak = obj.value.trim();
+        aranacak = aranacak.toUpperCase();
+        
+        var table = document.getElementById("table_orders");
+        
+        if (aranacak.length > 0)
+        {
+            var trs = table.getElementsByTagName("tr");
+            for (var i = 1;i < trs.length;i++)
+            {
+                var active_tr = trs[i];
+                
+                var td0 = active_tr.getElementsByTagName("td").item(0).innerHTML;
+                var td1 = active_tr.getElementsByTagName("td").item(1).innerHTML;
+                var td4 = active_tr.getElementsByTagName("td").item(4).innerHTML;
+                var td5 = active_tr.getElementsByTagName("td").item(5).innerHTML;
+                
+                td0 = td0.toUpperCase();
+                td1 = td1.toUpperCase();
+                td4 = td4.toUpperCase();
+                td5 = td5.toUpperCase();
+                
+                if (td0.indexOf(aranacak) !== -1 || td1.indexOf(aranacak) !== -1 || td4.indexOf(aranacak) !== -1 || td5.indexOf(aranacak) !== -1)
+                {
+                    active_tr.style.display = "table-row";
+                }
+                else
+                {
+                    active_tr.style.display = "none";
+                }
+            }
+        }
+        
+        
+        console.log(aranacak);
+        
+    }
+</script>

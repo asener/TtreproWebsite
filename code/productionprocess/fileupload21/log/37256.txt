@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/006e7489-39bf-496c-ab7a-618cdad67bb2\/file\/37256-snellermedia-0-006e7489-39bf-496c-ab7a-618cdad67bb2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/006e7489-39bf-496c-ab7a-618cdad67bb2\/thumbnail\/37256-snellermedia-0-006e7489-39bf-496c-ab7a-618cdad67bb2_0.jpg\",\"size\":\"5.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Color logo with background.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 83.93cm<\/a>\",\"li_height\":\"<a>Height : 68.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

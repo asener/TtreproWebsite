@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83622","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8923\/83622\/496ed99c-38ce-48d4-87d7-8f53e02ee9a3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/496ed99c-38ce-48d4-87d7-8f53e02ee9a3\/496ed99c-38ce-48d4-87d7-8f53e02ee9a3.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kifa_mesdoek_2400x2200mm_v02_HR[64].pdf<\/a>\",\"li_size\":\"<a>Size : 3.74MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

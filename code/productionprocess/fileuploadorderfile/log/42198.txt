@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42198","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9688\/42198\/de394f05-98bc-4111-88e1-3998286c8ab5.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/de394f05-98bc-4111-88e1-3998286c8ab5.jpg\",\"size\":\"9.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HetGeluid-abri-v02.jpg<\/a>\",\"li_size\":\"<a>Size : 9.07MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

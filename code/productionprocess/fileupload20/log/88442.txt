@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88442\/637b678c-cd02-4fe7-a3dc-874eb0473972.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/637b678c-cd02-4fe7-a3dc-874eb0473972\/637b678c-cd02-4fe7-a3dc-874eb0473972.jpg\",\"size\":\"2.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Boardwalk solas cover 6 pers.pdf<\/a>\",\"li_size\":\"<a>Size : 2.81MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 54cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

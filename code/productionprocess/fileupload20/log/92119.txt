@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92119","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6034\/92119\/5b45ae75-bc16-4fd5-bc7a-793f3674133a.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/5b45ae75-bc16-4fd5-bc7a-793f3674133a.jpg\",\"size\":\"48.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2025-07-02 Klink beachflag.ai<\/a>\",\"li_size\":\"<a>Size : 46.12MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../Magento/Backend/etc/menu.xsd">
+    <menu>
+        <add id="Vlaggenactie_Offerte::parent" title="Offerte" module="Vlaggenactie_Offerte" sortOrder="100" resource="Vlaggenactie_Offerte::parent"/>
+        <add id="Vlaggenactie_Offerte::index" title="Offerte Index" module="Vlaggenactie_Offerte" sortOrder="10" action="offerte/index" resource="Vlaggenactie_Offerte::index" parent="Vlaggenactie_Offerte::parent"/>
+		<add id="Vlaggenactie_Offerte::vlaggenactieofferte" title="Offerte Vlaggenactieofferte" module="Vlaggenactie_Offerte" sortOrder="20" parent="Vlaggenactie_Offerte::parent" action="offerte/vlaggenactieofferte" resource="Vlaggenactie_Offerte::vlaggenactieofferte"/>
+
+    </menu>
+</config>

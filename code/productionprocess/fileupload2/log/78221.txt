@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78221","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/30ca1b2b-18c6-4284-a79d-ed9fef525fee\/file\/78221-ttrepro-6056-30ca1b2b-18c6-4284-a79d-ed9fef525fee_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/30ca1b2b-18c6-4284-a79d-ed9fef525fee\/thumbnail\/78221-ttrepro-6056-30ca1b2b-18c6-4284-a79d-ed9fef525fee_0.jpg\",\"size\":\"61.4 KB\",\"qty\":\"9\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VHT-banieren 300x100.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

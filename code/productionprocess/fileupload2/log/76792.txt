@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76792","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90ae24f0-2f05-4810-aeef-12a6c8f4a96d\/file\/76792-ttrepro-5655-90ae24f0-2f05-4810-aeef-12a6c8f4a96d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90ae24f0-2f05-4810-aeef-12a6c8f4a96d\/thumbnail\/76792-ttrepro-5655-90ae24f0-2f05-4810-aeef-12a6c8f4a96d_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek_200x120cm_CTJANSSEN.pdf<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 120.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

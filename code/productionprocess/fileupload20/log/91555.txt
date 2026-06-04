@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91555","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/91555\/b75eec58-e6cc-41ad-8497-5f7db58b0b7a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b75eec58-e6cc-41ad-8497-5f7db58b0b7a\/b75eec58-e6cc-41ad-8497-5f7db58b0b7a.jpg\",\"size\":\"57.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Midzomer 2025 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 54.44MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

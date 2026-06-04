@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35012","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/file\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/thumbnail\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.png<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 145.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 260.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35012","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/file\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/thumbnail\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : logo.png<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 145.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 260.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35012","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/file\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/100001df-2dbe-43cc-816a-46faa39a481d\/thumbnail\/35012-snellermedia-0-100001df-2dbe-43cc-816a-46faa39a481d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo.png<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 145.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 260.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

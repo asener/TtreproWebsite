@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91782","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9031\/91782\/d248b674-f668-4330-85a1-56e21b2b2bfd.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d248b674-f668-4330-85a1-56e21b2b2bfd.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van Green and Orange Laundry Membership Discount Promotion Retractable Banner.png<\/a>\",\"li_size\":\"<a>Size : 2.22MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

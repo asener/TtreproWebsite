@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84324","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/84324\/c9582b43-526a-4b92-a97f-fe0a7118e61c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c9582b43-526a-4b92-a97f-fe0a7118e61c\/c9582b43-526a-4b92-a97f-fe0a7118e61c.jpg\",\"size\":\"32.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Meshdoek- DEZE 1x - 460cmX145cm.pdf<\/a>\",\"li_size\":\"<a>Size : 31.34MB<\/a>\",\"li_width\":\"<a>Width : 460cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

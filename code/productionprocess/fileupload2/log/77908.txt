@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77908","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2ef74e8e-105c-44dc-81ff-9131fa162524\/file\/77908-ttrepro-5701-2ef74e8e-105c-44dc-81ff-9131fa162524_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2ef74e8e-105c-44dc-81ff-9131fa162524\/thumbnail\/77908-ttrepro-5701-2ef74e8e-105c-44dc-81ff-9131fa162524_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag IMC Branding 10% opmaak 100x300 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 9.98cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

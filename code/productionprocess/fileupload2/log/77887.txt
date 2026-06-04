@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da8c0e74-cfee-4b11-9455-b2bf20049a54\/file\/77887-ttrepro-6111-da8c0e74-cfee-4b11-9455-b2bf20049a54_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da8c0e74-cfee-4b11-9455-b2bf20049a54\/thumbnail\/77887-ttrepro-6111-da8c0e74-cfee-4b11-9455-b2bf20049a54_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 11mx120cm_hond Keurmerk.pdf<\/a>\",\"li_size\":\"<a>Size : 1.77MB<\/a>\",\"li_width\":\"<a>Width : 508cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

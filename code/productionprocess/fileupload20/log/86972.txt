@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86972","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6367\/86972\/baf894c3-6a20-4167-b837-d37217233f71.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/baf894c3-6a20-4167-b837-d37217233f71\/baf894c3-6a20-4167-b837-d37217233f71.jpg\",\"size\":\"3.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KC El Tony Backdrop - 80 x 240.pdf<\/a>\",\"li_size\":\"<a>Size : 3.59MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

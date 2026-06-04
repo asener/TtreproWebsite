@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/71e7fa21-4131-4602-a0ed-ce17eb558455\/file\/77978-ttrepro-6282-71e7fa21-4131-4602-a0ed-ce17eb558455_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/71e7fa21-4131-4602-a0ed-ce17eb558455\/thumbnail\/77978-ttrepro-6282-71e7fa21-4131-4602-a0ed-ce17eb558455_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202310 Ontmoeting spandoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.32MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 65.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

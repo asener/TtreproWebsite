@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37869","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/92f845aa-1792-4c72-aa37-9f99c3a2dffb\/file\/37869-snellermedia-0-92f845aa-1792-4c72-aa37-9f99c3a2dffb.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/92f845aa-1792-4c72-aa37-9f99c3a2dffb\/thumbnail\/37869-snellermedia-0-92f845aa-1792-4c72-aa37-9f99c3a2dffb.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20 mei 101.jpg<\/a>\",\"li_size\":\"<a>Size : 6.29MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 525.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 71.93<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

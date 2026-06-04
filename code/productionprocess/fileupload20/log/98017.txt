@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98017","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/98017\/1f5802e7-23a6-4da6-b4ae-c458e6613345.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1f5802e7-23a6-4da6-b4ae-c458e6613345\/1f5802e7-23a6-4da6-b4ae-c458e6613345.jpg\",\"size\":\"62.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ter Hul Voetbalbanner 250x120cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

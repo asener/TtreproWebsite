@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78998","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/64fe6878-9b2d-4aab-ba13-d96b3a7a3c99\/file\/64fe6878-9b2d-4aab-ba13-d96b3a7a3c99_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/64fe6878-9b2d-4aab-ba13-d96b3a7a3c99\/thumbnail\/64fe6878-9b2d-4aab-ba13-d96b3a7a3c99_0.jpg\",\"size\":\"15.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231123 VWT Custom Doek 1968 x 168 Hellevoetsluis 1op4 HR.pdf<\/a>\",\"li_size\":\"<a>Size : 14.53MB<\/a>\",\"li_width\":\"<a>Width : 493.99cm<\/a>\",\"li_height\":\"<a>Height : 43.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

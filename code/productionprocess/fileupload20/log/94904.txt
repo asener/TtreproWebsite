@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94904","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6309\/94904\/e6ea1aab-28c5-4c39-92ac-861718ae3b4c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e6ea1aab-28c5-4c39-92ac-861718ae3b4c\/e6ea1aab-28c5-4c39-92ac-861718ae3b4c.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : igmg_kkty_22kktykadinlar_bsk_prd_19x86_tr_.pdf<\/a>\",\"li_size\":\"<a>Size : 194.38MB<\/a>\",\"li_width\":\"<a>Width : 1950cm<\/a>\",\"li_height\":\"<a>Height : 860cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

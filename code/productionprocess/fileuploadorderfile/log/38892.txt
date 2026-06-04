@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38892","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7271\/38892\/e76eafbb-380b-4a60-994a-50e7aa02cc6f.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/e76eafbb-380b-4a60-994a-50e7aa02cc6f.jpg\",\"size\":\"59.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Back-to-the-Future-2-700x461 ball CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 57.1MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

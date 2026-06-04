@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36914","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1a7486ba-fa83-48b4-b7d1-f39fb055d38a\/file\/36914-snellermedia-0-1a7486ba-fa83-48b4-b7d1-f39fb055d38a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1a7486ba-fa83-48b4-b7d1-f39fb055d38a\/thumbnail\/36914-snellermedia-0-1a7486ba-fa83-48b4-b7d1-f39fb055d38a_0.jpg\",\"size\":\"22.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EXTRAVAGANZA BANNERS.pdf<\/a>\",\"li_size\":\"<a>Size : 18.59MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36914","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1a7486ba-fa83-48b4-b7d1-f39fb055d38a\/file\/36914-snellermedia-0-1a7486ba-fa83-48b4-b7d1-f39fb055d38a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1a7486ba-fa83-48b4-b7d1-f39fb055d38a\/thumbnail\/36914-snellermedia-0-1a7486ba-fa83-48b4-b7d1-f39fb055d38a_0.jpg\",\"size\":\"22.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EXTRAVAGANZA BANNERS.pdf<\/a>\",\"li_size\":\"<a>Size : 18.59MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 205cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

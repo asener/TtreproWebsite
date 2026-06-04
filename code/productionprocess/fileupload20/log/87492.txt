@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/87492\/3d2e8dfb-077b-4444-ad8f-5707d85f789c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3d2e8dfb-077b-4444-ad8f-5707d85f789c\/3d2e8dfb-077b-4444-ad8f-5707d85f789c.jpg\",\"size\":\"46 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll-up E-GYM Vianen.pdf<\/a>\",\"li_size\":\"<a>Size : 43.88MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

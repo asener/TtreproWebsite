@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94407","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/94407\/1e9bb0cd-dfd8-4e3f-becf-bb644345f614.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e9bb0cd-dfd8-4e3f-becf-bb644345f614\/1e9bb0cd-dfd8-4e3f-becf-bb644345f614.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek sponsoren.pdf<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 512cm<\/a>\",\"li_height\":\"<a>Height : 214cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

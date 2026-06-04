@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43621\/ffe1e705-d7eb-41b8-9e8e-06770901e450.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/ffe1e705-d7eb-41b8-9e8e-06770901e450\/ffe1e705-d7eb-41b8-9e8e-06770901e450.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : alice in wonderland book sticker.pdf<\/a>\",\"li_size\":\"<a>Size : 7.49MB<\/a>\",\"li_width\":\"<a>Width : 45cm<\/a>\",\"li_height\":\"<a>Height : 67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

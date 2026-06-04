@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45356","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45356\/00ea1866-dafa-49a4-a88a-957ed4aab64e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/00ea1866-dafa-49a4-a88a-957ed4aab64e\/00ea1866-dafa-49a4-a88a-957ed4aab64e.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollupbanner_SWO_concept1-afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 1.66MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

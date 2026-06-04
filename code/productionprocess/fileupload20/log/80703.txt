@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80703","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/80703\/96e23f9b-982f-4bff-988c-0fe0fb2e639b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/96e23f9b-982f-4bff-988c-0fe0fb2e639b\/96e23f9b-982f-4bff-988c-0fe0fb2e639b.jpg\",\"size\":\"8.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 325x90_hosgeldinyasehriramazan_afis_baski_son.pdf<\/a>\",\"li_size\":\"<a>Size : 8.43MB<\/a>\",\"li_width\":\"<a>Width : 325cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

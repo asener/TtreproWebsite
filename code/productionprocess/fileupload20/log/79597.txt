@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79597","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6244\/79597\/44bf007d-da98-4a0a-9585-66c114c560a9.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/44bf007d-da98-4a0a-9585-66c114c560a9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TEAM_Falckerview.jpg<\/a>\",\"li_size\":\"<a>Size : 101.8MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

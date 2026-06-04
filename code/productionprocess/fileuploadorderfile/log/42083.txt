@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42083","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42083\/01e98774-02a0-4c86-8015-94dc0215670e.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/01e98774-02a0-4c86-8015-94dc0215670e.jpg\",\"size\":\"7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ramadan banner 2024.png<\/a>\",\"li_size\":\"<a>Size : 6.65MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

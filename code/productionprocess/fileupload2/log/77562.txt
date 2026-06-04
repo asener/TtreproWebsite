@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77562","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a3988443-a263-4cb3-a58a-f7c06ec19e40\/file\/77562-ttrepro-5821-a3988443-a263-4cb3-a58a-f7c06ec19e40_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a3988443-a263-4cb3-a58a-f7c06ec19e40\/thumbnail\/77562-ttrepro-5821-a3988443-a263-4cb3-a58a-f7c06ec19e40_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 400x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 112.84MB<\/a>\",\"li_width\":\"<a>Width : 400.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

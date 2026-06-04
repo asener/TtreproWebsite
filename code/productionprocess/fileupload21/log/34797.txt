@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34797","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/15c2608a-3347-4aa9-a4e7-770917d051dd\/file\/34797-snellermedia-5535-15c2608a-3347-4aa9-a4e7-770917d051dd.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/15c2608a-3347-4aa9-a4e7-770917d051dd\/thumbnail\/34797-snellermedia-5535-15c2608a-3347-4aa9-a4e7-770917d051dd.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Ingang markt Molendijk def.jpg<\/a>\",\"li_size\":\"<a>Size : 3.26MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 16.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 126.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75456","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/be88b44a-8e68-466a-930c-cae1c817945f\/file\/75456-ttrepro-5192-be88b44a-8e68-466a-930c-cae1c817945f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/be88b44a-8e68-466a-930c-cae1c817945f\/thumbnail\/75456-ttrepro-5192-be88b44a-8e68-466a-930c-cae1c817945f_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek wapen van giethoorn 176x76 - 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 196cm<\/a>\",\"li_height\":\"<a>Height : 75.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

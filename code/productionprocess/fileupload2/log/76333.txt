@@ -1,0 +1,15 @@
+-----------------
+{"qid":"76333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ddf9d098-bdd0-47be-a5f1-43f299af16de\/file\/76333-ttrepro-6111-ddf9d098-bdd0-47be-a5f1-43f299af16de_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ddf9d098-bdd0-47be-a5f1-43f299af16de\/thumbnail\/76333-ttrepro-6111-ddf9d098-bdd0-47be-a5f1-43f299af16de_0.jpg\",\"size\":\"10.1 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1020005_BannerHorizontal-100x250cm_kat_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 9.66MB<\/a>\",\"li_width\":\"<a>Width : 251.99cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe\/file\/76333-ttrepro-6111-4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe\/thumbnail\/76333-ttrepro-6111-4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe_0.jpg\",\"size\":\"10.1 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1020005_BannerHorizontal-100x250cm_kat.pdf<\/a>\",\"li_size\":\"<a>Size : 9.66MB<\/a>\",\"li_width\":\"<a>Width : 251.99cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76333","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe\/file\/76333-ttrepro-6111-4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe\/thumbnail\/76333-ttrepro-6111-4cd7f2b0-1ed4-46e2-b597-790e1b52c1fe_0.jpg\",\"size\":\"10.6 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1020005_BannerHorizontal-100x250cm_kat.pdf<\/a>\",\"li_size\":\"<a>Size : 9.66MB<\/a>\",\"li_width\":\"<a>Width : 251.99cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84741","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/84741\/e88b29d9-ee75-4b6b-977d-9cfc3b6643e5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e88b29d9-ee75-4b6b-977d-9cfc3b6643e5\/e88b29d9-ee75-4b6b-977d-9cfc3b6643e5.jpg\",\"size\":\"5.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek aan pand.pdf<\/a>\",\"li_size\":\"<a>Size : 4.91MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

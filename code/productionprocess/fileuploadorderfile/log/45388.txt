@@ -1,0 +1,10 @@
+-----------------
+{"qid":"45388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45388\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e.jpg\",\"size\":\"5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BBB_Bouwhekdoek_Gerlof_Bierma_3380x1740 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 4.74MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45388","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45388\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e\/cc6f8de6-278e-42c1-8c8f-e701b0a3f98e.jpg\",\"size\":\"5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BBB_Bouwhekdoek_Gerlof_Bierma_3380x1740 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 4.74MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

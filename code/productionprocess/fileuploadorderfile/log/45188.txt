@@ -1,0 +1,30 @@
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.jpg\",\"size\":\"27.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.jpg\",\"size\":\"28.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.jpg\",\"size\":\"29.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.jpg\",\"size\":\"31.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1\/317483cc-6e7f-4dc2-aa19-1ead4d66aff1.jpg\",\"size\":\"32.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.91MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"45188","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12341\/45188\/5408370f-beea-4b19-8062-d45b1661aba1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/5408370f-beea-4b19-8062-d45b1661aba1.jpg\",\"size\":\"15.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Publication1.jpg<\/a>\",\"li_size\":\"<a>Size : 14.73MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87753","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5632\/87753\/564d60b2-bb5e-4064-9e1a-6939d3e35e6c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/564d60b2-bb5e-4064-9e1a-6939d3e35e6c\/564d60b2-bb5e-4064-9e1a-6939d3e35e6c.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : A3 poster Voetbalschool 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 2.61MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

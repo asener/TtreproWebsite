@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82993","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/82993\/6c0a8df8-8c6d-41d1-9aa0-33a283f369fe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6c0a8df8-8c6d-41d1-9aa0-33a283f369fe\/6c0a8df8-8c6d-41d1-9aa0-33a283f369fe.jpg\",\"size\":\"14.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wijnkaart-bv24-2x90x120.pdf<\/a>\",\"li_size\":\"<a>Size : 13.99MB<\/a>\",\"li_width\":\"<a>Width : 90cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

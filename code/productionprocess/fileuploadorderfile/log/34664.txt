@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34664","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d2dc4fae-662e-47a5-978c-12baf0c3a667\/file\/34664-snellermedia-0-d2dc4fae-662e-47a5-978c-12baf0c3a667_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d2dc4fae-662e-47a5-978c-12baf0c3a667\/thumbnail\/34664-snellermedia-0-d2dc4fae-662e-47a5-978c-12baf0c3a667_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : hugo.pdf<\/a>\",\"li_size\":\"<a>Size : 323.16MB<\/a>\",\"li_width\":\"<a>Width : 43.99cm<\/a>\",\"li_height\":\"<a>Height : 34.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

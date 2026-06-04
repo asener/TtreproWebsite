@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78465","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0251cac8-790a-4d9f-a5a7-92515b51150d\/file\/78465-ttrepro-6693-0251cac8-790a-4d9f-a5a7-92515b51150d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0251cac8-790a-4d9f-a5a7-92515b51150d\/thumbnail\/78465-ttrepro-6693-0251cac8-790a-4d9f-a5a7-92515b51150d_0.jpg\",\"size\":\"2.5 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 10018-1_____1___ttr74523.pdf<\/a>\",\"li_size\":\"<a>Size : 2.33MB<\/a>\",\"li_width\":\"<a>Width : 343.01cm<\/a>\",\"li_height\":\"<a>Height : 178.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43806","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43806\/cb718218-e815-467f-872e-3f73a6bbbad3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/cb718218-e815-467f-872e-3f73a6bbbad3\/cb718218-e815-467f-872e-3f73a6bbbad3.jpg\",\"size\":\"9.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 240430_ICDE_1_02.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 146cm<\/a>\",\"li_height\":\"<a>Height : 118cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

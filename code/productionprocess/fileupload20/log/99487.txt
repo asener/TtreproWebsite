@@ -1,0 +1,10 @@
+-----------------
+{"qid":"99487","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/99487\/5b674501-b276-4d45-9a99-4cf7a9d600f1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b674501-b276-4d45-9a99-4cf7a9d600f1\/5b674501-b276-4d45-9a99-4cf7a9d600f1.jpg\",\"size\":\"61.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOOD-ZOO (KEBAB).pdf<\/a>\",\"li_size\":\"<a>Size : 58.87MB<\/a>\",\"li_width\":\"<a>Width : 540cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"99487","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/99487\/5b674501-b276-4d45-9a99-4cf7a9d600f1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b674501-b276-4d45-9a99-4cf7a9d600f1\/5b674501-b276-4d45-9a99-4cf7a9d600f1.jpg\",\"size\":\"64.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOOD-ZOO (KEBAB).pdf<\/a>\",\"li_size\":\"<a>Size : 58.87MB<\/a>\",\"li_width\":\"<a>Width : 540cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

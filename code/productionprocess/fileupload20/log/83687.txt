@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83687","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8903\/83687\/28ee9778-0b72-4ed9-98e5-6cfb2650ecd4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/28ee9778-0b72-4ed9-98e5-6cfb2650ecd4\/28ee9778-0b72-4ed9-98e5-6cfb2650ecd4.jpg\",\"size\":\"9.9 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 14062024 Spandoeken Koot.pdf<\/a>\",\"li_size\":\"<a>Size : 9.42MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6378\/79173\/116e46f0-cf69-4352-ac1d-b44331ac82c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/116e46f0-cf69-4352-ac1d-b44331ac82c6\/116e46f0-cf69-4352-ac1d-b44331ac82c6.jpg\",\"size\":\"4.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20231211 VWT Spandoek Vuurwerk HR.pdf<\/a>\",\"li_size\":\"<a>Size : 4.28MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

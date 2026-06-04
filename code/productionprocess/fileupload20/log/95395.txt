@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95395","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95395\/0f4c16c5-34b9-4665-b5ed-72b7cf4506e6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0f4c16c5-34b9-4665-b5ed-72b7cf4506e6\/0f4c16c5-34b9-4665-b5ed-72b7cf4506e6.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Habitat de Nijverheid_Bouwbord.pdf<\/a>\",\"li_size\":\"<a>Size : 2.01MB<\/a>\",\"li_width\":\"<a>Width : 390cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

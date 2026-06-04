@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84183","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/84183\/052e4fc6-8ce0-49d1-b9f8-7a6c36c32afe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/052e4fc6-8ce0-49d1-b9f8-7a6c36c32afe\/052e4fc6-8ce0-49d1-b9f8-7a6c36c32afe.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UIZ_VerkoopGestart.pdf<\/a>\",\"li_size\":\"<a>Size : 2.41MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 499cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77482","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/292c1b85-13d8-433b-83c1-4bf97b26a300\/file\/77482-ttrepro-5821-292c1b85-13d8-433b-83c1-4bf97b26a300_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/292c1b85-13d8-433b-83c1-4bf97b26a300\/thumbnail\/77482-ttrepro-5821-292c1b85-13d8-433b-83c1-4bf97b26a300_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Balie Softwareshaker Nieuwe branding DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.94MB<\/a>\",\"li_width\":\"<a>Width : 165.49cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

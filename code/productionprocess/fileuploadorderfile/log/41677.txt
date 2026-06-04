@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41677","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/9004\/41677\/0943f4a9-0d60-42da-a912-79a7a8ec126c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0943f4a9-0d60-42da-a912-79a7a8ec126c\/0943f4a9-0d60-42da-a912-79a7a8ec126c.jpg\",\"size\":\"1 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag zw.pdf<\/a>\",\"li_size\":\"<a>Size : 0.95MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

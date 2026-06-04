@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81634","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81634\/6c2315a9-d6f9-45a3-b9b7-ddadb612bddd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6c2315a9-d6f9-45a3-b9b7-ddadb612bddd\/6c2315a9-d6f9-45a3-b9b7-ddadb612bddd.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : T.B.C5 1952X880 .pdf<\/a>\",\"li_size\":\"<a>Size : 2.39MB<\/a>\",\"li_width\":\"<a>Width : 195.2cm<\/a>\",\"li_height\":\"<a>Height : 88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

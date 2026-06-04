@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45010","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45010\/3c33e7ef-f418-4270-aa33-c2190947d49b.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/3c33e7ef-f418-4270-aa33-c2190947d49b\/3c33e7ef-f418-4270-aa33-c2190947d49b.jpg\",\"size\":\"4.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner TG.pdf<\/a>\",\"li_size\":\"<a>Size : 4.59MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

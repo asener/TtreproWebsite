@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44593","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44593\/17818361-f4a9-4dbe-8cdf-36e398c4910e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/17818361-f4a9-4dbe-8cdf-36e398c4910e\/17818361-f4a9-4dbe-8cdf-36e398c4910e.jpg\",\"size\":\"59.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PSN_BANNER_1.pdf<\/a>\",\"li_size\":\"<a>Size : 56.65MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

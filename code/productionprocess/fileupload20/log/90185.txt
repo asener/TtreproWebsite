@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90185","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6349\/90185\/f2799fea-b4d9-4462-ae7f-f6829cb1d2be.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f2799fea-b4d9-4462-ae7f-f6829cb1d2be\/f2799fea-b4d9-4462-ae7f-f6829cb1d2be.jpg\",\"size\":\"0.8 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sol 303 B x 290 H.pdf<\/a>\",\"li_size\":\"<a>Size : 790.5MB<\/a>\",\"li_width\":\"<a>Width : 303cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

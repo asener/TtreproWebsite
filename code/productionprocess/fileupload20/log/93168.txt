@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93168","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/93168\/741cc521-3028-4815-87f6-5a5286769016.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/741cc521-3028-4815-87f6-5a5286769016.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CONCEPT BANNER QICQ FINAL.eps<\/a>\",\"li_size\":\"<a>Size : 452.94MB<\/a>\",\"li_width\":\"<a>Width : 475cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78824","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/106d18e9-9f0c-4c79-87d7-4b5d4202cc46\/file\/78824-ttrepro-5701-106d18e9-9f0c-4c79-87d7-4b5d4202cc46_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/106d18e9-9f0c-4c79-87d7-4b5d4202cc46\/thumbnail\/78824-ttrepro-5701-106d18e9-9f0c-4c79-87d7-4b5d4202cc46_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KR proef vlag band rechts voorbeeldproefje.pdf<\/a>\",\"li_size\":\"<a>Size : 0.27MB<\/a>\",\"li_width\":\"<a>Width : 117.72cm<\/a>\",\"li_height\":\"<a>Height : 257.92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

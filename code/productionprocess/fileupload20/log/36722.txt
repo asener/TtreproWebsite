@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36722","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cbf02eb9-6390-4b4c-b862-8b5fcd4808f9\/file\/36722-snellermedia-0-cbf02eb9-6390-4b4c-b862-8b5fcd4808f9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/cbf02eb9-6390-4b4c-b862-8b5fcd4808f9\/thumbnail\/36722-snellermedia-0-cbf02eb9-6390-4b4c-b862-8b5fcd4808f9_0.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup banner.pdf<\/a>\",\"li_size\":\"<a>Size : 8.76MB<\/a>\",\"li_width\":\"<a>Width : 85.09cm<\/a>\",\"li_height\":\"<a>Height : 199.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

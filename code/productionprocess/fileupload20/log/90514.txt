@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/90514\/1f2075cf-36c1-4fa0-aeea-8423b67442ce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1f2075cf-36c1-4fa0-aeea-8423b67442ce\/1f2075cf-36c1-4fa0-aeea-8423b67442ce.jpg\",\"size\":\"25 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KoningsDag_Banner_338x174.pdf<\/a>\",\"li_size\":\"<a>Size : 23.86MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

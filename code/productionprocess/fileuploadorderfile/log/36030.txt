@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36030","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1135d58f-e8d1-4881-9c62-7f5a5cf81590\/file\/36030-snellermedia-5738-1135d58f-e8d1-4881-9c62-7f5a5cf81590.psd\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1135d58f-e8d1-4881-9c62-7f5a5cf81590\/thumbnail\/36030-snellermedia-5738-1135d58f-e8d1-4881-9c62-7f5a5cf81590.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo Bedrijfsenergielabels.psd<\/a>\",\"li_size\":\"<a>Size : 0.63MB<\/a>\",\"li_width\":\"<a>Width : 6.71cm<\/a>\",\"li_height\":\"<a>Height : 0.32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

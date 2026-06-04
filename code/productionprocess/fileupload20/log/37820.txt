@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37820","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/52e65a78-20aa-474d-8962-8f370d1fe371\/file\/37820-snellermedia-6139-52e65a78-20aa-474d-8962-8f370d1fe371_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/52e65a78-20aa-474d-8962-8f370d1fe371\/thumbnail\/37820-snellermedia-6139-52e65a78-20aa-474d-8962-8f370d1fe371_0.jpg\",\"size\":\"39.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rollup_TWD-v3.pdf<\/a>\",\"li_size\":\"<a>Size : 37.61MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

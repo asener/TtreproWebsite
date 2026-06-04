@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91695","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6239\/91695\/690414a4-6f20-4ab7-8996-6c70980840c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/690414a4-6f20-4ab7-8996-6c70980840c6\/690414a4-6f20-4ab7-8996-6c70980840c6.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HRA energy banner final 3.pdf<\/a>\",\"li_size\":\"<a>Size : 1.89MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

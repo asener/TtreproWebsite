@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88373","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/88373\/6748b265-7e47-48c2-b8b2-853b8ac75e87.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6748b265-7e47-48c2-b8b2-853b8ac75e87\/6748b265-7e47-48c2-b8b2-853b8ac75e87.jpg\",\"size\":\"2.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Template straightflag 80 x 220 cm - links.pdf<\/a>\",\"li_size\":\"<a>Size : 2.03MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

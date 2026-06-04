@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90061","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90061\/fd61b965-5f06-4f4f-8735-26d41107443e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fd61b965-5f06-4f4f-8735-26d41107443e\/fd61b965-5f06-4f4f-8735-26d41107443e.jpg\",\"size\":\"6.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : M8-F - SP - 160X6750.pdf<\/a>\",\"li_size\":\"<a>Size : 6.31MB<\/a>\",\"li_width\":\"<a>Width : 16cm<\/a>\",\"li_height\":\"<a>Height : 675cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

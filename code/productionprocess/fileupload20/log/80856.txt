@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80856","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80856\/c83f3722-c961-42d5-8bab-a9deff584ec9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c83f3722-c961-42d5-8bab-a9deff584ec9\/c83f3722-c961-42d5-8bab-a9deff584ec9.jpg\",\"size\":\"41 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 225-360-Second Home Invest.pdf<\/a>\",\"li_size\":\"<a>Size : 39.14MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

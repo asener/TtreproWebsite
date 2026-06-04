@@ -1,0 +1,160 @@
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondplug met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62786','85823','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62783','85861','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Gevelstokhouder')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62711','85972','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Gevelstok - Wit')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62711','85974','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondpen met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62894','86042','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Parasolvoet antraciet met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62742','86103','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62349','86107','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62349','86109','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondplug met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62810','86128','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Parasolvoet - Antraciet')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63016','86239','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Rubbering S-haak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63016','86242','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Parasolvoet - Antraciet')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63025','86246','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Rubbering S-haak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63025','86249','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondpen met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63044','86282','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63048','86285','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondpen met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63048','86288','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Tiewrap - Zwart - set van 20 stuks')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63071','86324','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondpen met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63100','86367','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62954','86404','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62453','86453','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Stormfix')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63281','86617','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Stormfix')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62947','86651','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Metalen standaard met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63301','86653','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63132','86692','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Metalen standaard met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('62969','86748','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Voetplaat met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63477','86888','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Spanner met spinhaak')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63518','86917','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondplug met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63298','86921','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Metalen standaard met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63524','86927','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Grondplug met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63298','86983','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Parasolvoet - Wit')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63576','86996','day','Productiedagen','4',now())
+select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = 'Parasolvoet antraciet met rotator')
+insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('63583','87006','day','Productiedagen','4',now())

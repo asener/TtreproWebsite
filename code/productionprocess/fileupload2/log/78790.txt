@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78790","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ed89753f-389e-4adf-ad2a-523c549ee908\/file\/78790-ttrepro-5597-ed89753f-389e-4adf-ad2a-523c549ee908_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ed89753f-389e-4adf-ad2a-523c549ee908\/thumbnail\/78790-ttrepro-5597-ed89753f-389e-4adf-ad2a-523c549ee908_0.jpg\",\"size\":\"0.3 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hekbanner_Pandemonium2024-v1.pdf<\/a>\",\"li_size\":\"<a>Size : 255.22MB<\/a>\",\"li_width\":\"<a>Width : 345.97cm<\/a>\",\"li_height\":\"<a>Height : 182cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78672","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f8e558a2-e1e6-4831-9aff-6afdc171a089\/file\/78672-ttrepro-5866-f8e558a2-e1e6-4831-9aff-6afdc171a089_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f8e558a2-e1e6-4831-9aff-6afdc171a089\/thumbnail\/78672-ttrepro-5866-f8e558a2-e1e6-4831-9aff-6afdc171a089_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_baniervlag_100x300cmFCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 102.06cm<\/a>\",\"li_height\":\"<a>Height : 302.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/27f0ac5a-c258-4806-9f6a-0197f98d05e2\/file\/36352-snellermedia-0-27f0ac5a-c258-4806-9f6a-0197f98d05e2.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/27f0ac5a-c258-4806-9f6a-0197f98d05e2\/thumbnail\/36352-snellermedia-0-27f0ac5a-c258-4806-9f6a-0197f98d05e2.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner met ferry.jpg<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 26.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 26.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36352","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/27f0ac5a-c258-4806-9f6a-0197f98d05e2\/file\/36352-snellermedia-0-27f0ac5a-c258-4806-9f6a-0197f98d05e2.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/27f0ac5a-c258-4806-9f6a-0197f98d05e2\/thumbnail\/36352-snellermedia-0-27f0ac5a-c258-4806-9f6a-0197f98d05e2.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner met ferry.jpg<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 26.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 26.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

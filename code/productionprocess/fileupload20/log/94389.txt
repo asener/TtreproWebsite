@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94389","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6056\/94389\/565f2de7-0332-42f1-a2c1-d617cf29fd4a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/565f2de7-0332-42f1-a2c1-d617cf29fd4a\/565f2de7-0332-42f1-a2c1-d617cf29fd4a.jpg\",\"size\":\"0.7 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VHT_MM12278_doek_2400x800mm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.64MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38887","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7271\/38887\/3d4de55c-35b5-4b3a-82b9-19cc8ba998cb.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/3d4de55c-35b5-4b3a-82b9-19cc8ba998cb.jpg\",\"size\":\"13.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Enchantment under the sea CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 12.48MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93118","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/93118\/f47a4a87-db7e-46db-a6a7-927784e19082.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f47a4a87-db7e-46db-a6a7-927784e19082\/f47a4a87-db7e-46db-a6a7-927784e19082.jpg\",\"size\":\"36.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-26.pdf<\/a>\",\"li_size\":\"<a>Size : 34.88MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

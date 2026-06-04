@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78340","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b3d7e6e1-bbd3-4ee5-8e14-70a0cda67a8b\/file\/78340-ttrepro-6193-b3d7e6e1-bbd3-4ee5-8e14-70a0cda67a8b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b3d7e6e1-bbd3-4ee5-8e14-70a0cda67a8b\/thumbnail\/78340-ttrepro-6193-b3d7e6e1-bbd3-4ee5-8e14-70a0cda67a8b_0.jpg\",\"size\":\"59.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Hasene_TOPLU S\u00dcNNET 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 56.48MB<\/a>\",\"li_width\":\"<a>Width : 199.99cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

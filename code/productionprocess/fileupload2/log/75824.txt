@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75824","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4079145a-ea5b-47fa-9fec-8f015708d4c7\/file\/75824-ttrepro-5277-4079145a-ea5b-47fa-9fec-8f015708d4c7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4079145a-ea5b-47fa-9fec-8f015708d4c7\/thumbnail\/75824-ttrepro-5277-4079145a-ea5b-47fa-9fec-8f015708d4c7_0.jpg\",\"size\":\"6.5 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Twentse Tandartsen.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 75.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

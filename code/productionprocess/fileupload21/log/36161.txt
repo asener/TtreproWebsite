@@ -1,0 +1,10 @@
+-----------------
+{"qid":"36161","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d3547c-44b8-42d7-a453-cd4ca766cc35\/file\/36161-snellermedia-0-71d3547c-44b8-42d7-a453-cd4ca766cc35_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d3547c-44b8-42d7-a453-cd4ca766cc35\/thumbnail\/36161-snellermedia-0-71d3547c-44b8-42d7-a453-cd4ca766cc35_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"36161","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d3547c-44b8-42d7-a453-cd4ca766cc35\/file\/36161-snellermedia-0-71d3547c-44b8-42d7-a453-cd4ca766cc35_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/71d3547c-44b8-42d7-a453-cd4ca766cc35\/thumbnail\/36161-snellermedia-0-71d3547c-44b8-42d7-a453-cd4ca766cc35_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag Rijwielhuys Santpoort 100x150cm_sn media.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

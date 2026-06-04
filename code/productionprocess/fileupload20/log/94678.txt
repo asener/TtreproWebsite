@@ -1,0 +1,15 @@
+-----------------
+{"qid":"94678","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94678\/27bd4b53-9e7b-4646-ba32-22bb72465e25.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/27bd4b53-9e7b-4646-ba32-22bb72465e25\/27bd4b53-9e7b-4646-ba32-22bb72465e25.jpg\",\"size\":\"42.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GROOT BESTAND.pdf<\/a>\",\"li_size\":\"<a>Size : 40.35MB<\/a>\",\"li_width\":\"<a>Width : 42cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94678","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94678\/27bd4b53-9e7b-4646-ba32-22bb72465e25.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/27bd4b53-9e7b-4646-ba32-22bb72465e25\/27bd4b53-9e7b-4646-ba32-22bb72465e25.jpg\",\"size\":\"44.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GROOT BESTAND.pdf<\/a>\",\"li_size\":\"<a>Size : 40.35MB<\/a>\",\"li_width\":\"<a>Width : 42cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94678","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94678\/7bc8c5cd-3d51-408d-943c-f1109ebb765f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7bc8c5cd-3d51-408d-943c-f1109ebb765f\/7bc8c5cd-3d51-408d-943c-f1109ebb765f.jpg\",\"size\":\"71.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Print 4.pdf<\/a>\",\"li_size\":\"<a>Size : 68.23MB<\/a>\",\"li_width\":\"<a>Width : 42cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

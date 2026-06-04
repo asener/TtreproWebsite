@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94999","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/94999\/5e3cd8a8-26f2-4b14-9947-7ad41379a03b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e3cd8a8-26f2-4b14-9947-7ad41379a03b\/5e3cd8a8-26f2-4b14-9947-7ad41379a03b.jpg\",\"size\":\"2.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jump banner1 175x80cm 2cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.35MB<\/a>\",\"li_width\":\"<a>Width : 175cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

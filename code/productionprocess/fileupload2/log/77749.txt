@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77749","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/945509c6-04a3-4f24-b5b7-5a46b0af3543\/file\/77749-ttrepro-5811-945509c6-04a3-4f24-b5b7-5a46b0af3543_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/945509c6-04a3-4f24-b5b7-5a46b0af3543\/thumbnail\/77749-ttrepro-5811-945509c6-04a3-4f24-b5b7-5a46b0af3543_0.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Latinoforce-welcome-banner-OL (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.84MB<\/a>\",\"li_width\":\"<a>Width : 57.01cm<\/a>\",\"li_height\":\"<a>Height : 152.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

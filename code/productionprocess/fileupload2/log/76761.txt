@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76761","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b44e0955-0dbd-425c-87cb-3515a4561312\/file\/76761-ttrepro-5492-b44e0955-0dbd-425c-87cb-3515a4561312.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b44e0955-0dbd-425c-87cb-3515a4561312\/thumbnail\/76761-ttrepro-5492-b44e0955-0dbd-425c-87cb-3515a4561312.jpg\",\"size\":\"55.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Fintenz280x180optie4.ai<\/a>\",\"li_size\":\"<a>Size : 53.27MB<\/a>\",\"li_width\":\"<a>Width : 28.01cm<\/a>\",\"li_height\":\"<a>Height : 17.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38756","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3261baf9-e58b-4366-be35-07a9c9872ea1\/file\/3261baf9-e58b-4366-be35-07a9c9872ea1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3261baf9-e58b-4366-be35-07a9c9872ea1\/thumbnail\/3261baf9-e58b-4366-be35-07a9c9872ea1.jpg\",\"size\":\"17.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ORNEK RESIM.jpg<\/a>\",\"li_size\":\"<a>Size : 16.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 31.25cm<\/a>\",\"li_dpi\":\"<a>Dpi : 228.09<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

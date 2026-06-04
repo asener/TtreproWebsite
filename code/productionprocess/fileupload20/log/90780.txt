@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90780","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/90780\/2e8fb0ae-fb7b-4406-8f3e-785d007c6b00.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2e8fb0ae-fb7b-4406-8f3e-785d007c6b00\/2e8fb0ae-fb7b-4406-8f3e-785d007c6b00.jpg\",\"size\":\"92.2 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 Grondijs Rolbanner 2025_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93371","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/93371\/d11e9230-a45c-4e02-aac3-b03f8c99f1b1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d11e9230-a45c-4e02-aac3-b03f8c99f1b1\/d11e9230-a45c-4e02-aac3-b03f8c99f1b1.jpg\",\"size\":\"5.7 MB\",\"qty\":\"11\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AVZ - Straightflag_80x220cm_Links (DRUK).pdf<\/a>\",\"li_size\":\"<a>Size : 5.46MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

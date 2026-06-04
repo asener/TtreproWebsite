@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84435","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5846\/84435\/dbd504a0-1821-4ea7-a6e0-bda108f57236.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dbd504a0-1821-4ea7-a6e0-bda108f57236\/dbd504a0-1821-4ea7-a6e0-bda108f57236.jpg\",\"size\":\"40.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PRINT 2401909 doek Sevilla presentatiewand 357x225 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 38.68MB<\/a>\",\"li_width\":\"<a>Width : 357cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

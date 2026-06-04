@@ -1,0 +1,10 @@
+-----------------
+{"qid":"43774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43774\/2c13c694-98e6-45fd-97b4-d110059fd658.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2c13c694-98e6-45fd-97b4-d110059fd658\/2c13c694-98e6-45fd-97b4-d110059fd658.jpg\",\"size\":\"21.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poster laura 25.pdf<\/a>\",\"li_size\":\"<a>Size : 20.19MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"43774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43774\/2c13c694-98e6-45fd-97b4-d110059fd658.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2c13c694-98e6-45fd-97b4-d110059fd658\/2c13c694-98e6-45fd-97b4-d110059fd658.jpg\",\"size\":\"22.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poster laura 25.pdf<\/a>\",\"li_size\":\"<a>Size : 20.19MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

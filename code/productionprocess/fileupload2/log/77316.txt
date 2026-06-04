@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77316","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8b2f992-dabd-4126-abd4-1059224515b1\/file\/77316-ttrepro-6056-a8b2f992-dabd-4126-abd4-1059224515b1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8b2f992-dabd-4126-abd4-1059224515b1\/thumbnail\/77316-ttrepro-6056-a8b2f992-dabd-4126-abd4-1059224515b1_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier300x100_hapam.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 9.98cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77316","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8b2f992-dabd-4126-abd4-1059224515b1\/file\/77316-ttrepro-6056-a8b2f992-dabd-4126-abd4-1059224515b1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a8b2f992-dabd-4126-abd4-1059224515b1\/thumbnail\/77316-ttrepro-6056-a8b2f992-dabd-4126-abd4-1059224515b1_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier300x100_hapam.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 9.98cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

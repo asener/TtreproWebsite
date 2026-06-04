@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36829","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/79dcde09-dd25-4a19-a4ab-c13e8b03cf36\/file\/36829-snellermedia-0-79dcde09-dd25-4a19-a4ab-c13e8b03cf36_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/79dcde09-dd25-4a19-a4ab-c13e8b03cf36\/thumbnail\/36829-snellermedia-0-79dcde09-dd25-4a19-a4ab-c13e8b03cf36_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Standee Print File.pdf<\/a>\",\"li_size\":\"<a>Size : 0.82MB<\/a>\",\"li_width\":\"<a>Width : 115.25cm<\/a>\",\"li_height\":\"<a>Height : 215.23cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

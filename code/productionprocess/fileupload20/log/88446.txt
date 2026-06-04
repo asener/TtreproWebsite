@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88446","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88446\/56108e7c-9272-4c2e-9bfd-f488d7181549.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/56108e7c-9272-4c2e-9bfd-f488d7181549\/56108e7c-9272-4c2e-9bfd-f488d7181549.jpg\",\"size\":\"7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Haven solas cover M<\/a>\",\"li_size\":\"<a>Size : 6.67MB<\/a>\",\"li_width\":\"<a>Width : 505cm<\/a>\",\"li_height\":\"<a>Height : 92cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

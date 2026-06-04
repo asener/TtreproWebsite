@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92350","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6327\/92350\/364a61c8-5fc5-47e6-9f19-75044700ec7e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/364a61c8-5fc5-47e6-9f19-75044700ec7e\/364a61c8-5fc5-47e6-9f19-75044700ec7e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PLNT - Kioskflag - 68x68x136.pdf<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 68cm<\/a>\",\"li_height\":\"<a>Height : 68cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

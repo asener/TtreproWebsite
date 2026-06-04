@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84954","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/84954\/288055f1-8122-45ba-adbf-2e3cd333a194.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/288055f1-8122-45ba-adbf-2e3cd333a194\/288055f1-8122-45ba-adbf-2e3cd333a194.jpg\",\"size\":\"19 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ontwerp banner JosdenDas.pdf<\/a>\",\"li_size\":\"<a>Size : 18.15MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

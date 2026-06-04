@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94982","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/94982\/5026e769-a5a2-44af-87bf-b04d7bfc0bac.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5026e769-a5a2-44af-87bf-b04d7bfc0bac\/5026e769-a5a2-44af-87bf-b04d7bfc0bac.jpg\",\"size\":\"6.5 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NM251112 BB Brunssummerheide 200x161cm_HRDEF.pdf<\/a>\",\"li_size\":\"<a>Size : 6.17MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45359","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45359\/0597741f-b880-4757-a969-c4fdd1446124.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0597741f-b880-4757-a969-c4fdd1446124\/0597741f-b880-4757-a969-c4fdd1446124.jpg\",\"size\":\"32.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HANDGEMAAKT  (3).pdf<\/a>\",\"li_size\":\"<a>Size : 31.2MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0736bee7-f75e-4744-b6e5-96e15a7d9240\/file\/77507-ttrepro-5701-0736bee7-f75e-4744-b6e5-96e15a7d9240_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0736bee7-f75e-4744-b6e5-96e15a7d9240\/thumbnail\/77507-ttrepro-5701-0736bee7-f75e-4744-b6e5-96e15a7d9240_0.jpg\",\"size\":\"17.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 55_PVC_1650x3600mm-Bourtange-1.pdf<\/a>\",\"li_size\":\"<a>Size : 16.39MB<\/a>\",\"li_width\":\"<a>Width : 17.99cm<\/a>\",\"li_height\":\"<a>Height : 37.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+-----------------
+ 
+ 
+{"qid":"77507","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0736bee7-f75e-4744-b6e5-96e15a7d9240\/file\/77507-ttrepro-5701-0736bee7-f75e-4744-b6e5-96e15a7d9240_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0736bee7-f75e-4744-b6e5-96e15a7d9240\/thumbnail\/77507-ttrepro-5701-0736bee7-f75e-4744-b6e5-96e15a7d9240_0.jpg\",\"size\":\"17.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 55_PVC_1650x3600mm-Bourtange-1.pdf<\/a>\",\"li_size\":\"<a>Size : 16.39MB<\/a>\",\"li_width\":\"<a>Width : 17.99cm<\/a>\",\"li_height\":\"<a>Height : 37.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

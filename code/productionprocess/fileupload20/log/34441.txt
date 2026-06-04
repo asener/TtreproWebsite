@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34441","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93dd88b-856f-47f8-8bd2-5c4ac77f62b4\/file\/34441-snellermedia-0-a93dd88b-856f-47f8-8bd2-5c4ac77f62b4.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/a93dd88b-856f-47f8-8bd2-5c4ac77f62b4\/thumbnail\/34441-snellermedia-0-a93dd88b-856f-47f8-8bd2-5c4ac77f62b4.jpg\",\"size\":\"12.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Schalke.jpg<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 30.96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 7.92<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

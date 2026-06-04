@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86347","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5609\/86347\/dd79322c-1372-4cb3-81a4-04d1d6f0f309.psb\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/dd79322c-1372-4cb3-81a4-04d1d6f0f309.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : object 1 laag Spandoek Winterparadijs 2.20 meter x 1.97.psb<\/a>\",\"li_size\":\"<a>Size : 560.12MB<\/a>\",\"li_width\":\"<a>Width : 1220cm<\/a>\",\"li_height\":\"<a>Height : 197cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

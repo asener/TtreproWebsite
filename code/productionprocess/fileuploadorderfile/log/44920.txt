@@ -1,0 +1,10 @@
+-----------------
+{"qid":"44920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44920\/afb55246-25b9-4fc5-bf0a-702dd7ff12a4.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/afb55246-25b9-4fc5-bf0a-702dd7ff12a4\/afb55246-25b9-4fc5-bf0a-702dd7ff12a4.jpg\",\"size\":\"10.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : visional_control_banner_veenschewoondagen.pdf<\/a>\",\"li_size\":\"<a>Size : 9.94MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12285\/44920\/6dd9969a-ecae-4a7b-bb8c-1a735c9bd24e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6dd9969a-ecae-4a7b-bb8c-1a735c9bd24e\/6dd9969a-ecae-4a7b-bb8c-1a735c9bd24e.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : visional_control_banner_veenschewoondagen.pdf<\/a>\",\"li_size\":\"<a>Size : 9.38MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

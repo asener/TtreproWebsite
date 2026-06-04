@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d7c4a5b0-c3fd-4ee6-8429-42f54534db87\/file\/37379-snellermedia-5875-d7c4a5b0-c3fd-4ee6-8429-42f54534db87_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d7c4a5b0-c3fd-4ee6-8429-42f54534db87\/thumbnail\/37379-snellermedia-5875-d7c4a5b0-c3fd-4ee6-8429-42f54534db87_0.jpg\",\"size\":\"21 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sponsor spandoek2.pdf<\/a>\",\"li_size\":\"<a>Size : 17.45MB<\/a>\",\"li_width\":\"<a>Width : 182.88cm<\/a>\",\"li_height\":\"<a>Height : 91.44cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

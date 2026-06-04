@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81311","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/81311\/5dfed38f-64a0-48ae-9786-7eb3266a813d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5dfed38f-64a0-48ae-9786-7eb3266a813d\/5dfed38f-64a0-48ae-9786-7eb3266a813d.jpg\",\"size\":\"10.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Opmaak sponsorbord 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 9.77MB<\/a>\",\"li_width\":\"<a>Width : 647cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

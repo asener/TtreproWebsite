@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77405","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d4dbc711-1fd3-49a9-b081-01e791794666\/file\/77405-ttrepro-5701-d4dbc711-1fd3-49a9-b081-01e791794666_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d4dbc711-1fd3-49a9-b081-01e791794666\/thumbnail\/77405-ttrepro-5701-d4dbc711-1fd3-49a9-b081-01e791794666_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 36_PVC_7250x 3600_Landal.pdf<\/a>\",\"li_size\":\"<a>Size : 145.43MB<\/a>\",\"li_width\":\"<a>Width : 364.56cm<\/a>\",\"li_height\":\"<a>Height : 182.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

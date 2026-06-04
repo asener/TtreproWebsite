@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75977","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5f944ad2-aace-4b7f-ba02-af738e87507e\/file\/75977-ttrepro-5701-5f944ad2-aace-4b7f-ba02-af738e87507e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5f944ad2-aace-4b7f-ba02-af738e87507e\/thumbnail\/75977-ttrepro-5701-5f944ad2-aace-4b7f-ba02-af738e87507e_0.jpg\",\"size\":\"7.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 230714-Vroeg-banner-2350x960mm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.73MB<\/a>\",\"li_width\":\"<a>Width : 234.99cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

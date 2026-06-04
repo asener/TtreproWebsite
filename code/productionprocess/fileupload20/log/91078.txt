@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91078","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8975\/91078\/a72ff2af-cb32-4e43-b577-271f4d29bdcd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a72ff2af-cb32-4e43-b577-271f4d29bdcd\/a72ff2af-cb32-4e43-b577-271f4d29bdcd.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x BAR BANNER 120x60CM.pdf<\/a>\",\"li_size\":\"<a>Size : 1.64MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

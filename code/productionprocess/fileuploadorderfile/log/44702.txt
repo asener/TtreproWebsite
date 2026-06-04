@@ -1,0 +1,5 @@
+-----------------
+{"qid":"44702","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44702\/c52c93c3-9e9b-49cc-8f35-de5d8259ea15.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/c52c93c3-9e9b-49cc-8f35-de5d8259ea15\/c52c93c3-9e9b-49cc-8f35-de5d8259ea15.jpg\",\"size\":\"1.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banne150BR_63H.pdf<\/a>\",\"li_size\":\"<a>Size : 1050.15MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

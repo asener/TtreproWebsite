@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43827","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43827\/b19df358-41d8-44ae-8190-29fdf5d618f6.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/b19df358-41d8-44ae-8190-29fdf5d618f6\/b19df358-41d8-44ae-8190-29fdf5d618f6.jpg\",\"size\":\"4.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024 GIGASET ROLLBANNER TEAMS SELECTION.pdf<\/a>\",\"li_size\":\"<a>Size : 4.29MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

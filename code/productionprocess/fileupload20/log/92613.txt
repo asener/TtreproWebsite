@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92613","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5609\/92613\/005f051a-81b8-4f1b-b3a7-e222d84ddf3f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/005f051a-81b8-4f1b-b3a7-e222d84ddf3f\/005f051a-81b8-4f1b-b3a7-e222d84ddf3f.jpg\",\"size\":\"0.1 GB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Yerseke 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 103.81MB<\/a>\",\"li_width\":\"<a>Width : 214cm<\/a>\",\"li_height\":\"<a>Height : 178cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94305","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/94305\/45185450-aa8b-4e5e-bac1-1e6b79b29c19.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/45185450-aa8b-4e5e-bac1-1e6b79b29c19\/45185450-aa8b-4e5e-bac1-1e6b79b29c19.jpg\",\"size\":\"95 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 VVIJ 100_BANIER_300x100mm (opm.-50\ufffd).pdf<\/a>\",\"li_size\":\"<a>Size : 0.09MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86691","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/86691\/acd6e7f9-67df-4c27-8d31-82e6c78fabd4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/acd6e7f9-67df-4c27-8d31-82e6c78fabd4\/acd6e7f9-67df-4c27-8d31-82e6c78fabd4.jpg\",\"size\":\"16 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2245653 GardenPod doek 200x190cm 3MM.pdf<\/a>\",\"li_size\":\"<a>Size : 15.21MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79020","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/34e31a4e-90a1-4a73-ad3e-489fdb8969d5\/file\/34e31a4e-90a1-4a73-ad3e-489fdb8969d5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/34e31a4e-90a1-4a73-ad3e-489fdb8969d5\/thumbnail\/34e31a4e-90a1-4a73-ad3e-489fdb8969d5_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek boven ingang 300x100.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

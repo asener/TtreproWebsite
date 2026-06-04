@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78311","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c9de031d-d630-4fd3-9490-9ce94e742de2\/file\/78311-ttrepro-6315-c9de031d-d630-4fd3-9490-9ce94e742de2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c9de031d-d630-4fd3-9490-9ce94e742de2\/thumbnail\/78311-ttrepro-6315-c9de031d-d630-4fd3-9490-9ce94e742de2_0.jpg\",\"size\":\"13 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAXGym-doek970x298_1op10_HoekEruit_zieMeegeleverdBestand.pdf<\/a>\",\"li_size\":\"<a>Size : 12.34MB<\/a>\",\"li_width\":\"<a>Width : 97.01cm<\/a>\",\"li_height\":\"<a>Height : 29.81cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

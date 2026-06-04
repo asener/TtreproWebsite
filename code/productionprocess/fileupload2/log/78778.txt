@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78778","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3a65a69e-581a-461f-9b86-04106efa9466\/file\/78778-ttrepro-6308-3a65a69e-581a-461f-9b86-04106efa9466_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3a65a69e-581a-461f-9b86-04106efa9466\/thumbnail\/78778-ttrepro-6308-3a65a69e-581a-461f-9b86-04106efa9466_0.jpg\",\"size\":\"6.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner golf 120 x 200 cm #3.pdf<\/a>\",\"li_size\":\"<a>Size : 5.37MB<\/a>\",\"li_width\":\"<a>Width : 121.99cm<\/a>\",\"li_height\":\"<a>Height : 202cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

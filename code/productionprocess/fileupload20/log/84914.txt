@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84914","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84914\/a11b65ef-69a9-413d-ad44-8135c2d83f2b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a11b65ef-69a9-413d-ad44-8135c2d83f2b\/a11b65ef-69a9-413d-ad44-8135c2d83f2b.jpg\",\"size\":\"56 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WadR banner logo's 260x210cm 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 53.39MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

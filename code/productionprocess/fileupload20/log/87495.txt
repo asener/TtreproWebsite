@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87495","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5407\/87495\/1864428a-0462-4944-af48-98586d3955c8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1864428a-0462-4944-af48-98586d3955c8\/1864428a-0462-4944-af48-98586d3955c8.jpg\",\"size\":\"7.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Mega_Spandoek_Concordia.pdf<\/a>\",\"li_size\":\"<a>Size : 7.01MB<\/a>\",\"li_width\":\"<a>Width : 398cm<\/a>\",\"li_height\":\"<a>Height : 495cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

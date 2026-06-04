@@ -1,0 +1,15 @@
+-----------------
+{"qid":"41608","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/bdd82735-d885-4366-b764-9979074e63d1\/bdd82735-d885-4366-b764-9979074e63d1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/bdd82735-d885-4366-b764-9979074e63d1\/bdd82735-d885-4366-b764-9979074e63d1_0.jpg\",\"size\":\"25.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Yellow Modern Burger Food Advertising Aesthetic Your Story  (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 3.53MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41608","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/046ea854-d244-462d-bb07-823c2088fd1f\/046ea854-d244-462d-bb07-823c2088fd1f_2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/046ea854-d244-462d-bb07-823c2088fd1f\/046ea854-d244-462d-bb07-823c2088fd1f_2.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Yellow Modern Burger Food Advertising Aesthetic Your Story  (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 6.32MB<\/a>\",\"li_width\":\"<a>Width : 80<\/a>\",\"li_height\":\"<a>Height : 220<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"41608","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/046ea854-d244-462d-bb07-823c2088fd1f\/046ea854-d244-462d-bb07-823c2088fd1f_2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/046ea854-d244-462d-bb07-823c2088fd1f\/046ea854-d244-462d-bb07-823c2088fd1f_2.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Yellow Modern Burger Food Advertising Aesthetic Your Story  (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 6.32MB<\/a>\",\"li_width\":\"<a>Width : 80<\/a>\",\"li_height\":\"<a>Height : 220<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

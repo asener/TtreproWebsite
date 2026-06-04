@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76563","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/78a7d142-61f8-44b3-88c2-84bcb7a28970\/file\/76563-ttrepro-6387-78a7d142-61f8-44b3-88c2-84bcb7a28970.jpeg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/78a7d142-61f8-44b3-88c2-84bcb7a28970\/thumbnail\/76563-ttrepro-6387-78a7d142-61f8-44b3-88c2-84bcb7a28970.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2023-07-28 at 12.52.33.jpeg<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 266.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 19.51<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

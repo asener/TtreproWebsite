@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77044","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2878ae68-4025-4be8-a61c-2e0d963fe4f1\/file\/77044-ttrepro-6028-2878ae68-4025-4be8-a61c-2e0d963fe4f1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2878ae68-4025-4be8-a61c-2e0d963fe4f1\/thumbnail\/77044-ttrepro-6028-2878ae68-4025-4be8-a61c-2e0d963fe4f1_0.jpg\",\"size\":\"5.9 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Forex - 479cmB x 39,5cmH_DRINKS - 12x.pdf<\/a>\",\"li_size\":\"<a>Size : 5.62MB<\/a>\",\"li_width\":\"<a>Width : 479cm<\/a>\",\"li_height\":\"<a>Height : 39.51cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

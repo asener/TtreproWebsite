@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83533","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83533\/620e7167-3249-4e36-912e-de4dac14c43f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/620e7167-3249-4e36-912e-de4dac14c43f.jpg\",\"size\":\"5.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek entree - 60x330cm.jpg<\/a>\",\"li_size\":\"<a>Size : 4.98MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

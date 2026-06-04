@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/89883\/385e1457-75c6-4e63-ab8c-fc6b683e1f72.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/385e1457-75c6-4e63-ab8c-fc6b683e1f72\/385e1457-75c6-4e63-ab8c-fc6b683e1f72.jpg\",\"size\":\"88.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek droogje 1000x400mm DWARS.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

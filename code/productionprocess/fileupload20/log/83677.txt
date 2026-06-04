@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83677","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8892\/83677\/2a71b979-2f38-43ee-9b78-034a30a82b7e.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2a71b979-2f38-43ee-9b78-034a30a82b7e.jpg\",\"size\":\"64.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOMONT spandoek.ai<\/a>\",\"li_size\":\"<a>Size : 61.44MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 84cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

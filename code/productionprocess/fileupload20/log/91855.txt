@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91855","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6308\/91855\/fadd2842-3db6-492c-9b75-291626270102.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fadd2842-3db6-492c-9b75-291626270102\/fadd2842-3db6-492c-9b75-291626270102.jpg\",\"size\":\"2.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 91,38 x 590 cm-2x nodig 2x gespiegeld.pdf<\/a>\",\"li_size\":\"<a>Size : 2.03MB<\/a>\",\"li_width\":\"<a>Width : 92cm<\/a>\",\"li_height\":\"<a>Height : 590cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

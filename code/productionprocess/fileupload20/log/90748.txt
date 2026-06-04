@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90748","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/90748\/e3db504e-4661-452b-8d89-42d9234de6f9.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e3db504e-4661-452b-8d89-42d9234de6f9.jpg\",\"size\":\"3.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16609_Meshdoek_Hamme_Werving_Techniekers_240x80cm_hr.jpg<\/a>\",\"li_size\":\"<a>Size : 3.11MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82623","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82623\/c343c44d-260e-434f-8b82-43d53cf5d8af.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c343c44d-260e-434f-8b82-43d53cf5d8af\/c343c44d-260e-434f-8b82-43d53cf5d8af.jpg\",\"size\":\"22.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3x_Freshtival2024_338x174cm_HekwerkbannerVrijdag.pdf<\/a>\",\"li_size\":\"<a>Size : 21.31MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

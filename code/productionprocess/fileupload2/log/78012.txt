@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78012","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/95cadb37-9be8-44a7-9d7f-ae369a1981b7\/file\/78012-ttrepro-5701-95cadb37-9be8-44a7-9d7f-ae369a1981b7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/95cadb37-9be8-44a7-9d7f-ae369a1981b7\/thumbnail\/78012-ttrepro-5701-95cadb37-9be8-44a7-9d7f-ae369a1981b7_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BC Meander vlag DAS 100x400cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 103.05cm<\/a>\",\"li_height\":\"<a>Height : 403.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

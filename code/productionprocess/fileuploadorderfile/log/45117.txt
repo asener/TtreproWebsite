@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45117","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/2367\/45117\/9f6a122b-b30a-4372-a0b8-26e80bf379fa.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9f6a122b-b30a-4372-a0b8-26e80bf379fa\/9f6a122b-b30a-4372-a0b8-26e80bf379fa.jpg\",\"size\":\"14.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag paddy.pdf<\/a>\",\"li_size\":\"<a>Size : 13.58MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

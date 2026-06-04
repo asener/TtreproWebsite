@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35298","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/af679bae-88ca-4b69-8541-5ffd82f3c758\/file\/35298-snellermedia-0-af679bae-88ca-4b69-8541-5ffd82f3c758.eps\",\"thumbnail_file_location\":\"\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : hv leidsche rijn_diap(1).eps<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 0cm<\/a>\",\"li_height\":\"<a>Height : 0cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86703","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/86703\/0d7b41df-eb47-48a1-8930-1747c6021d92.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0d7b41df-eb47-48a1-8930-1747c6021d92\/0d7b41df-eb47-48a1-8930-1747c6021d92.jpg\",\"size\":\"12.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Arrow Anytime Fitness.pdf<\/a>\",\"li_size\":\"<a>Size : 11.59MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

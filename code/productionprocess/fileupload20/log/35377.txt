@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35377","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc499e96-f500-4487-96b0-cdab1540745d\/file\/35377-snellermedia-5088-dc499e96-f500-4487-96b0-cdab1540745d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/dc499e96-f500-4487-96b0-cdab1540745d\/thumbnail\/35377-snellermedia-5088-dc499e96-f500-4487-96b0-cdab1540745d_0.jpg\",\"size\":\"15.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : tosti fruit 200 x 100.pdf<\/a>\",\"li_size\":\"<a>Size : 15.02MB<\/a>\",\"li_width\":\"<a>Width : 182.88cm<\/a>\",\"li_height\":\"<a>Height : 91.44cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

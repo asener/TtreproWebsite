@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75819","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da5099bb-12e1-4120-a275-611a1ce910a0\/file\/75819-ttrepro-5556-da5099bb-12e1-4120-a275-611a1ce910a0.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da5099bb-12e1-4120-a275-611a1ce910a0\/thumbnail\/75819-ttrepro-5556-da5099bb-12e1-4120-a275-611a1ce910a0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Datalogic_blue_RGB.jpg<\/a>\",\"li_size\":\"<a>Size : 0.22MB<\/a>\",\"li_width\":\"<a>Width : 82.3cm<\/a>\",\"li_height\":\"<a>Height : 1.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 88.79<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

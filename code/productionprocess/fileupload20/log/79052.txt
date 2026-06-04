@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79052","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/15b92052-f4db-46ec-ad2f-5742e8782fb9\/file\/15b92052-f4db-46ec-ad2f-5742e8782fb9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/15b92052-f4db-46ec-ad2f-5742e8782fb9\/thumbnail\/15b92052-f4db-46ec-ad2f-5742e8782fb9_0.jpg\",\"size\":\"16.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOO16_2023_17 Schermen 280x225 cm_V5_LC.pdf<\/a>\",\"li_size\":\"<a>Size : 15.65MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

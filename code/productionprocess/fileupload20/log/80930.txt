@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80930","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6330\/80930\/0064a2e8-f05d-43ed-9308-f368e80f35a6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0064a2e8-f05d-43ed-9308-f368e80f35a6\/0064a2e8-f05d-43ed-9308-f368e80f35a6.jpg\",\"size\":\"0.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Reclameprodcutie Padel Club Nijmegen (Beachvlaggen, 202402134, 03-2024).pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6308\/79831\/b1c50a2e-ace7-4a6b-a866-73d24fb1f8d1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b1c50a2e-ace7-4a6b-a866-73d24fb1f8d1\/b1c50a2e-ace7-4a6b-a866-73d24fb1f8d1.jpg\",\"size\":\"1.3 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wijnen - 20 bouwhek doeken prd.pdf<\/a>\",\"li_size\":\"<a>Size : 1.21MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77010","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57259769-118d-4c14-a0ed-780fd71e0224\/file\/77010-ttrepro-6242-57259769-118d-4c14-a0ed-780fd71e0224_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57259769-118d-4c14-a0ed-780fd71e0224\/thumbnail\/77010-ttrepro-6242-57259769-118d-4c14-a0ed-780fd71e0224_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-07-20 No smoking - bord 80 x 30 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77010","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57259769-118d-4c14-a0ed-780fd71e0224\/file\/77010-ttrepro-6242-57259769-118d-4c14-a0ed-780fd71e0224_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57259769-118d-4c14-a0ed-780fd71e0224\/thumbnail\/77010-ttrepro-6242-57259769-118d-4c14-a0ed-780fd71e0224_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023-07-20 No smoking - bord 80 x 30 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 80.01cm<\/a>\",\"li_height\":\"<a>Height : 29.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

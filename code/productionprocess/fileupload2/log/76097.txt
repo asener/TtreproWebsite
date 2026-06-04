@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76097","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/085950b6-85d6-4d06-935a-ce05bdff450d\/file\/76097-ttrepro-6304-085950b6-85d6-4d06-935a-ce05bdff450d_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/085950b6-85d6-4d06-935a-ce05bdff450d\/thumbnail\/76097-ttrepro-6304-085950b6-85d6-4d06-935a-ce05bdff450d_0.jpg\",\"size\":\"8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KROON BOUWHEKDOEK RECHTS TT.pdf<\/a>\",\"li_size\":\"<a>Size : 7.61MB<\/a>\",\"li_width\":\"<a>Width : 343.01cm<\/a>\",\"li_height\":\"<a>Height : 182.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

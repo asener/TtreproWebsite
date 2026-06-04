@@ -1,0 +1,592 @@
+<style>
+  #div_search
+{
+    width: 250px; 
+    float: right; 
+    
+}
+#div_search input
+{
+    height: 35px;
+    font-size: 100%;
+    line-height: 1.66;
+    background-color: #fff;
+    color: #666;
+    -webkit-box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+    box-shadow: 0px 0px 9px 2px rgb(0 65 97 / 10%) !important;
+    border-radius: 5px;
+    padding: 0 9px;
+    vertical-align: baseline;
+    width: 100%;
+    box-sizing: border-box;
+    border: none !important;
+}
+#invoice-title
+{
+  font-size: 166.6%;
+  color: rgb(255,128,35) !important;
+  font-weight: 700;
+  position: relative;
+}
+.page-title-wrapper
+{
+  display:none !important;
+}
+.invoice_box
+{
+
+	-webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+border-radius: 5px !important;
+padding: 10px !important;
+text-align: center;
+position: absolute;
+right: 20px;
+margin-top: -35px;
+background-color: #fff;
+text-decoration: underline;
+cursor: pointer;
+display: none;
+}
+
+.invoice_a
+{
+    cursor: pointer;
+}
+  
+</style>
+<link rel="stylesheet" href="https://cdn.datatables.net/1.11.3/css/jquery.dataTables.min.css">
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModal" id="open_modal" style="display:none"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModal" role="dialog">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" style="background:#ff6600" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title" style="position:absolute">Faktuur</h4>
+        </div>
+        <div class="modal-body">
+          <object id="object_invoice" data="your_file.pdf#view=Fit" type="application/pdf" width="100%" height="500">
+
+</object>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<?php
+
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->create('Magento\Customer\Model\Session');
+
+if ($customerSession->isLoggedIn()) {
+    $customerSession->getCustomerId();  // get Customer Id
+    $customerSession->getCustomerGroupId();
+    $customerSession->getCustomer();
+    $customerSession->getCustomerData();
+
+    $customer_id =  $customerSession->getCustomer()->getId();  // get  Full Name
+
+	  $resource =  $objectManager->get('Magento\Framework\App\ResourceConnection');
+	  $connection = $resource->getConnection();
+
+    $invoices = $connection->fetchAll("select *, (SELECT pdf_loc FROM pdf_location WHERE increment_id = t1.order_increment_id AND pdf_type = 1 order by id desc limit 1) AS pdf_loc from sales_invoice_grid as t1 
+                                        where t1.order_increment_id in (select increment_id from sales_order where customer_id = ".$customer_id.") order by entity_id desc");
+                                        
+    $invoices = $connection->fetchAll("select *, (select pdf_code from invoice_pdf where order_increment_id = t1.order_increment_id) AS pdf_loc from sales_invoice_grid as t1 
+                                        where t1.order_increment_id in (select increment_id from sales_order where customer_id = ".$customer_id.") order by entity_id desc;");
+	
+
+
+
+	$html = '';
+
+
+setlocale(LC_MONETARY,"nl_NL");
+	if (count($invoices) > 0)
+	{
+	  $html .= '<div id="div_invoice_main">
+	            <div>
+	              <div style="float:left"><h3 id="invoice-title">Fakturen</h3></div>
+	             <div id="div_search"><input type="text" placeholder="Zoek" onchange="search_invoices(this)" 
+                  onkeyup="search_invoices(this)" onpaste="search_invoices(this)"  /></div>
+	            </div>';
+	  
+	  
+	  
+		$html .= '<table id="dtBasicExample" class="data table table-hover table-order-items history dataTable no-footer" cellspacing="0" width="100%">
+					  <thead>
+					    <tr>
+					      <th class="th-sm">Referentie</th>
+					      <th class="th-sm">Factuurnummer</th>
+					      <th class="th-sm">Bestellingnummer</th>
+					      <th class="th-sm">Factuurdatum</th>
+					      <th class="th-sm">Vervaldatum</th>
+					      <th class="th-sm">Status</th>
+					
+
+
+					      <th class="th-sm">Factuurbedrag</th>
+					      
+					      <th class="th-sm">Credit Factuur</th>
+					      <th class="th-sm">Akties</th>
+					   
+					    </tr>
+					  </thead>
+					  <tbody>';
+		foreach ($invoices as $invoice) 
+		{
+			$invoice_increment_id 	= $invoice["increment_id"];
+			$order_increment_id 	  = $invoice["order_increment_id"];
+			$order_created_at       = $invoice["order_created_at"];
+			$invoice_created_at     = $invoice["created_at"];
+			$invoice_created_at = explode(" ", $invoice_created_at)[0];
+			
+			$grand_total     		    = $invoice["grand_total"];
+			$billing_name     		  = $invoice["billing_name"];
+            $pdf_location     		  = $invoice["pdf_loc"];
+            if (strlen($pdf_location) == 0)
+            {
+                $link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+                $post_data = "m=createinvoicepdf&inc=".$order_increment_id;
+               
+                $snc = post_data($link,$post_data);
+                $pdf_location = $connection->fetchOne("SELECT pdf_code FROM invoice_pdf WHERE order_increment_id = '".$order_increment_id."'");
+            }
+            
+            
+            $grand_total            = "€ " . number_format($grand_total,2);
+      
+            $delivery_time_srg = "select delivery_time from sales_order_grid where increment_id = '".$order_increment_id."'";
+            $delivery_time = $connection->fetchOne($delivery_time_srg);
+            $delivery_time = explode(" ", $delivery_time)[0];
+      
+            $reference_srg = "select ref_no from sales_order_grid where increment_id = '".$order_increment_id."'";
+            $reference = $connection->fetchOne($reference_srg);
+      
+            $status_srg = "SELECT status FROM sales_order WHERE increment_id = '".$order_increment_id."'";   
+            $order_status = $connection->fetchOne($status_srg);
+
+
+      $order_status_txt = "";  
+  
+  
+
+  switch ($order_status)
+  {
+    case 'canceled':
+        $order_status_txt = "Geannuleerd";
+        break;
+    
+    case 'complete':
+        $order_status_txt = "Voltoid";
+        break;
+    
+    case 'pending':
+        $order_status_txt = "Besteld";
+        break;
+    
+    case 'pending_payment':
+        $order_status_txt = "Besteld";
+        break;
+        
+    case 'closed':
+        $order_status_txt = "Voltoid";
+        break; 
+        
+    case 'processing':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_wewilldesign':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_waitingforfile':
+        $order_status_txt = "Productie";
+        break; 
+        
+    case 'processing_printed':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_packaging':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_fileisnotgood':
+        $order_status_txt = "Productie";
+        break;      
+        
+    case 'processing_customerdidntupload':
+        $order_status_txt = "Productie";
+        break;    
+        
+    case 'processing_confection':
+        $order_status_txt = "Productie";
+        break;   
+        
+    case 'processing_checkforfile':
+        $order_status_txt = "Productie";
+        break;
+        
+    case 'processing_delivery':
+        $order_status_txt = "Productie";
+        break;  
+        
+    case 'processing_deliveredtologistic':
+        $order_status_txt = "Verzonden";
+        break;      
+  }
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+            $onclick = "show_invoice('".$pdf_location."')";
+    
+      $invoice_created_at = dutch_strtotime($invoice_created_at);
+      if (strlen($delivery_time) > 0)
+      {
+        $delivery_time = dutch_strtotime($delivery_time);
+      }
+      $credit_factuur_str = "-"; 
+      $credit_factuur_link_str = "";
+      
+      $srg = "SELECT * FROM sales_creditmemo_grid WHERE order_increment_id = '".$order_increment_id."';";
+    
+      
+      $credits = $connection->fetchAll($srg);
+      
+      if (count($credits) > 0)
+      {
+          $credit_id_array = [];
+          foreach ($credits as $credit)
+          {
+              $credit_increment_id = $credit["increment_id"];
+              $credit_id_array[] = $credit_increment_id;
+              
+              $credit_factuur_str = implode(",",$credit_id_array);
+              
+              $credit_pdf_code_srg = "SELECT pdf_code FROM credit_pdf WHERE order_increment_id = '".$credit_increment_id."'";
+              $credit_pdf_code = $connection->fetchOne($credit_pdf_code_srg);
+              
+              if (strlen($credit_pdf_code) > 0)
+              {
+                  $credit_factuur_link_str .= '<br><a invoice_link="'.$credit_pdf_code.'" onclick="download_creditinvoice_pdf(this)">Download Credit PDF</a>';
+              }
+              else
+              {
+                $link = "https://ttrepro.nl/code/productionprocess/getdat.php";  
+                $post_data = "m=createcreditpdf&inc=".$credit_increment_id;
+               
+                
+                $snc = post_data($link,$post_data);
+                $credit_pdf_location = $connection->fetchOne("SELECT pdf_code FROM credit_pdf WHERE order_increment_id = '".$credit_increment_id."'");
+                
+                $credit_factuur_link_str .= '<br><a invoice_link="'.$credit_pdf_location.'" onclick="download_creditinvoice_pdf(this)">Download Credit PDF</a>';
+                
+                
+            
+              }
+              
+              
+          }
+          
+      }
+      
+      
+      
+      
+      
+			$html .= '<tr>
+				    <td>'.$reference.'</td>
+						<td>'.$invoice_increment_id.'</td>
+						<td>'.$order_increment_id.'</td>
+						<td>'.$invoice_created_at.'</td>
+						<td>'.$delivery_time.'</td>
+						<td>'.$order_status_txt.'</td>
+						<td>'.$grand_total.'</td>
+                        <td>'.$credit_factuur_str.'</td>
+				
+						<td>
+						
+						    <a onclick="show_invoice_box(this)" class="invoice_a"><i class="fa fa-ellipsis-v" aria-hidden="true"></i></a>
+						        <div class="invoice_box">
+						            <a invoice_link="'.$pdf_location.'" onclick="download_invoice_pdf(this)">Download PDF</a>
+						            
+						            '.$credit_factuur_link_str.'
+						            
+						        </div>
+						        
+						        
+						
+						</td>
+					
+
+					 </tr>';         
+                        
+/*	<td>';
+                        
+              if (strlen($pdf_location) > 0)
+              {
+                  $html .= '<button type="button" onclick="'.$onclick.'" class="btn btn-success">View Invoice</button>;';
+              }         
+                        
+              $html .= '</td>*/
+
+		}
+		$html .= '</tbody></table></div>';
+	}
+	else
+	{
+	  echo "There is no invoices in your account yet";
+	}
+
+	echo $html;
+
+
+}
+
+?>
+
+
+
+
+<script>
+    function show_invoice_box(obj)
+    {
+            var elements = document.getElementsByClassName("invoice_box");
+            for (var i = 0; i < elements.length; i++) {
+                elements[i].style.display = "none";
+            }
+            
+            var parent_element = obj.parentElement;
+            var el = parent_element.getElementsByClassName("invoice_box").item(0);
+            el.style.display = "block";
+            
+    }
+   
+   
+    function show_invoice(invoice_id)
+    {
+    
+        var data = invoice_id  + "#view=Fit";
+        document.getElementById("object_invoice").setAttribute("data",data);
+        document.getElementById("open_modal").click();
+        
+    }
+    
+    /* require(['jquery'],function($)
+     {
+
+                            jQuery(document).ready(function(){
+
+                               var scr = document.createElement("script");
+                                scr.type = "text/javascript";
+                                scr.src = "https://<?= $_SERVER['SERVER_NAME'] ?>/code/js/jquery.dataTables.min.js";
+                                jQuery("head").append(scr);
+                                
+                                setTimeout(function()
+                                {
+                                    jQuery.noConflict();
+                                    jQuery('#dtBasicExample').DataTable();    
+                               
+                                
+
+                            },2000);
+
+                        });  
+                        
+     }); */                 
+</script>
+<?php 
+function dutch_strtotime($datetime) {
+    $datetime = date("w d m Y", strtotime($datetime));
+    $days = array(
+        "1"   => "Ma",
+        "2"   => "Di",
+        "3"  => "Wo",
+        "4" => "Do",
+        "5"   => "Vr",
+        "6"  => "Za",
+        "0"    => "Zo"
+    );
+
+    $months = array(
+        "01"    => "Jan",
+        "02"    => "Feb",
+        "03"    => "Mrt",
+        "04"    => "Apr",
+        "05"    => "Mei",
+        "06"    => "Juni",
+        "07"    => "Juli",
+        "08"    => "Aug",
+        "09"    => "Sep",
+        "10"    => "Okt",
+        "11"    => "Nov",
+        "12"    => "Dec"
+    );
+
+    $array = explode(" ", $datetime);
+    $day_str  = $days[strtolower($array[0])];
+    $day_num  = $array[1];
+    $month_str = $months[strtolower($array[2])];
+    $year = $array[3];
+    
+  
+    return $day_str." ".$day_num." ".$month_str." ".$year;
+}
+
+?>
+
+<script>
+    function search_invoices(obj)
+    {
+        var aranacak = obj.value.trim();
+        aranacak = aranacak.toUpperCase();
+        
+        var table = document.getElementById("dtBasicExample");
+        
+        if (aranacak.length > 0)
+        {
+            var trs = table.getElementsByTagName("tr");
+            for (var i = 1;i < trs.length;i++)
+            {
+                var active_tr = trs[i];
+                
+                var td0 = active_tr.getElementsByTagName("td").item(0).innerHTML;
+                var td1 = active_tr.getElementsByTagName("td").item(1).innerHTML;
+                var td2 = active_tr.getElementsByTagName("td").item(2).innerHTML;
+                var td3 = active_tr.getElementsByTagName("td").item(3).innerHTML;
+                var td4 = active_tr.getElementsByTagName("td").item(4).innerHTML;
+                var td5 = active_tr.getElementsByTagName("td").item(5).innerHTML;
+                var td6 = active_tr.getElementsByTagName("td").item(6).innerHTML;
+                
+                td0 = td0.toUpperCase();
+                td1 = td1.toUpperCase();
+                td2 = td2.toUpperCase();
+                td3 = td3.toUpperCase();
+                td4 = td4.toUpperCase();
+                td5 = td5.toUpperCase();
+                td6 = td6.toUpperCase();
+                
+                if (td0.indexOf(aranacak) !== -1 
+                    || td1.indexOf(aranacak) !== -1 
+                    || td2.indexOf(aranacak) !== -1 
+                    || td3.indexOf(aranacak) !== -1
+                    || td4.indexOf(aranacak) !== -1
+                    || td5.indexOf(aranacak) !== -1
+                    || td6.indexOf(aranacak) !== -1)
+                {
+                    active_tr.style.display = "table-row";
+                }
+                else
+                {
+                    active_tr.style.display = "none";
+                }
+            }
+        }
+        
+        
+        console.log(aranacak);
+        
+    }
+    
+        function download_invoice_pdf(file_loc)
+    {
+        var atr = file_loc.getAttribute("invoice_link");
+        var link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+        
+        const xhttp = new XMLHttpRequest();
+        xhttp.onload = function() 
+                                {
+                                    var resp = this.responseText;
+                         
+                                    var json = JSON.parse(resp);
+                                    if (json)
+                                    {
+                                        var file_link = json.flink;
+                                        
+                                        var anchor = document.createElement('a');
+                                        anchor.href = file_link;
+                                        anchor.target = '_blank';
+                                        anchor.download = "123.pdf";
+                                        anchor.click();
+                                        
+                                        
+                                    }
+                                    
+                                    //document.getElementById("demo").innerHTML = this.responseText;
+                                }
+        xhttp.open("POST", link);
+        xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        xhttp.send("m=getinvoicelink2&lnk=" +  atr);
+    }
+
+
+
+
+        function download_creditinvoice_pdf(file_loc)
+    {
+        var atr = file_loc.getAttribute("invoice_link");
+        var link = "https://ttrepro.nl/code/productionprocess/getdat.php";
+        
+        const xhttp = new XMLHttpRequest();
+        xhttp.onload = function() 
+                                {
+                                    var resp = this.responseText;
+                                  
+                                    var json = JSON.parse(resp);
+                                    if (json)
+                                    {
+                                        var file_link = json.flink;
+                                        
+                                        var anchor = document.createElement('a');
+                                        anchor.href = file_link;
+                                        anchor.target = '_blank';
+                                        anchor.download = "123.pdf";
+                                        anchor.click();
+                                        
+                                        
+                                    }
+                                    
+                                    //document.getElementById("demo").innerHTML = this.responseText;
+                                }
+        xhttp.open("POST", link);
+        xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+        xhttp.send("m=getcreditinvoicelink&lnk=" +  atr);
+    }
+    
+    
+    
+</script>
+
+<?php
+    function post_data($link,$post_data)
+{
+    $ch = curl_init();
+
+    curl_setopt($ch, CURLOPT_URL,$link);
+    curl_setopt($ch, CURLOPT_POST, 1);
+    curl_setopt($ch, CURLOPT_POSTFIELDS,$post_data);
+    curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+    curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
+    $server_output = curl_exec($ch);
+
+    curl_close ($ch);
+
+    return $server_output;
+}
+
+?>

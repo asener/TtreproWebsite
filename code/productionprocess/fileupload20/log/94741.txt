@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94741","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/94741\/d83d556b-a3bf-43f7-80c5-0b59b948488f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/d83d556b-a3bf-43f7-80c5-0b59b948488f.jpg\",\"size\":\"9.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek boat collega(afdrukken).jpg<\/a>\",\"li_size\":\"<a>Size : 8.67MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

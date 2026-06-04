@@ -1,0 +1,1029 @@
+<input type="hidden" id="inp_myproductsid" />
+<style>
+.mt-4, .my-4 {
+margin-top: 0px !important;
+padding-top: 10px;
+padding-bottom: 10px;
+border-bottom: 1px solid #ddd;
+}
+.mt-5, .my-5
+{
+   margin-top: 0px !important; 
+}
+.bastelTotal {
+width: 100%;
+display: flex;
+justify-content: flex-end;
+border-top: 1px solid rgba(0,65,97,0.130);
+padding-top: 16px;
+}
+.bestelProdRight {
+display: flex;
+}
+
+.bastelTotal ul li {
+font-weight: 600;
+font-size: 13px;
+line-height: 14px;
+display: flex;
+justify-content: space-between;
+}
+.bastelTotal ul li div:nth-child(1) {
+margin-right: 25px;
+width: 133px;
+text-align: right;
+}
+
+.bestelProd ul li, .bestelProdRight ul li {
+font-weight: 600;
+line-height: 13px;
+text-align:left;
+}
+.rightMijnProd {
+border-left: 1px solid rgba(0,65,97,0.430);
+}
+ .bestelTable table tbody {
+border-top: 1px solid rgba(0,65,97,0.130) !important;
+}
+.bestelTable table tbody tr td {
+line-height: 52px;
+}
+.adressBookTable table tbody tr td, .facturenTable table tbody tr td, .accTable table tbody tr td, .bestelTable table tbody tr td {
+border-top: 1px solid rgba(0,65,97,0.130);
+font-weight: 500;
+}
+.facturenTable table tr td, .accTable table tr td, .bestelTable table tr td {
+padding: 13px 0;
+height: 30px;
+text-align: left;
+}
+ @media (min-width: 768px) {
+      .modal-xl {
+        width: 90%;
+       max-width:1200px;
+      }
+    }
+    .close
+    {
+        position: absolute;
+        right: 0;
+        color: rgb(0,65,97) !important;
+        font-size: 20px !important;
+        z-index: 10000000000;
+    }
+hr
+{
+    border-top:none;
+}
+  .bodyCon 
+  {
+    -webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+    box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important;
+    border-radius: 10px !important;
+    padding: 20px !important;
+    }
+    .mijnProd ul {
+width: 100%;
+display: flex;
+align-items: center;
+box-shadow: 0 0 4px 3px rgba(0,65,97,0.130);
+border-radius: 5px;
+margin-top: 12px;
+}
+.mijnProd ul li:nth-child(1) {
+width: 100%;
+display: flex;
+justify-content: center;
+}
+.mijnProd ul li:nth-child(2) {
+border-left: 1px solid rgba(0,65,97,0.430);
+border-right: 1px solid rgba(0,65,97,0.430);
+}
+.mijnProd ul li:nth-child(3) {
+width: 90%;
+display: flex;
+justify-content: center;
+}
+.mijnProd ul li {
+margin: 0 !important;
+height: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: 500;
+}
+.mijnProd ul li input {
+height: auto;
+border: none;
+font-weight: 500;
+color: rgb(0,65,97);
+font-weight: 500;
+}
+#div_error_message 
+{
+  padding:10px; 
+  text-align:center;
+}
+#div_error_message a
+{
+  font-size:12px;
+  color:red;
+}
+</style>
+  <!-- my products popup begin -->
+  <button href="#myproductsmodal" id="myproductsmodal_btn" data-toggle="modal" style="display:none" class="btn btn-default"></button>
+
+<div class="modal fade" id="myproductsmodal">
+<div class="modal-dialog modal-xl">
+      <div class="modal-content">
+       
+          <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+          
+       
+        <div class="modal-body">
+		  <div class="bodyCon mt-5">
+    <div class="row no-gutters">
+        <div class="col-12 col-md-6 pr-0 pr-md-5">
+            <h4><b style="color: rgb(255,128,35)" id="spec_material"></b></h4>
+            <div class="row no-gutters" id="spec_sizes">
+                
+            </div>
+            <div id="div_error_message"></div>
+        </div>
+        <div class="col-12 col-md-6 pl-0 pl-md-5 rightMijnProd">
+            <div class="bestelTable" style="padding-top: 11px !important;">
+            <table>
+                <thead>
+                    <tr style="transform: translateY(13px);">
+                        <td style="font-weight: 500;color: rgb(0,65,97)">Product</td>
+                        <td style="font-weight: 500;color: rgb(0,65,97)">
+                            Aantal</td>
+                        <td style="font-weight: 500;color: rgb(0,65,97)">
+                            Prijs</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="bestelProdRight">
+                                <ul>
+                                    <li style="color: rgb(255,129,35)" id="spec_productname"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_0"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_1"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_2"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_3"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_4"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_5"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_6"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_7"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_8"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_9"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_10"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_11"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_12"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_13"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_14"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_15"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_16"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_17"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_18"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_19"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_20"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_21"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_22"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_23"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_24"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_25"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_26"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_27"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_28"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_29"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_def_30"></li>
+                                </ul>
+                                <ul class="ml-0 ml-md-5">
+                                    <li style="opacity: 0">1</li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_0"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_1"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_2"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_3"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_4"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_5"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_6"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_7"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_8"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_9"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_10"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_11"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_12"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_13"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_14"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_15"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_16"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_17"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_18"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_19"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_20"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_21"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_22"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_23"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_24"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_25"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_26"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_27"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_28"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_29"></li>
+                                    <li style="font-weight: 500;display:none" id="spec_atr_val_30"></li>
+                                </ul>
+                            </div>
+                        </td>
+                        <td style="font-weight: 500;" id="spec_qty"></td>
+                        <td style="font-weight: 500;" id="spec_per_price"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="bastelTotal">
+                <ul>
+                    <li><div style="color:rgb(255,129,35)">Totaal excl. btw</div> <div style="color: rgb(255,129,35)" id="spec_price"></div></li>
+                    <li><div style="font-weight: 500;">Totaal incl. btw</div> <div style="font-weight: 500;" id="spec_price_withtax"></div></li>
+                </ul>
+            </div>
+            <button type="button" class="btn w-100 mt-3" 
+            style="font-weight: 500;background-color: rgb(255,128,35); text-transform: capitalize; letter-spacing: 1px" onclick="add_myproducts()">Toevoegen ann Winkelwageen</button>
+        </div>
+        </div>
+    </div>
+    
+    
+</div>
+         
+        
+		</div>
+  
+				
+      </div>
+    </div>
+  </div>
+
+  <!-- my products popup end -->
+  
+  
+  
+  
+  <button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModalGocart" id="btn_gocart" style="display: none"></button>
+
+  <!-- Modal -->
+  <div class="modal fade" id="myModalGocart" role="dialog">
+    <div class="modal-dialog">
+    
+      <!-- Modal content-->
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+          <h4 class="modal-title">Je bent klaar!</h4>
+         </div>
+        <div class="modal-body" style="text-align: center;">
+           
+            <span>Je huidige winkelwagen is leeggemaakt en de geselecteerde producten zijn toegevoegd aan je winkelwagen</span>
+
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default btn-block" style="width:100%"  id="btn_opslaan_referentie" onclick="gocart()">Naar winkelwagen</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+<link rel="stylesheet" href="https://cdn.datatables.net/1.11.3/css/jquery.dataTables.min.css">
+<?php
+$objectManager = \Magento\Framework\App\ObjectManager::getInstance();
+$customerSession = $objectManager->create('Magento\Customer\Model\Session');
+
+if ($customerSession->isLoggedIn()) 
+{
+    $customerSession->getCustomerId();  // get Customer Id
+    $customerSession->getCustomerGroupId();
+    $customerSession->getCustomer();
+    $customerSession->getCustomerData();
+
+    $customer_id =  $customerSession->getCustomer()->getId();  // get  Full Name
+
+
+	$resource =  $objectManager->get('Magento\Framework\App\ResourceConnection');
+	$connection = $resource->getConnection();
+
+    
+    $srg = "select distinct(product_id) from productionprocess_myproducts where customer_id = ".$customer_id." and stat = 1 order by tp desc";
+    $result = $connection->fetchCol($srg);
+ 
+    
+    
+	
+
+
+setlocale(LC_MONETARY,"nl_NL");
+   if (isset($_GET["id"]))
+    {
+
+        $cart_id = (int)$_GET["id"];
+    
+
+
+        $update_1_srg = "update alisener_myproductsspec set atr_def = 'product_id' where type is NULL and atr = 'product' and atr_def = ''";
+        $connection->query($update_1_srg);
+
+        $update_2_srg = "update alisener_myproductsspec set atr_def = 'Breedte' where type is NULL and atr = 'width' and atr_def = ''";
+        $connection->query($update_2_srg);
+
+        $update_3_srg = "update alisener_myproductsspec set atr_def = 'Hoogte' where type is NULL and atr = 'height' and atr_def = ''";
+        $connection->query($update_3_srg);
+
+        $update_4_srg = "update alisener_myproductsspec set atr_def = 'Productiedagen' where type is NULL and atr = 'day' and atr_def = ''";
+        $connection->query($update_4_srg);
+
+        $update_5_srg = "update alisener_myproductsspec set atr_def = 'Aantal' where type is NULL and atr = 'qty' and atr_def = '';";
+        $connection->query($update_5_srg);
+
+
+        $atr_s = $connection->fetchAll("select * from alisener_myproductsspec where type is NULL and atr_def = ''");
+        if (count($atr_s) > 0)
+        {
+        	foreach ($atr_s as $atr_)
+        	{
+        		$_id = $atr_["id"];
+        		$atr = $atr_["atr"];
+
+        		//$atr_def = $connection->fetchOne("select atr_def from alisener_quote where stat = 1 and atr = ".$atr." limit 1");
+        		//$atr_val = $connection->fetchOne("select atr_val from alisener_quote where stat = 1 and atr = ".$atr." limit 1");
+
+        		//$update_srg = "update alisener_myproductsspec set atr_def = '".$atr_def."',atr_val = '".$atr_val."' where id = ".$_id." and type is NULL";
+        		//$connection->query($update_srg);
+        	}
+        }
+        
+
+        echo '<div class="bodyCon mt-5">
+    <div class="row no-gutters">
+        <div class="col-12 col-md-6 pr-0 pr-md-5">
+            <h4><b style="color: rgb(255,128,35)">Banner510</b></h4>
+            <div class="row no-gutters">
+                <div class="col-12 col-md-4 mijnProd pr-0 pr-md-2">
+                    <ul>
+                        <li>Breedte</li>
+                        <li><input type="text" value="100"></li>
+                        <li>cm</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mijnProd pl-0 pl-md-2 pr-0 pr-md-2">
+                    <ul>
+                        <li>Hoogte</li>
+                        <li><input type="text" value="100"></li>
+                        <li>cm</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 mijnProd pl-0 pl-md-2">
+                    <ul>
+                        <li>Aantal</li>
+                        <li><input type="text" value="1"></li>
+                        <li>st</li>
+                    </ul>
+                </div>
+                <div class="col-12">
+                    <button type="button" class="btn w-100 mt-4" style="background-color: rgb(255,128,35); 
+                    text-transform: capitalize; letter-spacing: 1px;font-weight:500" onclick="recalculate_price()">Berekenen</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 pl-0 pl-md-5 rightMijnProd">
+            <div class="bestelTable" style="padding-top: 11px !important;">
+            <table>
+                <thead>
+                    <tr style="transform: translateY(13px);">
+                        <td style="font-weight: 500;color: rgb(0,65,97)">Product</td>
+                        <td style="font-weight: 500;color: rgb(0,65,97)">
+                            Aantal</td>
+                        <td style="font-weight: 500;color: rgb(0,65,97)">
+                            Prijs</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <div class="bestelProdRight">
+                                <ul>
+                                    <li style="color: rgb(255,129,35)">Spandoek</li>
+                                    <li style="font-weight: 500;">Formaat</li>
+                                    <li style="font-weight: 500;">Print</li>
+                                    <li style="font-weight: 500;">Materiaal</li>
+                                    <li style="font-weight: 500;">Afwerking voor alle zijden / per zijde</li>
+                                    <li style="font-weight: 500;">Gewenste afwerking</li>
+                                </ul>
+                                <ul class="ml-0 ml-md-5">
+                                    <li style="opacity: 0">1</li>
+                                    <li style="font-weight: 500;">100 x 100 cm</li>
+                                    <li style="font-weight: 500;">Enkelzijdig</li>
+                                    <li style="font-weight: 500;">Banner 510</li>
+                                    <li style="font-weight: 500;">Voor alle zijden gelijk</li>
+                                    <li style="font-weight: 500;">Snijden</li>
+                                </ul>
+                            </div>
+                        </td>
+                        <td style="font-weight: 500;">1</td>
+                        <td style="font-weight: 500;">€9,25</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="bastelTotal">
+                <ul>
+                    <li><div style="color:rgb(255,129,35)">Totaal excl. btw</div> <div style="color: rgb(255,129,35)">€ 8,25</div></li>
+                    <li><div style="font-weight: 500;">Totaal incl. btw</div> <div style="font-weight: 500;">€ 9,99</div></li>
+                </ul>
+            </div>
+            <button type="button" class="btn w-100 mt-3" style="font-weight: 500;background-color: rgb(255,128,35); text-transform: capitalize; letter-spacing: 1px">Toevoegen ann Winkelwageen</button>
+        </div>
+        </div>
+    </div>
+    
+    
+</div>';
+    
+       
+
+       
+      
+
+                      
+
+
+                    
+
+
+        
+        
+       
+    }
+
+	if (count($result) > 0 && !isset($_GET['id']))
+	{
+	    foreach ($result as $res)
+	    {
+	      $product_name_srg = "select value from catalog_product_entity_varchar where entity_id = ".$res." and attribute_id = 70 order by store_id desc limit 1";
+	      $product_name = $connection->fetchOne($product_name_srg);
+	      
+	      $samestelling_count_srg = "select count(id) from productionprocess_myproducts where stat = 1 and  customer_id = ".$customer_id." and product_id = ".$res;
+	      $samestelling_count = $connection->fetchOne($samestelling_count_srg);
+	      
+	      echo '<div class="bodyCon mt-5">
+    <h4><b style="color: rgb(255,128,35)">'.$product_name.'</b></h4>
+    <h5><b style="color: rgb(0,65,97)">'.$samestelling_count.' samenstelling</b></h5>
+    <div class="d-flex w-100 justify-content-between mt-4">
+        <span style="font-weight: 500; font-size: 14px">Naam</span>
+        <span style="font-weight: 500; font-size: 14px">Opties</span>
+    </div>
+    <hr style="width:100%; background-color: rgba(0,65,97,.130);margin: 2px 0 -9px 0;">
+    
+    
+    
+   ';
+        
+        $items_srg = "select id,reference,product_name from productionprocess_myproducts where customer_id = ".$customer_id." and product_id = ".$res." and stat = 1";
+        $items = $connection->fetchAll($items_srg);
+        
+        foreach ($items as $item)
+        {
+            $reference = $item["reference"];
+            $i_link = "https://".$_SERVER['SERVER_NAME']."/pub/media/icon/i.svg";
+            $__id = $item["id"];
+             echo ' <div class="d-flex w-100 justify-content-between mt-4"><div style="font-weight: 600; font-size: 14px; color: rgb(255,128,35);
+             padding-top:10px">'.$reference.' <img src="'.$i_link.'" style="margin-left: 5px" width="22px"></div>
+        <div>
+            <button type="button" class="btn" 
+            style="background-color: rgb(255,128,35); text-transform: capitalize; letter-spacing: 1px;font-weight:500" onclick="get_modal_data('.$__id.')">Bestellen</button> 
+            <a style="cursor:pointer" onclick="delete_myproducts('.$__id.')"><i class="fa fa-trash-o" aria-hidden="true" style="padding-right: 0; margin-right: 0;"></i></a>
+        </div></div>';
+        }
+       
+    
+    
+    
+    
+   echo '</div>';
+	    }
+	    
+	    
+	    
+	    
+	
+		/*foreach ($result as $res) 
+		{
+			$reference      = $res["reference"];
+            $product_id     = $res["product_id"];
+            $product_name   = $res["product_name"];
+            $qty            = $res["qty"];
+            $day            = $res["day"];
+            $tar            = $res["tp"];
+            $id             = $res["id"];
+            
+            $link = "https://".$_SERVER['SERVER_NAME']."/mijnproducten?id=".$id;
+		    $i_link = "https://".$_SERVER['SERVER_NAME']."/pub/media/icon/i.svg";
+		    
+		                
+
+
+		}*/
+		
+	}
+
+	
+
+
+}
+else
+{
+  echo "<p>Je moet inloggen om deze pagina te bekijken</p>";
+}
+
+?>
+
+
+<script>
+	function delete_myproducts(id)
+	{
+		require(['jquery'],function($){
+           var link = document.location.origin + "/code/productionprocess/getdat.php";
+           $.post(link,
+          {
+          	m: "deletemyproducts",
+            id: id
+          },
+          function(data, status){
+            var lnk = window.location.origin + "/mijnproducten"
+            window.location.href = lnk;
+          }); 
+            
+            
+        });
+	}
+    function gocart()
+    {
+        var link = window.location.origin + "/checkout/#shipping";
+        window.location.replace(link);
+    }
+    <?php
+
+        if (isset($_GET["id"]))
+        {
+    ?>
+                function add_to_cart()
+                {
+                    //btn_add_to_cart
+                    document.getElementById("btn_add_to_cart").innerHTML = "<img src ='" + window.location.origin + "/pub/static/frontend/Sm/market/en_US/images/loader-1.gif' style='width:20px;height:20px' />" ;
+                    var id = "<?= $_GET["id"] ?>";
+                    require(['jquery'],function($){
+                       var link = document.location.origin + "/code/productionprocess/add_to_cart.php";
+                       $.post(link,
+                      {
+                        cid: id
+                      },
+                      function(data, status){
+                        document.getElementById("btn_gocart").click();
+
+                        //var lnk = window.location.origin + "/checkout/#shipping"
+                        //window.location.href = lnk;
+                      }); 
+                        
+                        
+                    });
+                }
+        <?php } ?>
+
+
+
+    <?php  if(!isset($_GET['id'])){ ?>
+
+  function sleep(num) {
+        let now = new Date();
+        let stop = now.getTime() + num;
+        while(true) {
+            now = new Date();
+            if(now.getTime() > stop) return;
+        }
+    }
+    
+ 
+                        
+   <?php } ?>
+   
+   function get_modal_data(id)
+   {   
+       for (var j = 0;j < 31;j++)
+       {
+           var def_element = document.getElementById("spec_atr_def_" + j);
+           if (def_element)
+           {
+               def_element.innerHTML = "";
+               def_element.style.display = "none";
+           }
+           var val_element = document.getElementById("spec_atr_val_" + j);
+           if (val_element)
+           {
+               val_element.innerHTML = "";
+               val_element.style.display = "none";
+           }
+       }
+       
+       document.getElementsByClassName("loading-mask-shopby").item(0).style.display = "block";
+       
+       require(['jquery'],function($){
+                       var link = window.location.origin + "/code/productionprocess/getdat.php";
+                       $.post(link,
+                      {
+                        m: 'getmodaldata',  
+                        cid: id
+                      },
+                      function(data, status){
+                        if (data)
+                        {
+                            document.getElementsByClassName("loading-mask-shopby").item(0).style.display = "block";
+                            var json = JSON.parse(data);
+                            console.log(json);
+                            var stat = json.status;
+                            if (stat == "ok")
+                            {
+                                document.getElementsByClassName("loading-mask-shopby").item(0).style.display = "none";
+                                
+                                var product_id     = json["product_id"];
+                                var material       = json["material"];
+                                var product_name   = json["product_name"];
+                                var width          = parseFloat(json["width"]);
+                                var min_width      = parseFloat(json["min_width"]);
+                                if (isNaN(min_width))
+                                {
+                                    min_width = 0;
+                                }
+                                
+                                var max_width      = parseFloat(json["max_width"]);
+                                if (isNaN(max_width))
+                                {
+                                    max_width = 0;
+                                }
+                                
+                                var height         = parseFloat(json["height"]);
+                                var min_height     = parseFloat(json["min_height"]);
+                                if (isNaN(min_height))
+                                {
+                                    min_height = 0;
+                                }  
+                                  
+                                var max_height     = parseFloat(json["max_height"]);
+                                if (isNaN(max_height))
+                                {
+                                    max_height = 0;
+                                }
+                                
+                                var qty            = json["qty"];
+                                var options        = json["options"];
+                                var price          = json["price"];
+                                var price_withtax  = json["price_withtax"];
+                                var per_price      = json["per_price"];
+                                
+                                
+                                if (material === undefined || material === null)
+                                {
+                                    material = product_name;
+                                }
+                                
+                                var sizes_html = ``;
+                                    
+                                    if (width > 0)
+                                    {
+                                        sizes_html += `<div class="col-12 col-md-4 mijnProd pr-0 pr-md-2">
+                                                    <ul>
+                                                        <li>Breedte</li>
+                                                        <li><input type="text" value="` + width + `" min="` + min_width + `" 
+                                                            max="` + max_width + `" onkeypress="return onlyNumberKey(event)"  id="inp_myproduct_width"></li>
+                                                        <li>cm</li>
+                                                    </ul>
+                                                  </div>`;
+                                    }
+                                    
+                                    if (height > 0)
+                                    {
+                                        sizes_html += `<div class="col-12 col-md-4 mijnProd pl-0 pl-md-2 pr-0 pr-md-2">
+                                                    <ul>
+                                                        <li>Hoogte</li>
+                                                        <li><input type="text" value="` + height + `" min="` + min_height + `" onkeypress="return onlyNumberKey(event)"  max="` + max_height + `"  id="inp_myproduct_height"></li>
+                                                        <li>cm</li>
+                                                    </ul>
+                                                </div>`;
+                                    }              
+                                    
+                                                
+                                    sizes_html += `<div class="col-12 col-md-4 mijnProd pl-0 pl-md-2">
+                                                    <ul>
+                                                        <li>Aantal</li>
+                                                        <li><input type="text" value="` + qty + `" id="inp_myproduct_qty" onkeypress="return onlyNumberKey(event)"  /></li>
+                                                        <li>st</li>
+                                                    </ul>
+                                                </div>
+                                                <div class="col-12">
+                                                    <button type="button" onclick="recalculate_price(` + id + `)" class="btn w-100 mt-4" style="margin-top:1.5rem !important;
+                                                    background-color: rgb(255,128,35); text-transform: capitalize; letter-spacing: 1px;font-weight:500" >Berekenen</button>
+                                                </div>`;
+                                console.log(options);
+                                
+                                for (var i = 0; i < options.length;i++)
+                                {
+                                    var active_option = options[i];
+                                    var atr_def = active_option["atr_def"];
+                                    var atr_val = active_option["atr_val"];
+                                    
+                                    document.getElementById("spec_atr_def_" + i).innerHTML = atr_def;
+                                    document.getElementById("spec_atr_def_" + i).style.display = "block";
+                                    
+                                    document.getElementById("spec_atr_val_" + i).innerHTML = atr_val;
+                                    document.getElementById("spec_atr_val_" + i).style.display = "block";
+                                    
+                                }
+                                
+                                document.getElementById("spec_sizes").innerHTML = sizes_html;
+                                document.getElementById("spec_qty").innerHTML = qty;
+                                
+                                
+                                document.getElementById("spec_per_price").innerHTML = "€ " + per_price;
+                                document.getElementById("spec_price").innerHTML = "€ " + price;
+                                document.getElementById("spec_price_withtax").innerHTML = "€ " +  price_withtax;
+                                
+                                
+                                document.getElementById("spec_productname").innerHTML = product_name;
+                                document.getElementById("spec_material").innerHTML = material;
+
+                            }
+                            
+                        }
+                         
+                        document.getElementById("inp_myproductsid").value =  id;
+                        
+                        document.getElementById("myproductsmodal_btn").click();
+                        
+                        
+                        //document.getElementById("btn_gocart").click();
+
+                        //var lnk = window.location.origin + "/checkout/#shipping"
+                        //window.location.href = lnk;
+                      }); 
+                        
+                        
+                    });
+   }
+   function recalculate_price(id)
+   {
+       var qty;
+       var width = 0;
+       
+       var min_width = 0;
+       var max_width = 0;
+       
+       var height = 0;
+       var min_height = 0;
+       var max_height = 0;
+       
+       if (document.getElementById("inp_myproduct_qty"))
+       {
+           qty = parseFloat(document.getElementById("inp_myproduct_qty").value);
+       }
+       if (document.getElementById("inp_myproduct_width"))
+       {
+           width     = parseFloat(document.getElementById("inp_myproduct_width").value);
+           min_width = parseFloat(document.getElementById("inp_myproduct_width").getAttribute("min"));
+           max_width = parseFloat(document.getElementById("inp_myproduct_width").getAttribute("max"));
+       }
+       if (document.getElementById("inp_myproduct_height"))
+       {
+           height     = parseFloat(document.getElementById("inp_myproduct_height").value);
+           min_height = parseFloat(document.getElementById("inp_myproduct_height").getAttribute("min"));
+           max_height = parseFloat(document.getElementById("inp_myproduct_height").getAttribute("max"));
+       }
+       document.getElementById("div_error_message").innerHTML = "";
+       var err = 0;
+       var error_message = "";
+       if (min_height > 0 && max_height > 0)
+       {
+           if (min_height > height)
+           {
+               err = err + 1;
+               error_message += "<br><a>minimale hoogte moet " + min_height + " zijn</a>";
+           }
+           if (max_height < height)
+           {
+               err = err + 1;
+               error_message += "<br><a>minimale hoogte moet " + min_height + " zijn</a>";
+           }
+       }
+       
+       if (min_width > 0 && max_width > 0)
+       {
+           if (min_width > width)
+           {
+               err = err + 1;
+               error_message += "<br><a>minimale breedte moet " + min_width + " zijn</a>";
+           }
+           if (max_width < width)
+           {
+               err = err + 1;
+               error_message += "<br><a>maximale breedte moet " + max_width + " zijn</a>";
+           }
+       }
+       if (isNaN(width))
+       {
+           error_message += "<br><a>Breedte is vereist</a>";
+           err = err + 1;
+       }
+       if (isNaN(height))
+       {
+           error_message += "<br><a>Hoogte is vereist</a>";
+           err = err + 1;
+       }
+       
+       if (qty == 0 || isNaN(qty))
+       {
+           error_message += "<br><a>Aantal is vereist</a>";
+           err = err + 1;
+       }
+       
+        document.getElementById("div_error_message").innerHTML = error_message;
+       if (err == 0){
+           document.getElementsByClassName("loading-mask-shopby").item(0).style.display = "block";
+       require(['jquery'],function($)
+           {
+                       var link = window.location.origin + "/code/productionprocess/getdat.php";
+                       $.post(link,
+                      {
+                        m: 'getmodaldata',  
+                        cid: id,
+                        newqty: qty,
+                        newwidth: width,
+                        newheight: height
+                        
+                      },
+                      function(data, status)
+                      {
+                          document.getElementsByClassName("loading-mask-shopby").item(0).style.display = "none";
+                          if (data)
+                          {
+                              var json = JSON.parse(data);
+                              var price = json.price;
+                              var per_price = json.per_price;
+                              var price_withtax = json.price_withtax;
+                              
+                              document.getElementById("spec_qty").innerHTML = qty;
+                              document.getElementById("spec_price").innerHTML = "€ " + price;
+                              document.getElementById("spec_per_price").innerHTML = "€ " + per_price;
+                              document.getElementById("spec_price_withtax").innerHTML = "€ " + price_withtax;
+                              
+                              if (width > 0)
+                              {
+                                  document.getElementById("spec_atr_val_0").innerHTML = width;
+                              }
+                              if (height > 0)
+                              {
+                                  document.getElementById("spec_atr_val_1").innerHTML = height;
+                              }
+                          }
+                           console.log(data);   
+                      });
+           });
+       
+       } 
+   }
+   function add_myproducts()
+   {
+       var myproductsid = document.getElementById("inp_myproductsid").value;
+       var newqty = "";
+       var newwidth = "";
+       var newheight = "";
+       
+       var min_width = 0;
+       var max_width = 0;
+       
+       var min_height = 0;
+       var max_height = 0;
+       
+       if (document.getElementById("inp_myproduct_qty"))
+       {
+           newqty = document.getElementById("inp_myproduct_qty").value;
+       }
+       if (document.getElementById("inp_myproduct_width"))
+       {
+           newwidth = document.getElementById("inp_myproduct_width").value;
+           min_width = parseFloat(document.getElementById("inp_myproduct_width").getAttribute("min"));
+           max_width = parseFloat(document.getElementById("inp_myproduct_width").getAttribute("max"));
+       }
+       if (document.getElementById("inp_myproduct_height"))
+       {
+           newheight = document.getElementById("inp_myproduct_height").value;
+           min_height = parseFloat(document.getElementById("inp_myproduct_height").getAttribute("min"));
+           max_height = parseFloat(document.getElementById("inp_myproduct_height").getAttribute("max"));
+       }
+        
+        var err = 0;
+        var error_message = "";
+        document.getElementById("div_error_message").innerHTML = error_message;
+       if (min_height > 0 && max_height > 0)
+       {
+           height = parseFloat(newheight);
+           
+           if (min_height > height)
+           {
+               err = err + 1;
+               error_message += "<br><a>minimale hoogte moet " + min_height + " zijn</a>";
+           }
+           if (max_height < height)
+           {
+               err = err + 1;
+               error_message += "<br><a>maximale hoogte moet " + max_height + " zijn</a>";
+               
+           }
+       }
+       
+       if (min_width > 0 && max_width > 0)
+       {
+            width = parseFloat(newwidth);
+            
+           if (min_width > width)
+           {
+               err = err + 1;
+               
+               
+               error_message += "<br><a>minimale breedte moet " + min_width + " zijn</a>";
+               
+           }
+           if (max_width < width)
+           {
+               err = err + 1;
+               error_message += "<br><a>maximale breedte moet " + max_width + " zijn</a>";
+           }
+       }
+       if (document.getElementById("inp_myproduct_width"))
+       {
+         if (newwidth.trim().length == 0)
+         {
+           
+             error_message += "<br><a>Breedte is vereist/a>";
+             err = err + 1;
+         }
+       }
+       
+       if (document.getElementById("inp_myproduct_height"))
+       {
+         if (newheight.trim().length == 0)
+         {
+             error_message += "<br><a>Hoogte is vereist";
+             err = err + 1;
+         }
+       }
+       
+       if (newqty == 0 || isNaN(newqty))
+       {
+           error_message += "<br><a>qty value is required</a>";
+           err = err + 1;
+       }
+       
+       document.getElementById("div_error_message").innerHTML = error_message;
+       if (err ==  0)
+       {
+           require(['jquery'],function($)
+               {
+                  var link = window.location.origin + "/code/productionprocess/getdat.php";
+                    $.post(link,
+                    {
+                        m: 'addmyproducts',  
+                        id: myproductsid,
+                        newqty: newqty,
+                        newwidth: newwidth,
+                        newheight: newheight
+                            
+                    },
+                    function(data, status)
+                    {
+                        var checkout_link = window.location.origin + "/checkout/#shipping";
+                        window.location.href = checkout_link;
+                        //location.reload();
+                    }); 
+               });
+       } 
+       
+       
+   }
+   
+   function onlyNumberKey(evt) {
+          
+        // Only ASCII character in that range allowed
+        var ASCIICode = (evt.which) ? evt.which : evt.keyCode
+        if (ASCIICode > 31 && (ASCIICode < 48 || ASCIICode > 57))
+            return false;
+        return true;
+    }
+</script>
+
+

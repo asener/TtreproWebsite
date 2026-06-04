@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84166","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/84166\/9a5c34e4-9797-46bb-b068-ace3f90f3bd0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9a5c34e4-9797-46bb-b068-ace3f90f3bd0\/9a5c34e4-9797-46bb-b068-ace3f90f3bd0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek te huur Ambachtsweg 6.pdf<\/a>\",\"li_size\":\"<a>Size : 3.33MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

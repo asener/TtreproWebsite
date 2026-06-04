@@ -1,0 +1,10 @@
+-----------------
+{"qid":"94627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/94627\/68e62bce-d8c4-4317-8e7e-9b532e2816b3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/68e62bce-d8c4-4317-8e7e-9b532e2816b3\/68e62bce-d8c4-4317-8e7e-9b532e2816b3.jpg\",\"size\":\"3.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Chalet_signing-rond.pdf<\/a>\",\"li_size\":\"<a>Size : 3.72MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/94627\/68e62bce-d8c4-4317-8e7e-9b532e2816b3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/68e62bce-d8c4-4317-8e7e-9b532e2816b3\/68e62bce-d8c4-4317-8e7e-9b532e2816b3.jpg\",\"size\":\"3.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Chalet_signing-rond.pdf<\/a>\",\"li_size\":\"<a>Size : 3.72MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

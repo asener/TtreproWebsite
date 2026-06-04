@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77960","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/69b4eac4-ceac-4077-87eb-eba9b75237ec\/file\/77960-ttrepro-6023-69b4eac4-ceac-4077-87eb-eba9b75237ec_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/69b4eac4-ceac-4077-87eb-eba9b75237ec\/thumbnail\/77960-ttrepro-6023-69b4eac4-ceac-4077-87eb-eba9b75237ec_0.jpg\",\"size\":\"85.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14080_Open_Dagen_De_Meern_2023_Poster_A1.pdf<\/a>\",\"li_size\":\"<a>Size : 81.63MB<\/a>\",\"li_width\":\"<a>Width : 61.38cm<\/a>\",\"li_height\":\"<a>Height : 86.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

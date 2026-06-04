@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0c006eef-27a6-4077-8835-e713210f49b2\/file\/35683-snellermedia-0-0c006eef-27a6-4077-8835-e713210f49b2_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/0c006eef-27a6-4077-8835-e713210f49b2\/thumbnail\/35683-snellermedia-0-0c006eef-27a6-4077-8835-e713210f49b2_0.jpg\",\"size\":\"27.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ferdinand vlag teun.pdf<\/a>\",\"li_size\":\"<a>Size : 26.36MB<\/a>\",\"li_width\":\"<a>Width : 169.33cm<\/a>\",\"li_height\":\"<a>Height : 127cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/55e333c2-c9fa-4ea6-865e-d273821e7856\/file\/35577-snellermedia-5658-55e333c2-c9fa-4ea6-865e-d273821e7856_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/55e333c2-c9fa-4ea6-865e-d273821e7856\/thumbnail\/35577-snellermedia-5658-55e333c2-c9fa-4ea6-865e-d273821e7856_0.jpg\",\"size\":\"4.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 150 x 90 cm (1).pdf<\/a>\",\"li_size\":\"<a>Size : 4.09MB<\/a>\",\"li_width\":\"<a>Width : 156cm<\/a>\",\"li_height\":\"<a>Height : 96.03cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

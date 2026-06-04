@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46578","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46578\/4fe4a612-dbd5-421e-9560-b1ea364027e2.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/4fe4a612-dbd5-421e-9560-b1ea364027e2\/4fe4a612-dbd5-421e-9560-b1ea364027e2.jpg\",\"size\":\"44.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDDOEK 360 STAND. design 2.pdf<\/a>\",\"li_size\":\"<a>Size : 42.52MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 45cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

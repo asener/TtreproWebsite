@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86371","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/86371\/cf90949a-950f-40f7-be25-3910b24bfa8d.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/cf90949a-950f-40f7-be25-3910b24bfa8d.jpg\",\"size\":\"29 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Reimert - Kerstdoek 24'25 - v2.ai<\/a>\",\"li_size\":\"<a>Size : 27.64MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

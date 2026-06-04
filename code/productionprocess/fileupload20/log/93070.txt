@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93070","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/93070\/c641899c-d6b7-4b14-a2ff-92e64c747fd6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c641899c-d6b7-4b14-a2ff-92e64c747fd6\/c641899c-d6b7-4b14-a2ff-92e64c747fd6.jpg\",\"size\":\"2.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 5_MontfoortSV_Meshdoek_400x200_Druk_V02.pdf<\/a>\",\"li_size\":\"<a>Size : 2.22MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34676","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5ae8067b-4fa8-4c4c-94cc-18a8a3f9c332\/file\/34676-snellermedia-5514-5ae8067b-4fa8-4c4c-94cc-18a8a3f9c332_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5ae8067b-4fa8-4c4c-94cc-18a8a3f9c332\/thumbnail\/34676-snellermedia-5514-5ae8067b-4fa8-4c4c-94cc-18a8a3f9c332_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Pride Beach Flag (1).pdf<\/a>\",\"li_size\":\"<a>Size : 1.04MB<\/a>\",\"li_width\":\"<a>Width : 82.2cm<\/a>\",\"li_height\":\"<a>Height : 332.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

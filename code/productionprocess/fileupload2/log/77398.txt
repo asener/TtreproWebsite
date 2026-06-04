@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77398","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/362903d0-e763-4628-85c1-5890ab54161e\/file\/77398-ttrepro-6056-362903d0-e763-4628-85c1-5890ab54161e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/362903d0-e763-4628-85c1-5890ab54161e\/thumbnail\/77398-ttrepro-6056-362903d0-e763-4628-85c1-5890ab54161e_0.jpg\",\"size\":\"69.1 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner vrachtwagen.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 89.99cm<\/a>\",\"li_height\":\"<a>Height : 11.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

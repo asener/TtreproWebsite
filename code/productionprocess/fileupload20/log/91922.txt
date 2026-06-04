@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91922","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9028\/91922\/e9266933-4270-4ee0-9a10-e9487ee1e748.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e9266933-4270-4ee0-9a10-e9487ee1e748\/e9266933-4270-4ee0-9a10-e9487ee1e748.jpg\",\"size\":\"45 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAR UP_600x95 cm (200%).pdf<\/a>\",\"li_size\":\"<a>Size : 42.9MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

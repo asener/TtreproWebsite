@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94091","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/94091\/af9f7900-ff09-4429-85b8-94e20d576167.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/af9f7900-ff09-4429-85b8-94e20d576167\/af9f7900-ff09-4429-85b8-94e20d576167.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NDW-Symposium-banner-RTL2-v04.pdf<\/a>\",\"li_size\":\"<a>Size : 1.38MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

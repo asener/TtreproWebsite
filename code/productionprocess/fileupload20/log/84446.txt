@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84446","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/84446\/6f27c368-afd1-4612-97c1-83b46abe6035.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6f27c368-afd1-4612-97c1-83b46abe6035\/6f27c368-afd1-4612-97c1-83b46abe6035.jpg\",\"size\":\"13.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 6006_DV_Overig_Strandstoel_2000x3300mm kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 13.24MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 330cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

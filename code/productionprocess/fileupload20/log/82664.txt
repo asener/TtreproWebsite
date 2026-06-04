@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82664","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/82664\/759c6a2c-fc82-4b11-ba8d-c1e0e932cf1d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/759c6a2c-fc82-4b11-ba8d-c1e0e932cf1d\/759c6a2c-fc82-4b11-ba8d-c1e0e932cf1d.jpg\",\"size\":\"4.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek 650 x 35 cm Opmaak 1op 10.pdf<\/a>\",\"li_size\":\"<a>Size : 4.59MB<\/a>\",\"li_width\":\"<a>Width : 650cm<\/a>\",\"li_height\":\"<a>Height : 35cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

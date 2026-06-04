@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37532","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2bdea986-d3a7-4e10-a489-357f325826b4\/file\/37532-snellermedia-0-2bdea986-d3a7-4e10-a489-357f325826b4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2bdea986-d3a7-4e10-a489-357f325826b4\/thumbnail\/37532-snellermedia-0-2bdea986-d3a7-4e10-a489-357f325826b4_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EPF2022_banner_3100x1400mm_5mm_afloop.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 311.01cm<\/a>\",\"li_height\":\"<a>Height : 141.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

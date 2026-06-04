@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82787","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/82787\/c16f2fd4-b811-43e8-8d5e-5b701c0e6136.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c16f2fd4-b811-43e8-8d5e-5b701c0e6136\/c16f2fd4-b811-43e8-8d5e-5b701c0e6136.jpg\",\"size\":\"61.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RDS Bouwhekdoek 2.pdf<\/a>\",\"li_size\":\"<a>Size : 59.06MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 173cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

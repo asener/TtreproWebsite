@@ -1,0 +1,10 @@
+-----------------
+{"qid":"91173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5869\/91173\/b3c5d995-55a1-4488-9ef3-5e9e1cc9ed25.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b3c5d995-55a1-4488-9ef3-5e9e1cc9ed25.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_Grillroom279x214cm.ai<\/a>\",\"li_size\":\"<a>Size : 117.74MB<\/a>\",\"li_width\":\"<a>Width : 279cm<\/a>\",\"li_height\":\"<a>Height : 214cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"91173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5869\/91173\/b3c5d995-55a1-4488-9ef3-5e9e1cc9ed25.ai\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/b3c5d995-55a1-4488-9ef3-5e9e1cc9ed25.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner_Grillroom279x214cm.ai<\/a>\",\"li_size\":\"<a>Size : 117.74MB<\/a>\",\"li_width\":\"<a>Width : 279cm<\/a>\",\"li_height\":\"<a>Height : 214cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

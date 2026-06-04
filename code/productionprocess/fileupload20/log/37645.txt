@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fbee4ef3-bd15-40de-b994-3585eb4c48f1\/file\/37645-snellermedia-0-fbee4ef3-bd15-40de-b994-3585eb4c48f1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/fbee4ef3-bd15-40de-b994-3585eb4c48f1\/thumbnail\/37645-snellermedia-0-fbee4ef3-bd15-40de-b994-3585eb4c48f1_0.jpg\",\"size\":\"1,6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0130sim : 90x400.pdf<\/font><\/font><\/a>\",\"li_size\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Boyut : 1.54MB<\/font><\/font><\/a>\",\"li_width\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Geni\u015flik : 400.09cm<\/font><\/font><\/a>\",\"li_height\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Y\u00fckseklik : 90.1cm<\/font><\/font><\/a>\",\"li_dpi\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Dpi : 60<\/font><\/font><\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37645","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a5f5539-7b28-4fb2-9daa-13f7e49908fd\/file\/37645-snellermedia-5950-9a5f5539-7b28-4fb2-9daa-13f7e49908fd_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9a5f5539-7b28-4fb2-9daa-13f7e49908fd\/thumbnail\/37645-snellermedia-5950-9a5f5539-7b28-4fb2-9daa-13f7e49908fd_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 90x400.pdf<\/a>\",\"li_size\":\"<a>Size : 1.54MB<\/a>\",\"li_width\":\"<a>Width : 400.09cm<\/a>\",\"li_height\":\"<a>Height : 90.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

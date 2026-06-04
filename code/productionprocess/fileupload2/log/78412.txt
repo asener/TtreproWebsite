@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78412","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/894664e7-22b7-4826-9552-6718b8eabd47\/file\/78412-ttrepro-6056-894664e7-22b7-4826-9552-6718b8eabd47_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/894664e7-22b7-4826-9552-6718b8eabd47\/thumbnail\/78412-ttrepro-6056-894664e7-22b7-4826-9552-6718b8eabd47_0.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : zeildoek 5,25 x0,85 10\ufffd.pdf<\/a>\",\"li_size\":\"<a>Size : 165.03MB<\/a>\",\"li_width\":\"<a>Width : 52.49cm<\/a>\",\"li_height\":\"<a>Height : 8.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

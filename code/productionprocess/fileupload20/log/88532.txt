@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88532","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/88532\/9db89532-2108-42ed-a9f6-78d59ca8c27d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9db89532-2108-42ed-a9f6-78d59ca8c27d\/9db89532-2108-42ed-a9f6-78d59ca8c27d.jpg\",\"size\":\"3.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bayrak 95 cm x400 cm  siyah 2 stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 3.43MB<\/a>\",\"li_width\":\"<a>Width : 95cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

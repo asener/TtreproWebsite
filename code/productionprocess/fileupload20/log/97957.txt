@@ -1,0 +1,10 @@
+-----------------
+{"qid":"97957","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5683\/97957\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0112_Carre_Hadestown_Geveldoek_10Nominaties_4300x4300mm_v2_HRc.pdf<\/a>\",\"li_size\":\"<a>Size : 185.41MB<\/a>\",\"li_width\":\"<a>Width : 430cm<\/a>\",\"li_height\":\"<a>Height : 430cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"97957","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5683\/97957\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3\/12ff47f8-31dc-41da-a5b0-9e84b28fcec3.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 0112_Carre_Hadestown_Geveldoek_10Nominaties_4300x4300mm_v2_HRc.pdf<\/a>\",\"li_size\":\"<a>Size : 185.41MB<\/a>\",\"li_width\":\"<a>Width : 430cm<\/a>\",\"li_height\":\"<a>Height : 430cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

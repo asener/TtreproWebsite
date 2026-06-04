@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86175","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/86175\/2cbf32bd-28bc-4e76-a6f3-2438123d40d9.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/2cbf32bd-28bc-4e76-a6f3-2438123d40d9.jpg\",\"size\":\"27.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4,9 meter breed trussframe.png<\/a>\",\"li_size\":\"<a>Size : 26.38MB<\/a>\",\"li_width\":\"<a>Width : 490cm<\/a>\",\"li_height\":\"<a>Height : 653cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

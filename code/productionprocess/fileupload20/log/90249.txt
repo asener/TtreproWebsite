@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90249","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/90249\/b4f4e1d9-0e72-4539-9d5c-0dfe3c400407.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4f4e1d9-0e72-4539-9d5c-0dfe3c400407\/b4f4e1d9-0e72-4539-9d5c-0dfe3c400407.jpg\",\"size\":\"21.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 500x332 gerit smit.pdf<\/a>\",\"li_size\":\"<a>Size : 20.38MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 332cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

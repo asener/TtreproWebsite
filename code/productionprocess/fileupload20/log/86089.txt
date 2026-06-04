@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86089","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/86089\/99aff510-ad2a-4342-90d3-ec9be4feb573.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/99aff510-ad2a-4342-90d3-ec9be4feb573\/99aff510-ad2a-4342-90d3-ec9be4feb573.jpg\",\"size\":\"7.8 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen vlaggen ab texel  3000x2000 mm 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 7.44MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

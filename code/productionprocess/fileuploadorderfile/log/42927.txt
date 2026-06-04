@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42927","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/snellermedia\/93701509-c9e3-485f-8e01-eb1554f7758f\/93701509-c9e3-485f-8e01-eb1554f7758f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/93701509-c9e3-485f-8e01-eb1554f7758f\/93701509-c9e3-485f-8e01-eb1554f7758f_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : prototype 2 colourfun.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45954","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12927\/45954\/d4623fe5-d1d3-4061-9b94-c4bebe967d2f.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d4623fe5-d1d3-4061-9b94-c4bebe967d2f\/d4623fe5-d1d3-4061-9b94-c4bebe967d2f.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drukbestand Banner - 200 x 200 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 702.76MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77681","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1ba5bd7a-cd6e-4cfc-ab72-be7a7b3b55d5\/file\/77681-ttrepro-5277-1ba5bd7a-cd6e-4cfc-ab72-be7a7b3b55d5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1ba5bd7a-cd6e-4cfc-ab72-be7a7b3b55d5\/thumbnail\/77681-ttrepro-5277-1ba5bd7a-cd6e-4cfc-ab72-be7a7b3b55d5_0.jpg\",\"size\":\"4.9 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jumbo.pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 120.02cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

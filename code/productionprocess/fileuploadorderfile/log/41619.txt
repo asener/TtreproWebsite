@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41619","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8907\/41619\/7b9242a4-9955-42ce-82d9-669f9efd0bf6.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7b9242a4-9955-42ce-82d9-669f9efd0bf6\/7b9242a4-9955-42ce-82d9-669f9efd0bf6.jpg\",\"size\":\"30.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Black and Yellow Modern Food Menu Poster (80 x 200 cm).pdf<\/a>\",\"li_size\":\"<a>Size : 28.84MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

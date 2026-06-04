@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95605","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95605\/9724b96c-af85-44bb-87fb-c0ce3e53f9ef.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9724b96c-af85-44bb-87fb-c0ce3e53f9ef\/9724b96c-af85-44bb-87fb-c0ce3e53f9ef.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2260053_CALCASE_mast vlag_1500x1000mm_def.pdf<\/a>\",\"li_size\":\"<a>Size : 1.79MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

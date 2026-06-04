@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96545","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/96545\/cdbbb79a-a215-4863-8d04-a8dcdcfc8a9d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cdbbb79a-a215-4863-8d04-a8dcdcfc8a9d\/cdbbb79a-a215-4863-8d04-a8dcdcfc8a9d.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Milky Way solas cover MY 790x130.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 79cm<\/a>\",\"li_height\":\"<a>Height : 13cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

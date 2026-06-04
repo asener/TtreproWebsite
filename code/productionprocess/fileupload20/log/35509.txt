@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ca00b0a8-f907-439d-9157-cb9d62667a23\/file\/35509-snellermedia-0-ca00b0a8-f907-439d-9157-cb9d62667a23_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ca00b0a8-f907-439d-9157-cb9d62667a23\/thumbnail\/35509-snellermedia-0-ca00b0a8-f907-439d-9157-cb9d62667a23_0.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tribune CPI 11.pdf<\/a>\",\"li_size\":\"<a>Size : 477.7MB<\/a>\",\"li_width\":\"<a>Width : 60.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

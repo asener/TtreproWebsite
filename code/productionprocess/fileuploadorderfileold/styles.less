@@ -1,0 +1,274 @@
+ // -- vars
+$bg-color: #34495e;
+$default-size: 1em;
+$label-font-size: $default-size / 4;
+$label-font-size-redo: $default-size * 4;
+
+// -- mixins
+@mixin size($width, $height) {
+  height: $height;
+  width: $width;
+}
+
+@mixin draw-progress($progress, $color) {
+  .pie {
+    .half-circle {
+      border-color: $color;
+    }
+
+    .left-side {
+      transform: rotate($progress * 3.6deg);
+    }
+
+    @if $progress <= 50 {
+      .right-side {
+        display: none;
+      }
+    } @else {
+      clip: rect(auto, auto, auto, auto);
+
+      .right-side {
+        transform: rotate(180deg);
+      }
+    }
+  }
+}
+
+@mixin draw-progress--solid($progress, $color, $bg-color) {
+  background: linear-gradient(to right, $color 50%, $bg-color 50%);
+
+  &:before {
+    @if $progress <= 50 {
+      background: $bg-color;
+      transform: rotate((100 - (50 - $progress)) / 100 * 360deg * -1);
+    } @else {
+      background: $color;
+      transform: rotate((100 - $progress) / 100 * 360deg);
+    }
+  }
+}
+
+// -- selectors
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+
+
+.set-size {
+  font-size: 10em;
+}
+
+.charts-container {
+  &:after {
+    clear: both;
+    content: "";
+    display: table;
+  }
+}
+
+.pie-wrapper {
+  @include size($default-size, $default-size);
+  float: left;
+  margin: 15px;
+  position: relative;
+
+  &:nth-child(3n + 1) {
+    clear: both;
+  }
+
+  .pie {
+    @include size(100%, 100%);
+    clip: rect(0, $default-size, $default-size, $default-size / 2);
+    left: 0;
+    position: absolute;
+    top: 0;
+
+    .half-circle {
+      @include size(100%, 100%);
+      border: ($default-size / 10) solid #3498db;
+      border-radius: 50%;
+      clip: rect(0, $default-size / 2, $default-size, 0);
+      left: 0;
+      position: absolute;
+      top: 0;
+    }
+  }
+
+  .label {
+    background: $bg-color;
+    border-radius: 50%;
+    bottom: $label-font-size-redo / 10;
+    color: #ecf0f1;
+    cursor: default;
+    display: block;
+    font-size: $label-font-size;
+    left: $label-font-size-redo / 10;
+    line-height: $label-font-size-redo * 0.7;
+    position: absolute;
+    right: $label-font-size-redo / 10;
+    text-align: center;
+    top: $label-font-size-redo / 10;
+
+    .smaller {
+      color: #bdc3c7;
+      font-size: 0.45em;
+      padding-bottom: 20px;
+      vertical-align: super;
+    }
+  }
+
+  .shadow {
+    @include size(100%, 100%);
+    border: $default-size / 10 solid #bdc3c7;
+    border-radius: 50%;
+  }
+
+  &.style-2 {
+    .label {
+      background: none;
+      color: #7f8c8d;
+
+      .smaller {
+        color: #bdc3c7;
+      }
+    }
+  }
+
+&.progress-1 {@include draw-progress(1, #8e44ad);}
+&.progress-2 {@include draw-progress(2, #8e44ad);}
+&.progress-3 {@include draw-progress(3, #8e44ad);}
+&.progress-4 {@include draw-progress(4, #8e44ad);}
+&.progress-5 {@include draw-progress(5, #8e44ad);}
+&.progress-6 {@include draw-progress(6, #8e44ad);}
+&.progress-7 {@include draw-progress(7, #8e44ad);}
+&.progress-8 {@include draw-progress(8, #8e44ad);}
+&.progress-9 {@include draw-progress(9, #8e44ad);}
+&.progress-10 {@include draw-progress(10, #8e44ad);}
+&.progress-11 {@include draw-progress(11, #8e44ad);}
+&.progress-12 {@include draw-progress(12, #8e44ad);}
+&.progress-13 {@include draw-progress(13, #8e44ad);}
+&.progress-14 {@include draw-progress(14, #8e44ad);}
+&.progress-15 {@include draw-progress(15, #8e44ad);}
+&.progress-16 {@include draw-progress(16, #8e44ad);}
+&.progress-17 {@include draw-progress(17, #8e44ad);}
+&.progress-18 {@include draw-progress(18, #8e44ad);}
+&.progress-19 {@include draw-progress(19, #8e44ad);}
+&.progress-20 {@include draw-progress(20, #8e44ad);}
+&.progress-21 {@include draw-progress(21, #8e44ad);}
+&.progress-22 {@include draw-progress(22, #8e44ad);}
+&.progress-23 {@include draw-progress(23, #8e44ad);}
+&.progress-24 {@include draw-progress(24, #8e44ad);}
+&.progress-25 {@include draw-progress(25, #8e44ad);}
+&.progress-26 {@include draw-progress(26, #8e44ad);}
+&.progress-27 {@include draw-progress(27, #8e44ad);}
+&.progress-28 {@include draw-progress(28, #8e44ad);}
+&.progress-29 {@include draw-progress(29, #8e44ad);}
+&.progress-30 {@include draw-progress(30, #8e44ad);}
+&.progress-31 {@include draw-progress(31, #8e44ad);}
+&.progress-32 {@include draw-progress(32, #8e44ad);}
+&.progress-33 {@include draw-progress(33, #8e44ad);}
+&.progress-34 {@include draw-progress(34, #8e44ad);}
+&.progress-35 {@include draw-progress(35, #8e44ad);}
+&.progress-36 {@include draw-progress(36, #8e44ad);}
+&.progress-37 {@include draw-progress(37, #8e44ad);}
+&.progress-38 {@include draw-progress(38, #8e44ad);}
+&.progress-39 {@include draw-progress(39, #8e44ad);}
+&.progress-40 {@include draw-progress(40, #8e44ad);}
+&.progress-41 {@include draw-progress(41, #8e44ad);}
+&.progress-42 {@include draw-progress(42, #8e44ad);}
+&.progress-43 {@include draw-progress(43, #8e44ad);}
+&.progress-44 {@include draw-progress(44, #8e44ad);}
+&.progress-45 {@include draw-progress(45, #8e44ad);}
+&.progress-46 {@include draw-progress(46, #8e44ad);}
+&.progress-47 {@include draw-progress(47, #8e44ad);}
+&.progress-48 {@include draw-progress(48, #8e44ad);}
+&.progress-49 {@include draw-progress(49, #8e44ad);}
+&.progress-50 {@include draw-progress(50, #8e44ad);}
+&.progress-51 {@include draw-progress(51, #8e44ad);}
+&.progress-52 {@include draw-progress(52, #8e44ad);}
+&.progress-53 {@include draw-progress(53, #8e44ad);}
+&.progress-54 {@include draw-progress(54, #8e44ad);}
+&.progress-55 {@include draw-progress(55, #8e44ad);}
+&.progress-56 {@include draw-progress(56, #8e44ad);}
+&.progress-57 {@include draw-progress(57, #8e44ad);}
+&.progress-58 {@include draw-progress(58, #8e44ad);}
+&.progress-59 {@include draw-progress(59, #8e44ad);}
+&.progress-60 {@include draw-progress(60, #8e44ad);}
+&.progress-61 {@include draw-progress(61, #8e44ad);}
+&.progress-62 {@include draw-progress(62, #8e44ad);}
+&.progress-63 {@include draw-progress(63, #8e44ad);}
+&.progress-64 {@include draw-progress(64, #8e44ad);}
+&.progress-65 {@include draw-progress(65, #8e44ad);}
+&.progress-66 {@include draw-progress(66, #8e44ad);}
+&.progress-67 {@include draw-progress(67, #8e44ad);}
+&.progress-68 {@include draw-progress(68, #8e44ad);}
+&.progress-69 {@include draw-progress(69, #8e44ad);}
+&.progress-70 {@include draw-progress(70, #8e44ad);}
+&.progress-71 {@include draw-progress(71, #8e44ad);}
+&.progress-72 {@include draw-progress(72, #8e44ad);}
+&.progress-73 {@include draw-progress(73, #8e44ad);}
+&.progress-74 {@include draw-progress(74, #8e44ad);}
+&.progress-75 {@include draw-progress(75, #8e44ad);}
+&.progress-76 {@include draw-progress(76, #8e44ad);}
+&.progress-77 {@include draw-progress(77, #8e44ad);}
+&.progress-78 {@include draw-progress(78, #8e44ad);}
+&.progress-79 {@include draw-progress(79, #8e44ad);}
+&.progress-80 {@include draw-progress(80, #8e44ad);}
+&.progress-81 {@include draw-progress(81, #8e44ad);}
+&.progress-82 {@include draw-progress(82, #8e44ad);}
+&.progress-83 {@include draw-progress(83, #8e44ad);}
+&.progress-84 {@include draw-progress(84, #8e44ad);}
+&.progress-85 {@include draw-progress(85, #8e44ad);}
+&.progress-86 {@include draw-progress(86, #8e44ad);}
+&.progress-87 {@include draw-progress(87, #8e44ad);}
+&.progress-88 {@include draw-progress(88, #8e44ad);}
+&.progress-89 {@include draw-progress(89, #8e44ad);}
+&.progress-90 {@include draw-progress(90, #8e44ad);}
+&.progress-91 {@include draw-progress(91, #8e44ad);}
+&.progress-92 {@include draw-progress(92, #8e44ad);}
+&.progress-93 {@include draw-progress(93, #8e44ad);}
+&.progress-94 {@include draw-progress(94, #8e44ad);}
+&.progress-95 {@include draw-progress(95, #8e44ad);}
+&.progress-96 {@include draw-progress(96, #8e44ad);}
+&.progress-97 {@include draw-progress(97, #8e44ad);}
+&.progress-98 {@include draw-progress(98, #8e44ad);}
+&.progress-99 {@include draw-progress(99, #8e44ad);}
+&.progress-100 {@include draw-progress(100, #8e44ad);}
+
+
+
+
+}
+
+.pie-wrapper--solid {
+  border-radius: 50%;
+  overflow: hidden;
+
+  &:before {
+    border-radius: 0 100% 100% 0 / 50%;
+    content: "";
+    display: block;
+    height: 100%;
+    margin-left: 50%;
+    transform-origin: left;
+  }
+
+  .label {
+    background: transparent;
+  }
+
+  &.progress-65 {
+    @include draw-progress--solid(65, #e67e22, $bg-color);
+  }
+
+  &.progress-25 {
+    @include draw-progress--solid(25, #9b59b6, $bg-color);
+  }
+
+  &.progress-88 {
+    @include draw-progress--solid(88, #3498db, $bg-color);
+  }
+}

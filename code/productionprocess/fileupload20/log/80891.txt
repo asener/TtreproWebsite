@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80891","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/80891\/3b808aa2-d8ea-4738-9fa3-bcc9db0ef1c8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3b808aa2-d8ea-4738-9fa3-bcc9db0ef1c8\/3b808aa2-d8ea-4738-9fa3-bcc9db0ef1c8.jpg\",\"size\":\"69.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20180710-De Schepen van Zwammerdam vlag_120cmx3m_LC_DEF_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 66.09MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

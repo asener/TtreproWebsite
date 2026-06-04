@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12284\/45245\/2e38402b-3e8c-491c-b810-b8656ca204ff.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2e38402b-3e8c-491c-b810-b8656ca204ff\/2e38402b-3e8c-491c-b810-b8656ca204ff.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ProConsilium_Logo 114x117 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 7.58MB<\/a>\",\"li_width\":\"<a>Width : 117cm<\/a>\",\"li_height\":\"<a>Height : 114cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

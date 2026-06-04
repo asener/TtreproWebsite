@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91582","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/91582\/2fdb0fda-71f6-402e-8144-1699916b6e22.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2fdb0fda-71f6-402e-8144-1699916b6e22\/2fdb0fda-71f6-402e-8144-1699916b6e22.jpg\",\"size\":\"9.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ingangbv25-1x380x70.pdf<\/a>\",\"li_size\":\"<a>Size : 8.66MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

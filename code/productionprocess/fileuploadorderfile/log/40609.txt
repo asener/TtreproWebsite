@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40609","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3935\/40609\/d79541e5-c5a4-4e07-b5ae-3d345ec96d54.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d79541e5-c5a4-4e07-b5ae-3d345ec96d54\/d79541e5-c5a4-4e07-b5ae-3d345ec96d54.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag_groot.pdf<\/a>\",\"li_size\":\"<a>Size : 1.5MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

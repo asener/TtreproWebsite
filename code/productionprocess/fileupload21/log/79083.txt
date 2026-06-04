@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79083","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/159d1a1c-8145-47d1-8807-459cc7457c10\/file\/159d1a1c-8145-47d1-8807-459cc7457c10_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/159d1a1c-8145-47d1-8807-459cc7457c10\/thumbnail\/159d1a1c-8145-47d1-8807-459cc7457c10_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VMS spandoek steiger tt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 234.99cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

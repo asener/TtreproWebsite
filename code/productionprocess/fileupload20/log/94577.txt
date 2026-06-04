@@ -1,0 +1,15 @@
+-----------------
+{"qid":"94577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94577\/f989bc70-c826-4e8c-9531-a6b523d0a83f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f989bc70-c826-4e8c-9531-a6b523d0a83f\/f989bc70-c826-4e8c-9531-a6b523d0a83f.jpg\",\"size\":\"6.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_06_17_Hotel_Plattegrond.pdf<\/a>\",\"li_size\":\"<a>Size : 6.54MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94577\/f989bc70-c826-4e8c-9531-a6b523d0a83f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f989bc70-c826-4e8c-9531-a6b523d0a83f\/f989bc70-c826-4e8c-9531-a6b523d0a83f.jpg\",\"size\":\"6.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_06_17_Hotel_Plattegrond.pdf<\/a>\",\"li_size\":\"<a>Size : 6.54MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6227\/94577\/f989bc70-c826-4e8c-9531-a6b523d0a83f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f989bc70-c826-4e8c-9531-a6b523d0a83f\/f989bc70-c826-4e8c-9531-a6b523d0a83f.jpg\",\"size\":\"6.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_06_17_Hotel_Plattegrond.pdf<\/a>\",\"li_size\":\"<a>Size : 6.54MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 290cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

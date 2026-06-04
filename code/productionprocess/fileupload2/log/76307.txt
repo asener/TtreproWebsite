@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76307","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/996eacff-94aa-4bad-bcc3-696e3411c18e\/file\/76307-ttrepro-6373-996eacff-94aa-4bad-bcc3-696e3411c18e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/996eacff-94aa-4bad-bcc3-696e3411c18e\/thumbnail\/76307-ttrepro-6373-996eacff-94aa-4bad-bcc3-696e3411c18e_0.jpg\",\"size\":\"23.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CSC_LetsGO_bus_los_final_onderkant.pdf<\/a>\",\"li_size\":\"<a>Size : 21.92MB<\/a>\",\"li_width\":\"<a>Width : 305.15cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

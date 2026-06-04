@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6367\/92085\/cfe4ad04-163f-4477-b305-a8dc3a179100.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cfe4ad04-163f-4477-b305-a8dc3a179100\/cfe4ad04-163f-4477-b305-a8dc3a179100.jpg\",\"size\":\"63.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nexba fotowand.pdf<\/a>\",\"li_size\":\"<a>Size : 60.35MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

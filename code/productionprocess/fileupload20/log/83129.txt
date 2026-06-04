@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83129","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/83129\/5158be5e-63eb-43bf-8a98-bf64acdcf6dc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5158be5e-63eb-43bf-8a98-bf64acdcf6dc\/5158be5e-63eb-43bf-8a98-bf64acdcf6dc.jpg\",\"size\":\"1.5 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2242497 vlag 2250x1500 HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.46MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

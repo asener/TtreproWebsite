@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82639","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82639\/c4d3bddf-8b20-47e3-878a-56afc7c906dd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c4d3bddf-8b20-47e3-878a-56afc7c906dd\/c4d3bddf-8b20-47e3-878a-56afc7c906dd.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x frontlit_fr4_area 11 _zaaltrusafwerking_rozekerk_100x200 ringen en zoomendeel 2.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

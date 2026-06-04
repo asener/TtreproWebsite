@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78004","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6c28e89b-433a-4eaf-9635-c671c4ff3a26\/file\/78004-ttrepro-5943-6c28e89b-433a-4eaf-9635-c671c4ff3a26_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6c28e89b-433a-4eaf-9635-c671c4ff3a26\/thumbnail\/78004-ttrepro-5943-6c28e89b-433a-4eaf-9635-c671c4ff3a26_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Hockeybrouwerij 300x70cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.69MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 69.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

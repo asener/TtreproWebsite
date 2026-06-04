@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38359","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/74b2ce3f-a3fe-42fc-9215-639de16a5e6d\/file\/38359-snellermedia-0-74b2ce3f-a3fe-42fc-9215-639de16a5e6d.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/74b2ce3f-a3fe-42fc-9215-639de16a5e6d\/thumbnail\/38359-snellermedia-0-74b2ce3f-a3fe-42fc-9215-639de16a5e6d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BLOKE CORE 1.jpg<\/a>\",\"li_size\":\"<a>Size : 0.12MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 50.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 17.58<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

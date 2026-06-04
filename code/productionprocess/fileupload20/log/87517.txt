@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87517","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/87517\/96ac0d41-ee46-4a98-85e0-1bb45d565096.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/96ac0d41-ee46-4a98-85e0-1bb45d565096.jpg\",\"size\":\"2.7 MB\",\"qty\":\"14\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BAM banier.jpg<\/a>\",\"li_size\":\"<a>Size : 2.59MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

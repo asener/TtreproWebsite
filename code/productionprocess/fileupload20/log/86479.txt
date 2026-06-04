@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/86479\/4cbd14d3-1b73-4513-984a-21547b1c9b9b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4cbd14d3-1b73-4513-984a-21547b1c9b9b\/4cbd14d3-1b73-4513-984a-21547b1c9b9b.jpg\",\"size\":\"55.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jantje 60 spandoek - 2000x700mm_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 53.03MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

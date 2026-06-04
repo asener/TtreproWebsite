@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76870","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4d01c248-ad56-43b7-9333-470195d249bc\/file\/76870-ttrepro-6313-4d01c248-ad56-43b7-9333-470195d249bc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4d01c248-ad56-43b7-9333-470195d249bc\/thumbnail\/76870-ttrepro-6313-4d01c248-ad56-43b7-9333-470195d249bc_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CN-beurswand-2mx1_5m-230814-10mm-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 205.07cm<\/a>\",\"li_height\":\"<a>Height : 155.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94239","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6310\/94239\/2247eaf4-667b-40b2-9d3a-a3e73554172c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2247eaf4-667b-40b2-9d3a-a3e73554172c\/2247eaf4-667b-40b2-9d3a-a3e73554172c.jpg\",\"size\":\"75.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek Sint 2025 2800x2000 def.pdf<\/a>\",\"li_size\":\"<a>Size : 72.19MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

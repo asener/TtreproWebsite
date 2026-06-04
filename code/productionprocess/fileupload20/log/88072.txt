@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88072","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/88072\/3895ca98-2a57-48e0-acc3-d94aa86eb92d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3895ca98-2a57-48e0-acc3-d94aa86eb92d\/3895ca98-2a57-48e0-acc3-d94aa86eb92d.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Conferance Backdrop - ACA 2025 @20\ufffd scale.pdf<\/a>\",\"li_size\":\"<a>Size : 7.43MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

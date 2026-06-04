@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80023","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5277\/80023\/9ac457d4-f3b4-434e-8bfb-b8d278a7dec0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9ac457d4-f3b4-434e-8bfb-b8d278a7dec0\/9ac457d4-f3b4-434e-8bfb-b8d278a7dec0.jpg\",\"size\":\"2.7 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Ned vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 0.0MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

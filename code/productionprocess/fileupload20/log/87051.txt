@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87051","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/87051\/bfffc19a-ec7d-4701-a0d0-bf3ca600fcc8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bfffc19a-ec7d-4701-a0d0-bf3ca600fcc8\/bfffc19a-ec7d-4701-a0d0-bf3ca600fcc8.jpg\",\"size\":\"79.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Airtex A 405x250.pdf<\/a>\",\"li_size\":\"<a>Size : 76.2MB<\/a>\",\"li_width\":\"<a>Width : 405cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

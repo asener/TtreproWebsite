@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6299237d-782d-41cf-8236-c43a80dcffaa\/file\/38319-snellermedia-0-6299237d-782d-41cf-8236-c43a80dcffaa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6299237d-782d-41cf-8236-c43a80dcffaa\/thumbnail\/38319-snellermedia-0-6299237d-782d-41cf-8236-c43a80dcffaa_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : StruktonPower_QHSE_SafetyBanner_nov23_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.19MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

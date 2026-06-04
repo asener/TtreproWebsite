@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84673","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84673\/a2cacc3a-4fab-4ec3-bccc-db2c8b4c86b4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a2cacc3a-4fab-4ec3-bccc-db2c8b4c86b4\/a2cacc3a-4fab-4ec3-bccc-db2c8b4c86b4.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EK softball Veld 4 (1900x85) - Outfield links deel 2 van 72,5.pdf<\/a>\",\"li_size\":\"<a>Size : 3.35MB<\/a>\",\"li_width\":\"<a>Width : 1900cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

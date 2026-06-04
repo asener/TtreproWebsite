@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93102","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/93102\/21ce390c-2806-4512-a8aa-bd7430597070.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/21ce390c-2806-4512-a8aa-bd7430597070.jpg\",\"size\":\"63.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14066_Collage_DBK_Matexpo_Decodoek_200x200cm_HR.jpg<\/a>\",\"li_size\":\"<a>Size : 60.61MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

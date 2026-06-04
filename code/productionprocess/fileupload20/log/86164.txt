@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86164","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/86164\/b1e1f2ec-310a-4eaf-a29c-d25050f39983.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b1e1f2ec-310a-4eaf-a29c-d25050f39983\/b1e1f2ec-310a-4eaf-a29c-d25050f39983.jpg\",\"size\":\"56.5 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranklijst FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 53.84MB<\/a>\",\"li_width\":\"<a>Width : 59.4cm<\/a>\",\"li_height\":\"<a>Height : 84.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

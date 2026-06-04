@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75648","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d7a7e959-a176-4865-8661-921009e2b7e4\/file\/75648-ttrepro-6111-d7a7e959-a176-4865-8661-921009e2b7e4_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d7a7e959-a176-4865-8661-921009e2b7e4\/thumbnail\/75648-ttrepro-6111-d7a7e959-a176-4865-8661-921009e2b7e4_0.jpg\",\"size\":\"1.6 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1020004-BannerHorizontal-Hond-100x300cm_03-2023_Kia.pdf<\/a>\",\"li_size\":\"<a>Size : 1.51MB<\/a>\",\"li_width\":\"<a>Width : 302.01cm<\/a>\",\"li_height\":\"<a>Height : 101.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

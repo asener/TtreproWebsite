@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43064","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43064\/d9dee043-ac32-4fd0-9428-1ade7fdc3326.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d9dee043-ac32-4fd0-9428-1ade7fdc3326\/d9dee043-ac32-4fd0-9428-1ade7fdc3326.jpg\",\"size\":\"6.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gabbernacht hekbanner (eigen formaat liggend 163 cm X 53 cm)-v1.4-Drukklaar.pdf<\/a>\",\"li_size\":\"<a>Size : 6.5MB<\/a>\",\"li_width\":\"<a>Width : 163cm<\/a>\",\"li_height\":\"<a>Height : 53cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

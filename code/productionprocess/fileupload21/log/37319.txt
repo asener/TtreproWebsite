@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/08c21fb9-548f-4283-ba01-92b247825ecd\/file\/37319-snellermedia-3540-08c21fb9-548f-4283-ba01-92b247825ecd.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/08c21fb9-548f-4283-ba01-92b247825ecd\/thumbnail\/37319-snellermedia-3540-08c21fb9-548f-4283-ba01-92b247825ecd.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 36329-snellermedia-3540-be0f35c0-0595-4dc5-acda-0aaa4ea95809.eps<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37319","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5215e337-ad21-46c5-bfc3-b68f14223588\/file\/37319-snellermedia-3540-5215e337-ad21-46c5-bfc3-b68f14223588.jpeg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5215e337-ad21-46c5-bfc3-b68f14223588\/thumbnail\/37319-snellermedia-3540-5215e337-ad21-46c5-bfc3-b68f14223588.jpg\",\"size\":\"43.9 KB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WhatsApp Image 2023-09-21 at 15.12.24 (1).jpeg<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 370cm<\/a>\",\"li_height\":\"<a>Height : 376.43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 6.07<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

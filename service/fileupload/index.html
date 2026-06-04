@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<meta charset="utf-8">
+
+<title>JS Dropzone Dosya Yükleme Örneği</title>
+
+
+<head>
+
+    <link rel="stylesheet" href="assets/dropzone.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    
+    
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+</head>
+
+<body>
+
+
+    <div class="dropzone"></div>
+
+
+</body>
+
+<script src="assets/jquery-3.5.1.min.js"></script>
+
+<script src="assets/dropzone.js"></script>
+
+<script>
+
+    Dropzone.autoDiscover = false;
+    var link = "https://upandconverts.com/code/fileupload.php?site=snellermedia&c=1005";
+   // link = "chunks.php";
+    $(document).ready(function () {
+        var _dz = new Dropzone(".dropzone", {
+         
+            chunking: true,
+            chunkSize: 1*1024*1024,
+            forceChunking: true,
+            parallelChunkUploads: true,
+            retryChunks: true,
+            retryChunksLimit: 3,
+            autoProcessQueue: true, // Dosyalar dropzone alanına bırakıldığı anda yüklemeye başlar, false olarak ayarlanırsa elle tetiklemek gerekir.
+            parallelUploads: 10, // Aynı anda kaç dosya yüklenecek. Her hangi bir ayar belirtilmezse varsayılan 2'dir.
+            timeout:0,
+            dictDefaultMessage:'Drop the files you want to upload here',
+            dictFallbackMessage: "Your browser does not support drag-and-drop uploads",
+            dictFileTooBig: "The file size is too big ({{filesize}} Mb). Biggest file size you can upload: {{maxFilesize}} Mb.",
+            dictInvalidFileType: "Bu tür dosyaları yükleyemezsiniz",
+            dictResponseError: "Server error. Error code : {{statusCode}}",
+            dictCancelUpload: "Cancel Upload",
+            dictUploadCanceled: "Upload canceled",
+            dictCancelUploadConfirmation: "Are you sure you want to cancel this upload?",
+            dictRemoveFile: "Delete file",
+            dictMaxFilesExceeded: "You cannot upload other files.",
+            maxFilesize: 512, // MB
+            url: link, // Yükleme işlemini yapacak sunucu dosyası
+            removedfile: function(file) {
+                //var name = file.name;
+                var _ref;
+                return (_ref = file.previewElement) != null ? _ref.parentNode.removeChild(file.previewElement) : void 0;
+            },
+            success: function (file, response, data) {
+                console.log(file.upload.filename);
+                console.log(file.size);
+                //_dz.removeFile(file); //Upload edilen dosya dropzone alanından silinir.
+            },
+            error: function (file, response) {
+                file.previewElement.classList.add("dz-error");
+            }
+        });
+
+
+    });
+
+
+</script>
+
+
+</html>

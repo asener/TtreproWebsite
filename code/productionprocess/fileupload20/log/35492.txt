@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/678020d0-b8c4-44e0-92d8-36d27a96d040\/file\/35492-snellermedia-0-678020d0-b8c4-44e0-92d8-36d27a96d040_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/678020d0-b8c4-44e0-92d8-36d27a96d040\/thumbnail\/35492-snellermedia-0-678020d0-b8c4-44e0-92d8-36d27a96d040_0.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Eight_Banner120x200cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.77MB<\/a>\",\"li_width\":\"<a>Width : 122.48cm<\/a>\",\"li_height\":\"<a>Height : 217.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

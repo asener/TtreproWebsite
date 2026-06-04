@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82170","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/82170\/df18a07d-6e0d-47e1-9f38-9ea28f1896ae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/df18a07d-6e0d-47e1-9f38-9ea28f1896ae\/df18a07d-6e0d-47e1-9f38-9ea28f1896ae.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RocsysVlag-2850 x 1000 mm-2024.pdf<\/a>\",\"li_size\":\"<a>Size : 0.88MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 285cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

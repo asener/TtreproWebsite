@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77184","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2f4061df-d85e-4fd3-89ed-2c16fee56314\/file\/77184-ttrepro-6378-2f4061df-d85e-4fd3-89ed-2c16fee56314_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2f4061df-d85e-4fd3-89ed-2c16fee56314\/thumbnail\/77184-ttrepro-6378-2f4061df-d85e-4fd3-89ed-2c16fee56314_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Dranghekdoek Small V4.pdf<\/a>\",\"li_size\":\"<a>Size : 2.9MB<\/a>\",\"li_width\":\"<a>Width : 209.48cm<\/a>\",\"li_height\":\"<a>Height : 83.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

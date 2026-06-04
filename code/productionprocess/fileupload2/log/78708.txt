@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78708","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/80d48a7a-efc7-49a7-9073-083f908b3e0f\/file\/78708-ttrepro-6308-80d48a7a-efc7-49a7-9073-083f908b3e0f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/80d48a7a-efc7-49a7-9073-083f908b3e0f\/thumbnail\/78708-ttrepro-6308-80d48a7a-efc7-49a7-9073-083f908b3e0f_0.jpg\",\"size\":\"2.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PvdD Logo rolbanner 200 x 250 cm druk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 251.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

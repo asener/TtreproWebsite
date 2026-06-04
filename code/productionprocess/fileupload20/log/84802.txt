@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84802","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5964\/84802\/74cc070f-bea8-4318-93fc-9c611a2177ee.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/74cc070f-bea8-4318-93fc-9c611a2177ee\/74cc070f-bea8-4318-93fc-9c611a2177ee.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LvC parochie spandoek brocantemarkt PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 0.51MB<\/a>\",\"li_width\":\"<a>Width : 238cm<\/a>\",\"li_height\":\"<a>Height : 79cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

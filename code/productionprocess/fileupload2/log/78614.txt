@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78614","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c4e7b390-d960-44f3-9c2b-5dddc53c2693\/file\/78614-ttrepro-5597-c4e7b390-d960-44f3-9c2b-5dddc53c2693_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/c4e7b390-d960-44f3-9c2b-5dddc53c2693\/thumbnail\/78614-ttrepro-5597-c4e7b390-d960-44f3-9c2b-5dddc53c2693_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"16\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : G_936x936mm-Pandemonium_Driehoek.pdf<\/a>\",\"li_size\":\"<a>Size : 1.3MB<\/a>\",\"li_width\":\"<a>Width : 93.59cm<\/a>\",\"li_height\":\"<a>Height : 93.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

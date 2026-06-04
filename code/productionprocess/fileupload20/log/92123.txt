@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92123","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/ttrepro\/629063f7-1c7e-4b86-89f2-d5d2e9fcab84\/629063f7-1c7e-4b86-89f2-d5d2e9fcab84_1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/629063f7-1c7e-4b86-89f2-d5d2e9fcab84\/629063f7-1c7e-4b86-89f2-d5d2e9fcab84_1.jpg\",\"size\":\"0 b\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNERS-1gedeelte_10%.pdf<\/a>\",\"li_size\":\"<a>Size : 105.08MB<\/a>\",\"li_width\":\"<a>Width : 1464<\/a>\",\"li_height\":\"<a>Height : 144<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

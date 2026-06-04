@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76013","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cfbf8d5f-2b65-4e39-901e-e7e38759f8c1\/file\/76013-ttrepro-5701-cfbf8d5f-2b65-4e39-901e-e7e38759f8c1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cfbf8d5f-2b65-4e39-901e-e7e38759f8c1\/thumbnail\/76013-ttrepro-5701-cfbf8d5f-2b65-4e39-901e-e7e38759f8c1_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BC Spoetnik vlag 100x400cm Adapta.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 101.67cm<\/a>\",\"li_height\":\"<a>Height : 401.67cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78495","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f2ae4da8-aabb-4ffa-a71c-4d965684b3c6\/file\/78495-ttrepro-6320-f2ae4da8-aabb-4ffa-a71c-4d965684b3c6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f2ae4da8-aabb-4ffa-a71c-4d965684b3c6\/thumbnail\/78495-ttrepro-6320-f2ae4da8-aabb-4ffa-a71c-4d965684b3c6_0.jpg\",\"size\":\"87.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 01-vlag-120x400 (2).pdf<\/a>\",\"li_size\":\"<a>Size : 83.08MB<\/a>\",\"li_width\":\"<a>Width : 119.98cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

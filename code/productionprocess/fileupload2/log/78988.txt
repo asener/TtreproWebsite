@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78988","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b2847f2f-1705-48ee-bbe9-0273c89d5fa3\/file\/78988-ttrepro-6193-b2847f2f-1705-48ee-bbe9-0273c89d5fa3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b2847f2f-1705-48ee-bbe9-0273c89d5fa3\/thumbnail\/78988-ttrepro-6193-b2847f2f-1705-48ee-bbe9-0273c89d5fa3_0.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek kleur zwartedof afm 450 x250 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 2.09MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 250.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

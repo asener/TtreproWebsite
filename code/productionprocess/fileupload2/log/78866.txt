@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78866","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6ce99a5d-6492-4569-a755-811e95f68eba\/file\/78866-ttrepro-6271-6ce99a5d-6492-4569-a755-811e95f68eba_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6ce99a5d-6492-4569-a755-811e95f68eba\/thumbnail\/78866-ttrepro-6271-6ce99a5d-6492-4569-a755-811e95f68eba_0.jpg\",\"size\":\"31.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Reclamezuil Domino Media 307x1512mm.pdf<\/a>\",\"li_size\":\"<a>Size : 29.78MB<\/a>\",\"li_width\":\"<a>Width : 34.71cm<\/a>\",\"li_height\":\"<a>Height : 155.19cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

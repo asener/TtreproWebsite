@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96718","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/96718\/d80398d5-4e8c-4987-ba68-5f3cc3516932.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d80398d5-4e8c-4987-ba68-5f3cc3516932\/d80398d5-4e8c-4987-ba68-5f3cc3516932.jpg\",\"size\":\"0.7 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KICKBOKSEN ALGEMEEN.pdf<\/a>\",\"li_size\":\"<a>Size : 0.68MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 20cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

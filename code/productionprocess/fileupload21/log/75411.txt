@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75411","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7e568cce-5b71-46b4-bb24-5d841c9fd36b\/file\/75411-ttrepro-6314-7e568cce-5b71-46b4-bb24-5d841c9fd36b_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7e568cce-5b71-46b4-bb24-5d841c9fd36b\/thumbnail\/75411-ttrepro-6314-7e568cce-5b71-46b4-bb24-5d841c9fd36b_0.jpg\",\"size\":\"80.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner versie2.0 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 77.02MB<\/a>\",\"li_width\":\"<a>Width : 380.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

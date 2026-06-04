@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43226","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43226\/d672de98-de1a-4c72-8428-b19c2a162d2c.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/d672de98-de1a-4c72-8428-b19c2a162d2c\/d672de98-de1a-4c72-8428-b19c2a162d2c.jpg\",\"size\":\"19.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_Sponsordoek 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 18.55MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

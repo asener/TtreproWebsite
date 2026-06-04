@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84121","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/84121\/2e1a1285-a4b5-4e67-ad0c-5240b17086b7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2e1a1285-a4b5-4e67-ad0c-5240b17086b7\/2e1a1285-a4b5-4e67-ad0c-5240b17086b7.jpg\",\"size\":\"6.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024 Spandoek_gewijzigde-openingstijden_4000x1500_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 5.93MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

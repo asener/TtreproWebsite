@@ -1,0 +1,10 @@
+-----------------
+{"qid":"76279","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ab51d28d-f159-49c6-b013-55eaad68dfea\/file\/76279-ttrepro-6003-ab51d28d-f159-49c6-b013-55eaad68dfea.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ab51d28d-f159-49c6-b013-55eaad68dfea\/thumbnail\/76279-ttrepro-6003-ab51d28d-f159-49c6-b013-55eaad68dfea.jpg\",\"size\":\"9.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230111_arrow_kidslodge-hefbrug_meschdoek-handboog_900x170cm_juli_2023_10%_Tekengebied 1.jpg<\/a>\",\"li_size\":\"<a>Size : 8.77MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 32.11cm<\/a>\",\"li_dpi\":\"<a>Dpi : 30<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76279","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/226ae419-244d-4d7d-af07-4149989a65d6\/file\/76279-ttrepro-6003-226ae419-244d-4d7d-af07-4149989a65d6.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/226ae419-244d-4d7d-af07-4149989a65d6\/thumbnail\/76279-ttrepro-6003-226ae419-244d-4d7d-af07-4149989a65d6.jpg\",\"size\":\"58.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230111_arrow_kidslodge-hefbrug_meschdoek-handboog_900x170cm_juli_2023_50%.jpg<\/a>\",\"li_size\":\"<a>Size : 56.14MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 32.42cm<\/a>\",\"li_dpi\":\"<a>Dpi : 100<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

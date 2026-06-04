@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/79770\/c828ef42-1a67-4127-ad2f-f1dddcd52d0a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c828ef42-1a67-4127-ad2f-f1dddcd52d0a\/c828ef42-1a67-4127-ad2f-f1dddcd52d0a.jpg\",\"size\":\"16.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Buitendoek Ekeris.pdf<\/a>\",\"li_size\":\"<a>Size : 15.58MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

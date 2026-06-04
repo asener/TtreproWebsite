@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90252","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/90252\/576aba0f-fa88-486e-a620-c289993356d4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/576aba0f-fa88-486e-a620-c289993356d4\/576aba0f-fa88-486e-a620-c289993356d4.jpg\",\"size\":\"12.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"zemin PANTONE 362C\\n\\nyazilar siyah\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202404 RGB Doek Zwarte Letters 250x80cm 300dpi.pdf<\/a>\",\"li_size\":\"<a>Size : 12.21MB<\/a>\",\"li_width\":\"<a>Width : 1200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

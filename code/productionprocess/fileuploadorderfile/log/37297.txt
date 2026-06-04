@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37297","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4bf4604c-cf85-4654-83b4-5df0d531f172\/file\/37297-snellermedia-0-4bf4604c-cf85-4654-83b4-5df0d531f172_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/4bf4604c-cf85-4654-83b4-5df0d531f172\/thumbnail\/37297-snellermedia-0-4bf4604c-cf85-4654-83b4-5df0d531f172_0.jpg\",\"size\":\"0.9 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BRS-230810_Signage_PTCVoskuilen-18560x2690-25pc-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 891.8MB<\/a>\",\"li_width\":\"<a>Width : 466.05cm<\/a>\",\"li_height\":\"<a>Height : 69.32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

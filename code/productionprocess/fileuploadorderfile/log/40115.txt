@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40115","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7721\/40115\/0c30cc17-87e4-4aaf-bf98-d292c44d9b7c.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/0c30cc17-87e4-4aaf-bf98-d292c44d9b7c.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOVENWAND 41-310.jpg<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 41cm<\/a>\",\"li_height\":\"<a>Height : 310cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

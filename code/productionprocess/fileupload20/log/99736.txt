@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99736","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/99736\/15e94118-f86d-4d21-b9c6-d84e741ecadd.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/15e94118-f86d-4d21-b9c6-d84e741ecadd\/15e94118-f86d-4d21-b9c6-d84e741ecadd.jpg\",\"size\":\"10.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK opzet-TIMETABLE VRIJDAG_2740Hcmx3380Bcm_ringenom30cm_2x.pdf<\/a>\",\"li_size\":\"<a>Size : 10.35MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 274cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84315","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/84315\/03b1dd4c-088a-414d-ade7-87ce273e3e75.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/03b1dd4c-088a-414d-ade7-87ce273e3e75\/03b1dd4c-088a-414d-ade7-87ce273e3e75.jpg\",\"size\":\"84.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drifters_Banner_Algemeen_3380x1740mm_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 80.42MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

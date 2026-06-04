@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83407","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5943\/83407\/513838d1-70a4-4f5a-a0c8-d35f398a933c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/513838d1-70a4-4f5a-a0c8-d35f398a933c\/513838d1-70a4-4f5a-a0c8-d35f398a933c.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : doek-toernooi-blauw-def.pdf<\/a>\",\"li_size\":\"<a>Size : 0.96MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

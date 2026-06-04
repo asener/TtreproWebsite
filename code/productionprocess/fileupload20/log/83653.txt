@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83653","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/83653\/a1f6a0e4-529b-4eaa-9e19-921d2bce6bbc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a1f6a0e4-529b-4eaa-9e19-921d2bce6bbc\/a1f6a0e4-529b-4eaa-9e19-921d2bce6bbc.jpg\",\"size\":\"20.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 6-04-2020 Schoorl_Zeildoek_6000x1200mm 50%.pdf<\/a>\",\"li_size\":\"<a>Size : 19.27MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

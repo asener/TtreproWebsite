@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84384","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/84384\/fc5d6726-834d-4cb9-b9b0-a64bc4d7e993.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc5d6726-834d-4cb9-b9b0-a64bc4d7e993\/fc5d6726-834d-4cb9-b9b0-a64bc4d7e993.jpg\",\"size\":\"0.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Behangwand.pdf<\/a>\",\"li_size\":\"<a>Size : 390.46MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

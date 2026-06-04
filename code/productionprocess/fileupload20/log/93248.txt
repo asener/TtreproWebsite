@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93248","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/93248\/51d6b849-b6e9-4769-9b74-d26ec58536a2.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/51d6b849-b6e9-4769-9b74-d26ec58536a2\/51d6b849-b6e9-4769-9b74-d26ec58536a2.jpg\",\"size\":\"78.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STEIGER-358CM-242CM.pdf<\/a>\",\"li_size\":\"<a>Size : 75.1MB<\/a>\",\"li_width\":\"<a>Width : 358cm<\/a>\",\"li_height\":\"<a>Height : 242cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

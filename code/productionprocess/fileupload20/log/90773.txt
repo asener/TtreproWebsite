@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90773","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5556\/90773\/14076f84-581a-42b8-a270-cc48a2504ebc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/14076f84-581a-42b8-a270-cc48a2504ebc\/14076f84-581a-42b8-a270-cc48a2504ebc.jpg\",\"size\":\"30.5 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DDM-logo-FC - zonder tekst.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 130cm<\/a>\",\"li_height\":\"<a>Height : 350cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

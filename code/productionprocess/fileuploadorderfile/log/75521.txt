@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75521","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7bedf499-3860-4eaa-9678-e90f33c63833\/file\/75521-ttrepro-5945-7bedf499-3860-4eaa-9678-e90f33c63833_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7bedf499-3860-4eaa-9678-e90f33c63833\/thumbnail\/75521-ttrepro-5945-7bedf499-3860-4eaa-9678-e90f33c63833_0.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Scheffer 50%.pdf<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 264.58cm<\/a>\",\"li_height\":\"<a>Height : 34.61cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

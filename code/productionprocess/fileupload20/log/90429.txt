@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90429","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/90429\/8acc45ec-c4ba-44bb-b46b-6e777349f043.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8acc45ec-c4ba-44bb-b46b-6e777349f043\/8acc45ec-c4ba-44bb-b46b-6e777349f043.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Hek (240x54) 150dpi.pdf<\/a>\",\"li_size\":\"<a>Size : 130.9MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 54cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

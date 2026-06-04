@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77302","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0e08caa4-d112-4605-ba9b-9422c318e14f\/file\/77302-ttrepro-5701-0e08caa4-d112-4605-ba9b-9422c318e14f.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0e08caa4-d112-4605-ba9b-9422c318e14f\/thumbnail\/77302-ttrepro-5701-0e08caa4-d112-4605-ba9b-9422c318e14f.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 21_PVC HIGHRES-4250-3600 LuxHomes.jpg<\/a>\",\"li_size\":\"<a>Size : 159.37MB<\/a>\",\"li_width\":\"<a>Width : 425cm<\/a>\",\"li_height\":\"<a>Height : 304.94cm<\/a>\",\"li_dpi\":\"<a>Dpi : 100<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80770","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5967\/80770\/e25eb973-7a1c-4bdf-aef6-c1524cf5dd1b.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/e25eb973-7a1c-4bdf-aef6-c1524cf5dd1b.jpg\",\"size\":\"15.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Swaan Dak_frame 950x2550mm.eps<\/a>\",\"li_size\":\"<a>Size : 14.5MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

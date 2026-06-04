@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96134","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8864\/96134\/7c72d675-b8c6-44e8-a417-ae7a76b4f6b5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7c72d675-b8c6-44e8-a417-ae7a76b4f6b5\/7c72d675-b8c6-44e8-a417-ae7a76b4f6b5.jpg\",\"size\":\"66 KB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2022 Letters Parcours stroken 2800x1000mm ABCDEF 002.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

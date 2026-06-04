@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98917","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9051\/98917\/9aff6354-30c9-48ed-81d2-926d0d0487a0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9aff6354-30c9-48ed-81d2-926d0d0487a0\/9aff6354-30c9-48ed-81d2-926d0d0487a0.jpg\",\"size\":\"1.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ipc2601_02069_Grossflaeche_Spotlight_Forum_5000x4000mm_1zu10_PRINT_01.pdf<\/a>\",\"li_size\":\"<a>Size : 1.76MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

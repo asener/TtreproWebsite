@@ -1,0 +1,16 @@
+<?php
+/**
+ * Copyright © Ulmod. All rights reserved.
+ * See LICENSE.txt for license details.
+ */
+?>
+<?php if ($reference = $block->getOrderReference()): ?>
+    <section class="admin__page-section um-orderreference">
+        <div class="admin__page-section-title">
+            <span class="title"><?= $block->escapeHtml(__('Order Reference')) ?></span>
+        </div>
+        <div class="admin__page-section-content">
+            <?= nl2br($block->escapeHtml($reference)) ?>
+        </div>
+    </section>
+<?php endif; ?>

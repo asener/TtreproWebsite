@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36091","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cc5736-aee6-4d94-bb56-81a6c28d2384\/file\/36091-snellermedia-0-66cc5736-aee6-4d94-bb56-81a6c28d2384_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/66cc5736-aee6-4d94-bb56-81a6c28d2384\/thumbnail\/36091-snellermedia-0-66cc5736-aee6-4d94-bb56-81a6c28d2384_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlag paviljoen8.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

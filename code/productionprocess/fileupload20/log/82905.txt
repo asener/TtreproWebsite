@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82905","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/82905\/2dc4603f-1be7-4a5f-9cad-98ee49a38575.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2dc4603f-1be7-4a5f-9cad-98ee49a38575\/2dc4603f-1be7-4a5f-9cad-98ee49a38575.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FRONT LEFT 02 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 188.44MB<\/a>\",\"li_width\":\"<a>Width : 765cm<\/a>\",\"li_height\":\"<a>Height : 480cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

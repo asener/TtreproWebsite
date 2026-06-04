@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35454","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5710b924-5e80-46ba-9820-73896fd2ddd7\/file\/35454-snellermedia-0-5710b924-5e80-46ba-9820-73896fd2ddd7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5710b924-5e80-46ba-9820-73896fd2ddd7\/thumbnail\/35454-snellermedia-0-5710b924-5e80-46ba-9820-73896fd2ddd7_0.jpg\",\"size\":\"7.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BOUWHEKBANNER CES.pdf<\/a>\",\"li_size\":\"<a>Size : 6.94MB<\/a>\",\"li_width\":\"<a>Width : 340.01cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

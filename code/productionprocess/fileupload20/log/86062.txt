@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86062","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8923\/86062\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a.jpg\",\"size\":\"14 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024149 - Candlelight Sponsordoek.pdf<\/a>\",\"li_size\":\"<a>Size : 13.38MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86062","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8923\/86062\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a\/1e4cc99e-f3b6-41aa-9605-19a0ecf8d26a.jpg\",\"size\":\"14 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024149 - Candlelight Sponsordoek.pdf<\/a>\",\"li_size\":\"<a>Size : 13.38MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

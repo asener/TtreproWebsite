@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93241","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6049\/93241\/f9e70213-a343-4bc7-910c-e478846d7b8b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f9e70213-a343-4bc7-910c-e478846d7b8b\/f9e70213-a343-4bc7-910c-e478846d7b8b.jpg\",\"size\":\"2.5 MB\",\"qty\":\"100\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VanVulpen_Logo_CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 2.4MB<\/a>\",\"li_width\":\"<a>Width : 336cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85666","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5869\/85666\/beb6e2ba-2a37-4ef1-9592-52694c60ce2d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/beb6e2ba-2a37-4ef1-9592-52694c60ce2d\/beb6e2ba-2a37-4ef1-9592-52694c60ce2d.jpg\",\"size\":\"0.1 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Quickfloors 70x100cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.11MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

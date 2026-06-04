@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81559","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/81559\/2c1529e4-bee0-4ac2-b1b2-da73fde928c9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2c1529e4-bee0-4ac2-b1b2-da73fde928c9\/2c1529e4-bee0-4ac2-b1b2-da73fde928c9.jpg\",\"size\":\"87.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : B.PA.R1 1950X10160 2X.pdf<\/a>\",\"li_size\":\"<a>Size : 83.58MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 1016cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99492","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/99492\/dbf8b02e-cbe9-4c7b-9f95-4ad4c25c3f96.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dbf8b02e-cbe9-4c7b-9f95-4ad4c25c3f96\/dbf8b02e-cbe9-4c7b-9f95-4ad4c25c3f96.jpg\",\"size\":\"0.9 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DZM-bouwhekdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.9MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

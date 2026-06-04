@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46575","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46575\/0285d78b-0cf4-4a0c-9aff-27c0ebe2a64e.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0285d78b-0cf4-4a0c-9aff-27c0ebe2a64e\/0285d78b-0cf4-4a0c-9aff-27c0ebe2a64e.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sisters_posters_cmyk_print.pdf<\/a>\",\"li_size\":\"<a>Size : 136.03MB<\/a>\",\"li_width\":\"<a>Width : 102cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

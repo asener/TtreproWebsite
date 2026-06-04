@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34424","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/99b9a744-f796-4e66-930c-6a960f55b4e1\/file\/34424-snellermedia-0-99b9a744-f796-4e66-930c-6a960f55b4e1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/99b9a744-f796-4e66-930c-6a960f55b4e1\/thumbnail\/34424-snellermedia-0-99b9a744-f796-4e66-930c-6a960f55b4e1_0.jpg\",\"size\":\"11.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HD-REGGELAKE-BANNER.pdf<\/a>\",\"li_size\":\"<a>Size : 10.21MB<\/a>\",\"li_width\":\"<a>Width : 34.18cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

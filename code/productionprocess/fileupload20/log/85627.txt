@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85627","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/85627\/c90d8301-36b8-4952-b79d-f0b7954cfb18.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c90d8301-36b8-4952-b79d-f0b7954cfb18\/c90d8301-36b8-4952-b79d-f0b7954cfb18.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhek_splitsing4.pdf<\/a>\",\"li_size\":\"<a>Size : 0.88MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79394","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/79394\/c95d49ca-b116-45bf-bcd3-c58e708e3f2b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c95d49ca-b116-45bf-bcd3-c58e708e3f2b\/c95d49ca-b116-45bf-bcd3-c58e708e3f2b.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : moeskrabber eters 105x70_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 3.13MB<\/a>\",\"li_width\":\"<a>Width : 105cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37846","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/519d0eb4-f697-4414-8687-af77e1a41e23\/file\/37846-snellermedia-5088-519d0eb4-f697-4414-8687-af77e1a41e23_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/519d0eb4-f697-4414-8687-af77e1a41e23\/thumbnail\/37846-snellermedia-5088-519d0eb4-f697-4414-8687-af77e1a41e23_0.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Poffertjes (132 x 32).pdf<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 132.01cm<\/a>\",\"li_height\":\"<a>Height : 32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

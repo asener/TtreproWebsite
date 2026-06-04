@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88609","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/88609\/cac67899-ba7d-418b-9fc3-c6d154f8bc2f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cac67899-ba7d-418b-9fc3-c6d154f8bc2f\/cac67899-ba7d-418b-9fc3-c6d154f8bc2f.jpg\",\"size\":\"40.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Peesdoek_PRINT.pdf<\/a>\",\"li_size\":\"<a>Size : 38.68MB<\/a>\",\"li_width\":\"<a>Width : 295cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

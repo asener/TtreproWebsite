@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83831","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/83831\/4f963158-9bed-4e0c-9723-b03e141be01e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4f963158-9bed-4e0c-9723-b03e141be01e\/4f963158-9bed-4e0c-9723-b03e141be01e.jpg\",\"size\":\"4.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NK_Wielrennen_Arnhem_2024_Logo_CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 4.37MB<\/a>\",\"li_width\":\"<a>Width : 135cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75956","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/04a72507-de35-4cd0-bf1b-641889c4fb02\/file\/75956-ttrepro-5251-04a72507-de35-4cd0-bf1b-641889c4fb02_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/04a72507-de35-4cd0-bf1b-641889c4fb02\/thumbnail\/75956-ttrepro-5251-04a72507-de35-4cd0-bf1b-641889c4fb02_0.jpg\",\"size\":\"29.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 718 - OCW_banner-A-18825x688_10.pdf<\/a>\",\"li_size\":\"<a>Size : 28.35MB<\/a>\",\"li_width\":\"<a>Width : 188.24cm<\/a>\",\"li_height\":\"<a>Height : 6.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

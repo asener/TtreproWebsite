@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35718","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3dbe9fad-db7c-4740-b35c-c787328afa46\/file\/35718-snellermedia-5687-3dbe9fad-db7c-4740-b35c-c787328afa46.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3dbe9fad-db7c-4740-b35c-c787328afa46\/thumbnail\/35718-snellermedia-5687-3dbe9fad-db7c-4740-b35c-c787328afa46.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beach banner.jpg<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 40cm<\/a>\",\"li_height\":\"<a>Height : 332.41cm<\/a>\",\"li_dpi\":\"<a>Dpi : 157.48<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

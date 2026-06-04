@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3e3593c6-4a24-4b3e-b32a-8b91409e2753\/file\/37883-snellermedia-3540-3e3593c6-4a24-4b3e-b32a-8b91409e2753_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3e3593c6-4a24-4b3e-b32a-8b91409e2753\/thumbnail\/37883-snellermedia-3540-3e3593c6-4a24-4b3e-b32a-8b91409e2753_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bannieren ENGI 100x400 -  def voor drukker.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37883","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3e3593c6-4a24-4b3e-b32a-8b91409e2753\/file\/37883-snellermedia-3540-3e3593c6-4a24-4b3e-b32a-8b91409e2753_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3e3593c6-4a24-4b3e-b32a-8b91409e2753\/thumbnail\/37883-snellermedia-3540-3e3593c6-4a24-4b3e-b32a-8b91409e2753_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bannieren ENGI 100x400 -  def voor drukker.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 400.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

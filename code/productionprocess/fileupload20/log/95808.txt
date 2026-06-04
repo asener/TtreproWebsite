@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95808","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/95808\/c6a51c6d-bbc6-447a-a073-f72213fadcc1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c6a51c6d-bbc6-447a-a073-f72213fadcc1\/c6a51c6d-bbc6-447a-a073-f72213fadcc1.jpg\",\"size\":\"20.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : egeli buyuk duk  413cm X 423 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 19.16MB<\/a>\",\"li_width\":\"<a>Width : 413cm<\/a>\",\"li_height\":\"<a>Height : 423cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80418","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/80418\/0724a7bd-28f5-4727-b64c-745c2af62ebe.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0724a7bd-28f5-4727-b64c-745c2af62ebe\/0724a7bd-28f5-4727-b64c-745c2af62ebe.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Masa Onu.pdf<\/a>\",\"li_size\":\"<a>Size : 446.99MB<\/a>\",\"li_width\":\"<a>Width : 390cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

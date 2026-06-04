@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36284","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939c6c69-d8a6-4981-a7d5-1a056dc6f326\/file\/36284-snellermedia-0-939c6c69-d8a6-4981-a7d5-1a056dc6f326_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/939c6c69-d8a6-4981-a7d5-1a056dc6f326\/thumbnail\/36284-snellermedia-0-939c6c69-d8a6-4981-a7d5-1a056dc6f326_0.jpg\",\"size\":\"74.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Oktoberfest_Hekbanner_Baraq.pdf<\/a>\",\"li_size\":\"<a>Size : 71.11MB<\/a>\",\"li_width\":\"<a>Width : 353.48cm<\/a>\",\"li_height\":\"<a>Height : 178.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

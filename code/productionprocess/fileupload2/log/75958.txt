@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75958","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a12c4f41-af3a-42b5-9f09-fe77b61297a3\/file\/75958-ttrepro-5251-a12c4f41-af3a-42b5-9f09-fe77b61297a3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a12c4f41-af3a-42b5-9f09-fe77b61297a3\/thumbnail\/75958-ttrepro-5251-a12c4f41-af3a-42b5-9f09-fe77b61297a3_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : RTL_banner-A-18825x688_10.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 188.24cm<\/a>\",\"li_height\":\"<a>Height : 6.88cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85057","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5830\/85057\/cb8e0e50-e0f2-468a-b5bf-809f6f2f81ce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb8e0e50-e0f2-468a-b5bf-809f6f2f81ce\/cb8e0e50-e0f2-468a-b5bf-809f6f2f81ce.jpg\",\"size\":\"61.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rechts 306.32x170 cm ft club.pdf<\/a>\",\"li_size\":\"<a>Size : 58.41MB<\/a>\",\"li_width\":\"<a>Width : 306.32cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

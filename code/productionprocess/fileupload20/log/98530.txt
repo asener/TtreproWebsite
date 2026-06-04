@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6028\/98530\/3353936c-7062-4cf4-a282-8c9dd218b6bb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3353936c-7062-4cf4-a282-8c9dd218b6bb\/3353936c-7062-4cf4-a282-8c9dd218b6bb.jpg\",\"size\":\"21.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : dubbel-HEK_LIEF.pdf<\/a>\",\"li_size\":\"<a>Size : 20.21MB<\/a>\",\"li_width\":\"<a>Width : 676cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35988","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/84658a3f-06f8-436e-93e9-753aa4e64024\/file\/35988-snellermedia-5088-84658a3f-06f8-436e-93e9-753aa4e64024_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/84658a3f-06f8-436e-93e9-753aa4e64024\/thumbnail\/35988-snellermedia-5088-84658a3f-06f8-436e-93e9-753aa4e64024_0.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Toko[59366].pdf<\/a>\",\"li_size\":\"<a>Size : 0.91MB<\/a>\",\"li_width\":\"<a>Width : 197.59cm<\/a>\",\"li_height\":\"<a>Height : 56.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

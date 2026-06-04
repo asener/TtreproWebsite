@@ -1,0 +1,10 @@
+-----------------
+{"qid":"84879","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/84879\/358a89c0-2b00-465c-8c91-d354a8563b3b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/358a89c0-2b00-465c-8c91-d354a8563b3b\/358a89c0-2b00-465c-8c91-d354a8563b3b.jpg\",\"size\":\"31.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 1-1.pdf<\/a>\",\"li_size\":\"<a>Size : 29.71MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"84879","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6313\/84879\/3e099962-e5d6-497b-a645-825a19434b54.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e099962-e5d6-497b-a645-825a19434b54\/3e099962-e5d6-497b-a645-825a19434b54.jpg\",\"size\":\"36.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhek 4-1.pdf<\/a>\",\"li_size\":\"<a>Size : 34.95MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

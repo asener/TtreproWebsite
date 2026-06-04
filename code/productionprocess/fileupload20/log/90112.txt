@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90112","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/90112\/233e3c1e-7ed8-42e2-86f7-4c732d49c7c6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/233e3c1e-7ed8-42e2-86f7-4c732d49c7c6\/233e3c1e-7ed8-42e2-86f7-4c732d49c7c6.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : IW fotobehang tekening verfroller.pdf<\/a>\",\"li_size\":\"<a>Size : 0.86MB<\/a>\",\"li_width\":\"<a>Width : 810cm<\/a>\",\"li_height\":\"<a>Height : 287cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

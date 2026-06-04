@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92298","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/92298\/59988ca3-318b-4f43-ba17-42359eec68c1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/59988ca3-318b-4f43-ba17-42359eec68c1\/59988ca3-318b-4f43-ba17-42359eec68c1.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De Botanische Berg_Lineup_2000x300mm_v1.pdf<\/a>\",\"li_size\":\"<a>Size : 106.13MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

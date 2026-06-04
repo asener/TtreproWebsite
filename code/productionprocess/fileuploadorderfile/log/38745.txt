@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38745","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/a62dad12-03e8-4f58-93bf-4aa6e34a7191\/file\/a62dad12-03e8-4f58-93bf-4aa6e34a7191.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/a62dad12-03e8-4f58-93bf-4aa6e34a7191\/thumbnail\/a62dad12-03e8-4f58-93bf-4aa6e34a7191.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo11_26_222015.png<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 50.8<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38745","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/a62dad12-03e8-4f58-93bf-4aa6e34a7191\/file\/a62dad12-03e8-4f58-93bf-4aa6e34a7191.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/a62dad12-03e8-4f58-93bf-4aa6e34a7191\/thumbnail\/a62dad12-03e8-4f58-93bf-4aa6e34a7191.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : logo11_26_222015.png<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 50.8<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

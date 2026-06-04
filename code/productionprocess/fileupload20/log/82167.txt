@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82167","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/82167\/2d9654b7-fdff-47ff-9a97-8ac9ace55436.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2d9654b7-fdff-47ff-9a97-8ac9ace55436\/2d9654b7-fdff-47ff-9a97-8ac9ace55436.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : huisregels hekwerkbanner DK 24.pdf<\/a>\",\"li_size\":\"<a>Size : 1.6MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

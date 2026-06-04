@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78105","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ca60fae9-dbd8-464e-8043-dafc3066e946\/file\/78105-ttrepro-6209-ca60fae9-dbd8-464e-8043-dafc3066e946_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ca60fae9-dbd8-464e-8043-dafc3066e946\/thumbnail\/78105-ttrepro-6209-ca60fae9-dbd8-464e-8043-dafc3066e946_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kiremkobanner_500x73_Tolsma.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 499.99cm<\/a>\",\"li_height\":\"<a>Height : 72.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

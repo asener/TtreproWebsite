@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84747","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/84747\/3fdeb7c7-5f0f-4afe-a473-73499cefb292.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3fdeb7c7-5f0f-4afe-a473-73499cefb292\/3fdeb7c7-5f0f-4afe-a473-73499cefb292.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek A ( 353 cm lang x 116 cm hoog.pdf<\/a>\",\"li_size\":\"<a>Size : 162.11MB<\/a>\",\"li_width\":\"<a>Width : 117cm<\/a>\",\"li_height\":\"<a>Height : 353cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

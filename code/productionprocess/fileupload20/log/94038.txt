@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94038","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8985\/94038\/c58ef3c2-b895-4c99-8f2f-0b44fbf9e88f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c58ef3c2-b895-4c99-8f2f-0b44fbf9e88f\/c58ef3c2-b895-4c99-8f2f-0b44fbf9e88f.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Backdrop.pdf<\/a>\",\"li_size\":\"<a>Size : 200.67MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

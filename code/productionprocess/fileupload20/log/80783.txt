@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80783","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/80783\/5b7863c4-f0da-420d-b0b5-2d46a0179418.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5b7863c4-f0da-420d-b0b5-2d46a0179418\/5b7863c4-f0da-420d-b0b5-2d46a0179418.jpg\",\"size\":\"30.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : B2 wanddoek 1.14 hoog x 0.85 breed 3.pdf<\/a>\",\"li_size\":\"<a>Size : 29.24MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 114cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

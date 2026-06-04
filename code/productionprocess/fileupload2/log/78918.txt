@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78918","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7b8daa87-77aa-4386-9878-47b6f5f399dc\/file\/78918-ttrepro-5851-7b8daa87-77aa-4386-9878-47b6f5f399dc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7b8daa87-77aa-4386-9878-47b6f5f399dc\/thumbnail\/78918-ttrepro-5851-7b8daa87-77aa-4386-9878-47b6f5f399dc_0.jpg\",\"size\":\"21.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner HR (1).pdf<\/a>\",\"li_size\":\"<a>Size : 20.63MB<\/a>\",\"li_width\":\"<a>Width : 338.98cm<\/a>\",\"li_height\":\"<a>Height : 175.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

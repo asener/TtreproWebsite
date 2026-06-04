@@ -1,0 +1,5 @@
+-----------------
+{"qid":"39789","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3572\/39789\/bfc1d3af-3f46-4bdb-adf6-ed428feccecd.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/bfc1d3af-3f46-4bdb-adf6-ed428feccecd.jpg\",\"size\":\"12.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek_Dorpshuis.jpg<\/a>\",\"li_size\":\"<a>Size : 11.75MB<\/a>\",\"li_width\":\"<a>Width : 240cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

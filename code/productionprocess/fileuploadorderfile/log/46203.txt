@@ -1,0 +1,10 @@
+-----------------
+{"qid":"46203","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46203\/7b2a3999-fd8c-438d-8cf6-00e9796274ca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7b2a3999-fd8c-438d-8cf6-00e9796274ca\/7b2a3999-fd8c-438d-8cf6-00e9796274ca.jpg\",\"size\":\"2.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Financiering-4.pdf<\/a>\",\"li_size\":\"<a>Size : 2.51MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"46203","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46203\/7b2a3999-fd8c-438d-8cf6-00e9796274ca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7b2a3999-fd8c-438d-8cf6-00e9796274ca\/7b2a3999-fd8c-438d-8cf6-00e9796274ca.jpg\",\"size\":\"2.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Financiering-4.pdf<\/a>\",\"li_size\":\"<a>Size : 2.51MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

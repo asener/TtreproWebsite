@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37356","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea5e1889-5436-4084-890d-5b4c605b18b5\/file\/37356-snellermedia-5399-ea5e1889-5436-4084-890d-5b4c605b18b5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea5e1889-5436-4084-890d-5b4c605b18b5\/thumbnail\/37356-snellermedia-5399-ea5e1889-5436-4084-890d-5b4c605b18b5_0.jpg\",\"size\":\"7.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amsterdam 30 .pdf<\/a>\",\"li_size\":\"<a>Size : 7.47MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37356","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea5e1889-5436-4084-890d-5b4c605b18b5\/file\/37356-snellermedia-5399-ea5e1889-5436-4084-890d-5b4c605b18b5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ea5e1889-5436-4084-890d-5b4c605b18b5\/thumbnail\/37356-snellermedia-5399-ea5e1889-5436-4084-890d-5b4c605b18b5_0.jpg\",\"size\":\"8.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Amsterdam 30 .pdf<\/a>\",\"li_size\":\"<a>Size : 7.47MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

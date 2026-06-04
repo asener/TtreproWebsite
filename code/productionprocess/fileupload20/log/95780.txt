@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95780","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/95780\/f0b276f1-5f27-4d78-ad76-d3471cc16e6d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f0b276f1-5f27-4d78-ad76-d3471cc16e6d\/f0b276f1-5f27-4d78-ad76-d3471cc16e6d.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : flyer breegink.pdf<\/a>\",\"li_size\":\"<a>Size : 1.06MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79558","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5835\/79558\/bdcc9d5e-4054-4a5b-80f0-a8b78650ba0c.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/bdcc9d5e-4054-4a5b-80f0-a8b78650ba0c.jpg\",\"size\":\"50.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HWBGIF24.jpg<\/a>\",\"li_size\":\"<a>Size : 48.36MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

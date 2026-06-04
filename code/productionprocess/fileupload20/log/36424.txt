@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36424","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/40c01542-dc25-4921-bac4-30ec81da8902\/file\/36424-snellermedia-5792-40c01542-dc25-4921-bac4-30ec81da8902.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/40c01542-dc25-4921-bac4-30ec81da8902\/thumbnail\/36424-snellermedia-5792-40c01542-dc25-4921-bac4-30ec81da8902.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nieuw logo Paddegat2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 42.1cm<\/a>\",\"li_dpi\":\"<a>Dpi : 40.34<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

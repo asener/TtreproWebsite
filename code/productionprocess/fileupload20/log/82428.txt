@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82428","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82428\/b72a2f63-fb0d-424a-9fb5-28ca29b2c5c5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b72a2f63-fb0d-424a-9fb5-28ca29b2c5c5\/b72a2f63-fb0d-424a-9fb5-28ca29b2c5c5.jpg\",\"size\":\"33.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SpectrumZGT_spandoek3x4_hi.pdf<\/a>\",\"li_size\":\"<a>Size : 31.67MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

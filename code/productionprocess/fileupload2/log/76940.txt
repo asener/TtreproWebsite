@@ -1,0 +1,20 @@
+-----------------
+{"qid":"76940","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/be808625-a539-49c7-b219-8f6ea1daa4be\/file\/76940-ttrepro-6276-be808625-a539-49c7-b219-8f6ea1daa4be_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/be808625-a539-49c7-b219-8f6ea1daa4be\/thumbnail\/76940-ttrepro-6276-be808625-a539-49c7-b219-8f6ea1daa4be_0.jpg\",\"size\":\"26.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 50 X 162,5 LOGO INDOOR MET RINGEN.pdf<\/a>\",\"li_size\":\"<a>Size : 25.18MB<\/a>\",\"li_width\":\"<a>Width : 162.49cm<\/a>\",\"li_height\":\"<a>Height : 49.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76940","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7aa1644e-e075-4e8c-b509-70bba57ec2b3\/file\/76940-ttrepro-6276-7aa1644e-e075-4e8c-b509-70bba57ec2b3.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7aa1644e-e075-4e8c-b509-70bba57ec2b3\/thumbnail\/76940-ttrepro-6276-7aa1644e-e075-4e8c-b509-70bba57ec2b3.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 100 X 325 IPP LOGO INDOOR MET RINGEN.ai<\/a>\",\"li_size\":\"<a>Size : 2.34MB<\/a>\",\"li_width\":\"<a>Width : 325.68cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76940","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7\/file\/76940-ttrepro-6276-0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7\/thumbnail\/76940-ttrepro-6276-0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 100 X 325 PAD3L LOGO INDOOR MET RINGEN.ai<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 325.68cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"76940","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7\/file\/76940-ttrepro-6276-0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7.ai\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7\/thumbnail\/76940-ttrepro-6276-0c7d57c0-32a3-48f6-b02b-8bf46f6e25b7.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 100 X 325 PAD3L LOGO INDOOR MET RINGEN.ai<\/a>\",\"li_size\":\"<a>Size : 1.35MB<\/a>\",\"li_width\":\"<a>Width : 325.68cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

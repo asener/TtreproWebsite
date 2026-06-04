@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76232","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6aac4d47-23c5-4ab2-b33a-c91f333f9ee0\/file\/76232-ttrepro-6391-6aac4d47-23c5-4ab2-b33a-c91f333f9ee0.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6aac4d47-23c5-4ab2-b33a-c91f333f9ee0\/thumbnail\/76232-ttrepro-6391-6aac4d47-23c5-4ab2-b33a-c91f333f9ee0.jpg\",\"size\":\"62.7 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gelderland_wimpel_20x150cm.jpg<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 76cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 50.13<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

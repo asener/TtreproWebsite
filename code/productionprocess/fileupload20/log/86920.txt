@@ -1,0 +1,10 @@
+-----------------
+{"qid":"86920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6239\/86920\/8fd91796-5132-4d64-8099-1d2a57172f3e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8fd91796-5132-4d64-8099-1d2a57172f3e\/8fd91796-5132-4d64-8099-1d2a57172f3e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MINERVA SKIREIS BEACHVLAG.pdf<\/a>\",\"li_size\":\"<a>Size : 1.37MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"86920","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6239\/86920\/8fd91796-5132-4d64-8099-1d2a57172f3e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8fd91796-5132-4d64-8099-1d2a57172f3e\/8fd91796-5132-4d64-8099-1d2a57172f3e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MINERVA SKIREIS BEACHVLAG.pdf<\/a>\",\"li_size\":\"<a>Size : 1.37MB<\/a>\",\"li_width\":\"<a>Width : 65cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

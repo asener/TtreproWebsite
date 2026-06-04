@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84329","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/84329\/f7b8d7f5-6f06-4ac9-ae97-ca119016144d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f7b8d7f5-6f06-4ac9-ae97-ca119016144d\/f7b8d7f5-6f06-4ac9-ae97-ca119016144d.jpg\",\"size\":\"1.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen frontlitdoek 3680x2550 mm.pdf<\/a>\",\"li_size\":\"<a>Size : 1.82MB<\/a>\",\"li_width\":\"<a>Width : 368cm<\/a>\",\"li_height\":\"<a>Height : 255cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

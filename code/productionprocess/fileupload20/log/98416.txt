@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98416","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/98416\/1422fcdd-f7ba-4a5b-9cdc-65ad96a5ee70.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/1422fcdd-f7ba-4a5b-9cdc-65ad96a5ee70.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Nomad solas cover 6 pers.png<\/a>\",\"li_size\":\"<a>Size : 1.59MB<\/a>\",\"li_width\":\"<a>Width : 54cm<\/a>\",\"li_height\":\"<a>Height : 17.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

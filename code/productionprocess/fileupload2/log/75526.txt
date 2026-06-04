@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75526","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/75c71623-bcda-49dd-ba5d-3c754745a791\/file\/75526-ttrepro-6367-75c71623-bcda-49dd-ba5d-3c754745a791_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/75c71623-bcda-49dd-ba5d-3c754745a791\/thumbnail\/75526-ttrepro-6367-75c71623-bcda-49dd-ba5d-3c754745a791_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 111HNK1983 HNK150 backdrop_200x240_c.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 202.07cm<\/a>\",\"li_height\":\"<a>Height : 242.08cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

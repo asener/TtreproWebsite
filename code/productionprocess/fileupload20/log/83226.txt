@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83226","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83226\/432133b5-3af5-40a6-87dd-f1e5061282f0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/432133b5-3af5-40a6-87dd-f1e5061282f0\/432133b5-3af5-40a6-87dd-f1e5061282f0.jpg\",\"size\":\"56.5 KB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 18-2003 HDHYUNDAI_meshbanner_3x1_blue.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

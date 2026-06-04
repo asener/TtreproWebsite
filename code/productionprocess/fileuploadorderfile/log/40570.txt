@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40570","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40570\/6cfe06e4-2214-4d8a-8728-b9e1491ed033.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6cfe06e4-2214-4d8a-8728-b9e1491ed033\/6cfe06e4-2214-4d8a-8728-b9e1491ed033.jpg\",\"size\":\"38 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BESTELLEN_vlag_de driesprong_2x3 meter_SPOED.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

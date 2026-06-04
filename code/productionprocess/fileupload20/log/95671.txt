@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95671","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6003\/95671\/d8b83cfd-31ea-44ad-b950-8fc111865c03.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d8b83cfd-31ea-44ad-b950-8fc111865c03\/d8b83cfd-31ea-44ad-b950-8fc111865c03.jpg\",\"size\":\"2.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NH26 Praxis 5000x3000 02.pdf<\/a>\",\"li_size\":\"<a>Size : 2.08MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 540cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

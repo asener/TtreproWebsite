@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38621","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/2555c136-5f5d-4d45-8d89-b926d5e5042e\/file\/2555c136-5f5d-4d45-8d89-b926d5e5042e.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/2555c136-5f5d-4d45-8d89-b926d5e5042e\/thumbnail\/2555c136-5f5d-4d45-8d89-b926d5e5042e.jpg\",\"size\":\"1.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DJ-Square banner.jpg<\/a>\",\"li_size\":\"<a>Size : 1.31MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 56.24cm<\/a>\",\"li_dpi\":\"<a>Dpi : 192<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

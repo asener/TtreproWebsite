@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79332","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/79332\/3d47a01b-fe09-4838-9140-c69391d89d78.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3d47a01b-fe09-4838-9140-c69391d89d78\/3d47a01b-fe09-4838-9140-c69391d89d78.jpg\",\"size\":\"30.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK OMZOEMEN AFMETING (360CM X 70CM).pdf<\/a>\",\"li_size\":\"<a>Size : 28.81MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

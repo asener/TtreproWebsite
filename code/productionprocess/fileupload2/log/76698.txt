@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76698","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7153f30-8c1a-4bb0-82c1-9e287ec940b0\/file\/76698-ttrepro-6282-a7153f30-8c1a-4bb0-82c1-9e287ec940b0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a7153f30-8c1a-4bb0-82c1-9e287ec940b0\/thumbnail\/76698-ttrepro-6282-a7153f30-8c1a-4bb0-82c1-9e287ec940b0_0.jpg\",\"size\":\"15.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spanddoek Tentweek_2000x1500 LC DEF SN.pdf<\/a>\",\"li_size\":\"<a>Size : 13.11MB<\/a>\",\"li_width\":\"<a>Width : 202cm<\/a>\",\"li_height\":\"<a>Height : 152.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

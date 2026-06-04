@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84285","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6354\/84285\/c588b106-0d47-457c-8273-fa967dcbca87.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/c588b106-0d47-457c-8273-fa967dcbca87.jpg\",\"size\":\"2.7 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4stuksdubbelzijdig50x40cmn.jpg<\/a>\",\"li_size\":\"<a>Size : 2.6MB<\/a>\",\"li_width\":\"<a>Width : 50cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37396","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f75cfd44-5166-42e2-919d-b5601f25b1d7\/file\/37396-snellermedia-3540-f75cfd44-5166-42e2-919d-b5601f25b1d7.eps\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f75cfd44-5166-42e2-919d-b5601f25b1d7\/thumbnail\/37396-snellermedia-3540-f75cfd44-5166-42e2-919d-b5601f25b1d7.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : afghanistan-flag.eps<\/a>\",\"li_size\":\"<a>Size : 0.54MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

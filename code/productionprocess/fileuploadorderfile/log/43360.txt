@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43360","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/43360\/42536ba6-6573-4265-b8b7-a2ff4a82843b.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/42536ba6-6573-4265-b8b7-a2ff4a82843b.jpg\",\"size\":\"21.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Werkconnect (1).png<\/a>\",\"li_size\":\"<a>Size : 20.16MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

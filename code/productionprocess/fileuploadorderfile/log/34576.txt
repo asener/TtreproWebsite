@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34576","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1b15609d-1689-45ad-8d18-080dfcb19c91\/file\/34576-snellermedia-5502-1b15609d-1689-45ad-8d18-080dfcb19c91.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1b15609d-1689-45ad-8d18-080dfcb19c91\/thumbnail\/34576-snellermedia-5502-1b15609d-1689-45ad-8d18-080dfcb19c91.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : world-political-map-2020.jpg<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 61.72cm<\/a>\",\"li_dpi\":\"<a>Dpi : 12.7<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94844","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5152\/94844\/5e04773b-909a-4ca4-8d2f-10d9ef0e179a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e04773b-909a-4ca4-8d2f-10d9ef0e179a\/5e04773b-909a-4ca4-8d2f-10d9ef0e179a.jpg\",\"size\":\"15.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LUNA 140 x 250def.pdf<\/a>\",\"li_size\":\"<a>Size : 14.68MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

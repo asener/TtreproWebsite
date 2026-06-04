@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83534","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/83534\/f0886c71-b967-4a6f-86c3-e43654ac394d.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f0886c71-b967-4a6f-86c3-e43654ac394d.jpg\",\"size\":\"6.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek friet - 70x485cm.jpg<\/a>\",\"li_size\":\"<a>Size : 6.53MB<\/a>\",\"li_width\":\"<a>Width : 485cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87849","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5835\/87849\/f5e28fb1-537e-41f6-9a64-bd84b5f7df95.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f5e28fb1-537e-41f6-9a64-bd84b5f7df95\/f5e28fb1-537e-41f6-9a64-bd84b5f7df95.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BALKON BANNER (1).pdf<\/a>\",\"li_size\":\"<a>Size : 162.69MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

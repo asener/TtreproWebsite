@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91449","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/91449\/8df7d324-93c7-40cc-bfa8-0f9aab8275f5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8df7d324-93c7-40cc-bfa8-0f9aab8275f5\/8df7d324-93c7-40cc-bfa8-0f9aab8275f5.jpg\",\"size\":\"1.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_2025_ReguliereSponsors_Spandoek940x60cm_10%_ZonderAfloop_MetZwarteSnijlijn_2x.pdf<\/a>\",\"li_size\":\"<a>Size : 1.11MB<\/a>\",\"li_width\":\"<a>Width : 940cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

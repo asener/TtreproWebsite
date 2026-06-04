@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95983","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9099\/95983\/abc1b9b7-2e9a-4565-bab0-c1d7a0ad8fb6.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/abc1b9b7-2e9a-4565-bab0-c1d7a0ad8fb6.jpg\",\"size\":\"0.5 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek bouwhek IJsselsteinloop def-01.eps<\/a>\",\"li_size\":\"<a>Size : 490.2MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

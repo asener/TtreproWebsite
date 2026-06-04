@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95800","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/95800\/090ec1f9-ec84-4d18-9d93-b1fdec980840.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/090ec1f9-ec84-4d18-9d93-b1fdec980840.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CARNAVAL (300x250 cm)_20260111_152401_0000.png<\/a>\",\"li_size\":\"<a>Size : 10.99MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

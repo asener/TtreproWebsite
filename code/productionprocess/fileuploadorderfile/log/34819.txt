@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34819","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/af70ef97-8459-49ab-a2d7-2b8bd3ce2ad8\/file\/34819-snellermedia-0-af70ef97-8459-49ab-a2d7-2b8bd3ce2ad8.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/af70ef97-8459-49ab-a2d7-2b8bd3ce2ad8\/thumbnail\/34819-snellermedia-0-af70ef97-8459-49ab-a2d7-2b8bd3ce2ad8.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Joyce Russel headshot 2.jpg<\/a>\",\"li_size\":\"<a>Size : 3.25MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 33.33cm<\/a>\",\"li_dpi\":\"<a>Dpi : 257.16<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

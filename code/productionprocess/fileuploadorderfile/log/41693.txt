@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41693","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/41693\/c89aec33-63f2-4cb9-89f6-fb22ef701902.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/c89aec33-63f2-4cb9-89f6-fb22ef701902.jpg\",\"size\":\"20.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kopie van Bart 3 foto's (200 x 87.5 cm).png<\/a>\",\"li_size\":\"<a>Size : 19.2MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

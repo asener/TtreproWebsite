@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35632","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/72bc15a1-ac3f-427f-93c1-92519d82c23e\/file\/35632-snellermedia-0-72bc15a1-ac3f-427f-93c1-92519d82c23e.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/72bc15a1-ac3f-427f-93c1-92519d82c23e\/thumbnail\/35632-snellermedia-0-72bc15a1-ac3f-427f-93c1-92519d82c23e.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll up Banner 7 (5).png<\/a>\",\"li_size\":\"<a>Size : 4.48MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 462.43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 129.24<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83521","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/83521\/ebbf7f5f-8e55-4828-805b-c2f7bfebf7b5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ebbf7f5f-8e55-4828-805b-c2f7bfebf7b5\/ebbf7f5f-8e55-4828-805b-c2f7bfebf7b5.jpg\",\"size\":\"0.6 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_PremiumPartners_Dranghekbanners215x73cm_ZonderAfloop.pdf<\/a>\",\"li_size\":\"<a>Size : 0.61MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 73cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84981","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6161\/84981\/1cd2470b-1d91-4be9-a02e-95be53d64954.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1cd2470b-1d91-4be9-a02e-95be53d64954\/1cd2470b-1d91-4be9-a02e-95be53d64954.jpg\",\"size\":\"0.5 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 10xSpandoek200x200cmOmzoomdGatenElke50cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.46MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

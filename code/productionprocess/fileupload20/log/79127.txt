@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79127","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/7d966bea-6c89-4ca6-84bb-1f7c341b334e\/file\/7d966bea-6c89-4ca6-84bb-1f7c341b334e.PDF\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/7d966bea-6c89-4ca6-84bb-1f7c341b334e\/thumbnail\/7d966bea-6c89-4ca6-84bb-1f7c341b334e.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GEVEKE NOEL.PDF<\/a>\",\"li_size\":\"<a>Size : 0.56MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

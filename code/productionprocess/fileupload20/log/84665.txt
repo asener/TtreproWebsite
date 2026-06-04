@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84665","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/84665\/9a515424-dfed-4461-acf1-026fc05acb5d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9a515424-dfed-4461-acf1-026fc05acb5d\/9a515424-dfed-4461-acf1-026fc05acb5d.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : EK softball Veld 4 (1550x85) - Doek linkerkant deel 2 van 40,4.pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 3.32MB<\/a>\",\"li_width\":\"<a>Width : 1550cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

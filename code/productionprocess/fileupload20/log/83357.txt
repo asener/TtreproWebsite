@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83357","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6160\/83357\/fa9d4f8d-46c9-439a-80bf-1651e452d66a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fa9d4f8d-46c9-439a-80bf-1651e452d66a\/fa9d4f8d-46c9-439a-80bf-1651e452d66a.jpg\",\"size\":\"24.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bar banner 338 bij 174 H'meer en Bid'hzn kopie.pdf<\/a>\",\"li_size\":\"<a>Size : 23.59MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

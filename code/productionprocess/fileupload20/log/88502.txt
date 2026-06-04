@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88502","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88502\/3e4a4c97-5f3b-401e-82ee-f1dd12682a74.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e4a4c97-5f3b-401e-82ee-f1dd12682a74\/3e4a4c97-5f3b-401e-82ee-f1dd12682a74.jpg\",\"size\":\"43.3 KB\",\"qty\":\"30\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 43cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

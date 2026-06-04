@@ -1,0 +1,591 @@
+<?php
+include("connection.php");
+include("connection_local.php");
+include("fetch.php");
+  
+$cart_id    = (int)$_POST["c"];
+//$cart_id = 2074;
+//$cart_id = 1815;
+try {
+$items_srg = "select item_id from quote_item where quote_id = ".$cart_id;
+$items = fetchCol($mysqli,$items_srg,"item_id");
+
+$forbidden_array = ["product","pname","amount","qty","day","leverdatum","item"];
+
+if (count($items) > 0)
+{
+    foreach ($items as $item)
+    {
+        
+        $product_id_srg = "select product_id from quote_item where item_id = ?";
+        $product_id = fetchOne_s($mysqli,$product_id_srg,$item,"product_id");
+        
+       
+        
+        $pt_srg = "select pt from quote_item where item_id = ?";
+        $pt = fetchOne_s($mysqli,$pt_srg,$item,"pt");
+        
+        $producttype = get_producttype($mysqli,$product_id);
+
+          
+        if (strlen($pt) == 0)
+        {
+              $pt_srg         =  "SELECT (SELECT value FROM eav_attribute_option_value WHERE option_id = t1.value ) as  pt FROM catalog_product_entity_int AS t1 
+                WHERE t1.entity_id = ? AND t1.attribute_id = (SELECT attribute_id FROM eav_attribute WHERE attribute_code = 'producttype')";
+              $pt             = fetchOne_s($mysqli,$pt_srg,$product_id,"pt");  
+       
+              
+              $update_srg = "update quote_item set pt = ?  where item_id = ? ";
+              insert_query_ss($mysqli,$update_srg,$pt,$item);
+        }  
+  
+  
+  
+        $item_custom_option_srg = "select value from quote_item_option  where  code = 'custom_option' and value like '%99%' and item_id = ".$item;
+        
+        $item_custom_option = fetchOne($mysqli,$item_custom_option_srg);
+       
+       
+        if (strlen($item_custom_option) > 0)
+        {
+            $item_custom_option_array = unserialize($item_custom_option);
+            $item_custom_option_array["value"] = $item;
+            
+            $item_custom_option_serialize = serialize($item_custom_option_array);
+            $update_srg = "update quote_item_option set value = '".$item_custom_option_serialize."' 
+            where value not like '%options%' and code = 'custom_option' and item_id = ".$item;
+           
+            $mysqli->query($update_srg);
+            
+        }
+        
+        $quote_id_count = (int)fetchOne($mysqli,"select count(id) from alisener_quote where stat = 1 and quote_item_id = ".$item." and quote_id = ".$cart_id);
+        $forbidden = ["related_product","selected_configurable_option","uenc","options"];
+        if ($quote_id_count == 0)
+        {
+            $option_str = fetchOne($mysqli,"select value from quote_item_option where item_id = ".$item." and code = 'info_buyRequest'");
+            $option_array = json_decode($option_str,true);
+            
+              
+          
+            foreach ($option_array as $key => $value)
+            {
+                
+                if (!in_array($key, $forbidden))
+                {
+          
+                
+                    if (strpos($key,")") == true)
+                    {
+                        $key = str_replace(")","",$key);
+                        $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_val,tar,type) 
+                                      values 
+                                  ('".$cart_id."','".$item."','".$key."','".$value."',now(),'acs')";
+
+                        $mysqli->query($insert_srg);
+                        
+                        
+                        
+                        
+                        $acs_id     = $key;
+                        $acs_count  = $value;
+                        
+                        $sku = "";
+                        
+                        if ($producttype == "Roll up banners")
+                        {
+                            $sku = "spotlight-roll-up";
+                        }
+                        else
+                        {
+                            $link = "https://".$_SERVER['SERVER_NAME']."/code/productionprocess/getdat.php";
+                            $post_data = "m=getacsname&id=".$acs_id;
+                            $res = post_data($link,$post_data);
+                            
+                            $res_array = json_decode($res,true);
+                            $sku = $res_array["sku"];
+                        }
+                        
+                        
+                       
+                        
+                        
+                        
+                        $acs_count_in_cart_srg = "select count(item_id) as count from quote_item 
+                        where quote_id = '".$cart_id."' and sku = '".$sku."'";
+                        
+                     
+                        
+                        $acs_count_in_cart = (int)fetchOne($mysqli,$acs_count_in_cart_srg);
+                        
+                        
+                        
+                        if ($acs_count_in_cart == 0)
+                        {
+                            if ($acs_count > 0)
+                            {
+                                add_accessory_to_cart($mysqli,$cart_id,$sku,$acs_count);
+                            }
+                            
+                        }
+                        else
+                        {
+                            $update_srg = "update quote_item set qty = qty + ".$acs_count." 
+                            where quote_id = ".$cart_id." and sku = '".$sku."'";
+                            $mysqli->query($update_srg);
+                        }
+                        
+
+                    }
+                    else
+                    {
+                        if ($key == "day")
+                        {
+                            
+                            if (strlen($value) == 0)
+                            {
+                                 $max_day_srg = "select day from material_price 
+                                where parent_id = (select id from material_calculate where product = '".$producttype."' and say = 1) and usable = 1 
+                                order by day desc limit 1";
+                                
+                                $value = fetchOne($mysqli,$max_day_srg);  
+                                
+                                
+                                $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_val,tar) 
+                                          values 
+                                      ('".$cart_id."','".$item."','".$key."','".$value."',now())";
+                                      
+                               
+    
+                            
+                                $mysqli->query($insert_srg);
+                            }
+                            else
+                            {
+                                $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_val,tar) 
+                                          values 
+                                      ('".$cart_id."','".$item."','".$key."','".$value."',now())";
+                                      
+                              
+    
+                            
+                                $mysqli->query($insert_srg);
+                                
+                                $update_srg = "update quote_item set day = ? where item_id = ?";
+                                insert_query_ss($mysqli,$update_srg,$value,$item);
+                        
+                        
+                            }
+                           
+                        }
+                        else
+                        {
+                            if ($key == "width")
+                            {
+                                $update_srg = "update quote_item set width = ? where item_id = ?";
+                                insert_query_ss($mysqli,$update_srg,$value,$item);
+                            }
+                            if ($key == "height")
+                            {
+                                $update_srg = "update quote_item set height = ? where item_id = ?";
+                                insert_query_ss($mysqli,$update_srg,$value,$item);
+                            }
+                            if ($key == "formaat")
+                            {
+                                $update_srg = "update quote_item set formaat = ? where item_id = ?";
+                                insert_query_ss($mysqli,$update_srg,$value,$item);
+                            }
+                            
+                            if ($key == "materiaal")
+                            {
+                                $update_srg = "update quote_item set material = ? where item_id = ?";
+                                insert_query_ss($mysqli,$update_srg,$value,$item);
+                            }
+                            
+                            
+                            $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_val,tar) 
+                                      values 
+                                  ('".$cart_id."','".$item."','".$key."','".$value."',now())";
+                                  
+                           
+
+                        
+                            $mysqli->query($insert_srg);
+                        }
+                        
+                        
+                        
+                        
+                        if (strlen($value) > 0)
+                        {
+                            if ($producttype == "Roll up banners")
+                            {
+                               if (!in_array($key, $forbidden_array))
+                               {
+                                   $lamb_sku = "spotlight-roll-up";
+                                   
+                                   
+                                   $acs_count_in_cart_srg = "select count(item_id) as count from quote_item 
+                                            where quote_id = '".$cart_id."' and sku = '".$lamb_sku."'";
+                                            
+                                    
+                                            
+                                            $acs_count_in_cart = (int)fetchOne($mysqli,$acs_count_in_cart_srg);
+                                            
+                                            
+                                            
+                                            if ($acs_count_in_cart == 0)
+                                            {
+                                                if ($value > 0)
+                                                {
+                                                  
+                                                    add_accessory_to_cart($mysqli,$cart_id,$lamb_sku,(int)$value);
+                                                }
+                                                
+                                            }
+                                            else
+                                            {
+                                                $link = "https://".$_SERVER['SERVER_NAME']."/code/productionprocess/getdat.php";
+                                                $post_data = "tablename=rollupbanners&m=getacsnamebyid&id=".$key;
+                                               
+                                                
+                                                
+                                                
+                                                $res = post_data($link,$post_data);
+                                              
+                            
+                                                $res_array = json_decode($res,true);
+                                                
+                                                $res_name = $res_array["name"];
+                                                
+                                                if ($res_name == "Halogeenspot voor roll-up banner")
+                                                {
+                                                     $update_srg = "update quote_item set qty = qty + ".$value." 
+                                                where quote_id = ".$cart_id." and sku = '".$lamb_sku."'";
+                                                
+                                               
+                                                
+                                                
+                                                        //file_put_contents("ff14.txt", $update_srg.PHP_EOL,FILE_APPEND);
+                                                
+                                                        $mysqli->query($update_srg);
+                                                }
+                                               
+                                            }
+                               }
+                            }
+                        }
+                        
+                        
+                    }
+                }
+            }
+            
+            
+        }
+        
+        
+        
+        
+    }
+    
+}
+
+ echo "success";
+
+
+} catch (Exception $e) {
+
+    echo $e->getMessage();
+} 
+  
+  
+function add_accessory_to_cart($mysqli,$cart_id,$sku,$acs_count)
+{
+    file_put_contents("ppekle.php",$cart_id.PHP_EOL,FILE_APPEND);
+    
+    $curl = curl_init();
+    curl_setopt_array($curl, array(
+      CURLOPT_URL => 'https://'.$_SERVER['SERVER_NAME'].'/rest/V1/integration/admin/token',
+      CURLOPT_RETURNTRANSFER => true,
+      CURLOPT_ENCODING => '',
+      CURLOPT_MAXREDIRS => 10,
+      CURLOPT_TIMEOUT => 0,
+      CURLOPT_FOLLOWLOCATION => true,
+      CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+      	  CURLOPT_SSL_VERIFYHOST => false,
+      CURLOPT_SSL_VERIFYPEER =>  false,
+      CURLOPT_CUSTOMREQUEST => 'POST',
+      CURLOPT_POSTFIELDS => array('username' => 'alisener2','password' => 'qgHXiOH43xky0Yh6rGMhnYQy1'),
+      CURLOPT_HTTPHEADER => array(''),
+    ));
+    
+    $token = curl_exec($curl);
+    $token = str_ireplace('"', '', $token);
+    curl_close($curl);
+    
+    
+    file_put_contents("ff16.txt", $token.PHP_EOL,FILE_APPEND);           
+
+    
+    $quote_json = '{
+                    "cartItem":{"sku":"'.$sku.'","qty":'.$acs_count.',"quote_id":'.$cart_id.'}
+                    
+                   }';
+                
+    file_put_contents("ff16.txt", $quote_json.PHP_EOL,FILE_APPEND);           
+
+
+    $link =  'https://'.$_SERVER['SERVER_NAME'].'/rest/V1/carts/mine/items';
+    
+    
+    $curl = curl_init();
+    
+    curl_setopt_array($curl, array(
+      CURLOPT_URL => $link ,
+      CURLOPT_RETURNTRANSFER => true,
+      CURLOPT_ENCODING => '',
+      CURLOPT_MAXREDIRS => 10,
+      CURLOPT_TIMEOUT => 0,
+      CURLOPT_FOLLOWLOCATION => true,
+      CURLOPT_HTTP_VERSION => CURL_HTTP_VERSION_1_1,
+      	  CURLOPT_SSL_VERIFYHOST => false,
+      CURLOPT_SSL_VERIFYPEER =>  false,
+      CURLOPT_CUSTOMREQUEST => 'POST',
+      CURLOPT_POSTFIELDS => $quote_json,
+      CURLOPT_HTTPHEADER => array(
+        'Authorization: Bearer '.$token,
+        'Content-Type: application/json'
+      ),
+    ));
+    
+    $response = curl_exec($curl);
+    curl_close($curl);
+    
+    
+    
+    file_put_contents("ff16.txt", $response.PHP_EOL,FILE_APPEND);       
+    
+    
+    if ($response)
+    {
+        $response_array = json_decode($response,true);
+        if (array_key_exists("item_id",$response_array))
+        {
+            $item_id = $response_array["item_id"];
+            $product_id = fetchOne($mysqli,"select product_id  from quote_item where item_id = ".$item_id);
+            $__qty = fetchOne($mysqli,"select qty  from quote_item where item_id = ".$item_id);
+            
+            $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('".$cart_id."','".$item_id."','product','product_id','".$product_id."',now())";
+
+            
+            
+            $mysqli->query($insert_srg);
+            
+            
+            
+            
+            $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('".$cart_id."','".$item_id."','qty','Qty','".(int)$__qty."',now())";
+
+      
+            
+            $mysqli->query($insert_srg);
+            
+            $pr_type = get_producttype($mysqli,$product_id);
+            
+            if ($pr_type == "posters" || $pr_type == "advertising-posters")
+            {
+                
+            }
+            
+            
+            
+            
+            
+            $__maxday_srg = "select max(day) as maxday from material_price where usable = 1 and 
+            parent_id = (select id from material_calculate where product = '".$pr_type."')";
+            
+            file_put_contents("ff15.txt", $__maxday_srg.PHP_EOL,FILE_APPEND);
+            
+            $__maxday =  fetchOne($mysqli,$__maxday_srg);
+            
+            $update_srg = "update quote_item set pt = ?,day = ? where item_id = ?";
+            insert_query_sss($mysqli,$update_srg,$pr_type,$__maxday,$item_id);
+  
+            $insert_srg = "insert into alisener_quote (quote_id,quote_item_id,atr,atr_def,atr_val,tar) 
+                                      values 
+                                  ('".$cart_id."','".$item_id."','day','Productiedagen','".$__maxday."',now())";
+                                  
+            file_put_contents("ff15.txt", $insert_srg.PHP_EOL,FILE_APPEND);                      
+
+            $mysqli->query($insert_srg);
+            
+            
+            
+        }
+    }
+ }  
+ 
+    $srg = "select item_id,product_id from quote_item as t1 where t1.quote_id  = ? and (t1.pt is NULL or t1.pt = '')";
+    $result = fetchAll_s($mysqli,$srg,$cart_id);
+    
+    foreach ($result as $res)
+    {
+        $item_id    = $res["item_id"];
+        $product_id = $res["product_id"];
+        
+        
+        $producttype =  fetchOne_s($mysqli,"SELECT (SELECT value FROM eav_attribute_option_value WHERE option_id = t1.value ) as pr FROM catalog_product_entity_int AS t1 
+        WHERE t1.entity_id = ? AND t1.attribute_id = (SELECT attribute_id FROM eav_attribute WHERE attribute_code = 'producttype')",$product_id,"pr");
+        
+        $update_srg = "update quote_item set pt = ? where item_id = ?";
+        insert_query_ss($mysqli,$update_srg,$producttype,$item_id);
+    }
+ 
+    $mysqli->query("update alisener_quote SET atr_def = 'Breedte' WHERE atr_def = '' AND atr = 'width' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote SET atr_def = 'Hoogte' WHERE atr_def = '' AND atr = 'height' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote SET atr_def = 'Formaat' WHERE atr_def = '' AND atr = 'formaat' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote SET atr_def = 'Qty' WHERE atr_def = '' AND atr = 'qty' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote SET atr_def = 'Productiedagen' WHERE atr_def = '' AND atr = 'day' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote SET atr_def = 'leverdatum' WHERE atr_def = '' AND atr = 'leverdatum' and quote_id = '".$cart_id."'");
+    $mysqli->query("update alisener_quote set stat = 0  WHERE atr = 'amount' and quote_id = '".$cart_id."'");
+    
+    
+    $item_ids_srg = "select item_id,product_id from quote_item where quote_id = ".$cart_id." and item_id in (select item_id from quote_item_option where  code = 'custom_option' )";
+    $item_ids = fetchAll($mysqli,$item_ids_srg);
+    foreach ($item_ids as $item)
+    {
+        $item_id     = $item["item_id"];
+        $product_id  = $item["product_id"];
+        $custom_option_srg = "select count(item_id) from quote_item_option where item_id = ".$item." and value like '%processed%'";
+        $custom_count = (int)fetchOne($mysqli,$custom_option_srg);
+        
+        if ($custom_count == 0)
+        {
+            $array = [];
+            $array["q_id"] = $item_id;
+            
+            $options_str_srg  = "select id,atr,atr_def,atr_val,type,stat from alisener_quote where quote_item_id = ".$item_id." and stat = 1 order by id asc";
+            $options_str = fetchAll($mysqli,$options_str_srg);
+            
+            $array["options"] = $options_str;
+            $array["processed"] = "nonprocessed";
+        
+            $customer_id_srg = "select customer_id from quote where entity_id = ".$cart_id;
+            $customer_id = fetchOne($mysqli,$customer_id_srg);
+            
+            if (strlen($customer_id) == 0)
+            {
+                $array["customer"] = "guest";
+            }
+            else
+            {
+                $array["customer"] = $customer_id;
+            }
+            
+            $producttype =  fetchOne_s($mysqli,"SELECT (SELECT value FROM eav_attribute_option_value WHERE option_id = t1.value ) as pr 
+                    FROM catalog_product_entity_int AS t1 
+            WHERE t1.entity_id = ? AND t1.attribute_id = (SELECT attribute_id FROM eav_attribute WHERE attribute_code = 'producttype')",$product_id,"pr");
+    
+            $array["pt"] = $producttype;
+        
+            $ser = serialize($array);
+            
+            file_put_contents("ser.txt",$ser.PHP_EOL,FILE_APPEND);
+            
+        
+            
+            $update_srg = "update quote_item_option set value = ? where value not like '%options%' and item_id = ? and code = 'custom_option'";
+            insert_query_ss($mysqli,$update_srg,$ser,$item_id);
+            
+            if ($producttype == "Posters")
+            {
+                $item_qty = get_poster_qty($ser,"posters",$mysqli,$mysqli2);
+                $update_srg = "update quote_item set qty = ".$item_qty." where item_id = ".$item_id;
+                file_put_contents("ser2.txt",$update_srg.PHP_EOL,FILE_APPEND);
+                $mysqli->query($update_srg);
+            }
+            
+            if ($producttype == "Reclameposters")
+            {
+                $item_qty = get_poster_qty($ser,"reclameposters",$mysqli,$mysqli2);
+                $update_srg = "update quote_item set qty = ".$item_qty." where item_id = ".$item_id;
+                file_put_contents("ser2.txt",$update_srg.PHP_EOL,FILE_APPEND);
+                $mysqli->query($update_srg);
+            }
+            
+            
+            
+        }
+        
+    }
+    
+function get_poster_qty($serialized,$product_code,$mysqli,$mysqli2)
+{
+$array = unserialize($serialized);
+
+$forbidden = ["product","day","leverdatum","qty","pname","item"];
+
+$item_qty;
+if (isset($array["options"]))
+{
+    $options = $array["options"];
+    foreach ($options as $option)
+    {
+        $atr = $option["atr"];
+        $atr_def = $option["atr_def"];
+        $atr_val = $option["atr_val"];
+        
+        if (!in_array($atr,$forbidden))
+        {
+            
+            $srg = "select *  from product_".$product_code." where id = ".$atr;
+            $result = fetchAll($mysqli2,$srg);
+            if (count($result) > 0)
+            {
+                $result = $result[0];
+                $title = $result["title"];
+                if ($title == "Oplage")
+                {
+                    $name = $result["name"];
+                    if ($name == "Gewenste oplage")
+                    {
+                        $item_qty = $atr_val;
+                    }
+                    else
+                    {
+                        $item_qty = str_replace("Oplage ","",$name);
+                    }
+                    
+                
+                    
+                }
+                
+            }
+            
+        }
+        
+    }
+ 
+}
+
+return $item_qty;
+}    
+    
+
+function get_producttype($mysqli,$productId)
+{
+   
+   
+   $producttype =  fetchOne($mysqli,"SELECT (SELECT value FROM eav_attribute_option_value WHERE option_id = t1.value ) FROM catalog_product_entity_int AS t1 
+    WHERE t1.entity_id = ".$productId." AND t1.attribute_id = (SELECT attribute_id FROM eav_attribute WHERE attribute_code = 'producttype')");
+    
+    return $producttype;
+}
+
+          
+?>

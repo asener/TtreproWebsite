@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35811","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9d598b76-418b-478c-8d8e-f4e51e30a62a\/file\/35811-snellermedia-0-9d598b76-418b-478c-8d8e-f4e51e30a62a.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9d598b76-418b-478c-8d8e-f4e51e30a62a\/thumbnail\/35811-snellermedia-0-9d598b76-418b-478c-8d8e-f4e51e30a62a.jpg\",\"size\":\"7.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FOTOSTUDIO 22 - 004.jpg<\/a>\",\"li_size\":\"<a>Size : 6.87MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 133.32cm<\/a>\",\"li_dpi\":\"<a>Dpi : 143.41<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79765","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/79765\/d29d011b-a66e-4bfa-ab2a-dd3d5c73ef36.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d29d011b-a66e-4bfa-ab2a-dd3d5c73ef36\/d29d011b-a66e-4bfa-ab2a-dd3d5c73ef36.jpg\",\"size\":\"2.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Oud Stramien 75x260 Medium band.pdf<\/a>\",\"li_size\":\"<a>Size : 2.26MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89857","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6305\/89857\/2538ed5d-58dd-4a74-9ca1-26abd7dce72d.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2538ed5d-58dd-4a74-9ca1-26abd7dce72d\/2538ed5d-58dd-4a74-9ca1-26abd7dce72d.jpg\",\"size\":\"12.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Achterkant bar.pdf<\/a>\",\"li_size\":\"<a>Size : 12.09MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

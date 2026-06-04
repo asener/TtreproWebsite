@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87379","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8820\/87379\/0361edeb-9001-4432-b4f1-764d68ef943c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0361edeb-9001-4432-b4f1-764d68ef943c\/0361edeb-9001-4432-b4f1-764d68ef943c.jpg\",\"size\":\"2.8 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK_LLL25_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 2.66MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

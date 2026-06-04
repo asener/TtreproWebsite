@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35084","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/30eb2121-e709-4f43-9dfa-6725a3db2abe\/file\/35084-snellermedia-0-30eb2121-e709-4f43-9dfa-6725a3db2abe_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/30eb2121-e709-4f43-9dfa-6725a3db2abe\/thumbnail\/35084-snellermedia-0-30eb2121-e709-4f43-9dfa-6725a3db2abe_0.jpg\",\"size\":\"86.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BEN op zoek naar jou v2 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 80.37MB<\/a>\",\"li_width\":\"<a>Width : 124.99cm<\/a>\",\"li_height\":\"<a>Height : 75cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

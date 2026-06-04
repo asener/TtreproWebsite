@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87177","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5833\/87177\/c6fe5937-541c-4afd-97f8-94c4120acee8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c6fe5937-541c-4afd-97f8-94c4120acee8\/c6fe5937-541c-4afd-97f8-94c4120acee8.jpg\",\"size\":\"5.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1x-ipa-beachflag-la-chickeria.pdf<\/a>\",\"li_size\":\"<a>Size : 5.61MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

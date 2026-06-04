@@ -1,0 +1,15 @@
+-----------------
+{"qid":"35581","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/file\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/thumbnail\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.ai<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35581","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/file\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/thumbnail\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.jpg\",\"size\":\"1.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.ai<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"35581","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/file\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.ai\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f509e0f-a387-491b-ac35-90ca8ddec406\/thumbnail\/35581-snellermedia-0-5f509e0f-a387-491b-ac35-90ca8ddec406.jpg\",\"size\":\"1.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.ai<\/a>\",\"li_size\":\"<a>Size : 1.4MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

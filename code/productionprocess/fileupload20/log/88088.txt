@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88088","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/88088\/0167a38b-370e-478e-b167-95ca1c732978.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0167a38b-370e-478e-b167-95ca1c732978\/0167a38b-370e-478e-b167-95ca1c732978.jpg\",\"size\":\"40.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2025_Sterrentoernoei_BANNER 277 x 138 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 38.91MB<\/a>\",\"li_width\":\"<a>Width : 277cm<\/a>\",\"li_height\":\"<a>Height : 138cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

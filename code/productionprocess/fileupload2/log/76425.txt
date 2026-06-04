@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76425","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/adda7ca4-90db-4962-83bc-6d8021b6b9f6\/file\/76425-ttrepro-6023-adda7ca4-90db-4962-83bc-6d8021b6b9f6.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/adda7ca4-90db-4962-83bc-6d8021b6b9f6\/thumbnail\/76425-ttrepro-6023-adda7ca4-90db-4962-83bc-6d8021b6b9f6.jpg\",\"size\":\"63.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14066_Collage_DBK_Matexpo_Decodoek_200x200cm_HR.jpg<\/a>\",\"li_size\":\"<a>Size : 60.85MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 146.88<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

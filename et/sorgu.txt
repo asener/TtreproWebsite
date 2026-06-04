@@ -1,0 +1,1 @@
+update catalog_product_entity_varchar set value = '8be87053-655a-4639-ad72-94a9953050c4' where entity_id = 2597 and attribute_id = 201

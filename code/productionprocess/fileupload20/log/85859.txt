@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85859","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5451\/85859\/af06fd3f-5f4f-4dfd-b00b-6d0f33185410.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/af06fd3f-5f4f-4dfd-b00b-6d0f33185410\/af06fd3f-5f4f-4dfd-b00b-6d0f33185410.jpg\",\"size\":\"70.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : peesdoek INGANG.pdf<\/a>\",\"li_size\":\"<a>Size : 66.9MB<\/a>\",\"li_width\":\"<a>Width : 352cm<\/a>\",\"li_height\":\"<a>Height : 247cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

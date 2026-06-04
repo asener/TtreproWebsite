@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82336","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82336\/114264ed-3c89-4a1c-aab1-d8cc464d313e.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/114264ed-3c89-4a1c-aab1-d8cc464d313e.jpg\",\"size\":\"33.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPONSORBANNER 341x181cm.jpg<\/a>\",\"li_size\":\"<a>Size : 32.26MB<\/a>\",\"li_width\":\"<a>Width : 341cm<\/a>\",\"li_height\":\"<a>Height : 181cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

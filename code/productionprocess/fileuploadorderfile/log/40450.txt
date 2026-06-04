@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40450","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40450\/f7516a4a-c0b4-4eb1-a620-856d6427e7da.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f7516a4a-c0b4-4eb1-a620-856d6427e7da\/f7516a4a-c0b4-4eb1-a620-856d6427e7da.jpg\",\"size\":\"3.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner-chai.pdf<\/a>\",\"li_size\":\"<a>Size : 3.2MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

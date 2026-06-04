@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90447","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5550\/90447\/189d8597-73a7-4d1e-99ef-acad057e8970.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/189d8597-73a7-4d1e-99ef-acad057e8970\/189d8597-73a7-4d1e-99ef-acad057e8970.jpg\",\"size\":\"1.1 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3stuks Kai_beachvlag bellocello.pdf<\/a>\",\"li_size\":\"<a>Size : 1.08MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

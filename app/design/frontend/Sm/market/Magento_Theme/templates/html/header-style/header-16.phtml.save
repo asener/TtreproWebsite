@@ -1,0 +1,750 @@
+<div id="div_top"  onclick="closeNav()"></div>
+<style>
+.text-left
+{
+    line-height: 3.2rem !important;
+    font-size: 2rem !important;
+    font-weight: 500 !important;
+}
+.text-right
+{
+    float:right;    
+}
+.block-minicart .block-content > .actions {
+    display: none !important;
+}
+#minicart-widgets
+{
+    position:absolute;
+    width:400px;
+    bottom:0;
+}
+.block-minicart .minicart-items .product-item-details .item-qty {
+    display:none !important;
+}
+
+.minicart-items .action.edit, .minicart-items .action.delete {
+    position:absolute;
+    left:25px !important;
+    top:-40px !important;
+}
+.block-minicart .minicart-items-wrapper .minicart-items {
+    height: 100% !important;
+    max-height: none !important;
+   
+}
+.block-minicart .header-minicart
+{
+    color: #333 !important;
+    text-transform: capitalize !important;
+    font-size:100% !important;
+
+}
+
+.minicart-items .product-item:not(:first-child) {
+    border-top: 1px solid #ccc !important;
+}
+.minicart-items .product-item-pricing .label {
+    display: none !important;
+}
+.block-minicart .subtotal
+{
+    margin:0 !important;
+}
+.block-minicart .block-content > .actions {
+    margin: 0 !important;
+   
+}
+#minicart-content-wrapper .block-content
+{
+    height:100% !important;
+}
+.block-minicart .minicart-items-wrapper {
+    height: calc(100% - 250px) !important;
+}
+#minicart-widgets
+{
+    padding-left:20px !important;
+    padding-right:20px !important;
+}
+.minicart-content .minicart-wrapper .action.showcart .counter.qty 
+{
+    display:none !important;
+}
+.showcart .text {
+    display:none !important;
+}
+
+.flex-justify-center {
+    justify-content: center;
+}
+.flex-items-center {
+    align-items: center;
+}
+.flex-row {
+    flex-direction: row;
+}
+
+.trustpilot-widget
+{
+   margin-top:-25px; 
+}
+.bg-gy-10 {
+    background-color: gray;
+}
+.ml-16 {
+    margin-left: 1.6rem;
+}
+.mr-16 {
+    margin-right: 1.6rem;
+}
+.h-24 {
+    height: 2.4rem;
+}
+.minicart__state--content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2.4rem;
+    text-align: center;
+    margin-top: -5rem;
+}
+.icon--emptycart:before {
+    content: '';
+    height: 14.5rem;
+    width: 16.6rem;
+    background-image: url('https://<?=  $_SERVER['SERVER_NAME'] ?>/pub/media/wysiwyg/icon/icon-emptycart.svg');
+    background-size: contain;
+}
+.icon:before {
+    display: block;
+    background-position: center,center;
+    background-repeat: no-repeat,no-repeat;
+    -webkit-background-position: center;
+    -webkit-background-repeat: no-repeat;
+}
+.minicart__footer {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    border-top: .1rem solid #ebebeb;
+    width: 100%;
+    background: #fff;
+    padding: 2.4rem;
+    padding-bottom: 1.6rem;
+    padding-top: 0;
+    bottom: 0;
+}
+.minicart__subtotal {
+    display:flex;
+    margin-top: 0;
+    padding: 0;
+    padding-top: 1.6rem;
+    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+    background: #fff;
+}
+.minicart__subtotal--label {
+    font-weight:500 !important;
+    font-size: 1.6rem !important;
+    line-height: 2.4rem;
+    color: #333 !important;
+}
+.flex-column {
+    flex-direction: column;
+}
+.flex {
+    display: flex;
+}
+.mt-12 {
+    margin-top: 1.2rem;
+}
+.mb-12 {
+    margin-bottom: 1.2rem;
+}
+
+button--m, .button--m {
+    min-height: 4rem;
+    max-height: 4rem;
+    padding: .9rem 1.6rem;
+    font-size: 1.4rem !important;
+}
+button--fw, .button--fw {
+    width: 100%;
+}
+button--primary, .button--primary {
+    color: #fff;
+    background: #4681ff;
+    font-size: 1.6rem;
+    padding: 1.1rem 2.4rem 1.3rem 2.4rem;
+}
+#mini-cart2 button, mini-cart2.button {
+    border-radius: .6rem;
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    transition: all 160ms ease;
+    border: none;
+    white-space: nowrap;
+    min-height: 4.8rem;
+    max-height: 4.8rem;
+    margin-left: auto;
+    font-size: 1.6rem;
+    padding: 1.1rem 2.4rem 1.3rem 2.4rem;
+    font-weight: 500;
+    position: relative;
+    text-transform: none;
+}
+#btn-minicart-close {
+    cursor: pointer;
+}
+button--white, .button--white {
+    background-color: var(--wt-lighten-100);
+    color: var(--gy-lighten-100);
+    border: .1rem solid #dced !important;
+    margin-top:10px;
+    color:#333 !important;
+}
+
+.minicart__item {
+    padding: 1.6rem 0;
+}
+.minicart__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 1.25rem 2rem;
+}
+.datalist__list {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: 0;
+    width: 100%;
+}
+.datalist__term--media {
+    display: flex;
+}
+.datalist__term--media {
+    flex-basis: 25% !important;
+}
+.action__icon--rounded {
+    background: #f5f5f5;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2.8rem;
+    width: 2.8rem;
+}
+.icon--delete-small:before {
+    content: '';
+    height: 1.4rem;
+    width: 1.4rem;
+    background-image: url('https://<?=  $_SERVER['SERVER_NAME'] ?>/pub/media/wysiwyg/icon/icon-delete-small.svg');
+}
+.minicart__product:last-child {
+    border-bottom: none;
+}
+.price-container .price {
+    font-weight: 400;
+    color: #333;
+    font-size: 1.6rem;
+}
+.datalist__term {
+    flex: 0 0 30%;
+    color: #333;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+.datalist__term--link {
+    display: flex;
+}
+#mini-cart2.datalist__media--image, mini-cart2.datalist__media--img {
+    border-radius: 0.4rem;
+    max-width: 8.0rem;
+    max-height: 8.0rem;
+}
+.datalist__definition--fw {
+    flex-grow: 1;
+    margin-left: 1.6rem;
+    flex-basis:70% !important;
+}
+.datalist__list {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: flex-start;
+    margin-bottom: 0;
+    width: 100%;
+}
+.minicart__item--title {
+    width: 17rem;
+}
+.datalist__term--hide-overflow {
+    display: block !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.minicart__item--link {
+    color: #333;
+    font-size: 1.6rem;
+}
+.datalist__definition--short {
+    flex-basis: 29%;
+    color: #333;
+    margin-bottom: 0;
+}
+.datalist__definition--pushright {
+    text-align: right;
+}
+.datalist__style--strong {
+    font-weight: 500;
+}
+.datalist__term--long {
+    flex-basis: 68%;
+}
+.minicart__product:first-child {
+    border-top: 0;
+}
+.minicart__product {
+    padding-bottom: 0;
+    border-bottom: .1rem solid #ededed;
+    border-top: 0;
+}
+ul>li, ol>li {
+    margin-top: 0rem;
+    margin-bottom: 1rem;
+}
+.minicartcontent {
+    right: 0 !important;
+    transition: all ease 250ms;
+    position: absolute;
+    height: 100vh;
+    box-shadow: none;
+    border-left: .1rem solid #ebebeb;
+    border-top: .1rem solid #ebebeb;
+    border-radius: 0;
+    width: 40rem;
+    padding: 1.6rem;
+    z-index: 101;
+    list-style-type: none;
+    box-sizing: border-box;
+    top: 100%;
+    background: #fff;
+    border: 0;
+}
+.minicart__list {
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100%;
+}
+    .minicart-header
+    {
+        width: 170px;
+        height: 50px;
+        float: right;
+    }
+    .minicart-wrapper
+    {
+        margin-top:10px;
+    }
+    .category-product .tocart
+    {
+        display:none !important;
+    }
+</style>
+<div class="header-container header-style-16">
+    <div class="header-top">
+        <div class="container">
+            <div class="row row-topheader">
+                <div class="col-lg-4 language-currency">
+                    <?php echo $block->getChildHtml('language-header'); ?>
+                    <?php echo $block->getChildHtml('currency-header'); ?>
+                </div>
+
+                <div class="col-lg-8 toplinks-wrapper">
+                    <?php echo $block->getChildHtml('toplinks-header'); ?>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-middle header-bottom">
+        <div class="container-fluid">
+            <div class="row" id="logo_header_up">
+                <div class="col-xl-4 logo-header">
+                    <?php echo $block->getChildHtml('logo_theme'); ?>
+                </div>
+
+                <div class="col-xl-4 header-middle-right">
+                    <div class="middle-right-content">
+                        <div class="main-megamenu">
+                            <?php
+                            if ($_config->getGeneral('menu_style') == 'megamenu') {
+                                echo $block->getLayout()->createBlock('Magento\Cms\Block\Block')->setBlockId('megamenu-horizontal')->toHtml();
+                            } else {
+                                echo $block->getChildHtml('navigation-header');
+                            }
+                            ?>
+                        </div>
+
+                        <div class="navigation-mobile-container">
+                            <?php echo $block->getChildHtml('navigation.mobile'); ?>
+                        </div>
+
+                        <div class="search-header">
+                            <?php echo $block->getChildHtml('search-header'); ?>
+                        </div>
+
+                        
+                    </div>
+                </div>
+                <div class="col-xl-4 header-middle-right2">
+                    <div class="minicart-header">
+                            <div class="minicart-content">
+                                <?php echo $block->getChildHtml('cart-header'); ?>
+                            </div>
+                        </div>
+                </div>
+            </div>
+
+            <div class="header-categories">
+                <div class="hot-cat-wrapper" id="hot-cat-wrapper">
+                    <?php echo $block->getLayout()->createBlock('Magento\Cms\Block\Block')->setBlockId('header-categories-slider')->toHtml(); ?>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+function isVisibleInViewport(elem)
+{
+    var y = elem.offsetTop;
+    var height = elem.offsetHeight;
+
+    while ( elem = elem.offsetParent )
+        y += elem.offsetTop;
+
+    var maxHeight = y + height;
+    var isVisible = ( y < ( window.pageYOffset + window.innerHeight ) ) && ( maxHeight >= window.pageYOffset );
+    return isVisible; 
+
+}
+  window.addEventListener("scroll", (event) => {
+    let scroll = this.scrollY;
+    console.log(scroll);
+    var el = document.getElementById("logo_header_up");
+    if(isVisibleInViewport(el))
+    {
+        console.log("visible");
+        document.getElementById("hot-cat-wrapper").style.position = "absolute";
+        document.getElementById("hot-cat-wrapper").style.top = "3px";
+        document.getElementById("hot-cat-wrapper").style.width = "100%";
+    }
+    else
+    {
+        console.log("not visible");
+        document.getElementById("hot-cat-wrapper").style.position = "fixed";
+        document.getElementById("hot-cat-wrapper").style.top = "3px";
+        document.getElementById("hot-cat-wrapper").style.width = "calc(100% - 30px)";
+    }
+    
+    
+
+});
+    function closecart()
+    {
+        var cart_button = document.getElementsByClassName("showcart").item(0);
+        cart_button.click();
+    }
+    function openNav() {
+    var header_item = document.getElementsByClassName("header-minicart");
+     
+    if (document.getElementById("btn_click_div2"))
+	
+
+
+    if (header_item.length > 0)
+    {
+        header_item = document.getElementsByClassName("header-minicart").item(0);
+        var html = `<div style="float:left">
+                    <span style="line-height: 3.2rem;font-size: 2rem;font-weight: 500;">Winkelwagen</span>
+                </div>
+               <div style="float: right;width:150px">
+                    <button id="top-cart-btn-checkout2" type="button" style="float:left;margin-top:0px" class="button" style="background-color:#fff" onclick="goto_cart()">
+                        <span>Bestellen</span>
+                    </button>
+                    <a class="closebtn" onclick="closecart()" style="float:right;cursor:pointer">×</a>
+               </div>`;
+               
+        header_item.innerHTML = html;
+    }
+    
+    
+    var html2 = `<div class="flex flex-column mt-12">
+
+                <div class="flex flex-column mb-12">
+                    <button onclick="goto_cart()" id="top-cart-btn-checkout" type="button" class="button button--primary button--fw button--m" data-action="close">
+                        <span>Doorgaan met bestellen</span>
+                    </button>
+                    <button onclick="closecart()" class="button button--white mt-4:i button--fw button--m" style="margin-top:10px;" id="btn-minicart-close2" data-action="close">
+                        <span>Verder winkelen</span>
+                    </button>
+                </div>
+
+                <div class="flex flex-row flex-justify-center flex-items-center">
+                    <a id="top-cart-btn-empty-cart" style="text-decoration:underline;color:#4681ff !important;cursor:pointer">Winkelwagen legen</a>
+                    <span class="flex h-24 bg-gy-10 mr-16 ml-16" style="width: 1px;"></span>
+                    <a id="top-cart-btn-save-cart" style="text-decoration:underline;color:#4681ff !important;cursor:pointer">Bewaren voor later</a>
+                </div>
+
+                <div></div>
+            </div>`;
+            
+            
+    document.getElementById("minicart-widgets").innerHTML = html2; 
+document.getElementById("top-cart-btn-checkout").style.display = "block";
+document.getElementById("btn-minicart-close2").style.display = "block";    
+        
+    var width = document.body.clientWidth;
+    var height = document.body.clientHeight;
+
+    var modal_el = document.getElementById("div_top");
+  
+
+
+
+
+  
+  modal_el.style.width = (width - 380) + "px";
+  modal_el.style.height = height + "px";
+  modal_el.style.backgroundColor = "#000";
+  modal_el.style.opacity = "0.2";
+  modal_el.style.position = "absolute";
+  modal_el.style.top = "0";
+  modal_el.style.left = "0";
+  modal_el.style.zIndex = "99";
+  
+
+  
+}
+  
+
+function recalculate()
+{
+    var side_table = document.getElementById("mini-cart2");
+    if (side_table)
+    {
+        var items = side_table.getElementsByClassName("mini-cart-price");
+        var grand_total  = 0;
+        
+        for (var j = 0;j < items.length;j++)
+        {
+            var a_element = items.item(j).innerHTML;
+            a_element = a_element.replace("€&nbsp;","");
+            a_element = parseFloat(a_element);
+            
+            grand_total += a_element;
+            
+        }
+        document.getElementById("grand_total").innerHTML = "€ " + grand_total;
+    }
+    else
+    {
+        document.getElementById("grand_total").innerHTML = "€ 0";
+    }
+    
+}
+
+
+
+function closeNav() {
+    document.body.style.overflow = "auto";
+
+  
+  var modal_el = document.getElementById("div_top");
+  var width = document.body.clientWidth;
+  var height = document.body.clientHeight;
+  
+  modal_el.style.width = width + "px";
+  modal_el.style.height =  "0";
+  modal_el.style.backgroundColor = "#000";
+  modal_el.style.opacity = "1";
+  modal_el.style.position = "absolute";
+  modal_el.style.top = "0";
+  modal_el.style.left = "0";
+  modal_el.style.zIndex = "99";
+}
+</script>
+
+
+<script>
+    function goto_cart()
+    {
+        window.location.href =  location.protocol + '//' + location.hostname + '/checkout/#shipping';
+    }
+
+</script>
+<style>
+#minicart__footer
+{
+    position:absolute;
+    bottom:0;
+    padding-top: 10px;
+    border-top: 1px solid #ecec;
+}
+
+.sidenav {
+  height: 100%;
+  width:0;
+  position:fixed;
+  z-index:99999999;
+  top:0;
+  right:0;
+  background-color:#fff;
+  overflow-x:hidden;
+  padding-top:10px;
+  transition:all 0.5s;
+}
+.closebtn {
+  padding: 0px 18px 12px 8px;
+  text-decoration:none;
+  color: #818181;
+  font-size: 20px;
+  display: block;
+  transition: 0.3s;
+  float:right;
+}
+#top-cart-btn-checkout2
+{
+  
+    background-color: #fff !important;
+    color: #333 !important;
+    border: 1px solid #dede !important;
+    text-transform:capitalize !important;
+
+}
+#top-cart-btn-checkout
+{
+    text-transform:capitalize !important;
+    border-radius:10px !important;
+    background-color:#4681ff !important;
+}
+#btn-minicart-close2
+{
+    text-transform:capitalize !important;
+    border-radius:10px !important;
+}
+.minicart-items .product-item:last-child {
+    border-bottom: 1px solid #dede !important;
+}
+.minicart-wrapper .block-minicart li {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+}
+.svg-inline--fa {
+    display: inline-block;
+    font-size: inherit;
+    height: 2em;
+    overflow: visible;
+    vertical-align: -0.125em;
+}
+.text-warm-gray-500 {
+    color: #d7d1cc!important;
+}
+.svg-inline--fa.fa-w-12 {
+    width: .75em;
+}
+.btn .svg-inline--fa, .ncolor-footer>button .svg-inline--fa, .ncolor_btn .svg-inline--fa {
+    vertical-align: middle;
+}
+.card-body
+{
+    padding:0px !important;
+}
+.panel {
+    margin-bottom: 20px;
+    background-color: #fff;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    -webkit-box-shadow: 0 1px 1px rgb(0 0 0 / 5%);
+    box-shadow: 0 1px 1px rgb(0 0 0 / 5%);
+}
+.panel-default {
+    border-color: #ddd;
+}
+.panel-default>.panel-heading {
+    color: #333;
+    background-color: #f5f5f5;
+    border-color: #ddd;
+}
+.panel-heading {
+    padding: 10px 15px;
+    border-bottom: 1px solid transparent;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+}
+.panel-body {
+    padding: 15px;
+}
+.last_img_div
+{
+  width: 60px;
+}
+.last_img_div2
+{
+  width: 100px;
+}
+.last_img
+{
+  max-width: 50px;
+  max-height: 50px;
+
+}
+.table_left
+{
+  text-align: left;
+}
+.table_right
+{
+  text-align: right;
+}
+ .minicart_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: .1rem solid #ebebeb;
+    padding: 1.6rem 2.4rem;
+}
+
+#side_table th, #side_table td {
+    padding: 0.1em;
+    border-top:none !important;
+    border-left:none !important;
+    border-right:none !important;
+}
+.side_table_a1
+{
+    text-align:left;
+    font-weight:bold;
+    
+}
+.side_table_a2
+{
+    text-align:right;
+ 
+    
+}
+.side_table_a2 a
+{
+  margin-right: 10px;
+}
+</style>

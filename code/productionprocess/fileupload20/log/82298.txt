@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82298","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/82298\/cb59df8b-92fc-43ab-b217-352c833d144c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cb59df8b-92fc-43ab-b217-352c833d144c\/cb59df8b-92fc-43ab-b217-352c833d144c.jpg\",\"size\":\"74.3 KB\",\"qty\":\"110\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag_2250x1500_04.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46016","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/46016\/44b44464-b90b-4126-b7c5-c8c8cea96b46.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/44b44464-b90b-4126-b7c5-c8c8cea96b46.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Logo-play-and-join-CMYK_01-ORIGINEEL.png<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 39cm<\/a>\",\"li_height\":\"<a>Height : 15cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

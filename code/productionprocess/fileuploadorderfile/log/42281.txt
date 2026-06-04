@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42281","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42281\/3195de4f-50ab-462f-98a1-7a8da86ffce0.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/3195de4f-50ab-462f-98a1-7a8da86ffce0\/3195de4f-50ab-462f-98a1-7a8da86ffce0.jpg\",\"size\":\"71.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Merle 25.pdf<\/a>\",\"li_size\":\"<a>Size : 67.83MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

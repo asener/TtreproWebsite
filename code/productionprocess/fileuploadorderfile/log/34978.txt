@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34978","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/22156e69-a757-4837-8817-ea06e9641939\/file\/34978-snellermedia-0-22156e69-a757-4837-8817-ea06e9641939.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/22156e69-a757-4837-8817-ea06e9641939\/thumbnail\/34978-snellermedia-0-22156e69-a757-4837-8817-ea06e9641939.jpg\",\"size\":\"60.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Rinus.jpg<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 10.82<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

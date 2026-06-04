@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96398","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5991\/96398\/9d8f4201-2e14-4e18-b923-902258710c23.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9d8f4201-2e14-4e18-b923-902258710c23\/9d8f4201-2e14-4e18-b923-902258710c23.jpg\",\"size\":\"8.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 12 CBS Regenboog banner 3x1m   10mm_HR-26.pdf<\/a>\",\"li_size\":\"<a>Size : 7.74MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

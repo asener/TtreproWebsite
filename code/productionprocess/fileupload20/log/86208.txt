@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86208","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6043\/86208\/dfdb5a4e-cc1e-46c1-b7e9-b08526aaba56.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/dfdb5a4e-cc1e-46c1-b7e9-b08526aaba56\/dfdb5a4e-cc1e-46c1-b7e9-b08526aaba56.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KERSTPOSTER.pdf<\/a>\",\"li_size\":\"<a>Size : 272.26MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

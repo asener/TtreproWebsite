@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78391","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1430e181-2835-45b0-a54c-1a4fb49f7daa\/file\/78391-ttrepro-5901-1430e181-2835-45b0-a54c-1a4fb49f7daa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/1430e181-2835-45b0-a54c-1a4fb49f7daa\/thumbnail\/78391-ttrepro-5901-1430e181-2835-45b0-a54c-1a4fb49f7daa_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Verlichte_Kersttrucks_doek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.45MB<\/a>\",\"li_width\":\"<a>Width : 339.48cm<\/a>\",\"li_height\":\"<a>Height : 175.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

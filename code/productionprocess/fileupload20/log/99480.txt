@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99480","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/99480\/7e3d2f36-d8a7-4ef9-a131-d04e9e905ec0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7e3d2f36-d8a7-4ef9-a131-d04e9e905ec0\/7e3d2f36-d8a7-4ef9-a131-d04e9e905ec0.jpg\",\"size\":\"1.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2261771_SHL_mastvlag 150x225FCC__SSC dag.pdf<\/a>\",\"li_size\":\"<a>Size : 1.81MB<\/a>\",\"li_width\":\"<a>Width : 225cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

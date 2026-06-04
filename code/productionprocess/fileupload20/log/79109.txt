@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79109","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/c13076da-da32-4832-ad53-b5bf63218153\/file\/c13076da-da32-4832-ad53-b5bf63218153_0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/c13076da-da32-4832-ad53-b5bf63218153\/thumbnail\/c13076da-da32-4832-ad53-b5bf63218153_0.jpg\",\"size\":\"2.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Behangwand_vera_print.pdf<\/a>\",\"li_size\":\"<a>Size : 2.24MB<\/a>\",\"li_width\":\"<a>Width : 274.99cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

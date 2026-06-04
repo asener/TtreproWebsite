@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99041","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/99041\/0c104ad2-485e-401d-8a5c-95056284d231.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0c104ad2-485e-401d-8a5c-95056284d231\/0c104ad2-485e-401d-8a5c-95056284d231.jpg\",\"size\":\"4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Hilversum Brede Brugklas 330x85cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 3.81MB<\/a>\",\"li_width\":\"<a>Width : 330cm<\/a>\",\"li_height\":\"<a>Height : 85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

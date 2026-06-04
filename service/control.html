@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+  
+<div id="div_aud">
+  
+  </div>  
+  
+
+<button onclick="playAudio()">
+  Play
+  </button>
+  <script>
+      control();
+
+      function playAudio(order,invoice) {
+      
+          
+        
+          
+		  if (order == 'yes')
+		  {
+		  var html = `<audio id="myAudio" controls >
+                            <source src="new_order.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                      </audio>`;
+			document.getElementById("div_aud").innerHTML = html;		  
+				var x = document.getElementById("myAudio");
+				x.play();
+		  }
+          if (invoice == 'yes')
+		  {
+		   var html = `<audio id="myAudio" controls >
+                            <source src="new_invoice.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                      </audio>`;
+			document.getElementById("div_aud").innerHTML = html;		  
+				var x = document.getElementById("myAudio");
+				x.play();
+				
+			
+		  }
+      }
+
+      
+    
+      function control()
+    {
+      jQuery.get("https://ttrepro.nl/productionprocess/index/control", function(data, status){
+        console.log(data);
+        if (data)
+        {
+            var json = JSON.parse(data);
+            var stat = json.stat;
+            if (stat == "ok")
+            {
+                var order = json.new_order;
+				var invoice = json.new_invoice;
+                if (order == 'yes')
+                {
+                    playAudio('yes','no');
+					
+                } 
+				if (invoice == 'yes')
+                {
+                    playAudio('no','yes');
+                } 	
+            }
+        }
+        
+        
+        
+        
+        
+      });
+    }
+    
+    setInterval(function(){location.reload()},60000);
+    
+    
+  </script>
+</body>
+</html>

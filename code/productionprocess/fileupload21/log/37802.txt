@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37802","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1477c5-4b47-43ac-81cc-fa6959aabbcc\/file\/37802-snellermedia-6120-df1477c5-4b47-43ac-81cc-fa6959aabbcc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/df1477c5-4b47-43ac-81cc-fa6959aabbcc\/thumbnail\/37802-snellermedia-6120-df1477c5-4b47-43ac-81cc-fa6959aabbcc_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Connie.pdf<\/a>\",\"li_size\":\"<a>Size : 0.83MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"44022","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44022\/b241e458-b7be-4c52-a50e-078bcec582b4.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/b241e458-b7be-4c52-a50e-078bcec582b4.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Koala.jpg<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44022","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44022\/b241e458-b7be-4c52-a50e-078bcec582b4.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/b241e458-b7be-4c52-a50e-078bcec582b4.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Koala.jpg<\/a>\",\"li_size\":\"<a>Size : 0.74MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"44022","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/44022\/e429d810-3c06-455b-b906-384ed87f6628.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/e429d810-3c06-455b-b906-384ed87f6628.jpg\",\"size\":\"0,8 \u041c\u0411\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0418\u043c\u044f: \u041a\u043e\u0430\u043b\u0430.jpg<\/font><\/font><\/a>\",\"li_size\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0420\u0430\u0437\u043c\u0435\u0440: 0,74 \u041c\u0411.<\/font><\/font><\/a>\",\"li_width\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0428\u0438\u0440\u0438\u043d\u0430: 100 \u0441\u043c<\/font><\/font><\/a>\",\"li_height\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0412\u044b\u0441\u043e\u0442\u0430: 200 \u0441\u043c<\/font><\/font><\/a>\",\"li_dpi\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435: 72<\/font><\/font><\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

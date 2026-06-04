@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78010","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a0aca216-2b83-4b19-a9fb-937a4260090f\/file\/78010-ttrepro-5683-a0aca216-2b83-4b19-a9fb-937a4260090f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/a0aca216-2b83-4b19-a9fb-937a4260090f\/thumbnail\/78010-ttrepro-5683-a0aca216-2b83-4b19-a9fb-937a4260090f_0.jpg\",\"size\":\"5.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Oud Stramien 85x380Large band.pdf<\/a>\",\"li_size\":\"<a>Size : 4.49MB<\/a>\",\"li_width\":\"<a>Width : 100.37cm<\/a>\",\"li_height\":\"<a>Height : 392.36cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

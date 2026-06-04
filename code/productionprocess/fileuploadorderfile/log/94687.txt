@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94687","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9077\/94687\/808c73b3-6d1a-41e5-84ce-ff54d40193eb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/808c73b3-6d1a-41e5-84ce-ff54d40193eb\/808c73b3-6d1a-41e5-84ce-ff54d40193eb.jpg\",\"size\":\"2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tum baskilar.pdf<\/a>\",\"li_size\":\"<a>Size : 1.89MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

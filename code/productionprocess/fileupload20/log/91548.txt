@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91548","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5835\/91548\/70e468ea-273c-4f50-963c-b949e99774c3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/70e468ea-273c-4f50-963c-b949e99774c3\/70e468ea-273c-4f50-963c-b949e99774c3.jpg\",\"size\":\"1.4 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DRECHER2.pdf<\/a>\",\"li_size\":\"<a>Size : 1315.12MB<\/a>\",\"li_width\":\"<a>Width : 1060cm<\/a>\",\"li_height\":\"<a>Height : 178cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

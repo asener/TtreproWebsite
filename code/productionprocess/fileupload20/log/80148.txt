@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80148","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/80148\/2583c5e0-ea78-41ff-915e-711badf21987.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2583c5e0-ea78-41ff-915e-711badf21987\/2583c5e0-ea78-41ff-915e-711badf21987.jpg\",\"size\":\"48.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : boortje 11 doek 2070x1400mm.pdf<\/a>\",\"li_size\":\"<a>Size : 46.17MB<\/a>\",\"li_width\":\"<a>Width : 207cm<\/a>\",\"li_height\":\"<a>Height : 140cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

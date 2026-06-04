@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79706","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5964\/79706\/c52c6aeb-f7af-4cc1-9ba9-40cac0c7b47c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c52c6aeb-f7af-4cc1-9ba9-40cac0c7b47c\/c52c6aeb-f7af-4cc1-9ba9-40cac0c7b47c.jpg\",\"size\":\"93 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sordile doek 200x200.pdf<\/a>\",\"li_size\":\"<a>Size : 88.68MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

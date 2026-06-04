@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76927","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/51f54c18-82f9-4e14-819d-8328de44bec8\/file\/76927-ttrepro-5276-51f54c18-82f9-4e14-819d-8328de44bec8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/51f54c18-82f9-4e14-819d-8328de44bec8\/thumbnail\/76927-ttrepro-5276-51f54c18-82f9-4e14-819d-8328de44bec8_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20230711-Banier buiten-100x300 cm-zonder afloop-HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.39MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

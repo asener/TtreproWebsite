@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35889","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3be18fb0-cb6d-43b3-bd73-4bda0af342db\/file\/35889-snellermedia-5715-3be18fb0-cb6d-43b3-bd73-4bda0af342db.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3be18fb0-cb6d-43b3-bd73-4bda0af342db\/thumbnail\/35889-snellermedia-5715-3be18fb0-cb6d-43b3-bd73-4bda0af342db.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : poort coctailkaart.jpg<\/a>\",\"li_size\":\"<a>Size : 97.62MB<\/a>\",\"li_width\":\"<a>Width : 94cm<\/a>\",\"li_height\":\"<a>Height : 344.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 200.01<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

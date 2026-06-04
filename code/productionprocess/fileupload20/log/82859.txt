@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82859","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6122\/82859\/ffa3696b-aee6-49e4-a4d6-137b3c3a3ac6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ffa3696b-aee6-49e4-a4d6-137b3c3a3ac6\/ffa3696b-aee6-49e4-a4d6-137b3c3a3ac6.jpg\",\"size\":\"53.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LICHTFRAME SAMBA.pdf<\/a>\",\"li_size\":\"<a>Size : 51.13MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

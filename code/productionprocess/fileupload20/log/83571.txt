@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83571","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/83571\/32f7a87a-a176-4219-b33f-78140d98a59f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/32f7a87a-a176-4219-b33f-78140d98a59f\/32f7a87a-a176-4219-b33f-78140d98a59f.jpg\",\"size\":\"2.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_Majoor_EK.pdf<\/a>\",\"li_size\":\"<a>Size : 2.38MB<\/a>\",\"li_width\":\"<a>Width : 480cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77227","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/61732d1f-1f87-4f74-a3cd-cadcd2ed6ca7\/file\/77227-ttrepro-5701-61732d1f-1f87-4f74-a3cd-cadcd2ed6ca7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/61732d1f-1f87-4f74-a3cd-cadcd2ed6ca7\/thumbnail\/77227-ttrepro-5701-61732d1f-1f87-4f74-a3cd-cadcd2ed6ca7_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Elka Voetbalbanner 250x120cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 253.05cm<\/a>\",\"li_height\":\"<a>Height : 123.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

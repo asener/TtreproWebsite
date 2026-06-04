@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80182","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5557\/80182\/edf7aa6d-282e-4406-a108-693cd8cb27ca.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/edf7aa6d-282e-4406-a108-693cd8cb27ca\/edf7aa6d-282e-4406-a108-693cd8cb27ca.jpg\",\"size\":\"0.3 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1471_2021_10_12_10_16_24_age_beachflag_75260_pdf_pdf.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 75cm<\/a>\",\"li_height\":\"<a>Height : 260cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

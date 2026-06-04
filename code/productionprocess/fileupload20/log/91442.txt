@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/91442\/24b8a16c-3791-4fa4-a4c6-673e368d6ac4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/24b8a16c-3791-4fa4-a4c6-673e368d6ac4\/24b8a16c-3791-4fa4-a4c6-673e368d6ac4.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : STAM_2025_Founders_Spandoek900x200cm_10%_GeenAfloop_MetZwarteSnijlijn_1x.pdf<\/a>\",\"li_size\":\"<a>Size : 1.15MB<\/a>\",\"li_width\":\"<a>Width : 900cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

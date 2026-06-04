@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35044","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18fd3997-f03b-4e1d-8127-8ef0c0727fbe\/file\/35044-snellermedia-0-18fd3997-f03b-4e1d-8127-8ef0c0727fbe.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/18fd3997-f03b-4e1d-8127-8ef0c0727fbe\/thumbnail\/35044-snellermedia-0-18fd3997-f03b-4e1d-8127-8ef0c0727fbe.jpg\",\"size\":\"50.6 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wjmmt.png<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 600cm<\/a>\",\"li_height\":\"<a>Height : 20.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 18.33<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

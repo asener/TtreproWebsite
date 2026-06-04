@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95397","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/95397\/89f08e2b-0b39-4cef-9eed-3042a53a9b8e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/89f08e2b-0b39-4cef-9eed-3042a53a9b8e\/89f08e2b-0b39-4cef-9eed-3042a53a9b8e.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Trench Fat Moose Backlight 1400x2400.pdf<\/a>\",\"li_size\":\"<a>Size : 2.7MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

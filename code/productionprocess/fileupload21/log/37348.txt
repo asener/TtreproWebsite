@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c1fb24c-dd51-49d8-9058-a96e6e786a51\/file\/37348-snellermedia-0-1c1fb24c-dd51-49d8-9058-a96e6e786a51.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c1fb24c-dd51-49d8-9058-a96e6e786a51\/thumbnail\/37348-snellermedia-0-1c1fb24c-dd51-49d8-9058-a96e6e786a51.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sinterklaas 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 102.56cm<\/a>\",\"li_dpi\":\"<a>Dpi : 14.86<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c1fb24c-dd51-49d8-9058-a96e6e786a51\/file\/37348-snellermedia-0-1c1fb24c-dd51-49d8-9058-a96e6e786a51.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/1c1fb24c-dd51-49d8-9058-a96e6e786a51\/thumbnail\/37348-snellermedia-0-1c1fb24c-dd51-49d8-9058-a96e6e786a51.jpg\",\"size\":\"0.1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : sinterklaas 2.jpg<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 102.56cm<\/a>\",\"li_dpi\":\"<a>Dpi : 14.86<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

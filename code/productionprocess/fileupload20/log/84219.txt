@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84219","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/84219\/a66e2e8c-254b-42ac-96e1-7f5ffedf2698.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/a66e2e8c-254b-42ac-96e1-7f5ffedf2698\/a66e2e8c-254b-42ac-96e1-7f5ffedf2698.jpg\",\"size\":\"25 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : De Boer - Noordwest Ziekenhuis - Behang Kinderpoli - 2700x1450mm.pdf<\/a>\",\"li_size\":\"<a>Size : 23.87MB<\/a>\",\"li_width\":\"<a>Width : 270cm<\/a>\",\"li_height\":\"<a>Height : 145cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

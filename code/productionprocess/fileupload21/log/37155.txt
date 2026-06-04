@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/file\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/thumbnail\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"size\":\"1.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.jpg<\/a>\",\"li_size\":\"<a>Size : 1.24MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 38.25<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/file\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/thumbnail\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"size\":\"1.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.jpg<\/a>\",\"li_size\":\"<a>Size : 1.24MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 38.25<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37155","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/file\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/097b6459-4a78-44e7-a856-663127602193\/thumbnail\/37155-snellermedia-0-097b6459-4a78-44e7-a856-663127602193.jpg\",\"size\":\"1.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.jpg<\/a>\",\"li_size\":\"<a>Size : 1.24MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 400cm<\/a>\",\"li_dpi\":\"<a>Dpi : 38.25<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

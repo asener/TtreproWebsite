@@ -1,0 +1,10 @@
+-----------------
+{"qid":"95931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9097\/95931\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7.jpg\",\"size\":\"6.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekwerkbanner_apenspeeltuin.pdf<\/a>\",\"li_size\":\"<a>Size : 5.92MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"95931","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9097\/95931\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7\/8e7feee0-a3a2-4577-bbf2-89b5f01e72e7.jpg\",\"size\":\"6.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekwerkbanner_apenspeeltuin.pdf<\/a>\",\"li_size\":\"<a>Size : 5.92MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

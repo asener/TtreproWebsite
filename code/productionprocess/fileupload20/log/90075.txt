@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90075","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90075\/115eeb28-24b9-4319-b846-203fcea94e94.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/115eeb28-24b9-4319-b846-203fcea94e94\/115eeb28-24b9-4319-b846-203fcea94e94.jpg\",\"size\":\"43.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : H2-A - SP - 2860X2545.pdf<\/a>\",\"li_size\":\"<a>Size : 41.76MB<\/a>\",\"li_width\":\"<a>Width : 286cm<\/a>\",\"li_height\":\"<a>Height : 254.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

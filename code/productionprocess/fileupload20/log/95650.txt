@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95650","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/95650\/be8cefce-5420-4e44-ac56-305948e64d17.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/be8cefce-5420-4e44-ac56-305948e64d17\/be8cefce-5420-4e44-ac56-305948e64d17.jpg\",\"size\":\"2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2260063_Feyenoord_Straightflag_80x220cm_Links.pdf<\/a>\",\"li_size\":\"<a>Size : 1.92MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

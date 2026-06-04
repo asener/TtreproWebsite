@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38040","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f1841dcd-6e37-4d50-bd46-0b5d60016270\/file\/38040-snellermedia-6336-f1841dcd-6e37-4d50-bd46-0b5d60016270_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f1841dcd-6e37-4d50-bd46-0b5d60016270\/thumbnail\/38040-snellermedia-6336-f1841dcd-6e37-4d50-bd46-0b5d60016270_0.jpg\",\"size\":\"3.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : we-are-looking-for-you-rollups-90x200-marketing.pdf<\/a>\",\"li_size\":\"<a>Size : 3.51MB<\/a>\",\"li_width\":\"<a>Width : 94.02cm<\/a>\",\"li_height\":\"<a>Height : 204.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

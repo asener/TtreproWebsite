@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34401","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bf0e6683-5248-48d4-8b19-62323eb8e514\/file\/34401-snellermedia-0-bf0e6683-5248-48d4-8b19-62323eb8e514_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bf0e6683-5248-48d4-8b19-62323eb8e514\/thumbnail\/34401-snellermedia-0-bf0e6683-5248-48d4-8b19-62323eb8e514_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : emma spandoek .pdf<\/a>\",\"li_size\":\"<a>Size : 0.26MB<\/a>\",\"li_width\":\"<a>Width : 250.01cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"98281","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9124\/98281\/09c8af95-8bce-4980-9a90-255889aca415.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/09c8af95-8bce-4980-9a90-255889aca415.jpg\",\"size\":\"16.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Prijslijst Banner Koningsdag.png<\/a>\",\"li_size\":\"<a>Size : 15.59MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45430","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/12142\/45430\/fb64f251-8f27-4193-b184-fed051dcad01.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/fb64f251-8f27-4193-b184-fed051dcad01\/fb64f251-8f27-4193-b184-fed051dcad01.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Confluent-Sponsor-Banners-850mm x 2060mm Retractable Banner.pdf<\/a>\",\"li_size\":\"<a>Size : 1.41MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

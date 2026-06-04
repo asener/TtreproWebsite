@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77141","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5b2ba566-364d-45b7-bacc-6c4580d15e97\/file\/77141-ttrepro-5344-5b2ba566-364d-45b7-bacc-6c4580d15e97_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/5b2ba566-364d-45b7-bacc-6c4580d15e97\/thumbnail\/77141-ttrepro-5344-5b2ba566-364d-45b7-bacc-6c4580d15e97_0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GT24_Hekbanner-338x174cm.pdf<\/a>\",\"li_size\":\"<a>Size : 96.47MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

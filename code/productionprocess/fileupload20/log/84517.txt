@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84517","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/84517\/202ff792-4ac0-4b37-9a36-943e7f92b304.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/202ff792-4ac0-4b37-9a36-943e7f92b304\/202ff792-4ac0-4b37-9a36-943e7f92b304.jpg\",\"size\":\"0.6 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 6 x meshdoek Nijhof 195x95cm ringen om de 50 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.59MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

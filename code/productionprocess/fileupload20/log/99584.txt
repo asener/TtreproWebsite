@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99584","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/99584\/0ec2ce38-3a8b-439c-8c57-41f6fb3f6b7b.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0ec2ce38-3a8b-439c-8c57-41f6fb3f6b7b\/0ec2ce38-3a8b-439c-8c57-41f6fb3f6b7b.jpg\",\"size\":\"0.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : V1_Banieren-Drukklaar (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.65MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

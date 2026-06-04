@@ -1,0 +1,15 @@
+-----------------
+{"qid":"37245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/file\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/thumbnail\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.jpg\",\"size\":\"8.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Use Case 15.pdf<\/a>\",\"li_size\":\"<a>Size : 7.9MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/file\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/thumbnail\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.jpg\",\"size\":\"8.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Use Case 15.pdf<\/a>\",\"li_size\":\"<a>Size : 7.9MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37245","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/file\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/d77e6c2d-c493-472e-88c2-318910414f5c\/thumbnail\/37245-snellermedia-0-d77e6c2d-c493-472e-88c2-318910414f5c_0.jpg\",\"size\":\"9.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Use Case 15.pdf<\/a>\",\"li_size\":\"<a>Size : 7.9MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38568","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3e9cf459-8f6b-492c-9909-8eba1f67aad1\/file\/3e9cf459-8f6b-492c-9909-8eba1f67aad1.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/file2\/snellermedia\/3e9cf459-8f6b-492c-9909-8eba1f67aad1\/thumbnail\/3e9cf459-8f6b-492c-9909-8eba1f67aad1.jpg\",\"size\":\"41.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BANNER 85.200.jpg<\/a>\",\"li_size\":\"<a>Size : 39.17MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 235.29cm<\/a>\",\"li_dpi\":\"<a>Dpi : 252.91<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

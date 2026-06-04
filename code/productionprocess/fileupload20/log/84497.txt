@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84497","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8875\/84497\/34285d70-7d45-47ca-9068-195bfde11754.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/34285d70-7d45-47ca-9068-195bfde11754\/34285d70-7d45-47ca-9068-195bfde11754.jpg\",\"size\":\"8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Entree_middegraarde.pdf<\/a>\",\"li_size\":\"<a>Size : 7.67MB<\/a>\",\"li_width\":\"<a>Width : 360cm<\/a>\",\"li_height\":\"<a>Height : 120cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78904","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2316b2a4-8c3b-470b-8a68-d2416e241a25\/file\/78904-ttrepro-6315-2316b2a4-8c3b-470b-8a68-d2416e241a25_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/2316b2a4-8c3b-470b-8a68-d2416e241a25\/thumbnail\/78904-ttrepro-6315-2316b2a4-8c3b-470b-8a68-d2416e241a25_0.jpg\",\"size\":\"0.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek_IronNutrition2023-2120x710_1op1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.82MB<\/a>\",\"li_width\":\"<a>Width : 211.98cm<\/a>\",\"li_height\":\"<a>Height : 71.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

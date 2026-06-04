@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87169","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5882\/87169\/9012dcb4-3ade-4017-9d07-31181d7e5a07.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/9012dcb4-3ade-4017-9d07-31181d7e5a07\/9012dcb4-3ade-4017-9d07-31181d7e5a07.jpg\",\"size\":\"0.5 MB\",\"qty\":\"12\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BR002_Banier_1000x3000_Versie2_def_hr.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

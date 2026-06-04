@@ -1,0 +1,10 @@
+-----------------
+{"qid":"46137","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/13125\/46137\/1744f6f1-d9e8-455c-a2b1-21caab461424.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/1744f6f1-d9e8-455c-a2b1-21caab461424\/1744f6f1-d9e8-455c-a2b1-21caab461424.jpg\",\"size\":\"4.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DuCare_roll-up_banner_1x2M-2024_FINAL_04.pdf<\/a>\",\"li_size\":\"<a>Size : 4.37MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"46137","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/13125\/46137\/1744f6f1-d9e8-455c-a2b1-21caab461424.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/1744f6f1-d9e8-455c-a2b1-21caab461424\/1744f6f1-d9e8-455c-a2b1-21caab461424.jpg\",\"size\":\"4.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DuCare_roll-up_banner_1x2M-2024_FINAL_04.pdf<\/a>\",\"li_size\":\"<a>Size : 4.37MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

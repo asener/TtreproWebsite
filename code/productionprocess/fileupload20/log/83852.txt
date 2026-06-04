@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83852","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6324\/83852\/421dd76e-3555-48f4-8740-e3180c218aa3.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/421dd76e-3555-48f4-8740-e3180c218aa3\/421dd76e-3555-48f4-8740-e3180c218aa3.jpg\",\"size\":\"48.9 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Anatolia_Festijn (1).pdf<\/a>\",\"li_size\":\"<a>Size : 46.68MB<\/a>\",\"li_width\":\"<a>Width : 118cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

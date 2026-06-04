@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77343","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfe96364-9af0-4878-a4fb-48e15c765183\/file\/77343-ttrepro-5592-bfe96364-9af0-4878-a4fb-48e15c765183_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bfe96364-9af0-4878-a4fb-48e15c765183\/thumbnail\/77343-ttrepro-5592-bfe96364-9af0-4878-a4fb-48e15c765183_0.jpg\",\"size\":\"1.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Levent Borek poster 118,5 x 88 copy.pdf<\/a>\",\"li_size\":\"<a>Size : 0.98MB<\/a>\",\"li_width\":\"<a>Width : 8.78cm<\/a>\",\"li_height\":\"<a>Height : 11.85cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

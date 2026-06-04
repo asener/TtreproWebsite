@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79381","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6193\/79381\/0dfa41d9-71d8-45e9-9b5b-731ff4239411.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0dfa41d9-71d8-45e9-9b5b-731ff4239411\/0dfa41d9-71d8-45e9-9b5b-731ff4239411.jpg\",\"size\":\"17.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Barbershop ilyas.pdf<\/a>\",\"li_size\":\"<a>Size : 17.06MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

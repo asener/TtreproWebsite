@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83483","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5921\/83483\/2375de10-5681-46a6-9897-410832404712.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2375de10-5681-46a6-9897-410832404712\/2375de10-5681-46a6-9897-410832404712.jpg\",\"size\":\"8.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SLUIZ ROAD BANNER CITIES 178X478.pdf<\/a>\",\"li_size\":\"<a>Size : 7.85MB<\/a>\",\"li_width\":\"<a>Width : 178cm<\/a>\",\"li_height\":\"<a>Height : 478cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

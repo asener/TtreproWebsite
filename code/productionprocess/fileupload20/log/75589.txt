@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75589","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/aab14a43-6b5d-45fc-be01-c0f4e874b87e\/file\/75589-ttrepro-6328-aab14a43-6b5d-45fc-be01-c0f4e874b87e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/aab14a43-6b5d-45fc-be01-c0f4e874b87e\/thumbnail\/75589-ttrepro-6328-aab14a43-6b5d-45fc-be01-c0f4e874b87e_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"50\",\"pms_textarea\":\"PMS 288\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 50x Bouwhekdoek Cartesius.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 331.47cm<\/a>\",\"li_height\":\"<a>Height : 171.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83990","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/83990\/23d7253a-10b7-419f-8f09-36bf695ee482.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/23d7253a-10b7-419f-8f09-36bf695ee482\/23d7253a-10b7-419f-8f09-36bf695ee482.jpg\",\"size\":\"4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beachflag W print 80x315.pdf<\/a>\",\"li_size\":\"<a>Size : 3.78MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

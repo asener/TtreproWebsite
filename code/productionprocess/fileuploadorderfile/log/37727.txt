@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37727","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2e05050d-19f1-4f97-a4f6-1f855a8778d5\/file\/37727-snellermedia-0-2e05050d-19f1-4f97-a4f6-1f855a8778d5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/2e05050d-19f1-4f97-a4f6-1f855a8778d5\/thumbnail\/37727-snellermedia-0-2e05050d-19f1-4f97-a4f6-1f855a8778d5_0.jpg\",\"size\":\"30.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drankenbord 2023.pdf<\/a>\",\"li_size\":\"<a>Size : 29.24MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

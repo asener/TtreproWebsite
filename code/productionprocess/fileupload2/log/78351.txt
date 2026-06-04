@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78351","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5204632-d538-4a8b-8e2a-84804ce82bfa\/file\/78351-ttrepro-5701-f5204632-d538-4a8b-8e2a-84804ce82bfa_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f5204632-d538-4a8b-8e2a-84804ce82bfa\/thumbnail\/78351-ttrepro-5701-f5204632-d538-4a8b-8e2a-84804ce82bfa_0.jpg\",\"size\":\"64.2 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Peppelkade Vlag 100x300cm-2019 BYD V1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.05MB<\/a>\",\"li_width\":\"<a>Width : 101.67cm<\/a>\",\"li_height\":\"<a>Height : 301.66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

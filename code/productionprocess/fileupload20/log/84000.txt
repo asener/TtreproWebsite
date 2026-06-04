@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84000","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/84000\/11d608ed-8c2b-414b-b778-741a44026bdf.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/11d608ed-8c2b-414b-b778-741a44026bdf\/11d608ed-8c2b-414b-b778-741a44026bdf.jpg\",\"size\":\"27 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VRIJ_SUMM_A0.pdf<\/a>\",\"li_size\":\"<a>Size : 25.73MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

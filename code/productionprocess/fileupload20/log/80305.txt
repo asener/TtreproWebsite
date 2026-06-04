@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80305","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6359\/80305\/da79115c-ca9c-49e1-b47e-a76a3af3f56f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/da79115c-ca9c-49e1-b47e-a76a3af3f56f\/da79115c-ca9c-49e1-b47e-a76a3af3f56f.jpg\",\"size\":\"0.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : vlagg.pdf<\/a>\",\"li_size\":\"<a>Size : 0.85MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 220cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

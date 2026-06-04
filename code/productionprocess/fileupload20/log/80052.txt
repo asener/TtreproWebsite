@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80052","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5525\/80052\/3db27910-8a2d-45d0-b74f-e9eefd80cea9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3db27910-8a2d-45d0-b74f-e9eefd80cea9\/3db27910-8a2d-45d0-b74f-e9eefd80cea9.jpg\",\"size\":\"6.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwhekbanner_338x174cm_deheerenmeester.pdf<\/a>\",\"li_size\":\"<a>Size : 5.82MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88423","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/88423\/2d5940e6-b8f3-46e9-bfb0-f2e9a12bf3ba.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2d5940e6-b8f3-46e9-bfb0-f2e9a12bf3ba\/2d5940e6-b8f3-46e9-bfb0-f2e9a12bf3ba.jpg\",\"size\":\"10.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags MQIV solas cover IMO.pdf<\/a>\",\"li_size\":\"<a>Size : 9.93MB<\/a>\",\"li_width\":\"<a>Width : 17cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

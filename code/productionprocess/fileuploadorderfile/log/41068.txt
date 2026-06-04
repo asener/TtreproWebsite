@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41068","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/41068\/43bd43be-8604-4173-8db5-9865b497ed67.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/43bd43be-8604-4173-8db5-9865b497ed67.jpg\",\"size\":\"1.1 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 20181015 Logo Joordens groot formaat.jpg<\/a>\",\"li_size\":\"<a>Size : 1.03MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

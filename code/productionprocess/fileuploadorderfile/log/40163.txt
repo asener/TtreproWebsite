@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40163","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/40163\/f34e95c1-bf4b-4d80-8c23-c72231ee0943.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/f34e95c1-bf4b-4d80-8c23-c72231ee0943\/f34e95c1-bf4b-4d80-8c23-c72231ee0943.jpg\",\"size\":\"37.8 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nextquetation banner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 202.6cm<\/a>\",\"li_height\":\"<a>Height : 38cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78226","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90bf3e24-89cf-477e-a263-916787d5cdd1\/file\/78226-ttrepro-6056-90bf3e24-89cf-477e-a263-916787d5cdd1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/90bf3e24-89cf-477e-a263-916787d5cdd1\/thumbnail\/78226-ttrepro-6056-90bf3e24-89cf-477e-a263-916787d5cdd1_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier100x300cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.3MB<\/a>\",\"li_width\":\"<a>Width : 101.99cm<\/a>\",\"li_height\":\"<a>Height : 302.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90835","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8832\/90835\/883eb92d-f206-4d36-9f3d-f86bbbfa0e7a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/883eb92d-f206-4d36-9f3d-f86bbbfa0e7a\/883eb92d-f206-4d36-9f3d-f86bbbfa0e7a.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : NielsFitClass_Straightflag_80x315cm_Rechts.pdf<\/a>\",\"li_size\":\"<a>Size : 0.17MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

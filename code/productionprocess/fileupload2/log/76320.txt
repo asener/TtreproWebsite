@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76320","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/74783eb9-4463-434f-b6b6-1aee7ca054a7\/file\/76320-ttrepro-6314-74783eb9-4463-434f-b6b6-1aee7ca054a7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/74783eb9-4463-434f-b6b6-1aee7ca054a7\/thumbnail\/76320-ttrepro-6314-74783eb9-4463-434f-b6b6-1aee7ca054a7_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"PMS 354C\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : greenscreen-aanhangerdoek.pdf<\/a>\",\"li_size\":\"<a>Size : 0.28MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 179.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

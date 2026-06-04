@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80855","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80855\/cded106b-69ea-43d0-a2da-5ec096f27afa.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/cded106b-69ea-43d0-a2da-5ec096f27afa\/cded106b-69ea-43d0-a2da-5ec096f27afa.jpg\",\"size\":\"62.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 1 x frontlit 7250-3600 -  Recreatie BAKO.pdf<\/a>\",\"li_size\":\"<a>Size : 59.69MB<\/a>\",\"li_width\":\"<a>Width : 725cm<\/a>\",\"li_height\":\"<a>Height : 360cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

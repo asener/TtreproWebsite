@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76874","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7957d69e-dd77-4884-878c-e0c74c20ff03\/file\/76874-ttrepro-5701-7957d69e-dd77-4884-878c-e0c74c20ff03_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7957d69e-dd77-4884-878c-e0c74c20ff03\/thumbnail\/76874-ttrepro-5701-7957d69e-dd77-4884-878c-e0c74c20ff03_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ODF_logo_horizontaa spandoek 215x72.pdf<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 214.98cm<\/a>\",\"li_height\":\"<a>Height : 72cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

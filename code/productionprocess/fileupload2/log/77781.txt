@@ -1,0 +1,10 @@
+-----------------
+{"qid":"77781","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cc20d3b-2e89-42bf-9a19-82c25bcc95ce\/file\/77781-ttrepro-5800-0cc20d3b-2e89-42bf-9a19-82c25bcc95ce_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cc20d3b-2e89-42bf-9a19-82c25bcc95ce\/thumbnail\/77781-ttrepro-5800-0cc20d3b-2e89-42bf-9a19-82c25bcc95ce_0.jpg\",\"size\":\"44.4 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BEACHFLAG-10days.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 69.99cm<\/a>\",\"li_height\":\"<a>Height : 297cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"77781","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cc20d3b-2e89-42bf-9a19-82c25bcc95ce\/file\/77781-ttrepro-5800-0cc20d3b-2e89-42bf-9a19-82c25bcc95ce_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0cc20d3b-2e89-42bf-9a19-82c25bcc95ce\/thumbnail\/77781-ttrepro-5800-0cc20d3b-2e89-42bf-9a19-82c25bcc95ce_0.jpg\",\"size\":\"44.4 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BEACHFLAG-10days.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 69.99cm<\/a>\",\"li_height\":\"<a>Height : 297cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

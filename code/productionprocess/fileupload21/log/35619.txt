@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35619","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d888a76-c6c7-4986-ae8c-17f9336e4660\/file\/35619-snellermedia-0-6d888a76-c6c7-4986-ae8c-17f9336e4660.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d888a76-c6c7-4986-ae8c-17f9336e4660\/thumbnail\/35619-snellermedia-0-6d888a76-c6c7-4986-ae8c-17f9336e4660.jpg\",\"size\":\"20.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SS-PPL_ibz23_final_Full-info_print_DK.jpg<\/a>\",\"li_size\":\"<a>Size : 19.78MB<\/a>\",\"li_width\":\"<a>Width : 140cm<\/a>\",\"li_height\":\"<a>Height : 282.89cm<\/a>\",\"li_dpi\":\"<a>Dpi : 192.39<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

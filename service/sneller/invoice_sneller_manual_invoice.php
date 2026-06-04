@@ -1,0 +1,46 @@
+<?php
+require_once  '../../vendor/autoload.php';
+$increment_id = $_POST["iid"];
+$extra  = $_POST["ex"];
+
+require_once('../../app/Mage.php'); //Path to Magento
+umask(0);
+Mage::app();
+
+Mage::log($increment_id,null,"iknm2.txt");
+
+	$resource = Mage::getSingleton('core/resource');
+	$readConnection = $resource->getConnection('core_read');
+
+if (!isset($_GET["is"]))
+{
+    //revision baslangic
+  $writeConnection = $resource->getConnection('core_write');
+  $insert_srg       = "insert into invoices_to_be_sent (invoice_type,increment_id,ex,tar) values ('invoice_manual_invoice','".$increment_id."','".$extra."',now())";
+  $writeConnection->query($insert_srg);
+  exit;
+  //revisyon bitis
+}
+include "create_snellermedia_invoice_pdf.php";
+$cms = "invoice_text_pickup_sneller";
+include "send_invoice_mail.php";
+
+$emails = Mage::getStoreConfig('infograticproductionprocess/infograticproductionprocess/infograticproductionprocess', Mage::app()->getStore());
+$email_dizi = explode(",",$emails);
+if ($_GET["is"] == 'test')
+{
+    foreach($email_dizi as $email_d)
+    {
+send_invoice_mail($increment_id,$invoice_id,$email_d,$name,$customer_name,$delivery_time,$reference,$shipping_company,$shipping_street,$shipping_postakodu_sehir_ulke,$trackNumber,$shipping_post_code,$order_id,$customer_name_2,$cms);
+    }
+}
+if ($_GET["is"] == 'real')
+{
+send_invoice_mail($increment_id,$invoice_id,$order_customer_mail,$name,$customer_name,$delivery_time,$reference,$shipping_company,$shipping_street,$shipping_postakodu_sehir_ulke,$trackNumber,$shipping_post_code,$order_id,$customer_name_2,$cms);
+  foreach($email_dizi as $email_d){
+send_invoice_mail($increment_id,$invoice_id,$email_d,$name,$customer_name,$delivery_time,$reference,$shipping_company,$shipping_street,$shipping_postakodu_sehir_ulke,$trackNumber,$shipping_post_code,$order_id,$customer_name_2,$cms);
+  }
+}
+
+include "../dospaces/upload_pdf_snellermedia.php";
+?>

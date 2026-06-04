@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86243","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/86243\/87058369-8f4f-4e41-979f-e9097cc3bb9a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/87058369-8f4f-4e41-979f-e9097cc3bb9a\/87058369-8f4f-4e41-979f-e9097cc3bb9a.jpg\",\"size\":\"3.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GM-banner.pdf<\/a>\",\"li_size\":\"<a>Size : 3.65MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 114cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

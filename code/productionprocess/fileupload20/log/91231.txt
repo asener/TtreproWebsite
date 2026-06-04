@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91231","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6073\/91231\/f24de57a-859a-41e7-9c95-17e58d4b9bae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f24de57a-859a-41e7-9c95-17e58d4b9bae\/f24de57a-859a-41e7-9c95-17e58d4b9bae.jpg\",\"size\":\"25.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vocking_Spandoek 3770x1800mm Zomervoordeelweken 2024-25.pdf<\/a>\",\"li_size\":\"<a>Size : 24.33MB<\/a>\",\"li_width\":\"<a>Width : 377cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

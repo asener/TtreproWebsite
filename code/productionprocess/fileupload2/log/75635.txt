@@ -1,0 +1,10 @@
+-----------------
+{"qid":"75635","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da2cc644-029c-47c5-908c-96bbfd70b326\/file\/75635-ttrepro-5958-da2cc644-029c-47c5-908c-96bbfd70b326_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/da2cc644-029c-47c5-908c-96bbfd70b326\/thumbnail\/75635-ttrepro-5958-da2cc644-029c-47c5-908c-96bbfd70b326_0.jpg\",\"size\":\"3.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hooghekwerkbanner STFC Amstel-3.pdf<\/a>\",\"li_size\":\"<a>Size : 2.65MB<\/a>\",\"li_width\":\"<a>Width : 59.41cm<\/a>\",\"li_height\":\"<a>Height : 41.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"75635","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/502b0a7a-c7a1-46d1-b857-f5a5fb7ecff8\/file\/75635-ttrepro-5958-502b0a7a-c7a1-46d1-b857-f5a5fb7ecff8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/502b0a7a-c7a1-46d1-b857-f5a5fb7ecff8\/thumbnail\/75635-ttrepro-5958-502b0a7a-c7a1-46d1-b857-f5a5fb7ecff8_0.jpg\",\"size\":\"2.8 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hooghekwerkbanner STFC Amstel-3_0001-0001.pdf<\/a>\",\"li_size\":\"<a>Size : 2.65MB<\/a>\",\"li_width\":\"<a>Width : 59.41cm<\/a>\",\"li_height\":\"<a>Height : 41.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93762","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/93762\/ac200f45-20ed-4cdc-813c-18076d523115.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ac200f45-20ed-4cdc-813c-18076d523115\/ac200f45-20ed-4cdc-813c-18076d523115.jpg\",\"size\":\"73.6 KB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VVIJ spandoek 2790x1840.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 279cm<\/a>\",\"li_height\":\"<a>Height : 184cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

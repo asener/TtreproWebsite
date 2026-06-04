@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79917","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8850\/79917\/02fae718-d57c-4c26-8042-2baeda2310ce.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/02fae718-d57c-4c26-8042-2baeda2310ce\/02fae718-d57c-4c26-8042-2baeda2310ce.jpg\",\"size\":\"0.2 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banier Mat Passion 2024 10\ufffd_d_met QRcode.pdf<\/a>\",\"li_size\":\"<a>Size : 152.97MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

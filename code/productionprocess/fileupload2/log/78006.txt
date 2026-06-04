@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78006","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/713e19f4-9021-464a-bc83-c72d6422ee40\/file\/78006-ttrepro-6313-713e19f4-9021-464a-bc83-c72d6422ee40_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/713e19f4-9021-464a-bc83-c72d6422ee40\/thumbnail\/78006-ttrepro-6313-713e19f4-9021-464a-bc83-c72d6422ee40_0.jpg\",\"size\":\"15.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : miranda druk.pdf<\/a>\",\"li_size\":\"<a>Size : 14.08MB<\/a>\",\"li_width\":\"<a>Width : 152.05cm<\/a>\",\"li_height\":\"<a>Height : 102.06cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"43283","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/10500\/43283\/e7d690d2-684c-46e0-9b7d-fb4da97db805.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/e7d690d2-684c-46e0-9b7d-fb4da97db805\/e7d690d2-684c-46e0-9b7d-fb4da97db805.jpg\",\"size\":\"1.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banner puiflijk definitief 120424.pdf<\/a>\",\"li_size\":\"<a>Size : 1.52MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

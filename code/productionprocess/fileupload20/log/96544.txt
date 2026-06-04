@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96544","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6002\/96544\/76589afc-254a-493d-8629-d430fcc6ae29.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/76589afc-254a-493d-8629-d430fcc6ae29\/76589afc-254a-493d-8629-d430fcc6ae29.jpg\",\"size\":\"0.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Name tags Milky Way solas cover 6 Pers 440x130mm .pdf<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 44cm<\/a>\",\"li_height\":\"<a>Height : 13cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

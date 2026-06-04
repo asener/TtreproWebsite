@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92963","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/92963\/028c744f-848f-442d-8c20-19944970ae88.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/028c744f-848f-442d-8c20-19944970ae88\/028c744f-848f-442d-8c20-19944970ae88.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 3_Spandoek_Rechts_120x380.pdf<\/a>\",\"li_size\":\"<a>Size : 1.6MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 380cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91964","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9035\/91964\/4e18308e-e54c-4358-b324-a5cfb150c879.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4e18308e-e54c-4358-b324-a5cfb150c879.jpg\",\"size\":\"12.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Toren_01_Cottage_PRINT 4x.png<\/a>\",\"li_size\":\"<a>Size : 12.01MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 208cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78670","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f802ae45-3cba-4eb4-91c7-2ad4a5a22f26\/file\/78670-ttrepro-5866-f802ae45-3cba-4eb4-91c7-2ad4a5a22f26_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f802ae45-3cba-4eb4-91c7-2ad4a5a22f26\/thumbnail\/78670-ttrepro-5866-f802ae45-3cba-4eb4-91c7-2ad4a5a22f26_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SHL_mastvlag 200x300FCC_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 302.05cm<\/a>\",\"li_height\":\"<a>Height : 202.07cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

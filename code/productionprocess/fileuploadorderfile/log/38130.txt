@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38130","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5c6be754-9946-4cba-8c9e-f10b64ced88e\/file\/38130-snellermedia-0-5c6be754-9946-4cba-8c9e-f10b64ced88e_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5c6be754-9946-4cba-8c9e-f10b64ced88e\/thumbnail\/38130-snellermedia-0-5c6be754-9946-4cba-8c9e-f10b64ced88e_0.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner.Tech.Leerlijn.pdf<\/a>\",\"li_size\":\"<a>Size : 8.98MB<\/a>\",\"li_width\":\"<a>Width : 85.58cm<\/a>\",\"li_height\":\"<a>Height : 206.59cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

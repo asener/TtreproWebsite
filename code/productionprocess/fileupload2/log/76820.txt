@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76820","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4748fa64-a002-4363-a6c1-89594f1a7c93\/file\/76820-ttrepro-5525-4748fa64-a002-4363-a6c1-89594f1a7c93_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/4748fa64-a002-4363-a6c1-89594f1a7c93\/thumbnail\/76820-ttrepro-5525-4748fa64-a002-4363-a6c1-89594f1a7c93_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek 60 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.16MB<\/a>\",\"li_width\":\"<a>Width : 280cm<\/a>\",\"li_height\":\"<a>Height : 60.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

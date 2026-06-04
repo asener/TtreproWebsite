@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91678","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/91678\/5efe7bf5-a482-49d0-a02d-dbc8ef8b97f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5efe7bf5-a482-49d0-a02d-dbc8ef8b97f6\/5efe7bf5-a482-49d0-a02d-dbc8ef8b97f6.jpg\",\"size\":\"72.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 3 events Cyndum.pdf<\/a>\",\"li_size\":\"<a>Size : 69.53MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

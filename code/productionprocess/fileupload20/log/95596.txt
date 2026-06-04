@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95596","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95596\/b7ee5e5b-108e-4429-9fdf-a22d7457ecb9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b7ee5e5b-108e-4429-9fdf-a22d7457ecb9\/b7ee5e5b-108e-4429-9fdf-a22d7457ecb9.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TWE_spandoek_2026.pdf<\/a>\",\"li_size\":\"<a>Size : 712.47MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 230cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76077","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3edbfd06-a704-42a3-83cd-3bfd271633ef\/file\/76077-ttrepro-6314-3edbfd06-a704-42a3-83cd-3bfd271633ef_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/3edbfd06-a704-42a3-83cd-3bfd271633ef\/thumbnail\/76077-ttrepro-6314-3edbfd06-a704-42a3-83cd-3bfd271633ef_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : YSN_Spandoek_202304_008_50%_DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.38MB<\/a>\",\"li_width\":\"<a>Width : 270.02cm<\/a>\",\"li_height\":\"<a>Height : 104.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

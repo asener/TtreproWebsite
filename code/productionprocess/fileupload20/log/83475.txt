@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83475","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/83475\/4011f13d-b2ef-4193-82fc-fb04e135b0ae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4011f13d-b2ef-4193-82fc-fb04e135b0ae\/4011f13d-b2ef-4193-82fc-fb04e135b0ae.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14812_Doek_Dranghek_Oukoop46_238x86cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 238cm<\/a>\",\"li_height\":\"<a>Height : 86cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83475","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/83475\/4011f13d-b2ef-4193-82fc-fb04e135b0ae.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4011f13d-b2ef-4193-82fc-fb04e135b0ae\/4011f13d-b2ef-4193-82fc-fb04e135b0ae.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_14812_Doek_Dranghek_Oukoop46_238x86cm.pdf<\/a>\",\"li_size\":\"<a>Size : 0.42MB<\/a>\",\"li_width\":\"<a>Width : 238cm<\/a>\",\"li_height\":\"<a>Height : 86cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

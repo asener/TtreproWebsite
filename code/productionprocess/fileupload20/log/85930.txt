@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85930","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6304\/85930\/e42cd0fd-1f92-4ab6-a8bc-949ea085f0b6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e42cd0fd-1f92-4ab6-a8bc-949ea085f0b6\/e42cd0fd-1f92-4ab6-a8bc-949ea085f0b6.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : koman bouwhekdoek tt.pdf<\/a>\",\"li_size\":\"<a>Size : 97.33MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

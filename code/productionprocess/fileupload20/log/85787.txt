@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85787","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8886\/85787\/30c6199c-c360-4e38-9e5a-52c217fae6df.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/30c6199c-c360-4e38-9e5a-52c217fae6df\/30c6199c-c360-4e38-9e5a-52c217fae6df.jpg\",\"size\":\"70.9 KB\",\"qty\":\"9\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : LER-spandoek 4x1 m-DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 0.07MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

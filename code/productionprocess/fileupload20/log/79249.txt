@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79249","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6302\/79249\/3f1cf7a6-6cfb-4929-8021-973935549b56.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3f1cf7a6-6cfb-4929-8021-973935549b56\/3f1cf7a6-6cfb-4929-8021-973935549b56.jpg\",\"size\":\"18.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HorecaBrains Horecava Doek Plafond 380x430cm Links 12-23.pdf<\/a>\",\"li_size\":\"<a>Size : 17.87MB<\/a>\",\"li_width\":\"<a>Width : 380cm<\/a>\",\"li_height\":\"<a>Height : 430cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

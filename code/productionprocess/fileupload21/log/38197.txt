@@ -1,0 +1,10 @@
+-----------------
+{"qid":"38197","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3324d854-f911-4787-8d77-6fb3d0d8342f\/file\/38197-snellermedia-0-3324d854-f911-4787-8d77-6fb3d0d8342f.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/3324d854-f911-4787-8d77-6fb3d0d8342f\/thumbnail\/38197-snellermedia-0-3324d854-f911-4787-8d77-6fb3d0d8342f.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Name : Roll Up - Final Draft FR.jpg<\/font><\/font><\/a>\",\"li_size\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Size : 7.17MB<\/font><\/font><\/a>\",\"li_width\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Width : 100cm<\/font><\/font><\/a>\",\"li_height\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Height : 399.98cm<\/font><\/font><\/a>\",\"li_dpi\":\"<a><font style=\\\"vertical-align: inherit;\\\"><font style=\\\"vertical-align: inherit;\\\">Dpi : 224.99<\/font><\/font><\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"38197","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae8fd9e2-2234-43d4-87d2-4f2bc056e76a\/file\/38197-snellermedia-0-ae8fd9e2-2234-43d4-87d2-4f2bc056e76a.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ae8fd9e2-2234-43d4-87d2-4f2bc056e76a\/thumbnail\/38197-snellermedia-0-ae8fd9e2-2234-43d4-87d2-4f2bc056e76a.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll Up - Final Draft FR.jpg<\/a>\",\"li_size\":\"<a>Size : 7.17MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 399.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 224.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

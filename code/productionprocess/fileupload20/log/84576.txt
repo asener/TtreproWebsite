@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84576","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5641\/84576\/d3decabd-2631-4152-9cbf-e346c652d246.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3decabd-2631-4152-9cbf-e346c652d246\/d3decabd-2631-4152-9cbf-e346c652d246.jpg\",\"size\":\"7.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 275x175 Twente Ballooning 2024.pdf<\/a>\",\"li_size\":\"<a>Size : 7.07MB<\/a>\",\"li_width\":\"<a>Width : 275cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

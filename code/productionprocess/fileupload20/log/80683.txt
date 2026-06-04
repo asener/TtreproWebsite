@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80683","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5924\/80683\/3e28b3ad-12da-4a2f-b7a8-b836df6d17ee.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3e28b3ad-12da-4a2f-b7a8-b836df6d17ee\/3e28b3ad-12da-4a2f-b7a8-b836df6d17ee.jpg\",\"size\":\"3.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Hamidiye 210x180 cm ferforje kampanya.pdf<\/a>\",\"li_size\":\"<a>Size : 3.47MB<\/a>\",\"li_width\":\"<a>Width : 210cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36799","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deea835a-bd9d-4586-93a0-d154e7bbf2d8\/file\/36799-snellermedia-0-deea835a-bd9d-4586-93a0-d154e7bbf2d8.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/deea835a-bd9d-4586-93a0-d154e7bbf2d8\/thumbnail\/36799-snellermedia-0-deea835a-bd9d-4586-93a0-d154e7bbf2d8.jpg\",\"size\":\"3.8 KB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Kinesso_Logo_Black and Pink (3).png<\/a>\",\"li_size\":\"<a>Size : 0MB<\/a>\",\"li_width\":\"<a>Width : 170cm<\/a>\",\"li_height\":\"<a>Height : 42.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 4.96<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

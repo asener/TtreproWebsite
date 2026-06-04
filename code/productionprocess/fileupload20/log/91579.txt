@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91579","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5511\/91579\/5a64855e-ccbd-4d01-b9e2-cfda9733df97.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5a64855e-ccbd-4d01-b9e2-cfda9733df97\/5a64855e-ccbd-4d01-b9e2-cfda9733df97.jpg\",\"size\":\"21.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4xforex-60x80-huisregels bv25.pdf<\/a>\",\"li_size\":\"<a>Size : 20.83MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 80cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

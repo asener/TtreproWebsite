@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36170","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8119d9c7-d2e8-4f12-a18a-1c4b03679ebc\/file\/36170-snellermedia-3540-8119d9c7-d2e8-4f12-a18a-1c4b03679ebc_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8119d9c7-d2e8-4f12-a18a-1c4b03679ebc\/thumbnail\/36170-snellermedia-3540-8119d9c7-d2e8-4f12-a18a-1c4b03679ebc_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VAN DE VELDE_Proefdruk.pdf<\/a>\",\"li_size\":\"<a>Size : 0.15MB<\/a>\",\"li_width\":\"<a>Width : 20.99cm<\/a>\",\"li_height\":\"<a>Height : 29.7cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

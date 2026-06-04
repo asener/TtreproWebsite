@@ -1,0 +1,10 @@
+-----------------
+{"qid":"78967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/58d2a325-2ba6-406e-a2d6-5cd081c0698a\/file\/78967-ttrepro-6003-58d2a325-2ba6-406e-a2d6-5cd081c0698a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/58d2a325-2ba6-406e-a2d6-5cd081c0698a\/thumbnail\/78967-ttrepro-6003-58d2a325-2ba6-406e-a2d6-5cd081c0698a_0.jpg\",\"size\":\"61.7 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BRECHEISEN_baniervlag_150x400cm_definitief - nov2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 14.99cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"78967","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/58d2a325-2ba6-406e-a2d6-5cd081c0698a\/file\/78967-ttrepro-6003-58d2a325-2ba6-406e-a2d6-5cd081c0698a_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/58d2a325-2ba6-406e-a2d6-5cd081c0698a\/thumbnail\/78967-ttrepro-6003-58d2a325-2ba6-406e-a2d6-5cd081c0698a_0.jpg\",\"size\":\"61.7 KB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BRECHEISEN_baniervlag_150x400cm_definitief - nov2023.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 14.99cm<\/a>\",\"li_height\":\"<a>Height : 40.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

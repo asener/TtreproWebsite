@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92403","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5855\/92403\/5e7947d7-85f7-4ecf-99d5-76140926c24a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5e7947d7-85f7-4ecf-99d5-76140926c24a\/5e7947d7-85f7-4ecf-99d5-76140926c24a.jpg\",\"size\":\"75.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek III.pdf<\/a>\",\"li_size\":\"<a>Size : 72.4MB<\/a>\",\"li_width\":\"<a>Width : 878cm<\/a>\",\"li_height\":\"<a>Height : 229cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

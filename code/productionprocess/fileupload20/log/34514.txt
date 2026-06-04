@@ -1,0 +1,10 @@
+-----------------
+{"qid":"34514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/10718307-91f3-48c7-abc3-879334dc5448\/file\/34514-snellermedia-0-10718307-91f3-48c7-abc3-879334dc5448_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/10718307-91f3-48c7-abc3-879334dc5448\/thumbnail\/34514-snellermedia-0-10718307-91f3-48c7-abc3-879334dc5448_0.jpg\",\"size\":\"56.9 KB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name :  radicle banner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.04MB<\/a>\",\"li_width\":\"<a>Width : 101.04cm<\/a>\",\"li_height\":\"<a>Height : 201.05cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34514","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bde6f9fb-e19e-4291-8855-70fd67b028b7\/file\/34514-snellermedia-0-bde6f9fb-e19e-4291-8855-70fd67b028b7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/bde6f9fb-e19e-4291-8855-70fd67b028b7\/thumbnail\/34514-snellermedia-0-bde6f9fb-e19e-4291-8855-70fd67b028b7_0.jpg\",\"size\":\"0.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name :  radicle banner.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 101cm<\/a>\",\"li_height\":\"<a>Height : 201.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

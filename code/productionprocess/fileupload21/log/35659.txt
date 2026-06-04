@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35659","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8a0b6f1f-2a25-4244-81ba-b35f71d312f8\/file\/35659-snellermedia-0-8a0b6f1f-2a25-4244-81ba-b35f71d312f8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8a0b6f1f-2a25-4244-81ba-b35f71d312f8\/thumbnail\/35659-snellermedia-0-8a0b6f1f-2a25-4244-81ba-b35f71d312f8_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roo 40x235cm_Links donker.pdf<\/a>\",\"li_size\":\"<a>Size : 0.13MB<\/a>\",\"li_width\":\"<a>Width : 58.07cm<\/a>\",\"li_height\":\"<a>Height : 251.28cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

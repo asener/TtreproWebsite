@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37999","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6e9c4c28-9b46-4ae2-aba8-864949842798\/file\/37999-snellermedia-0-6e9c4c28-9b46-4ae2-aba8-864949842798_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6e9c4c28-9b46-4ae2-aba8-864949842798\/thumbnail\/37999-snellermedia-0-6e9c4c28-9b46-4ae2-aba8-864949842798_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : we-are-looking-for-you-rollups-90x200-2023-1.pdf<\/a>\",\"li_size\":\"<a>Size : 0.24MB<\/a>\",\"li_width\":\"<a>Width : 95.5cm<\/a>\",\"li_height\":\"<a>Height : 205.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

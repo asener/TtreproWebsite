@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76382","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bda9eebb-f634-485d-9686-e2cc23ce54d3\/file\/76382-ttrepro-8802-bda9eebb-f634-485d-9686-e2cc23ce54d3_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/bda9eebb-f634-485d-9686-e2cc23ce54d3\/thumbnail\/76382-ttrepro-8802-bda9eebb-f634-485d-9686-e2cc23ce54d3_0.jpg\",\"size\":\"26.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 122 x 77 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 25.08MB<\/a>\",\"li_width\":\"<a>Width : 77.01cm<\/a>\",\"li_height\":\"<a>Height : 121.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

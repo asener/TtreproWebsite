@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45815","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45815\/14556622-5fa2-420c-a958-d0a173a32ce9.PNG\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/14556622-5fa2-420c-a958-d0a173a32ce9.jpg\",\"size\":\"10.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Manana Manana spandoek.PNG<\/a>\",\"li_size\":\"<a>Size : 10.4MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

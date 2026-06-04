@@ -1,0 +1,5 @@
+-----------------
+{"qid":"75793","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/55e58a86-f75e-47c5-9c40-1a5596c1e421\/file\/75793-ttrepro-5192-55e58a86-f75e-47c5-9c40-1a5596c1e421_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/55e58a86-f75e-47c5-9c40-1a5596c1e421\/thumbnail\/75793-ttrepro-5192-55e58a86-f75e-47c5-9c40-1a5596c1e421_0.jpg\",\"size\":\"3.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : plattegrond doek.pdf<\/a>\",\"li_size\":\"<a>Size : 2.49MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 173.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

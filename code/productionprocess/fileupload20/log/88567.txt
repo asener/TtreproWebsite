@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88567","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6443\/88567\/7657657f-c68e-465c-a7c2-c52fbb49589f.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/7657657f-c68e-465c-a7c2-c52fbb49589f.jpg\",\"size\":\"75.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ATLJ_Jacobs_Slaapkamer_2000x700.jpg<\/a>\",\"li_size\":\"<a>Size : 72.02MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 70cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

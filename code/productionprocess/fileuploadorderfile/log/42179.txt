@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42179","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/42179\/2885c1f1-e2b9-46e1-8910-712d69820932.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/2885c1f1-e2b9-46e1-8910-712d69820932\/2885c1f1-e2b9-46e1-8910-712d69820932.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WB Automotive-2.pdf<\/a>\",\"li_size\":\"<a>Size : 2.54MB<\/a>\",\"li_width\":\"<a>Width : 165cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79968","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/79968\/0a5bdd16-c32f-4071-b82e-43a08fa3f320.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0a5bdd16-c32f-4071-b82e-43a08fa3f320\/0a5bdd16-c32f-4071-b82e-43a08fa3f320.jpg\",\"size\":\"1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bouwhekdoeken algemeen - De Nobelaer - 338x174cm_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.94MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

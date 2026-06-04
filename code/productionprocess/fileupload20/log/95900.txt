@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/95900\/ac2fbd21-a4a0-4e55-8ac3-c51f7baa5700.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ac2fbd21-a4a0-4e55-8ac3-c51f7baa5700\/ac2fbd21-a4a0-4e55-8ac3-c51f7baa5700.jpg\",\"size\":\"63.3 KB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Printbestanden_150x100cm_bambelo.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 150cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

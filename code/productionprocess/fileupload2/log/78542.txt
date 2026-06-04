@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78542","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d825627d-cb53-4935-a42c-366c4b5d4656\/file\/78542-ttrepro-6193-d825627d-cb53-4935-a42c-366c4b5d4656_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/d825627d-cb53-4935-a42c-366c4b5d4656\/thumbnail\/78542-ttrepro-6193-d825627d-cb53-4935-a42c-366c4b5d4656_0.jpg\",\"size\":\"0.4 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bayraklar x2.pdf<\/a>\",\"li_size\":\"<a>Size : 370.44MB<\/a>\",\"li_width\":\"<a>Width : 71.61cm<\/a>\",\"li_height\":\"<a>Height : 347.63cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

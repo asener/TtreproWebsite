@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38886","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7271\/38886\/8ce72789-3251-44ee-b70f-bf94f3f52f19.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/8ce72789-3251-44ee-b70f-bf94f3f52f19.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : BTTF-Clock-Tower-Lightning-740x406 CMYK.jpg<\/a>\",\"li_size\":\"<a>Size : 99.26MB<\/a>\",\"li_width\":\"<a>Width : 365cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

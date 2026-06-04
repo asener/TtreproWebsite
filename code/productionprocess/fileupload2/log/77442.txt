@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77442","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7102230f-3fba-4311-b034-ce04da0eccab\/file\/77442-ttrepro-6304-7102230f-3fba-4311-b034-ce04da0eccab_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7102230f-3fba-4311-b034-ce04da0eccab\/thumbnail\/77442-ttrepro-6304-7102230f-3fba-4311-b034-ce04da0eccab_0.jpg\",\"size\":\"0.3 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : schoen banier kfc tt.pdf<\/a>\",\"li_size\":\"<a>Size : 0.21MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

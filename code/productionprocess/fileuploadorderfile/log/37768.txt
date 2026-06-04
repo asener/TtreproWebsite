@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37768","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6e0ee21d-f42b-4a7c-9f4a-b607d5fa7c22\/file\/37768-snellermedia-0-6e0ee21d-f42b-4a7c-9f4a-b607d5fa7c22.png\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6e0ee21d-f42b-4a7c-9f4a-b607d5fa7c22\/thumbnail\/37768-snellermedia-0-6e0ee21d-f42b-4a7c-9f4a-b607d5fa7c22.jpg\",\"size\":\"0.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Beach Flag.png<\/a>\",\"li_size\":\"<a>Size : 0.35MB<\/a>\",\"li_width\":\"<a>Width : 70cm<\/a>\",\"li_height\":\"<a>Height : 546.58cm<\/a>\",\"li_dpi\":\"<a>Dpi : 82.3<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

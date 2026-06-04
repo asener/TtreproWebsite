@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78122","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b747fe30-555a-4273-9353-89c50a161213\/file\/78122-ttrepro-6359-b747fe30-555a-4273-9353-89c50a161213_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/b747fe30-555a-4273-9353-89c50a161213\/thumbnail\/78122-ttrepro-6359-b747fe30-555a-4273-9353-89c50a161213_0.jpg\",\"size\":\"3.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : meyra spandoek 185 x 385 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.34MB<\/a>\",\"li_width\":\"<a>Width : 185cm<\/a>\",\"li_height\":\"<a>Height : 384.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

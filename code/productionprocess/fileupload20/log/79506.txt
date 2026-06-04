@@ -1,0 +1,5 @@
+-----------------
+{"qid":"79506","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5851\/79506\/d3663cff-06fd-4c36-aa39-a90cd6c62429.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d3663cff-06fd-4c36-aa39-a90cd6c62429\/d3663cff-06fd-4c36-aa39-a90cd6c62429.jpg\",\"size\":\"14.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : CONC-2023 Dec banner pand 215x243HR.pdf<\/a>\",\"li_size\":\"<a>Size : 14.03MB<\/a>\",\"li_width\":\"<a>Width : 215cm<\/a>\",\"li_height\":\"<a>Height : 243cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

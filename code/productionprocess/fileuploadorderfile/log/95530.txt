@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95530","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5836\/95530\/08680b10-4846-4d20-81c9-b427ce7f3e99.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/08680b10-4846-4d20-81c9-b427ce7f3e99\/08680b10-4846-4d20-81c9-b427ce7f3e99.jpg\",\"size\":\"4.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : FLOH_Type5_Nays.pdf<\/a>\",\"li_size\":\"<a>Size : 3.94MB<\/a>\",\"li_width\":\"<a>Width : 370cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

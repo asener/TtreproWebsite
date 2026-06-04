@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96529","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5860\/96529\/ef0df63a-9379-4da7-aaff-f17a4f467317.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef0df63a-9379-4da7-aaff-f17a4f467317\/ef0df63a-9379-4da7-aaff-f17a4f467317.jpg\",\"size\":\"0.7 MB\",\"qty\":\"50\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TREBBE 3350 X 1750 aangepast RAL1018 (1).pdf<\/a>\",\"li_size\":\"<a>Size : 0.62MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

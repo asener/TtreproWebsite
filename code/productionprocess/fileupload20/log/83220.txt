@@ -1,0 +1,10 @@
+-----------------
+{"qid":"83220","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/83220\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc.jpg\",\"size\":\"3.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nizaam-rollup_85x215_def05.pdf<\/a>\",\"li_size\":\"<a>Size : 3.5MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"83220","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/83220\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc\/b5ea55bb-765d-43fd-9ed0-4290c209a7fc.jpg\",\"size\":\"3.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nizaam-rollup_85x215_def05.pdf<\/a>\",\"li_size\":\"<a>Size : 3.5MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

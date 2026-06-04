@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94692","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6349\/94692\/732520f1-8257-42de-bd7c-f8cbe2071599.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/732520f1-8257-42de-bd7c-f8cbe2071599\/732520f1-8257-42de-bd7c-f8cbe2071599.jpg\",\"size\":\"2.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GR LED Rollup (41 x 40 Zoll).pdf (5).pdf<\/a>\",\"li_size\":\"<a>Size : 2.59MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

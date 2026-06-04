@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86229","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8969\/86229\/fc961cbe-d831-4225-a291-b8c48a70fd39.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/fc961cbe-d831-4225-a291-b8c48a70fd39\/fc961cbe-d831-4225-a291-b8c48a70fd39.jpg\",\"size\":\"11.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Sign sessie bannert.pdf<\/a>\",\"li_size\":\"<a>Size : 10.98MB<\/a>\",\"li_width\":\"<a>Width : 473cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

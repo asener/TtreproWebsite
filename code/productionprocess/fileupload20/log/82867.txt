@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82867","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5344\/82867\/60dcf844-e96f-4e77-9f73-8f21c769a944.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/60dcf844-e96f-4e77-9f73-8f21c769a944\/60dcf844-e96f-4e77-9f73-8f21c769a944.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TF24 Line-up-Hekwerkbanner 338x174.pdf<\/a>\",\"li_size\":\"<a>Size : 112.82MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

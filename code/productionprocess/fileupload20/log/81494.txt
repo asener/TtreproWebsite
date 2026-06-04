@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/81494\/1152ad5b-e618-4e2a-aff2-814213ee12f6.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/1152ad5b-e618-4e2a-aff2-814213ee12f6\/1152ad5b-e618-4e2a-aff2-814213ee12f6.jpg\",\"size\":\"1.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : achterwand speelhoek.pdf<\/a>\",\"li_size\":\"<a>Size : 1.21MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

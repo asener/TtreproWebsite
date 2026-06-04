@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34461","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/39092037-5f05-4260-a0e2-c630345f18c5\/file\/34461-snellermedia-3540-39092037-5f05-4260-a0e2-c630345f18c5_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/39092037-5f05-4260-a0e2-c630345f18c5\/thumbnail\/34461-snellermedia-3540-39092037-5f05-4260-a0e2-c630345f18c5_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Vlag Budapest 2023 def.pdf<\/a>\",\"li_size\":\"<a>Size : 0.47MB<\/a>\",\"li_width\":\"<a>Width : 14.99cm<\/a>\",\"li_height\":\"<a>Height : 9.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

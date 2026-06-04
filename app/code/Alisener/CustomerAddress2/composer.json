@@ -1,0 +1,21 @@
+{
+    "name": "alisener/module-customeraddress",
+    "description": "Add attribute to Customer Address Entity",
+    "license": "",
+    "authors": [
+        {
+            "name": "CustomerAddressAttribute",
+            "email": ""
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Alisener\\CustomerAddress\\": ""
+        },
+        "files": [
+            "registration.php"
+        ]
+    }
+}

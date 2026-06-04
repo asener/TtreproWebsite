@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93772","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/93772\/b4cb224b-6bab-422e-aab1-ee69e80cf5e4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4cb224b-6bab-422e-aab1-ee69e80cf5e4\/b4cb224b-6bab-422e-aab1-ee69e80cf5e4.jpg\",\"size\":\"0.9 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner Comedy Dinner 2025.pdf<\/a>\",\"li_size\":\"<a>Size : 0.82MB<\/a>\",\"li_width\":\"<a>Width : 235cm<\/a>\",\"li_height\":\"<a>Height : 96cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,188 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"><style> .bodyCon { -webkit-box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; box-shadow: 0px 0px 11px -6px rgb(0 65 97 / 64%) !important; border-radius: 10px !important; padding: 20px !important; margin-top:20px; } .facturenTable table tr td:nth-child(1), .accTable table tr td:nth-child(1), .bestelTable table tr td:nth-child(1) { text-align: left; } .adressBookTable table thead tr td, .facturenTable table thead tr td, .accTable table thead tr td, .bestelTable table thead tr td { color: rgb(255,128,35); font-weight: bold; } .adressBookTable table tbody tr td, .facturenTable table tbody tr td, .accTable table tbody tr td, .bestelTable table tbody tr td { border-top: 1px solid rgba(0,65,97,0.130); font-weight: 500; } .winData input { width: 250px; box-shadow: rgb(0 65 97 / 20%) 0px 0px 3px; -webkit-box-shadow: rgb(0 65 97 / 20%) 0px 0px 3px; border: none; color: rgb(0,65,97) !important; } .winData { box-shadow: rgb(0 65 97 / 20%) 0px 0px 3px; -webkit-box-shadow: rgb(0 65 97 / 20%) 0px 0px 3px; } .winSearch { width: 100%; display: flex; align-items: flex-end; flex-direction: column; }</style><button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModalWinkelwagen" id="open_winkelwagen" style="display: none"></button> <!-- Modal --><div class="modal fade" id="myModalWinkelwagen" role="dialog"><div class="modal-dialog"><!-- Modal content--><div class="modal-content"><div class="modal-header"><button type="button" class="close" id="modal1_close" data-dismiss="modal">&times;</button> <h4 class="modal-title">Je huidige winkelwagen</h4></div><div class="modal-body"><span>Er staan nog producten in je winkelwagen. Kies een van de volgende opties om door te gaan</span> <div style="clear:both"><div style="width: 31.3%;margin-right: 2%;float:left" id="winkel_1" class="card"><a style="cursor: pointer;display: block;" onclick="winkelwagens_legen()"><img src="https://<?= $_SERVER['SERVER_NAME'] ?>/pub/media/icon/delete.JPG" /><br> <span style="font-weight: bold;">Legen</span> <br> <span>De winkelwagen wordt geleegd</span></a> <div class="wink_checkmark"></div></div><div style="width: 31.3%;margin-right: 2%;float:left;position: relative;" id="winkel_2" class="card"><a style="cursor: pointer;display: block;" onclick="winkelwagens_opslaan()"><img src="https://<?= $_SERVER['SERVER_NAME'] ?>/pub/media/icon/save.JPG" /><br> <span style="font-weight: bold;">Opslaan</span> <br> <span>De winkelwagen legen en opslaan voor later</span></a> <div class="wink_checkmark"></div></div><div style="width: 31.3%;float:left" class="card" id="winkel_3"><a style="cursor: pointer;display: block;" onclick="winkelwagens_samenvoegen()"><img src="https://<?= $_SERVER['SERVER_NAME'] ?>/pub/media/icon/add.JPG" /><br> <span style="font-weight: bold;">Samenvoegen</span> <br> <span>De winkelwagens worden samengevoegd</span></a> <div class="wink_checkmark"></div></div></div></div><div class="modal-footer"><button type="button" class="btn btn-default btn-block" style="width:100%" disabled id="btn_go_on">Doorgaan</button></div></div></div></div><button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModalReference" id="open_reference" style="display: none"></button> <!-- Modal --><div class="modal fade" id="myModalReference" role="dialog"><div class="modal-dialog"><!-- Modal content--><div class="modal-content"><div class="modal-header"><button type="button" class="close" data-dismiss="modal">&times;</button></div><div class="modal-body"><input type="text" placeholder="Please Enter Referentie..." style="border-radius: 10px;-webkit-border-radius" id="inp_reference" onkeyup="active_reference(this)" /></div><div class="modal-footer"><button type="button" class="btn btn-primary btn-block" style="width:100%" id="btn_opslaan_referentie" onclick="opslaan_referentie()" disabled>Opslaan Referentie</button></div></div></div></div><button type="button" class="btn btn-info btn-lg" data-toggle="modal" data-target="#myModalGocart" id="btn_gocart" style="display: none"></button> <!-- Modal --><div class="modal fade" id="myModalGocart" role="dialog"><div class="modal-dialog"><!-- Modal content--><div class="modal-content"><div class="modal-header"><button type="button" class="close" data-dismiss="modal">&times;</button> <h4 class="modal-title">Je bent klaar!</h4></div><div class="modal-body" style="text-align: center;"><span>Je huidige winkelwagen is leeggemaakt en de geselecteerde producten zijn toegevoegd aan je winkelwagen</span></div><div class="modal-footer"><button type="button" class="btn btn-default btn-block" style="width:100%" id="btn_opslaan_referentie" onclick="gocart()">Naar winkelwagen</button></div></div></div></div><link rel="stylesheet" href="https://cdn.datatables.net/1.11.3/css/jquery.dataTables.min.css"><?php $objectManager = \Magento\Framework\App\ObjectManager::getInstance(); $customerSession = $objectManager->create('Magento\Customer\Model\Session'); if ($customerSession->isLoggedIn()) { $customerSession->getCustomerId(); $customerSession->getCustomerGroupId(); $customerSession->getCustomer(); $customerSession->getCustomerData(); $customer_id = $customerSession->getCustomer()->getId(); $resource = $objectManager->get('Magento\Framework\App\ResourceConnection'); $connection = $resource->getConnection(); $invoices = $connection->fetchAll("select id,reference,tp,(select lastname from customer_entity where entity_id = t1.customer_id) as lastname from productionprocess_mywinkelwagens as t1 where customer_id = ".$customer_id." and stat = 1 ORDER BY tp desc;"); setlocale(LC_MONETARY,"nl_NL"); if (isset($_GET["id"])) { $cart_id = (int)$_GET["id"]; $reference = $connection->fetchOne("select reference from productionprocess_mywinkelwagens where id = ".$cart_id); $tp = $connection->fetchOne("select tp from productionprocess_mywinkelwagens where id = ".$cart_id); $date = new DateTime($tp); $tp = $date->format('d-m-Y'); $day_name = $date->format('w'); $day_num = $date->format('d'); $month_num = $date->format('m'); $year_num = $date->format('Y'); $month_num = $month_num - 1; $days = array("Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag", "Zaterdag", "Zondag"); $months = array("januari", "februari", "maart","april","mei", "juni","juli", "augustus","september","oktober", "november","december"); $tp = $days[$day_name]." ".$day_num." ".$months[$month_num]." ".$year_num; $lastname = $connection->fetchOne("select lastname from customer_entity where entity_id = ".$customer_id); $onclick = "delete_winkelwagen(".$cart_id.")"; echo "<div class='container'><div class='col-lg-4 col-md-4 col-sm-4'><ul id='ul_cart' class='card' style='padding:20px'><li> <a>Referentie</a> <br> <b>".$reference."</b> <br> <button class='btn btn-default' onclick=".$onclick.">Verwijderen</button> &nbsp;&nbsp; <button class='btn btn-primary' onclick='open_winkelwagen()'>Bestellen</button></li> <li> <div class='customer_icon' style='float:left'><i class='fa fa-user' style='font-size:15px;margin-top:5px'></i></div><div style='margin-left:20px;float:left'><a>Aangemaakt door</a> <br> <b>".$lastname."</b> <div></li> <li> <div class='date_icon' style='float:left'><i class='fa fa-calendar' style='font-size:15px;margin-top:5px'></i></div><div style='margin-left:20px;float:left'><a>Aanmaakdatum</a> <br> <b>".$tp."</b> <div></li></ul></div><div id='ul_cart_table' class='col-lg-7 col-xs-offset-1 col-md-8 col-sm-8 card'><table style='width:100%'><thead><tr><th>Product</th><th>Aantal</th></tr></thead><tbody>"; $quote_items = $connection->fetchCol("select distinct(quote_item_id) from productionprocess_mywinkelwagens_quote where quote_id = ".$cart_id); foreach ($quote_items as $quote_item) { $product_id = $connection->fetchOne("select atr_val from productionprocess_mywinkelwagens_quote where quote_id = ".$cart_id." and quote_item_id = ".$quote_item." and atr_def = 'product_id'"); $product_name = $connection->fetchOne("select value from catalog_product_entity_varchar where entity_id = ".$product_id." and attribute_id = 70 limit 1"); $qty = $connection->fetchOne("select atr_val from productionprocess_mywinkelwagens_quote where quote_id = ".$cart_id." and quote_item_id = ".$quote_item." and atr_def = 'Qty'"); echo "<tr class='tr_up'><td><table><tr><td colspan='2'><b>".$product_name."</b></td></tr>"; $options = $connection->fetchAll("select * from productionprocess_mywinkelwagens_quote where quote_item_id = ".$quote_item." and quote_id = ".$cart_id." and atr_def not in ('product_id','Productiedagen','leverdatum','Qty')"); foreach ($options as $option) { $atr_def = $option['atr_def']; $atr_val = $option['atr_val']; echo "<tr><td><a>".$atr_def."</a></td><td><a>".$atr_val."</a></td></tr>"; } echo "</table></td><td>".$qty."</td></tr>"; } echo "</tbody></table></div></div>"; } else { $html = ''; if (count($invoices) > 0) { ?> <div class="bodyCon" style="padding: 5px 20px !important;"><div class="winSearch"><div class="winData"><input type="search" placeholder="Zoeken..." onkeyup="search_ref(this)"><label><i class="fa search_i"></i></label></div></div><div class="facturenTable"><table><thead><tr><td>Referentie</td><td></td><td>Aangemaakt door</td><td>Aanmaakdatum</td></tr></thead><tbody id="tr_carts"><?php foreach ($invoices as $invoice) { $__id = $invoice["id"]; $__reference = $invoice["reference"]; $__tp = $invoice["tp"]; $__lastname = $invoice["lastname"]; $_link = "https://".$_SERVER['SERVER_NAME']."/winkelwagens?id=".$__id; $__tp = dutch_strtotime($__tp); echo '<tr><td><a href="'.$_link.'">'.$__reference.'</a></td><td></td><td><a href="'.$_link.'">'.$__lastname.'</a></td><td><a href="'.$_link.'">'.$__tp.'</a></td></tr>'; } ?></tbody></table></div></div><?php } else { $html = "<p>There is no cart in your account yet</p>"; } echo $html; } } else { echo "<p>Je moet inloggen om deze pagina te bekijken</p>"; } ?> <script>
+    function delete_winkelwagen(id)
+    {
+        var link = window.location.origin + "/code/productionprocess/getdat.php";
+
+          jQuery.post(link,
+          {
+            m: "deletewinkelwagen",
+            id: id
+          },
+          function(data, status){
+            var link = window.location.origin + "/winkelwagens";
+            window.location.replace(link);
+    
+          });
+
+
+       
+    }
+    function show_invoice(invoice_id)
+    {
+    
+        var data = invoice_id  + "#view=Fit";
+        document.getElementById("object_invoice").setAttribute("data",data);
+        document.getElementById("open_modal").click();
+        
+    }
+    function open_winkelwagen() {
+        document.getElementById("winkel_1").className = "card";
+        document.getElementById("winkel_2").className = "card";
+        document.getElementById("winkel_3").className = "card";
+        
+        document.getElementById("btn_go_on").innerHTML = "Doorgaan" ;
+        document.getElementById("btn_go_on").disabled = true;
+        document.getElementById("btn_go_on").className = "btn btn-block btn-default";
+        
+        document.getElementById("btn_go_on").style.display = "none";
+        
+        document.getElementById("open_winkelwagen").click();
+    }
+  
+   
+   
+    function legen()
+    {
+        document.getElementById("btn_go_on").innerHTML = "<img src ='" + window.location.origin + "/pub/static/frontend/Sm/market/en_US/images/loader-1.gif' style='width:20px;height:20px' />" ;
+        var id = "<?php if (isset($_GET['id']))
+        {
+                echo $_GET['id'];
+        }?>";
+        require(['jquery'],function($){
+            var link = window.location.origin + "/code/productionprocess/getdat.php";
+            jQuery.post(link,
+              {
+                m: "emptycartandaddproductstocart",
+                id: id
+              },
+              function(data, status){
+                    document.getElementById("modal1_close").click();   
+                    document.getElementById("btn_gocart").click();
+                
+              });
+        });
+    }
+    function opslaan()
+    {
+  
+        document.getElementById("modal1_close").click();    
+        document.getElementById("open_reference").click();
+    }
+    function samenvoegen()
+    {
+        document.getElementById("btn_go_on").innerHTML = "<img src ='" + window.location.origin + "/pub/static/frontend/Sm/market/en_US/images/loader-1.gif' style='width:20px;height:20px' />" ;
+
+        var id = "<?php if (isset($_GET['id']))
+        {
+                echo $_GET['id'];
+        }?>";
+        require(['jquery'],function($){
+            var link = window.location.origin + "/code/productionprocess/getdat.php";
+            jQuery.post(link,
+              {
+                m: "addproductstocart",
+                id: id
+              },
+              function(data, status){
+                document.getElementById("modal1_close").click();   
+                document.getElementById("btn_gocart").click();
+              });
+        });
+    }
+    function  active_reference(obj) 
+    {
+        var val = obj.value.trim();
+        if (val.length > 0)
+        {
+            document.getElementById("btn_opslaan_referentie").disabled = false;
+        } 
+        else
+        {
+            document.getElementById("btn_opslaan_referentie").disabled = true;
+        }  
+    }
+    function opslaan_referentie() 
+    {
+        document.getElementById("btn_opslaan_referentie").innerHTML = "<img src ='" + window.location.origin + "/pub/static/frontend/Sm/market/en_US/images/loader-1.gif' style='width:20px;height:20px' />" ;
+
+        
+
+        
+
+        var reference = document.getElementById("inp_reference").value.trim();
+        var id = "<?php if (isset($_GET['id']))
+        {
+                echo $_GET['id'];
+        }?>";
+
+        require(['jquery'],function($){
+            var link = window.location.origin + "/code/productionprocess/getdat.php";
+            jQuery.post(link,
+              {
+                m: "savetowinkaddproductstocart",
+                ref: reference,
+                id: id
+              },
+              function(data, status){
+                 document.getElementById("modal1_close").click();   
+                 document.getElementById("btn_gocart").click();
+              });
+        });
+
+
+
+
+    }
+
+    function gocart()
+    {
+        var link = window.location.origin + "/checkout/#shipping";
+        window.location.replace(link);
+    }
+
+    function search_ref(obj)
+    {
+        var srch = obj.value.trim();
+        var trs = document.getElementById("tr_carts");
+        
+        for (var i = 0;i < trs.getElementsByTagName("tr").length;i++)
+        {
+            var active_tr = trs.getElementsByTagName("tr").item(i);
+            var html = active_tr.innerHTML;
+            var ara = parseInt(html.indexOf(srch));
+            
+            console.log(html);
+            console.log("ara--*" + ara + "****" + i);
+            
+            if (ara > 0)
+            {
+                 console.log("compact");
+                active_tr.style.display = "table-row";
+            }
+            if (ara == 0)
+            {
+                console.log("compact");
+                 active_tr.style.display = "table-row";
+            }
+            
+              if (ara < 0)
+            {
+                console.log("none");
+                active_tr.style.display = "none";
+            }
+        }
+        
+       
+    }
+
+    <?php
+        if (isset($_GET['id']))
+        {
+
+        }
+        else
+        {    
+
+     ?> <?php }
+
+    ?></script><?php function dutch_strtotime($datetime) { $datetime = date("w d m Y", strtotime($datetime)); $days = array( "1" => "Ma", "2" => "Di", "3" => "Wo", "4" => "Do", "5" => "Vr", "6" => "Za", "0" => "Zo" ); $months = array( "01" => "Jan", "02" => "Feb", "03" => "Mrt", "04" => "Apr", "05" => "Mei", "06" => "Juni", "07" => "Juli", "08" => "Aug", "09" => "Sep", "10" => "Okt", "11" => "Nov", "12" => "Dec" ); $array = explode(" ", $datetime); $day_str = $days[strtolower($array[0])]; $day_num = $array[1]; $month_str = $months[strtolower($array[2])]; $year = $array[3]; return $day_str." ".$day_num." ".$month_str." ".$year; } ?>

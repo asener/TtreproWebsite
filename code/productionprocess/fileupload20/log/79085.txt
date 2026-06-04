@@ -1,0 +1,10 @@
+-----------------
+{"qid":"79085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/357b4de0-e377-42ea-a6d7-63df2f59d126\/file\/357b4de0-e377-42ea-a6d7-63df2f59d126.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/357b4de0-e377-42ea-a6d7-63df2f59d126\/thumbnail\/357b4de0-e377-42ea-a6d7-63df2f59d126.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MET_Falckerview Middenterrein.jpg<\/a>\",\"li_size\":\"<a>Size : 112.59MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 546.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79085","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/357b4de0-e377-42ea-a6d7-63df2f59d126\/file\/357b4de0-e377-42ea-a6d7-63df2f59d126.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/file2\/ttrepro\/357b4de0-e377-42ea-a6d7-63df2f59d126\/thumbnail\/357b4de0-e377-42ea-a6d7-63df2f59d126.jpg\",\"size\":\"0.1 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MET_Falckerview Middenterrein.jpg<\/a>\",\"li_size\":\"<a>Size : 112.59MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 50cm<\/a>\",\"li_dpi\":\"<a>Dpi : 546.1<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

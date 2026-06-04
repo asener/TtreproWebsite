@@ -1,0 +1,198 @@
+mnwcuyfv2qskryw9h2oxsj261e13bcc0
+{
+                    "cartItem":{"sku":"Grondplug met rotator","qty":2,"quote_id":62786}
+                    
+                   }
+{"item_id":85823,"sku":"Grondplug met rotator","qty":2,"name":"Grondplug met rotator","price":10.5,"product_type":"simple","quote_id":"62786"}
+svw9tbokdsbvbc25u7gj1gsr01rypy6g
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":30,"quote_id":62783}
+                    
+                   }
+{"item_id":85861,"sku":"Spanner met spinhaak","qty":30,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"62783"}
+kr5gcdie89wvb6hfja6ol0erwggtq0gs
+{
+                    "cartItem":{"sku":"Gevelstokhouder","qty":2,"quote_id":62711}
+                    
+                   }
+{"item_id":85972,"sku":"Gevelstokhouder","qty":2,"name":"Gevelstokhouder","price":5.5,"product_type":"simple","quote_id":"62711"}
+tc1vvid75gahlu3fqiehdi34psf1yxpc
+{
+                    "cartItem":{"sku":"Gevelstok - Wit","qty":2,"quote_id":62711}
+                    
+                   }
+{"item_id":85974,"sku":"Gevelstok - Wit","qty":2,"name":"Gevelstok - Wit","price":16.5,"product_type":"simple","quote_id":"62711"}
+k3k3b0i1n6nmlyziwgwo33xe08fljqpq
+{
+                    "cartItem":{"sku":"Grondpen met rotator","qty":1,"quote_id":62894}
+                    
+                   }
+{"item_id":86042,"sku":"Grondpen met rotator","qty":1,"name":"Grondpen met rotator","price":7.25,"product_type":"simple","quote_id":"62894"}
+e6h6thx25eopiyh2g48f4cy7naishhmy
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":80,"quote_id":62905}
+                    
+                   }
+{"message":"The requested qty is not available"}
+3shzy6uyoiuginpoa4vq0qcbto54wacv
+{
+                    "cartItem":{"sku":"Parasolvoet antraciet met rotator","qty":2,"quote_id":62742}
+                    
+                   }
+{"item_id":86103,"sku":"Parasolvoet antraciet met rotator","qty":2,"name":"Parasolvoet antraciet met rotator","price":28.5,"product_type":"simple","quote_id":"62742"}
+vdyczurw5kkvsrp7ts3wxukf4sy1ghi2
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":28,"quote_id":62349}
+                    
+                   }
+{"item_id":86107,"sku":"Spanner met spinhaak","qty":28,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"62349"}
+mle8h0r1aru4ukdxzsk62xhtoj469kda
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":28,"quote_id":62349}
+                    
+                   }
+{"item_id":86109,"sku":"Spanner met spinhaak","qty":28,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"62349"}
+v5i0jbik8q426a7fz0b1g3rwml8fcfsp
+{
+                    "cartItem":{"sku":"Grondplug met rotator","qty":1,"quote_id":62810}
+                    
+                   }
+{"item_id":86128,"sku":"Grondplug met rotator","qty":1,"name":"Grondplug met rotator","price":10.5,"product_type":"simple","quote_id":"62810"}
+4x3bzheiig96wvran5rfr837tffcksrv
+{
+                    "cartItem":{"sku":"Parasolvoet - Antraciet","qty":4,"quote_id":63016}
+                    
+                   }
+{"item_id":86239,"sku":"Parasolvoet - Antraciet","qty":4,"name":"Parasolvoet - Antraciet","price":23,"product_type":"simple","quote_id":"63016"}
+0fl9nprjc8ay9x7ptvwvqp70dg0tetqj
+{
+                    "cartItem":{"sku":"Rubbering S-haak","qty":800,"quote_id":63016}
+                    
+                   }
+{"item_id":86242,"sku":"Rubbering S-haak","qty":800,"name":"Rubbering S-haak","price":0.28,"product_type":"simple","quote_id":"63016"}
+86rbetv96v2o1n2t138yehwwfwm7oy8e
+{
+                    "cartItem":{"sku":"Parasolvoet - Antraciet","qty":4,"quote_id":63025}
+                    
+                   }
+{"item_id":86246,"sku":"Parasolvoet - Antraciet","qty":4,"name":"Parasolvoet - Antraciet","price":23,"product_type":"simple","quote_id":"63025"}
+76btyeeqae8he9uhtr6tgys6o3z1xxrt
+{
+                    "cartItem":{"sku":"Rubbering S-haak","qty":800,"quote_id":63025}
+                    
+                   }
+{"item_id":86249,"sku":"Rubbering S-haak","qty":800,"name":"Rubbering S-haak","price":0.28,"product_type":"simple","quote_id":"63025"}
+hhfbyd60mov4sqr44xdv5mi7t5zr21m8
+{
+                    "cartItem":{"sku":"Grondpen met rotator","qty":10,"quote_id":63044}
+                    
+                   }
+{"item_id":86282,"sku":"Grondpen met rotator","qty":10,"name":"Grondpen met rotator","price":7.25,"product_type":"simple","quote_id":"63044"}
+zhqyxz2wjczqvgc40mmrywp6ry6ksx4n
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":92,"quote_id":63048}
+                    
+                   }
+{"item_id":86285,"sku":"Spanner met spinhaak","qty":92,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"63048"}
+kgwil8zbrg5mcjtxed3zxnflolqibwzh
+{
+                    "cartItem":{"sku":"Grondpen met rotator","qty":2,"quote_id":63048}
+                    
+                   }
+{"item_id":86288,"sku":"Grondpen met rotator","qty":2,"name":"Grondpen met rotator","price":7.25,"product_type":"simple","quote_id":"63048"}
+nqcfimx4vtmuk65u47rumen687d43cl5
+{
+                    "cartItem":{"sku":"Tiewrap - Zwart - set van 20 stuks","qty":2,"quote_id":63071}
+                    
+                   }
+{"item_id":86324,"sku":"Tiewrap - Zwart - set van 20 stuks","qty":2,"name":"Tiewrap - Zwart - set van 20 stuks","price":1.4,"product_type":"simple","quote_id":"63071"}
+q3iis0e9o3f062p7qjaehib3shbqzgbv
+{
+                    "cartItem":{"sku":"Grondpen met rotator","qty":4,"quote_id":63100}
+                    
+                   }
+{"item_id":86367,"sku":"Grondpen met rotator","qty":4,"name":"Grondpen met rotator","price":7.25,"product_type":"simple","quote_id":"63100"}
+hzs7sf8t1xxiz4vcmqxc2ryxv5p82o0x
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":38,"quote_id":62954}
+                    
+                   }
+{"item_id":86404,"sku":"Spanner met spinhaak","qty":38,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"62954"}
+hkkpufb680rfb6peb2ikev79hzy6skeh
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":76,"quote_id":62453}
+                    
+                   }
+{"item_id":86453,"sku":"Spanner met spinhaak","qty":76,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"62453"}
+t220h42lhi1xltc34rhvszj3p6r9pcag
+{
+                    "cartItem":{"sku":"Stormfix","qty":62,"quote_id":63281}
+                    
+                   }
+{"item_id":86617,"sku":"Stormfix","qty":62,"name":"Stormfix","price":1.7,"product_type":"simple","quote_id":"63281"}
+bsgnsf6r9qxxq8z8azzgb99q0ckeifps
+{
+                    "cartItem":{"sku":"Stormfix","qty":62,"quote_id":62947}
+                    
+                   }
+{"item_id":86651,"sku":"Stormfix","qty":62,"name":"Stormfix","price":1.7,"product_type":"simple","quote_id":"62947"}
+an0uq52m2u666t1bkpji7gus31matz2d
+{
+                    "cartItem":{"sku":"Metalen standaard met rotator","qty":1,"quote_id":63301}
+                    
+                   }
+{"item_id":86653,"sku":"Metalen standaard met rotator","qty":1,"name":"Metalen standaard met rotator","price":19.85,"product_type":"simple","quote_id":"63301"}
+5nhgmbdtfxlhhbecp097i30q5jgvw8tc
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":22,"quote_id":63132}
+                    
+                   }
+{"item_id":86692,"sku":"Spanner met spinhaak","qty":22,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"63132"}
+g1wfrgzfdbaujjysf5l654vm217yegf0
+{
+                    "cartItem":{"sku":"Metalen standaard met rotator","qty":4,"quote_id":62969}
+                    
+                   }
+{"item_id":86748,"sku":"Metalen standaard met rotator","qty":4,"name":"Metalen standaard met rotator","price":19.85,"product_type":"simple","quote_id":"62969"}
+4eias85ignl24stddz49vsny1jwqsyjv
+{
+                    "cartItem":{"sku":"Voetplaat met rotator","qty":7,"quote_id":63477}
+                    
+                   }
+{"item_id":86888,"sku":"Voetplaat met rotator","qty":7,"name":"Voetplaat met rotator","price":19.5,"product_type":"simple","quote_id":"63477"}
+ks7r1z1mk1t3zh1k8n1miozlxop6qwmr
+{
+                    "cartItem":{"sku":"Spanner met spinhaak","qty":160,"quote_id":63518}
+                    
+                   }
+{"item_id":86917,"sku":"Spanner met spinhaak","qty":160,"name":"Spanner met spinhaak","price":0.32,"product_type":"simple","quote_id":"63518"}
+m8iql5lsx4sbmdndcdev1eeolh0rl69a
+{
+                    "cartItem":{"sku":"Grondplug met rotator","qty":4,"quote_id":63298}
+                    
+                   }
+{"item_id":86921,"sku":"Grondplug met rotator","qty":4,"name":"Grondplug met rotator","price":10.5,"product_type":"simple","quote_id":"63298"}
+tq7roala29v9ko4dpjmd0frmvda3dq21
+{
+                    "cartItem":{"sku":"Metalen standaard met rotator","qty":2,"quote_id":63524}
+                    
+                   }
+{"item_id":86927,"sku":"Metalen standaard met rotator","qty":2,"name":"Metalen standaard met rotator","price":19.85,"product_type":"simple","quote_id":"63524"}
+0oqj4nfed0gvzyyf4b9qq7i09slov80y
+{
+                    "cartItem":{"sku":"Grondplug met rotator","qty":4,"quote_id":63298}
+                    
+                   }
+{"item_id":86983,"sku":"Grondplug met rotator","qty":4,"name":"Grondplug met rotator","price":10.5,"product_type":"simple","quote_id":"63298"}
+u449ysi2az20ux2bcjy7lkmudvpuj77p
+{
+                    "cartItem":{"sku":"Parasolvoet - Wit","qty":2,"quote_id":63576}
+                    
+                   }
+{"item_id":86996,"sku":"Parasolvoet - Wit","qty":2,"name":"Parasolvoet - Wit","price":23.5,"product_type":"simple","quote_id":"63576"}
+dnzyl0haeglyxnh8fpzl0zki797j0uns
+{
+                    "cartItem":{"sku":"Parasolvoet antraciet met rotator","qty":2,"quote_id":63583}
+                    
+                   }
+{"item_id":87006,"sku":"Parasolvoet antraciet met rotator","qty":2,"name":"Parasolvoet antraciet met rotator","price":28.5,"product_type":"simple","quote_id":"63583"}

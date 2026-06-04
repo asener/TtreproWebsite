@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86247","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8970\/86247\/e346dc4b-95fd-4f4d-9ce2-3a040fc2df18.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/e346dc4b-95fd-4f4d-9ce2-3a040fc2df18\/e346dc4b-95fd-4f4d-9ce2-3a040fc2df18.jpg\",\"size\":\"0.2 MB\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TSL - Herris fence mesh 1 TSL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.2MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

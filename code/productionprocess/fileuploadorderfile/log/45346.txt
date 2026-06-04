@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45346","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45346\/7fe2a605-88d5-41a0-95b2-cb916b8173a3.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/7fe2a605-88d5-41a0-95b2-cb916b8173a3\/7fe2a605-88d5-41a0-95b2-cb916b8173a3.jpg\",\"size\":\"5.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : maya 40 .pdf<\/a>\",\"li_size\":\"<a>Size : 5.07MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

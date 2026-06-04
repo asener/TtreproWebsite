@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77743","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7c77eb57-49a6-4426-8d46-112bfba7d9c0\/file\/77743-ttrepro-5776-7c77eb57-49a6-4426-8d46-112bfba7d9c0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7c77eb57-49a6-4426-8d46-112bfba7d9c0\/thumbnail\/77743-ttrepro-5776-7c77eb57-49a6-4426-8d46-112bfba7d9c0_0.jpg\",\"size\":\"39.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : WILP SPANDOEK KERST netto 494x95cm met 5cm omslag rondom.pdf<\/a>\",\"li_size\":\"<a>Size : 31.34MB<\/a>\",\"li_width\":\"<a>Width : 504.01cm<\/a>\",\"li_height\":\"<a>Height : 104.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

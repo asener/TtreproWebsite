@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45939","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/7922\/45939\/0781074c-ebd9-491d-ad93-1516f4460e78.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/0781074c-ebd9-491d-ad93-1516f4460e78\/0781074c-ebd9-491d-ad93-1516f4460e78.jpg\",\"size\":\"34.3 KB\",\"qty\":\"1\",\"pms_textarea\":\"yuvarlak mas ortusu olacak yani yuvarlak kesilecek\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Statafel_booth_20240611_01.pdf<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 195cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

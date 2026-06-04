@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85029","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/85029\/29c1dd26-c2fa-402a-ad11-4fd9f15bc5d7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/29c1dd26-c2fa-402a-ad11-4fd9f15bc5d7\/29c1dd26-c2fa-402a-ad11-4fd9f15bc5d7.jpg\",\"size\":\"27.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Drukversie Banner boogschieten 5m x 1,1m.pdf<\/a>\",\"li_size\":\"<a>Size : 26.32MB<\/a>\",\"li_width\":\"<a>Width : 500cm<\/a>\",\"li_height\":\"<a>Height : 110cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

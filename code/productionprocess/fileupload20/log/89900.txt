@@ -1,0 +1,5 @@
+-----------------
+{"qid":"89900","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5192\/89900\/8f2de48e-03d6-4aee-847b-266ff38196b8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8f2de48e-03d6-4aee-847b-266ff38196b8\/8f2de48e-03d6-4aee-847b-266ff38196b8.jpg\",\"size\":\"0.7 MB\",\"qty\":\"20\",\"pms_textarea\":\"PMS1797\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : banier 300 x 100 Smit Giethoorn.pdf<\/a>\",\"li_size\":\"<a>Size : 0.65MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92233","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5276\/92233\/5dff88e9-0400-4aef-ac96-b34f2de73e0e.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5dff88e9-0400-4aef-ac96-b34f2de73e0e\/5dff88e9-0400-4aef-ac96-b34f2de73e0e.jpg\",\"size\":\"14.6 MB\",\"qty\":\"40\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 02-bouwinrichting-bouwhekdoeken-Commercieel.pdf<\/a>\",\"li_size\":\"<a>Size : 13.92MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

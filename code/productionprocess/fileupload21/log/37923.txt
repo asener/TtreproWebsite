@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37923","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e392a8b1-9bcc-44d2-88f2-730633962f87\/file\/37923-snellermedia-0-e392a8b1-9bcc-44d2-88f2-730633962f87.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/e392a8b1-9bcc-44d2-88f2-730633962f87\/thumbnail\/37923-snellermedia-0-e392a8b1-9bcc-44d2-88f2-730633962f87.jpg\",\"size\":\"0.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Harry en Linda 25jr.jpg<\/a>\",\"li_size\":\"<a>Size : 0.75MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 39.95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 40.64<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

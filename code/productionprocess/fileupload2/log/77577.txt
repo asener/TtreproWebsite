@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77577","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/036ad43b-fd2c-4710-9cf3-10fe1ff7c4e9\/file\/77577-ttrepro-5550-036ad43b-fd2c-4710-9cf3-10fe1ff7c4e9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/036ad43b-fd2c-4710-9cf3-10fe1ff7c4e9\/thumbnail\/77577-ttrepro-5550-036ad43b-fd2c-4710-9cf3-10fe1ff7c4e9_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : KV LICHTREKLAME 300CMX75CM.pdf<\/a>\",\"li_size\":\"<a>Size : 0.31MB<\/a>\",\"li_width\":\"<a>Width : 281.94cm<\/a>\",\"li_height\":\"<a>Height : 342.79cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

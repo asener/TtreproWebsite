@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37390","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f50b15d2-507c-4295-8f0d-5e019d25a7b6\/file\/37390-snellermedia-3540-f50b15d2-507c-4295-8f0d-5e019d25a7b6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f50b15d2-507c-4295-8f0d-5e019d25a7b6\/thumbnail\/37390-snellermedia-3540-f50b15d2-507c-4295-8f0d-5e019d25a7b6_0.jpg\",\"size\":\"69.2 KB\",\"qty\":\"60\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2023 reimagining FINAL.pdf<\/a>\",\"li_size\":\"<a>Size : 0.06MB<\/a>\",\"li_width\":\"<a>Width : 100.01cm<\/a>\",\"li_height\":\"<a>Height : 100.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

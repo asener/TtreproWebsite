@@ -1,0 +1,5 @@
+-----------------
+{"qid":"92055","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9039\/92055\/aa16da62-76e4-42a3-9009-bee69fd99010.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/aa16da62-76e4-42a3-9009-bee69fd99010\/aa16da62-76e4-42a3-9009-bee69fd99010.jpg\",\"size\":\"44.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HOERA 250 x 150 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 42.45MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

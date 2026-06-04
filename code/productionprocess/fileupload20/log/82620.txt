@@ -1,0 +1,10 @@
+-----------------
+{"qid":"82620","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82620\/0792294c-078a-4097-9008-116d4715a300.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0792294c-078a-4097-9008-116d4715a300\/0792294c-078a-4097-9008-116d4715a300.jpg\",\"size\":\"0.4 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x Freshtival2024_338x262_hekwerkbanner opzet zaterdagzondag floorplan NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 384.28MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"82620","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82620\/0792294c-078a-4097-9008-116d4715a300.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/0792294c-078a-4097-9008-116d4715a300\/0792294c-078a-4097-9008-116d4715a300.jpg\",\"size\":\"0.4 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x Freshtival2024_338x262_hekwerkbanner opzet zaterdagzondag floorplan NEW.pdf<\/a>\",\"li_size\":\"<a>Size : 384.28MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 262cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

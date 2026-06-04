@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80479","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/80479\/eef514cd-5d92-4507-92a0-9ef2435a695a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/eef514cd-5d92-4507-92a0-9ef2435a695a\/eef514cd-5d92-4507-92a0-9ef2435a695a.jpg\",\"size\":\"0.2 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tekening 287x242.pdf<\/a>\",\"li_size\":\"<a>Size : 180.72MB<\/a>\",\"li_width\":\"<a>Width : 287cm<\/a>\",\"li_height\":\"<a>Height : 242cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38201","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f6f1dc7-7f01-44d9-886d-f0a1555df6d0\/file\/38201-snellermedia-6486-5f6f1dc7-7f01-44d9-886d-f0a1555df6d0.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/5f6f1dc7-7f01-44d9-886d-f0a1555df6d0\/thumbnail\/38201-snellermedia-6486-5f6f1dc7-7f01-44d9-886d-f0a1555df6d0.jpg\",\"size\":\"7.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Roll Up - Final Draft FR.jpg<\/a>\",\"li_size\":\"<a>Size : 7.17MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 399.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 224.99<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

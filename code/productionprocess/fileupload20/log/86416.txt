@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86416","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6527\/86416\/198f2ae3-3708-47db-9925-423100e90ffb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/198f2ae3-3708-47db-9925-423100e90ffb\/198f2ae3-3708-47db-9925-423100e90ffb.jpg\",\"size\":\"2.1 MB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Doek Archeon 20meterx2.50meter winter-SCHAAL 1-50.pdf<\/a>\",\"li_size\":\"<a>Size : 2.05MB<\/a>\",\"li_width\":\"<a>Width : 2000cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

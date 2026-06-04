@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45266","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45266\/0311b65e-fe1f-4270-a4ba-eff35eed9b75.png\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/0311b65e-fe1f-4270-a4ba-eff35eed9b75.jpg\",\"size\":\"24.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Cream Sunday Fashion Instagram Story.png<\/a>\",\"li_size\":\"<a>Size : 23.44MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

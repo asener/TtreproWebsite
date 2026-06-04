@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37369","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/de963cc4-354f-4400-9d2f-4d0d277ff711\/file\/37369-snellermedia-0-de963cc4-354f-4400-9d2f-4d0d277ff711_0.pdf\",\"thumbnail_file_location\":\"\",\"size\":\"16.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 9652 BBA SPANDOEK def.pdf<\/a>\",\"li_size\":\"<a>Size : 14.9MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 100cm<\/a>\",\"li_dpi\":\"<a>Dpi : 0<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

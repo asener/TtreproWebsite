@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77509","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f6b4c3e4-dd00-40a4-adcd-978f437d7266\/file\/77509-ttrepro-5701-f6b4c3e4-dd00-40a4-adcd-978f437d7266_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/f6b4c3e4-dd00-40a4-adcd-978f437d7266\/thumbnail\/77509-ttrepro-5701-f6b4c3e4-dd00-40a4-adcd-978f437d7266_0.jpg\",\"size\":\"27.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 57_PVC_3250x3600mm-Bourtange-1.pdf<\/a>\",\"li_size\":\"<a>Size : 25.89MB<\/a>\",\"li_width\":\"<a>Width : 33.97cm<\/a>\",\"li_height\":\"<a>Height : 37.47cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,15 @@
+-----------------
+{"qid":"34630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f08f2fef-8bb8-4ba3-93ac-30c63395a904\/file\/34630-snellermedia-0-f08f2fef-8bb8-4ba3-93ac-30c63395a904.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/f08f2fef-8bb8-4ba3-93ac-30c63395a904\/thumbnail\/34630-snellermedia-0-f08f2fef-8bb8-4ba3-93ac-30c63395a904.jpg\",\"size\":\"2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Avengers(545).jpg<\/a>\",\"li_size\":\"<a>Size : 1.91MB<\/a>\",\"li_width\":\"<a>Width : 114cm<\/a>\",\"li_height\":\"<a>Height : 90cm<\/a>\",\"li_dpi\":\"<a>Dpi : 80.21<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60c7637a-dd88-4b0c-be40-f3e52a1cc384\/file\/34630-snellermedia-0-60c7637a-dd88-4b0c-be40-f3e52a1cc384.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60c7637a-dd88-4b0c-be40-f3e52a1cc384\/thumbnail\/34630-snellermedia-0-60c7637a-dd88-4b0c-be40-f3e52a1cc384.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nuwel.jpg<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 114cm<\/a>\",\"li_height\":\"<a>Height : 88.18cm<\/a>\",\"li_dpi\":\"<a>Dpi : 19.81<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"34630","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60c7637a-dd88-4b0c-be40-f3e52a1cc384\/file\/34630-snellermedia-0-60c7637a-dd88-4b0c-be40-f3e52a1cc384.jpg\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/60c7637a-dd88-4b0c-be40-f3e52a1cc384\/thumbnail\/34630-snellermedia-0-60c7637a-dd88-4b0c-be40-f3e52a1cc384.jpg\",\"size\":\"0.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : nuwel.jpg<\/a>\",\"li_size\":\"<a>Size : 0.29MB<\/a>\",\"li_width\":\"<a>Width : 114cm<\/a>\",\"li_height\":\"<a>Height : 88.18cm<\/a>\",\"li_dpi\":\"<a>Dpi : 19.81<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

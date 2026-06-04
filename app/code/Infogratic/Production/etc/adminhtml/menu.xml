@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../Magento/Backend/etc/menu.xsd">
+    <menu>
+     <!--   <add id="Infogratic_Production::parent" title="Production" module="Infogratic_Production" sortOrder="100" resource="Infogratic_Production::parent"/>
+        <add id="Infogratic_Production::index" title="Production Index" module="Infogratic_Production" sortOrder="10" action="production/index" resource="Infogratic_Production::index" parent="Infogratic_Production::parent"/>
+		<add id="Infogratic_Production::alisenerproductionpriceforproduct" title="Production Alisenerproductionpriceforproduct" module="Infogratic_Production" sortOrder="20" parent="Infogratic_Production::parent" action="production/alisenerproductionpriceforproduct" resource="Infogratic_Production::alisenerproductionpriceforproduct"/>
+<add id="Infogratic_Production::alisenerproductionexactlog" title="Production Alisenerproductionexactlog" module="Infogratic_Production" sortOrder="30" parent="Infogratic_Production::parent" action="production/alisenerproductionexactlog" resource="Infogratic_Production::alisenerproductionexactlog"/>
+<add id="Infogratic_Production::alisenerproductionifgroupped" title="Production Alisenerproductionifgroupped" module="Infogratic_Production" sortOrder="40" parent="Infogratic_Production::parent" action="production/alisenerproductionifgroupped" resource="Infogratic_Production::alisenerproductionifgroupped"/>
+<add id="Infogratic_Production::alisenerproductionmaterialproductprice" title="Production Alisenerproductionmaterialproductprice" module="Infogratic_Production" sortOrder="50" parent="Infogratic_Production::parent" action="production/alisenerproductionmaterialproductprice" resource="Infogratic_Production::alisenerproductionmaterialproductprice"/>-->
+
+      <!--<add id="Infogratic_Production::alisenerproductionemailsend" title="Production Alisenerproductionemailsend" module="Infogratic_Production" sortOrder="60" parent="Infogratic_Production::parent" action="production/alisenerproductionemailsend" resource="Infogratic_Production::alisenerproductionemailsend"/>-->
+
+    </menu>
+</config>

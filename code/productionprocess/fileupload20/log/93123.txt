@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93123","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/93123\/b4a04438-6d73-4327-b4d5-bd0cf35a9a20.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b4a04438-6d73-4327-b4d5-bd0cf35a9a20\/b4a04438-6d73-4327-b4d5-bd0cf35a9a20.jpg\",\"size\":\"6.4 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANG_FEST_2025_HAVEHEK_VIPINGANG.pdf<\/a>\",\"li_size\":\"<a>Size : 6.11MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"40871","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/3540\/40871\/6265fe00-cbd9-46dc-a97f-5a7be2f98a11.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6265fe00-cbd9-46dc-a97f-5a7be2f98a11\/6265fe00-cbd9-46dc-a97f-5a7be2f98a11.jpg\",\"size\":\"86 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Brasserie_Logo_Groenopwit_Diap.pdf<\/a>\",\"li_size\":\"<a>Size : 0.08MB<\/a>\",\"li_width\":\"<a>Width : 120cm<\/a>\",\"li_height\":\"<a>Height : 370cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

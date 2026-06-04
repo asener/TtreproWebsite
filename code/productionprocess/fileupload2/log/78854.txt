@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78854","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cd7dd3b-81b0-4f13-b812-5b9f0493d40c\/file\/78854-ttrepro-5688-6cd7dd3b-81b0-4f13-b812-5b9f0493d40c_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6cd7dd3b-81b0-4f13-b812-5b9f0493d40c\/thumbnail\/78854-ttrepro-5688-6cd7dd3b-81b0-4f13-b812-5b9f0493d40c_0.jpg\",\"size\":\"0.5 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x220cm_Hairboutique.pdf<\/a>\",\"li_size\":\"<a>Size : 0.44MB<\/a>\",\"li_width\":\"<a>Width : 91.02cm<\/a>\",\"li_height\":\"<a>Height : 229.87cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

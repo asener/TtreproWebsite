@@ -1,0 +1,5 @@
+-----------------
+{"qid":"34534","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9ff60e83-bb4a-4a36-aa6f-c3b03de036ff\/file\/34534-snellermedia-0-9ff60e83-bb4a-4a36-aa6f-c3b03de036ff_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/9ff60e83-bb4a-4a36-aa6f-c3b03de036ff\/thumbnail\/34534-snellermedia-0-9ff60e83-bb4a-4a36-aa6f-c3b03de036ff_0.jpg\",\"size\":\"0.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : In samenwerking met de Goede Doelen Commissie van L.V.V.S. Augustinus.pdf<\/a>\",\"li_size\":\"<a>Size : 0.57MB<\/a>\",\"li_width\":\"<a>Width : 182.88cm<\/a>\",\"li_height\":\"<a>Height : 91.44cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

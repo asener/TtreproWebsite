@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82622","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/82622\/edcc71b2-c638-46b3-a7df-8b6a83a94dec.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/edcc71b2-c638-46b3-a7df-8b6a83a94dec\/edcc71b2-c638-46b3-a7df-8b6a83a94dec.jpg\",\"size\":\"15.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2x_Freshtival2024_hekwerkbanner werving_personeel .pdf<\/a>\",\"li_size\":\"<a>Size : 14.41MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

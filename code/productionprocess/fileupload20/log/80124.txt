@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80124","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5523\/80124\/83d10ba3-c571-4f3b-a642-23aa548ff5d1.eps\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/83d10ba3-c571-4f3b-a642-23aa548ff5d1.jpg\",\"size\":\"10.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GOEDE SERVICE.eps<\/a>\",\"li_size\":\"<a>Size : 9.86MB<\/a>\",\"li_width\":\"<a>Width : 1800cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

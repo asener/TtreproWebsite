@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96512","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/96512\/69fc6956-e697-4276-99d5-76ff79d1c5a0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/69fc6956-e697-4276-99d5-76ff79d1c5a0\/69fc6956-e697-4276-99d5-76ff79d1c5a0.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Weesp_2025_80 woningen_Weespersluis fase 5A1_001_Print_229x150.pdf<\/a>\",\"li_size\":\"<a>Size : 122.46MB<\/a>\",\"li_width\":\"<a>Width : 229cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

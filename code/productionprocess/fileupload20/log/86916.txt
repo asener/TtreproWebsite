@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86916","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6023\/86916\/87f3ec2e-a59f-4502-a03c-80cc500bbcb8.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/87f3ec2e-a59f-4502-a03c-80cc500bbcb8.jpg\",\"size\":\"1.7 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : kemp_16025_Bouwhekdoek_Werving_Monteurs_335X174_HS.jpg<\/a>\",\"li_size\":\"<a>Size : 1.61MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

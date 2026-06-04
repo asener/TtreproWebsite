@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76593","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89d48622-ca35-4455-879c-37c577faa570\/file\/76593-ttrepro-5821-89d48622-ca35-4455-879c-37c577faa570_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/89d48622-ca35-4455-879c-37c577faa570\/thumbnail\/76593-ttrepro-5821-89d48622-ca35-4455-879c-37c577faa570_0.jpg\",\"size\":\"12.9 KB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Signing banier - 100x400 HR.pdf<\/a>\",\"li_size\":\"<a>Size : 0.01MB<\/a>\",\"li_width\":\"<a>Width : 10.58cm<\/a>\",\"li_height\":\"<a>Height : 40.6cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

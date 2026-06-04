@@ -1,0 +1,5 @@
+-----------------
+{"qid":"93348","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6240\/93348\/4df40eb7-6867-4983-b7b0-a0b54cb06065.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4df40eb7-6867-4983-b7b0-a0b54cb06065\/4df40eb7-6867-4983-b7b0-a0b54cb06065.jpg\",\"size\":\"10.8 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEK-338x174_BIBBER.pdf<\/a>\",\"li_size\":\"<a>Size : 10.27MB<\/a>\",\"li_width\":\"<a>Width : 338cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,10 @@
+-----------------
+{"qid":"98095","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/98095\/ef8643a9-6eac-44f7-9a45-c92a412531a8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef8643a9-6eac-44f7-9a45-c92a412531a8\/ef8643a9-6eac-44f7-9a45-c92a412531a8.jpg\",\"size\":\"26.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : Coppa_Logo_Contour.pdf<\/a>\",\"li_size\":\"<a>Size : 25.53MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"98095","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8840\/98095\/ef8643a9-6eac-44f7-9a45-c92a412531a8.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ef8643a9-6eac-44f7-9a45-c92a412531a8\/ef8643a9-6eac-44f7-9a45-c92a412531a8.jpg\",\"size\":\"26.8 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"1\",\"li_name\":\"<a>Name : Coppa_Logo_Contour.pdf<\/a>\",\"li_size\":\"<a>Size : 25.53MB<\/a>\",\"li_width\":\"<a>Width : 110cm<\/a>\",\"li_height\":\"<a>Height : 66cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

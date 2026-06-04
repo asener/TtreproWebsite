@@ -1,0 +1,5 @@
+-----------------
+{"qid":"76725","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ccee539e-0219-4511-a2ba-102fe92f75a8\/file\/76725-ttrepro-5251-ccee539e-0219-4511-a2ba-102fe92f75a8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ccee539e-0219-4511-a2ba-102fe92f75a8\/thumbnail\/76725-ttrepro-5251-ccee539e-0219-4511-a2ba-102fe92f75a8_0.jpg\",\"size\":\"0.4 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 751 - Banner-zijde_9700x480 - 2 stuks.pdf<\/a>\",\"li_size\":\"<a>Size : 0.33MB<\/a>\",\"li_width\":\"<a>Width : 970cm<\/a>\",\"li_height\":\"<a>Height : 68.02cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

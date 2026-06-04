@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80784","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5821\/80784\/40abdbf8-e0a7-43b8-a920-fc3780655188.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/40abdbf8-e0a7-43b8-a920-fc3780655188\/40abdbf8-e0a7-43b8-a920-fc3780655188.jpg\",\"size\":\"5.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : B3 wanddoek 1.14 hoog x 0.85 breed 2.pdf<\/a>\",\"li_size\":\"<a>Size : 4.91MB<\/a>\",\"li_width\":\"<a>Width : 85cm<\/a>\",\"li_height\":\"<a>Height : 114cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"45914","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/0\/45914\/9206cd03-c68e-4542-9717-c5afb02ea4ca.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/9206cd03-c68e-4542-9717-c5afb02ea4ca\/9206cd03-c68e-4542-9717-c5afb02ea4ca.jpg\",\"size\":\"13.9 MB\",\"qty\":\"6\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Bar fotos DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 13.28MB<\/a>\",\"li_width\":\"<a>Width : 290cm<\/a>\",\"li_height\":\"<a>Height : 95cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

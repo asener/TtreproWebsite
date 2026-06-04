@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84463","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5550\/84463\/8ccc5b1f-516a-4de9-a5e3-cded0df1f9af.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/8ccc5b1f-516a-4de9-a5e3-cded0df1f9af\/8ccc5b1f-516a-4de9-a5e3-cded0df1f9af.jpg\",\"size\":\"13.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Tennis _spandoek 173_194.pdf<\/a>\",\"li_size\":\"<a>Size : 12.92MB<\/a>\",\"li_width\":\"<a>Width : 173cm<\/a>\",\"li_height\":\"<a>Height : 194cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

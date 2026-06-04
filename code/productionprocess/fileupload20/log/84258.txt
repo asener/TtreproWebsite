@@ -1,0 +1,5 @@
+-----------------
+{"qid":"84258","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8905\/84258\/33ec874c-d2cc-45ba-9a10-403aa74f8436.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/33ec874c-d2cc-45ba-9a10-403aa74f8436\/33ec874c-d2cc-45ba-9a10-403aa74f8436.jpg\",\"size\":\"77.3 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024_wiezo_hekwerkbanner_338x174cm_geringd_gezoomd_xxl terras.pdf<\/a>\",\"li_size\":\"<a>Size : 73.7MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

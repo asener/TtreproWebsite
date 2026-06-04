@@ -1,0 +1,5 @@
+-----------------
+{"qid":"42583","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/files\/snellermedia\/a3b3ed88-ed76-44ea-bedd-eca2c0e7ff89\/a3b3ed88-ed76-44ea-bedd-eca2c0e7ff89_1.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/a3b3ed88-ed76-44ea-bedd-eca2c0e7ff89\/a3b3ed88-ed76-44ea-bedd-eca2c0e7ff89_1.jpg\",\"size\":\"0 b\",\"qty\":\"10\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PaanZEE vlaggen 250 x 100 cm.pdf<\/a>\",\"li_size\":\"<a>Size : 3.64MB<\/a>\",\"li_width\":\"<a>Width : 100<\/a>\",\"li_height\":\"<a>Height : 250<\/a>\",\"li_dpi\":\"72\"}]","ac":"1"}
+-----------------
+ 
+ 

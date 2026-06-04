@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85309","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5592\/85309\/c1d8295e-736b-4b68-a724-2a3ad53d161a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/c1d8295e-736b-4b68-a724-2a3ad53d161a\/c1d8295e-736b-4b68-a724-2a3ad53d161a.jpg\",\"size\":\"26.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : SPANDOEK GROOT( 387CM X 1233 CM).pdf<\/a>\",\"li_size\":\"<a>Size : 25.13MB<\/a>\",\"li_width\":\"<a>Width : 1233cm<\/a>\",\"li_height\":\"<a>Height : 387cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

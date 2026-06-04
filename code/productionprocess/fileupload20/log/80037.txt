@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80037","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5824\/80037\/d25ce993-46c4-4306-b214-32ee7bd56ad5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/d25ce993-46c4-4306-b214-32ee7bd56ad5\/d25ce993-46c4-4306-b214-32ee7bd56ad5.jpg\",\"size\":\"2.2 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : VRIJ_FEEST_A3_LOCATIE_DRUK - MET GEBOUW BANNER.pdf<\/a>\",\"li_size\":\"<a>Size : 2.14MB<\/a>\",\"li_width\":\"<a>Width : 84cm<\/a>\",\"li_height\":\"<a>Height : 119cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

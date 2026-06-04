@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37634","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/369ad56f-44b5-4088-92fd-d8960070210f\/file\/37634-snellermedia-0-369ad56f-44b5-4088-92fd-d8960070210f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/369ad56f-44b5-4088-92fd-d8960070210f\/thumbnail\/37634-snellermedia-0-369ad56f-44b5-4088-92fd-d8960070210f_0.jpg\",\"size\":\"7.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner 2 Omniplan.pdf<\/a>\",\"li_size\":\"<a>Size : 7.44MB<\/a>\",\"li_width\":\"<a>Width : 85.02cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

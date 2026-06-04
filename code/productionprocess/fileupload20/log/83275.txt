@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83275","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5655\/83275\/bdc56d47-67fb-4d05-8a0e-762b48662930.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bdc56d47-67fb-4d05-8a0e-762b48662930\/bdc56d47-67fb-4d05-8a0e-762b48662930.jpg\",\"size\":\"2.7 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Layluna_Bouwhekdoek_350x160_4x.pdf<\/a>\",\"li_size\":\"<a>Size : 2.58MB<\/a>\",\"li_width\":\"<a>Width : 350cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

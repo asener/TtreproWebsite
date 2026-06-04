@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77400","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57fc38e2-884a-4367-8d49-b062a1390e08\/file\/77400-ttrepro-6236-57fc38e2-884a-4367-8d49-b062a1390e08.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/57fc38e2-884a-4367-8d49-b062a1390e08\/thumbnail\/77400-ttrepro-6236-57fc38e2-884a-4367-8d49-b062a1390e08.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Fotobehang 285x250 cm.jpg<\/a>\",\"li_size\":\"<a>Size : 117.63MB<\/a>\",\"li_width\":\"<a>Width : 285cm<\/a>\",\"li_height\":\"<a>Height : 219.3cm<\/a>\",\"li_dpi\":\"<a>Dpi : 260<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

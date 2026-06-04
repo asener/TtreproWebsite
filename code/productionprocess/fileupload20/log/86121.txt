@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86121","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6299\/86121\/4b7fc1a9-4a6e-44a5-8af8-dccbcad199c5.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/4b7fc1a9-4a6e-44a5-8af8-dccbcad199c5\/4b7fc1a9-4a6e-44a5-8af8-dccbcad199c5.jpg\",\"size\":\"0.5 MB\",\"qty\":\"20\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Internos-Cornervlag-60x40cm-def.pdf<\/a>\",\"li_size\":\"<a>Size : 0.48MB<\/a>\",\"li_width\":\"<a>Width : 60cm<\/a>\",\"li_height\":\"<a>Height : 40cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

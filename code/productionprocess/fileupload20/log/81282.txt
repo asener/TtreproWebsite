@@ -1,0 +1,5 @@
+-----------------
+{"qid":"81282","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5204\/81282\/f364e07a-c67b-4e76-97ed-deedb4ca276a.jpg\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/f364e07a-c67b-4e76-97ed-deedb4ca276a.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : wand fitness 715x295.jpg<\/a>\",\"li_size\":\"<a>Size : 285.89MB<\/a>\",\"li_width\":\"<a>Width : 715cm<\/a>\",\"li_height\":\"<a>Height : 295cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

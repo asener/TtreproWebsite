@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85644","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/85644\/ac0fdc06-4bd9-4cef-8ccb-00fbf6f379e1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ac0fdc06-4bd9-4cef-8ccb-00fbf6f379e1\/ac0fdc06-4bd9-4cef-8ccb-00fbf6f379e1.jpg\",\"size\":\"0.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202410 Den Besten Bouw - Bouwhekdoek 335 x175_03.pdf<\/a>\",\"li_size\":\"<a>Size : 0.49MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

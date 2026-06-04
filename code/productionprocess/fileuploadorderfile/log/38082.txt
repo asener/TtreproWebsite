@@ -1,0 +1,5 @@
+-----------------
+{"qid":"38082","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3a06661-15db-4e5f-a3d2-ea4896033b5f\/file\/38082-snellermedia-6393-b3a06661-15db-4e5f-a3d2-ea4896033b5f_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/b3a06661-15db-4e5f-a3d2-ea4896033b5f\/thumbnail\/38082-snellermedia-6393-b3a06661-15db-4e5f-a3d2-ea4896033b5f_0.jpg\",\"size\":\"0.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Jam logo kleur.pdf<\/a>\",\"li_size\":\"<a>Size : 0.1MB<\/a>\",\"li_width\":\"<a>Width : 29.7cm<\/a>\",\"li_height\":\"<a>Height : 20.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91747","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6264\/91747\/14cfbf52-654b-4347-9b82-598eae33bb9f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/14cfbf52-654b-4347-9b82-598eae33bb9f\/14cfbf52-654b-4347-9b82-598eae33bb9f.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HR_20251631_Fitzone_MeshBache_2200x1600_1X.pdf<\/a>\",\"li_size\":\"<a>Size : 98.07MB<\/a>\",\"li_width\":\"<a>Width : 220cm<\/a>\",\"li_height\":\"<a>Height : 160cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

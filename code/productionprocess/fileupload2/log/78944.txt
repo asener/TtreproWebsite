@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78944","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbd7814f-35b8-41ce-8629-9c7e7397f1a9\/file\/78944-ttrepro-5821-cbd7814f-35b8-41ce-8629-9c7e7397f1a9_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/cbd7814f-35b8-41ce-8629-9c7e7397f1a9\/thumbnail\/78944-ttrepro-5821-cbd7814f-35b8-41ce-8629-9c7e7397f1a9_0.jpg\",\"size\":\"1.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Wand Glazen thuis A1 1970x3750.pdf<\/a>\",\"li_size\":\"<a>Size : 0.7MB<\/a>\",\"li_width\":\"<a>Width : 375cm<\/a>\",\"li_height\":\"<a>Height : 196.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

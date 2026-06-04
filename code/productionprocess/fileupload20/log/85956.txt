@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85956","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6321\/85956\/abd08b29-83a6-48bd-aaad-44dc404f5a34.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/abd08b29-83a6-48bd-aaad-44dc404f5a34\/abd08b29-83a6-48bd-aaad-44dc404f5a34.jpg\",\"size\":\"10.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : printen bouwbord.pdf<\/a>\",\"li_size\":\"<a>Size : 9.62MB<\/a>\",\"li_width\":\"<a>Width : 295cm<\/a>\",\"li_height\":\"<a>Height : 250cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94218","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/94218\/5a2b4ce9-b044-4468-8319-3fd734ec29c4.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/5a2b4ce9-b044-4468-8319-3fd734ec29c4\/5a2b4ce9-b044-4468-8319-3fd734ec29c4.jpg\",\"size\":\"72.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : spandoek rijnpinters logo cabane-full-colour.pdf<\/a>\",\"li_size\":\"<a>Size : 69.14MB<\/a>\",\"li_width\":\"<a>Width : 383cm<\/a>\",\"li_height\":\"<a>Height : 195cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

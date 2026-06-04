@@ -1,0 +1,15 @@
+-----------------
+{"qid":"79267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6112\/79267\/ec2af826-660f-4ff5-9ca9-041a92935ff0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec2af826-660f-4ff5-9ca9-041a92935ff0\/ec2af826-660f-4ff5-9ca9-041a92935ff0.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Landschap-(1300x310cm-100dpi)-CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 705.02MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 310cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6112\/79267\/ec2af826-660f-4ff5-9ca9-041a92935ff0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec2af826-660f-4ff5-9ca9-041a92935ff0\/ec2af826-660f-4ff5-9ca9-041a92935ff0.jpg\",\"size\":\"0.7 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Landschap-(1300x310cm-100dpi)-CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 705.02MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 310cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"79267","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6112\/79267\/ec2af826-660f-4ff5-9ca9-041a92935ff0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/ec2af826-660f-4ff5-9ca9-041a92935ff0\/ec2af826-660f-4ff5-9ca9-041a92935ff0.jpg\",\"size\":\"0.7 GB\",\"qty\":\"0\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Landschap-(1300x310cm-100dpi)-CMYK.pdf<\/a>\",\"li_size\":\"<a>Size : 705.02MB<\/a>\",\"li_width\":\"<a>Width : 1300cm<\/a>\",\"li_height\":\"<a>Height : 310cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78538","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7da466d3-6fdd-4768-ba04-ceb13dc3e580\/file\/78538-ttrepro-6304-7da466d3-6fdd-4768-ba04-ceb13dc3e580_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/7da466d3-6fdd-4768-ba04-ceb13dc3e580\/thumbnail\/78538-ttrepro-6304-7da466d3-6fdd-4768-ba04-ceb13dc3e580_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : jr dakwerken spandoek pand print.pdf<\/a>\",\"li_size\":\"<a>Size : 0.14MB<\/a>\",\"li_width\":\"<a>Width : 341.98cm<\/a>\",\"li_height\":\"<a>Height : 176cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

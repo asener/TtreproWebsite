@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87837","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8982\/87837\/418f2590-e16b-4078-88fd-48f7220ee8b7.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/418f2590-e16b-4078-88fd-48f7220ee8b7\/418f2590-e16b-4078-88fd-48f7220ee8b7.jpg\",\"size\":\"0.3 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Spandoek Bar-Snack 450x60cm -150dpi DHV (1laag).pdf<\/a>\",\"li_size\":\"<a>Size : 294.08MB<\/a>\",\"li_width\":\"<a>Width : 450cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

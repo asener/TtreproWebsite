@@ -1,0 +1,5 @@
+-----------------
+{"qid":"80104","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5553\/80104\/472d2c5b-2167-4af8-ba74-d1b6e887ca5a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/472d2c5b-2167-4af8-ba74-d1b6e887ca5a\/472d2c5b-2167-4af8-ba74-d1b6e887ca5a.jpg\",\"size\":\"55.9 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D Schakelplein.pdf<\/a>\",\"li_size\":\"<a>Size : 53.28MB<\/a>\",\"li_width\":\"<a>Width : 300cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

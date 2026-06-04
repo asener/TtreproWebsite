@@ -1,0 +1,5 @@
+-----------------
+{"qid":"85554","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5888\/85554\/2ce2a6d8-b75f-44b0-b975-2f23fa0afc7c.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2ce2a6d8-b75f-44b0-b975-2f23fa0afc7c\/2ce2a6d8-b75f-44b0-b975-2f23fa0afc7c.jpg\",\"size\":\"1.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : PZNL_Backdrop_HR.pdf<\/a>\",\"li_size\":\"<a>Size : 1.16MB<\/a>\",\"li_width\":\"<a>Width : 200cm<\/a>\",\"li_height\":\"<a>Height : 225cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

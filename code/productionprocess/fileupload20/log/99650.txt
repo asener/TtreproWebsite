@@ -1,0 +1,5 @@
+-----------------
+{"qid":"99650","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8940\/99650\/4b951e18-e5a8-41e0-80ef-c61fa79c1069.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/4b951e18-e5a8-41e0-80ef-c61fa79c1069.jpg\",\"size\":\"1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : ChatGPT Image 2 jun 2026, 19_58_00.png<\/a>\",\"li_size\":\"<a>Size : 0.97MB<\/a>\",\"li_width\":\"<a>Width : 800cm<\/a>\",\"li_height\":\"<a>Height : 150cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

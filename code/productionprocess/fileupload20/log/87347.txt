@@ -1,0 +1,5 @@
+-----------------
+{"qid":"87347","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/8957\/87347\/bc74e431-f41a-4444-9f96-1e7147a6edac.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bc74e431-f41a-4444-9f96-1e7147a6edac\/bc74e431-f41a-4444-9f96-1e7147a6edac.jpg\",\"size\":\"0.1 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Banner TND-FC.pdf<\/a>\",\"li_size\":\"<a>Size : 118.14MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

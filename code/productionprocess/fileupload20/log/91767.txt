@@ -1,0 +1,5 @@
+-----------------
+{"qid":"91767","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8802\/91767\/6b9328dd-c2ee-4400-9535-e5067a078733.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/6b9328dd-c2ee-4400-9535-e5067a078733\/6b9328dd-c2ee-4400-9535-e5067a078733.jpg\",\"size\":\"19.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : DOEK 190X190 backdrop.pdf<\/a>\",\"li_size\":\"<a>Size : 18.48MB<\/a>\",\"li_width\":\"<a>Width : 190cm<\/a>\",\"li_height\":\"<a>Height : 190cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

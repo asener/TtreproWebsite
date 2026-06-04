@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82863","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5701\/82863\/7cb299c8-ff9a-4d37-9c95-1594cfc466a9.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7cb299c8-ff9a-4d37-9c95-1594cfc466a9\/7cb299c8-ff9a-4d37-9c95-1594cfc466a9.jpg\",\"size\":\"0.1 GB\",\"qty\":\"5\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : bouwplaats banner.pdf<\/a>\",\"li_size\":\"<a>Size : 141.77MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

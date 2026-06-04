@@ -1,0 +1,5 @@
+-----------------
+{"qid":"78029","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bfc1eaf-a891-4368-92cd-30f612e3e4c7\/file\/78029-ttrepro-6073-0bfc1eaf-a891-4368-92cd-30f612e3e4c7_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/0bfc1eaf-a891-4368-92cd-30f612e3e4c7\/thumbnail\/78029-ttrepro-6073-0bfc1eaf-a891-4368-92cd-30f612e3e4c7_0.jpg\",\"size\":\"4.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Gevel banner_3380x1920mm_v1_2023_Cruise 1x.pdf<\/a>\",\"li_size\":\"<a>Size : 4.11MB<\/a>\",\"li_width\":\"<a>Width : 343.99cm<\/a>\",\"li_height\":\"<a>Height : 198.01cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

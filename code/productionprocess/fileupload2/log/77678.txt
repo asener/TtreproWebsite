@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77678","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/74d23f6c-3ba1-4ee0-b262-b915aef6dbc8\/file\/77678-ttrepro-6627-74d23f6c-3ba1-4ee0-b262-b915aef6dbc8_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/74d23f6c-3ba1-4ee0-b262-b915aef6dbc8\/thumbnail\/77678-ttrepro-6627-74d23f6c-3ba1-4ee0-b262-b915aef6dbc8_0.jpg\",\"size\":\"33.1 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : GT24_Hekbanner-Lineup (2).pdf<\/a>\",\"li_size\":\"<a>Size : 31.06MB<\/a>\",\"li_width\":\"<a>Width : 33.8cm<\/a>\",\"li_height\":\"<a>Height : 17.39cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

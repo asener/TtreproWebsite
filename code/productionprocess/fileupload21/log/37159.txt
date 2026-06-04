@@ -1,0 +1,5 @@
+-----------------
+{"qid":"37159","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8e81ee1d-01c4-46dc-b1e6-1c83b94005fb\/file\/37159-snellermedia-5399-8e81ee1d-01c4-46dc-b1e6-1c83b94005fb_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/8e81ee1d-01c4-46dc-b1e6-1c83b94005fb\/thumbnail\/37159-snellermedia-5399-8e81ee1d-01c4-46dc-b1e6-1c83b94005fb_0.jpg\",\"size\":\"0.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Israel GW.pdf<\/a>\",\"li_size\":\"<a>Size : 0.18MB<\/a>\",\"li_width\":\"<a>Width : 70.2cm<\/a>\",\"li_height\":\"<a>Height : 37.04cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

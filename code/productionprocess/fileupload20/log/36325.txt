@@ -1,0 +1,5 @@
+-----------------
+{"qid":"36325","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab481c70-4aa9-48a2-ba6d-b862408ef0a1\/file\/36325-snellermedia-5029-ab481c70-4aa9-48a2-ba6d-b862408ef0a1_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/ab481c70-4aa9-48a2-ba6d-b862408ef0a1\/thumbnail\/36325-snellermedia-5029-ab481c70-4aa9-48a2-ba6d-b862408ef0a1_0.jpg\",\"size\":\"20.2 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : backdrop print dilana 675x200cm copy.pdf<\/a>\",\"li_size\":\"<a>Size : 19.19MB<\/a>\",\"li_width\":\"<a>Width : 20cm<\/a>\",\"li_height\":\"<a>Height : 67.49cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

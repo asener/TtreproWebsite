@@ -1,0 +1,5 @@
+-----------------
+{"qid":"96662","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/8995\/96662\/846968c3-ea47-4799-8ea9-9ee3732b0749.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/846968c3-ea47-4799-8ea9-9ee3732b0749\/846968c3-ea47-4799-8ea9-9ee3732b0749.jpg\",\"size\":\"6.4 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : TeamQuest spelbord def.pdf<\/a>\",\"li_size\":\"<a>Size : 6.14MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 300cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

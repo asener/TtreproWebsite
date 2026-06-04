@@ -1,0 +1,5 @@
+-----------------
+{"qid":"46414","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/5777\/46414\/6358e90a-8c8c-44cd-b0db-0e9b61a39b8f.pdf\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/snellermedia\/6358e90a-8c8c-44cd-b0db-0e9b61a39b8f\/6358e90a-8c8c-44cd-b0db-0e9b61a39b8f.jpg\",\"size\":\"0.3 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : HEKWERK_SUN_SPLASH.pdf<\/a>\",\"li_size\":\"<a>Size : 262.08MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 175cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

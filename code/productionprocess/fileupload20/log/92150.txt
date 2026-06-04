@@ -1,0 +1,10 @@
+-----------------
+{"qid":"92150","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9044\/92150\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1.jpg\",\"size\":\"0.6 GB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Maggy Banner.pdf<\/a>\",\"li_size\":\"<a>Size : 528.09MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"92150","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/9044\/92150\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1\/b3bd5e9b-73fb-40e1-98f5-4bc2dae8e6d1.jpg\",\"size\":\"0.6 GB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Maggy Banner.pdf<\/a>\",\"li_size\":\"<a>Size : 528.09MB<\/a>\",\"li_width\":\"<a>Width : NaNcm<\/a>\",\"li_height\":\"<a>Height : NaNcm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

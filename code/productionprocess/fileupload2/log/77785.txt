@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77785","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ca6b4573-f281-4977-86cd-1f77172079d0\/file\/77785-ttrepro-5776-ca6b4573-f281-4977-86cd-1f77172079d0_0.pdf\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/ca6b4573-f281-4977-86cd-1f77172079d0\/thumbnail\/77785-ttrepro-5776-ca6b4573-f281-4977-86cd-1f77172079d0_0.jpg\",\"size\":\"7.1 MB\",\"qty\":\"51\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MAGNEETBORD 1 (51x) - Christmas on stage - 199x96cm.pdf<\/a>\",\"li_size\":\"<a>Size : 6.79MB<\/a>\",\"li_width\":\"<a>Width : 199cm<\/a>\",\"li_height\":\"<a>Height : 95.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

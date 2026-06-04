@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86009","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6242\/86009\/45a89969-fbf1-4c29-8777-99eb71f9fad0.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/45a89969-fbf1-4c29-8777-99eb71f9fad0\/45a89969-fbf1-4c29-8777-99eb71f9fad0.jpg\",\"size\":\"4.9 MB\",\"qty\":\"2\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 2024-10-16 Vrolijk- Naessens bouwhekdoeken - v1.pdf<\/a>\",\"li_size\":\"<a>Size : 4.63MB<\/a>\",\"li_width\":\"<a>Width : 340cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

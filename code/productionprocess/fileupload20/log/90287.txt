@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90287","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5866\/90287\/7bf37147-3dc5-4bb4-8a6b-967687c66d68.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/7bf37147-3dc5-4bb4-8a6b-967687c66d68\/7bf37147-3dc5-4bb4-8a6b-967687c66d68.jpg\",\"size\":\"8.6 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4x 2251372 Stichting Groenmarkt festiviteiten_Banners 550x60cm HR.pdf<\/a>\",\"li_size\":\"<a>Size : 8.17MB<\/a>\",\"li_width\":\"<a>Width : 550cm<\/a>\",\"li_height\":\"<a>Height : 60cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

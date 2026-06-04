@@ -1,0 +1,10 @@
+-----------------
+{"qid":"94583","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6308\/94583\/06f66dd3-631b-4622-951f-4f67d1b6b871.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/06f66dd3-631b-4622-951f-4f67d1b6b871\/06f66dd3-631b-4622-951f-4f67d1b6b871.jpg\",\"size\":\"4.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Red And Black Minimal Action Movie Poster .pdf<\/a>\",\"li_size\":\"<a>Size : 4.26MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"94583","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6308\/94583\/bfe6fbe9-5020-4ed8-9753-04be3d54deca.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/bfe6fbe9-5020-4ed8-9753-04be3d54deca\/bfe6fbe9-5020-4ed8-9753-04be3d54deca.jpg\",\"size\":\"4.5 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : fortuna sponsor .pdf<\/a>\",\"li_size\":\"<a>Size : 4.26MB<\/a>\",\"li_width\":\"<a>Width : 400cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"77501","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6b8c4987-615d-42c6-be06-c1342fc87d9f\/file\/77501-ttrepro-5592-6b8c4987-615d-42c6-be06-c1342fc87d9f.jpg\",\"thumbnail_file_location\":\"https:\/\/uploadtt.ttrepro.nl\/code\/file\/ttrepro\/6b8c4987-615d-42c6-be06-c1342fc87d9f\/thumbnail\/77501-ttrepro-5592-6b8c4987-615d-42c6-be06-c1342fc87d9f.jpg\",\"size\":\"29.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 180cm x 80cm spandoek ringen hoeken voor 10uur.jpg<\/a>\",\"li_size\":\"<a>Size : 28.36MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 180cm<\/a>\",\"li_dpi\":\"<a>Dpi : 66.66<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

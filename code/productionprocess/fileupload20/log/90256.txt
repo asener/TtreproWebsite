@@ -1,0 +1,5 @@
+-----------------
+{"qid":"90256","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5691\/90256\/600e11d2-5489-4bcb-adb5-27b4e843aedb.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/600e11d2-5489-4bcb-adb5-27b4e843aedb\/600e11d2-5489-4bcb-adb5-27b4e843aedb.jpg\",\"size\":\"11.6 MB\",\"qty\":\"3\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : D4L2025_FRONTLIT_2380x1740_bouwhekwerkbanner_promokassaplein_zomen_en_ringen_3x.pdf<\/a>\",\"li_size\":\"<a>Size : 11.06MB<\/a>\",\"li_width\":\"<a>Width : 238cm<\/a>\",\"li_height\":\"<a>Height : 174cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

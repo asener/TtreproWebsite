@@ -1,0 +1,5 @@
+-----------------
+{"qid":"35774","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/53cc408e-1c79-4b9a-bbda-6a6174fbe8d6\/file\/35774-snellermedia-5696-53cc408e-1c79-4b9a-bbda-6a6174fbe8d6_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/53cc408e-1c79-4b9a-bbda-6a6174fbe8d6\/thumbnail\/35774-snellermedia-5696-53cc408e-1c79-4b9a-bbda-6a6174fbe8d6_0.jpg\",\"size\":\"11.4 MB\",\"qty\":\"8\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : MINIFLAGBEACH.pdf<\/a>\",\"li_size\":\"<a>Size : 4.14MB<\/a>\",\"li_width\":\"<a>Width : 35.98cm<\/a>\",\"li_height\":\"<a>Height : 61.98cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

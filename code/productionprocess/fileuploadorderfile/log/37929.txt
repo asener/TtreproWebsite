@@ -1,0 +1,10 @@
+-----------------
+{"qid":"37929","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d05452c-0c71-4d6d-ac4f-3d06c4146390\/file\/37929-snellermedia-0-6d05452c-0c71-4d6d-ac4f-3d06c4146390_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d05452c-0c71-4d6d-ac4f-3d06c4146390\/thumbnail\/37929-snellermedia-0-6d05452c-0c71-4d6d-ac4f-3d06c4146390_0.jpg\",\"size\":\"9.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 23-0689 - OM banieren 85x200-01c PM.pdf<\/a>\",\"li_size\":\"<a>Size : 7.93MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
+-----------------
+{"qid":"37929","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d05452c-0c71-4d6d-ac4f-3d06c4146390\/file\/37929-snellermedia-0-6d05452c-0c71-4d6d-ac4f-3d06c4146390_0.pdf\",\"thumbnail_file_location\":\"https:\/\/upload.snellermedia.nl\/code\/file\/snellermedia\/6d05452c-0c71-4d6d-ac4f-3d06c4146390\/thumbnail\/37929-snellermedia-0-6d05452c-0c71-4d6d-ac4f-3d06c4146390_0.jpg\",\"size\":\"10.3 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 23-0689 - OM banieren 85x200-01c PM.pdf<\/a>\",\"li_size\":\"<a>Size : 7.93MB<\/a>\",\"li_width\":\"<a>Width : 84.98cm<\/a>\",\"li_height\":\"<a>Height : 199.99cm<\/a>\",\"li_dpi\":\"<a>Dpi : 60<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

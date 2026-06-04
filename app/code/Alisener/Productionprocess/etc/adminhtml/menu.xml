@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<config>
+    <menu>
+        <add id="Alisener_Productionprocess::parent" title="Productionprocess" module="Alisener_Productionprocess" sortOrder="100" resource="Alisener_Productionprocess::parent"/>
+        <add id="Alisener_Productionprocess::index" title="Production Process" module="Alisener_Productionprocess" sortOrder="10" action="productionprocess/index" resource="Alisener_Productionprocess::index" parent="Alisener_Productionprocess::parent"/>
+        
+        <add id="Alisener_Productionprocess::alisenerroles" title="Production Process User Roles" module="Alisener_Productionprocess" sortOrder="19" parent="Alisener_Productionprocess::parent" action="productionprocess/alisenerroles" resource="Alisener_Productionprocess::alisenerroles"/>
+        
+        
+        
+		<add id="Alisener_Productionprocess::alisenertranslation" title="Translation" module="Alisener_Productionprocess" sortOrder="20" parent="Alisener_Productionprocess::parent" action="productionprocess/alisenertranslation" resource="Alisener_Productionprocess::alisenertranslation"/>
+
+        
+
+        <add id="Alisener_Productionprocess::alisenercustomernotification" title="Customer Notification" module="Alisener_Productionprocess" sortOrder="40" parent="Alisener_Productionprocess::parent" action="productionprocess/alisenercustomernotification" resource="Alisener_Productionprocess::alisenercustomernotification"/>
+      
+      
+        <add id="Alisener_Productionprocess::alisenernewaccount" title="New Account" module="Alisener_Productionprocess" sortOrder="50" parent="Alisener_Productionprocess::parent" action="productionprocess/alisenernewaccount" resource="Alisener_Productionprocess::alisenernewaccount"/>
+<!--<add id="Alisener_Productionprocess::alisenerextrafees" title="Extra Fees" module="Alisener_Productionprocess" sortOrder="60" parent="Alisener_Productionprocess::parent" action="productionprocess/alisenerextrafees" resource="Alisener_Productionprocess::alisenerextrafees"/>-->
+
+
+
+        <add id="Infogratic_Production::alisenerproductionemailsend" title="Email Que" module="Infogratic_Production" sortOrder="70" parent="Alisener_Productionprocess::parent" action="production/alisenerproductionemailsend" resource="Infogratic_Production::alisenerproductionemailsend"/>
+      
+      
+<!--<add id="Infogratic_Production::index" title="Price xls Upload" module="Infogratic_Production" sortOrder="10" action="production/index" resource="Infogratic_Production::index" parent="Alisener_Productionprocess::parent"/>-->
+      
+<!--<add id="Infogratic_Production::alisenerproductionpriceforproduct" title="Prices for Materials" module="Infogratic_Production" sortOrder="20" parent="Alisener_Productionprocess::parent" action="production/alisenerproductionpriceforproduct" resource="Infogratic_Production::alisenerproductionpriceforproduct"/>-->
+      
+      
+        <add id="Infogratic_Production::alisenerproductionexactlog" title="Exact Log" module="Infogratic_Production" sortOrder="30" parent="Alisener_Productionprocess::parent" action="production/alisenerproductionexactlog" resource="Infogratic_Production::alisenerproductionexactlog"/>
+      
+      
+<!--<add id="Infogratic_Production::alisenerproductionifgroupped" title="If Groupped" module="Infogratic_Production" sortOrder="40" parent="Alisener_Productionprocess::parent" action="production/alisenerproductionifgroupped" resource="Infogratic_Production::alisenerproductionifgroupped"/>-->
+      
+      
+<!--<add id="Infogratic_Production::alisenerproductionmaterialproductprice" title="Material Prices" module="Infogratic_Production" sortOrder="50" parent="Alisener_Productionprocess::parent" action="production/alisenerproductionmaterialproductprice" resource="Infogratic_Production::alisenerproductionmaterialproductprice"/>-->      
+      
+      
+      
+    </menu>
+</config>

@@ -1,0 +1,5 @@
+-----------------
+{"qid":"41313","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/snellermedia\/8394\/41313\/66979430-7121-4e76-a736-d4646c91db3e.jpg\",\"thumbnail_file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/thumbnail\/66979430-7121-4e76-a736-d4646c91db3e.jpg\",\"size\":\"5.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : struik3 -aspratio-hr.jpg<\/a>\",\"li_size\":\"<a>Size : 5.51MB<\/a>\",\"li_width\":\"<a>Width : 250cm<\/a>\",\"li_height\":\"<a>Height : 122cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

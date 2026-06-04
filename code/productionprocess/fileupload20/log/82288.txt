@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82288","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/6315\/82288\/3640a1b5-1659-4033-9e90-fb4ec0b329de.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/3640a1b5-1659-4033-9e90-fb4ec0b329de\/3640a1b5-1659-4033-9e90-fb4ec0b329de.jpg\",\"size\":\"4.4 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : UNO_Airtex_VisualKantine_5220x2685_1op10.pdf<\/a>\",\"li_size\":\"<a>Size : 4.2MB<\/a>\",\"li_width\":\"<a>Width : 522cm<\/a>\",\"li_height\":\"<a>Height : 268.5cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

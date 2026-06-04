@@ -1,0 +1,5 @@
+-----------------
+{"qid":"83578","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5281\/83578\/ba5b2945-d1f7-4259-9ffb-afbe554a19a5.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ba5b2945-d1f7-4259-9ffb-afbe554a19a5.jpg\",\"size\":\"32.5 KB\",\"qty\":\"2\",\"pms_textarea\":\"zemin acik grii olacak arflerdeki mavi de blauw PMS 280c\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Screenshot_17.png<\/a>\",\"li_size\":\"<a>Size : 0.03MB<\/a>\",\"li_width\":\"<a>Width : 335cm<\/a>\",\"li_height\":\"<a>Height : 170cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

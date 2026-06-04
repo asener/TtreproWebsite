@@ -1,0 +1,5 @@
+-----------------
+{"qid":"94215","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6209\/94215\/2468e65b-b89c-4d7e-8281-391c0479149a.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2468e65b-b89c-4d7e-8281-391c0479149a\/2468e65b-b89c-4d7e-8281-391c0479149a.jpg\",\"size\":\"1.3 MB\",\"qty\":\"4\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Straightflag_80x315cm_Links_Wijngaard_DRUK.pdf<\/a>\",\"li_size\":\"<a>Size : 1.26MB<\/a>\",\"li_width\":\"<a>Width : 80cm<\/a>\",\"li_height\":\"<a>Height : 315cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

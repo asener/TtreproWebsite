@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82260","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5526\/82260\/f14721e1-de4f-4709-9cc3-9a811ce0d667.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f14721e1-de4f-4709-9cc3-9a811ce0d667\/f14721e1-de4f-4709-9cc3-9a811ce0d667.jpg\",\"size\":\"2.8 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : \u2022 TR Rijnhuyse Open 245x245 2024_def.pdf<\/a>\",\"li_size\":\"<a>Size : 2.69MB<\/a>\",\"li_width\":\"<a>Width : 245cm<\/a>\",\"li_height\":\"<a>Height : 245cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

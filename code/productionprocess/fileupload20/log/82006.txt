@@ -1,0 +1,5 @@
+-----------------
+{"qid":"82006","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5492\/82006\/f1164190-0560-466f-bbe7-1d3ea322756f.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/f1164190-0560-466f-bbe7-1d3ea322756f\/f1164190-0560-466f-bbe7-1d3ea322756f.jpg\",\"size\":\"7.6 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : Verkoopbord_maatkampweg_180x130_v2.pdf<\/a>\",\"li_size\":\"<a>Size : 7.25MB<\/a>\",\"li_width\":\"<a>Width : 180cm<\/a>\",\"li_height\":\"<a>Height : 130cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

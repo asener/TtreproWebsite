@@ -1,0 +1,5 @@
+-----------------
+{"qid":"95799","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/6282\/95799\/2a0513d2-de5b-4399-9e16-4edd7e5e3d58.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/2a0513d2-de5b-4399-9e16-4edd7e5e3d58\/2a0513d2-de5b-4399-9e16-4edd7e5e3d58.jpg\",\"size\":\"4.1 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 202601 SGP - Roll up banner - 200x100cm DEF.pdf<\/a>\",\"li_size\":\"<a>Size : 3.93MB<\/a>\",\"li_width\":\"<a>Width : 100cm<\/a>\",\"li_height\":\"<a>Height : 200cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

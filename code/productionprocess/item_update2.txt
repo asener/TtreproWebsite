@@ -1,0 +1,2 @@
+update quote_item_option set value = 'false' where item_id = 94790 and code = 'info_buyRequest'
+

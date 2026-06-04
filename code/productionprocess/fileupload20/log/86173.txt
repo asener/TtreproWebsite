@@ -1,0 +1,5 @@
+-----------------
+{"qid":"86173","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/files\/ttrepro\/5597\/86173\/9a3215ab-d918-4359-8c93-3cc672fe067d.png\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/9a3215ab-d918-4359-8c93-3cc672fe067d.jpg\",\"size\":\"73.7 MB\",\"qty\":\"1\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : 4,14 B x2,40 H voorkant dj booth.png<\/a>\",\"li_size\":\"<a>Size : 70.33MB<\/a>\",\"li_width\":\"<a>Width : 414cm<\/a>\",\"li_height\":\"<a>Height : 240cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 

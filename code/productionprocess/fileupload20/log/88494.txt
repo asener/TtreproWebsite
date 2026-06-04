@@ -1,0 +1,5 @@
+-----------------
+{"qid":"88494","im":"[{\"side\":\"single\",\"file_location\":\"https:\/\/otherspaces.ams3.digitaloceanspaces.com\/files\/ttrepro\/5202\/88494\/23f3c41d-c70d-42e6-9650-2f6ca39f9a38.pdf\",\"thumbnail_file_location\":\"https:\/\/ttrepro.ams3.digitaloceanspaces.com\/thumbnail\/ttrepro\/23f3c41d-c70d-42e6-9650-2f6ca39f9a38\/23f3c41d-c70d-42e6-9650-2f6ca39f9a38.jpg\",\"size\":\"1.4 MB\",\"qty\":\"15\",\"pms_textarea\":\"\",\"pms_case\":\"0\",\"li_name\":\"<a>Name : AKM_spandeok 30x30 vlag.pdf<\/a>\",\"li_size\":\"<a>Size : 1.33MB<\/a>\",\"li_width\":\"<a>Width : 30cm<\/a>\",\"li_height\":\"<a>Height : 30cm<\/a>\",\"li_dpi\":\"<a>Dpi : 72<\/a>\"}]","ac":"1"}
+-----------------
+ 
+ 
